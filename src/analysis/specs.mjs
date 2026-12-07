@@ -36,8 +36,10 @@ export function findGpu(text, variantUnconfirmed = false) {
     const before = t.slice(0, index).split(/[;|!?]|\.\s+/).at(-1);
     const after = t.slice(end);
     const clause = before + t.slice(index, end) + after.split(/[;|!?]|\.\s+/)[0];
-    if (isPartOption(clause) || gpuAdvice.test(before) || /^\s*(?:(?:\d{1,2}\s?G(?:B)?|[–-]|\()\s*)*(?:is\s+)?(?:recommended|compatible|supported|optional|(?:sold|available) separately|not included)\b/i.test(after)) return;
-    candidates.push({ key, index, after, mobile: /^(?:\s|-)*(?:laptop|mobile)\b/i.test(after)
+    // Advice ("supports up to RTX 4090") only counts in the card's own comma-separated part: "i7 up to 3.9G, GTX 1660" is a spec.
+    if (isPartOption(clause) || gpuAdvice.test(before.split(',').at(-1)) || /^\s*(?:(?:\d{1,2}\s?G(?:B)?|[–-]|\()\s*)*(?:is\s+)?(?:recommended|compatible|supported|optional|(?:sold|available) separately|not included)\b/i.test(after)) return;
+    // "RTX 4090M" is the laptop chip (a "M.2" drive after the card is not).
+    candidates.push({ key, index, after, mobile: /^(?:\s|-)*(?:laptop|mobile)\b/i.test(after) || /^M(?![\w.])/i.test(after)
       || /\b(?:laptop|mobile)\s+(?:geforce\s+)?$/i.test(before) });
   };
   for (const m of t.matchAll(/\b(RTX|GTX)\s?-?(\d{4})\s?(Ti)?\s?(SUPER)?(?![\d])/gi)) {
@@ -68,6 +70,9 @@ export function findGpu(text, variantUnconfirmed = false) {
   }
   if (best.key === 'rtx 3050' && stated !== 8) vram = null;
   else if (info.vramOptions) vram = info.vramOptions.includes(stated) ? stated : null;
+  // "RTX 3060 8GB" is a slower card than the usual 12 GB one: take the stated version's memory and speed.
+  const variant = info.variants?.[stated];
+  if (variant) return { key: best.key, name: info.name, brand: info.brand, vram: stated, perf: variant.perf, approximate: !!info.approximate };
   return { key: best.key, name: info.name, brand: info.brand, vram, perf: info.perf, approximate: !!info.approximate };
 }
 
@@ -164,7 +169,7 @@ export function findRam(text, componentLine) {
 }
 
 /** Storage drives: [{ gb, kind }] where kind is nvme | ssd | hdd. */
-export function findStorage(text, componentLines = []) {
+export function findStorage(text, componentLines = [], everyMention = false) {
   const lines = componentLines.length ? componentLines : [text];
   const drives = [];
   const seen = new Set();
@@ -177,7 +182,8 @@ export function findStorage(text, componentLines = []) {
       const after = s.slice(start, sizes[index + 1]?.index).split(/[,;|]/)[0];
       if (!componentLines.length && /\b(?:DDR[45]|GDDR\d*|RAM|memory)\b/i.test(after)) continue;
       const before = componentLines.length && sizes.length === 1 ? s.slice(0, m.index) : '';
-      const details = before + ' ' + after;
+      const lead = !componentLines.length ? s.slice(Math.max(0, m.index - 6), m.index) : '';
+      const details = before + lead + ' ' + after;
       const storageWords = /\b(?:NVMe|M\.2|SSD|HDD|Hard Drive|SATA|Gen\s*[345])\b/i;
       if (!storageWords.test(details) && !(componentLines.length && sizes.length === 1)) continue;
       const gb = Number(m[1]) * (m[2][0].toUpperCase() === 'T' ? 1000 : 1);
@@ -196,7 +202,7 @@ export function findStorage(text, componentLines = []) {
         ...(kind === 'nvme' && dram ? { dram } : {}),
         ...(componentLines.length ? { listed: sizes.length === 1 ? clean(raw) : clean(m[0] + after) } : {}),
       });
-      if (!componentLines.length) break; // free text: take the first mention only
+      if (!componentLines.length && !everyMention) break; // free text: take the first mention only
     }
   }
   return drives;
@@ -317,7 +323,10 @@ function partRows(attributes, components) {
     const line = clean(value);
     if (!line || isPartOption(`${key}: ${line}`)) continue;
     const role = /cool/i.test(key) ? 'cooler' : /cpu|processor/i.test(key) ? 'cpu' : /graphic|gpu|video/i.test(key) ? 'gpu' : /memory|ram/i.test(key) ? 'ram' : /storage|ssd|drive|hdd/i.test(key) ? 'storage' : /power|psu/i.test(key) ? 'psu' : /mother|board/i.test(key) ? 'motherboard' : /case|chassis/i.test(key) ? 'case' : /operating|^os$|software/i.test(key) ? 'os' : /warranty/i.test(key) ? 'warranty' : null;
-    if (role) (roles[role] ||= []).push(line);
+    // eBay's own "SSD Capacity", "Hard Drive Capacity" and "Storage Type" boxes are often filled loosely (the
+    // same drive twice, or the total in "Hard Drive Capacity"): keep them apart and use them only as a last resort.
+    if (role === 'storage' && /capacity|storage type/i.test(key)) (roles.storageField ||= []).push([key, line]);
+    else if (role) (roles[role] ||= []).push(line);
     else if (/wi[ -]?fi|wireless|network/i.test(key)) (roles.network ||= []).push(`${key}: ${line}`);
     declarations.push(line);
   }
@@ -327,8 +336,25 @@ function partRows(attributes, components) {
     (roles[classifyComponent(line)] ||= []).push(line);
     declarations.push(line);
   }
-  for (const role of Object.keys(roles)) roles[role] = [...new Set(roles[role])];
+  for (const role of Object.keys(roles)) if (role !== 'storageField') roles[role] = [...new Set(roles[role])];
   return { roles, declarations };
+}
+
+/** Drives from eBay's capacity boxes: one drive when both boxes repeat it, a hard drive only when the type says so. */
+function fieldStorage(fields = []) {
+  const size = re => {
+    const m = fields.find(([k]) => re.test(k))?.[1].match(/(\d+(?:\.\d+)?)\s*(TB|GB|T|G)\b/i);
+    const gb = m ? Number(m[1]) * (/^t/i.test(m[2]) ? 1000 : 1) : 0;
+    return gb >= 120 && gb <= 30000 ? { gb, listed: clean(fields.find(([k]) => re.test(k))[1]) } : null;
+  };
+  const type = fields.find(([k]) => /storage type/i.test(k))?.[1] || '';
+  const hddType = /\bhdd\b|hard (?:disk|drive)/i.test(type), ssdType = /\bssd\b|solid|nvme|m\.2/i.test(type);
+  const ssd = size(/ssd/i), hdd = size(/hard drive|hdd/i), other = size(/storage capacity|^capacity/i);
+  const drives = [];
+  if (ssd) drives.push({ ...ssd, kind: /nvme|m\.2/i.test(type) ? 'nvme' : 'ssd', interface: null });
+  if (hdd && (!ssd || (hddType && hdd.gb !== ssd.gb))) drives.push({ ...hdd, kind: ssd || (hddType && !ssdType) ? 'hdd' : ssdType && !hddType ? 'ssd' : 'unknown', interface: null });
+  if (!drives.length && other) drives.push({ ...other, kind: hddType && !ssdType ? 'hdd' : ssdType && !hddType ? 'ssd' : 'unknown', interface: null });
+  return drives;
 }
 
 function declaredGraphics({ roles, declarations }, apu, variantUnconfirmed) {
@@ -343,9 +369,14 @@ function declaredGraphics({ roles, declarations }, apu, variantUnconfirmed) {
     const gpu = rows.map(s => integratedGpu(s, true)).find(Boolean) || integratedGpu(only, true) || apu;
     return { gpu, noGpu: true, row: only };
   }
+  // A named card in any graphics row beats a loose "Integrated/On-Board Graphics" type box beside it.
   for (const row of rows) {
-    const gpu = findGpu(row, variantUnconfirmed) || integratedGpu(row, true);
-    if (gpu) return { gpu, noGpu: !!gpu.integrated, row };
+    const gpu = findGpu(row, variantUnconfirmed);
+    if (gpu) return { gpu, noGpu: false, row };
+  }
+  for (const row of rows) {
+    const gpu = integratedGpu(row, true);
+    if (gpu) return { gpu, noGpu: true, row };
   }
   return null;
 }
@@ -362,13 +393,19 @@ export function parseSpecs({ title = '', summary = '', components = [], attribut
   const first = role => (byRole[role] || [])[0] || null;
   const baseSummary = isPartOption(summary) ? '' : summary;
   const baseText = isPartOption(text) ? '' : text;
-  const all = clean([title, baseSummary, ...Object.values(byRole).flat()].join(' | '));
+  const all = clean([title, baseSummary, ...Object.entries(byRole).filter(([role]) => role !== 'storageField').flatMap(([, rows]) => rows)].join(' | '));
   const cardCpu = (card.roles.cpu || []).map(findCpu).find(Boolean);
   const detailCpu = (detail.roles.cpu || []).map(findCpu).find(Boolean);
   // When a card gets the Ryzen tier wrong, use the detailed part if the model number agrees.
   const correctedTier = cardCpu?.unknown && !detailCpu?.unknown && detailCpu?.key?.startsWith('ryzen ')
     && cardCpu.name.replace(/^Ryzen \d /, '') === detailCpu.name.replace(/^Ryzen \d /, '');
-  const cpu = (correctedTier ? detailCpu : cardCpu || detailCpu) || [title, baseSummary, all].map(findCpu).find(Boolean) || null;
+  // A processor model the title names wins over eBay's "Processor" box when the two disagree.
+  const pickedCpu = correctedTier ? detailCpu : cardCpu || detailCpu;
+  const titleCpu = variationAspects ? null : findCpu(title);
+  const modelNo = c => c?.name?.match(/\d{3,5}/)?.[0];
+  const titleCpuWins = titleCpu && !titleCpu.unknown && modelNo(titleCpu) && pickedCpu
+    && (titleCpu.key && pickedCpu.key ? titleCpu.key !== pickedCpu.key : modelNo(titleCpu) !== modelNo(pickedCpu));
+  const cpu = (titleCpuWins ? titleCpu : pickedCpu) || [title, baseSummary, all].map(findCpu).find(Boolean) || null;
   const apuModel = amdIntegrated[cpu?.name.match(/\b(?:8500G|8600G|8700G)\b/i)?.[0].toUpperCase()];
   const apu = apuModel ? integratedGpu(apuModel) : null;
   // The compact ROG NUC 16 offers omit the GPU variant. A bare model name is
@@ -376,8 +413,15 @@ export function parseSpecs({ title = '', summary = '', components = [], attribut
   const variantUnconfirmed = /\bROG\s+NUC\s+16\b/i.test(title);
   const fromTitle = declaredGraphics({ roles: {}, declarations: [clean(title)] }, apu);
   const titleGpu = fromTitle ? fromTitle.gpu : findGpu(title, variantUnconfirmed) || integratedGpu(title);
-  const graphics = (variationAspects && card.roles.gpu?.length ? declaredGraphics(card, apu, variantUnconfirmed) : null)
-    || (fromTitle?.absent ? fromTitle : null) || declaredGraphics(card, apu, variantUnconfirmed) || fromTitle
+  // eBay's "GPU" box is a dropdown that sellers fill loosely ("RTX 5070" for a 5070 Ti): a card the title names wins.
+  const cardGraphics = declaredGraphics(card, apu, variantUnconfirmed);
+  const titleWins = !variationAspects && titleGpu?.key && !titleGpu.mobile && !cardGraphics?.absent
+    && (cardGraphics?.gpu?.integrated || (cardGraphics?.gpu?.key
+      && (cardGraphics.gpu.key !== titleGpu.key || (titleGpu.vram != null && titleGpu.vram !== cardGraphics.gpu.vram))));
+  const graphics = (variationAspects && card.roles.gpu?.length ? cardGraphics : null)
+    || (fromTitle?.absent ? fromTitle : null)
+    || (titleWins ? { gpu: titleGpu, noGpu: false, ...(cardGraphics.gpu.key === titleGpu.key ? { row: cardGraphics.row } : {}) } : null)
+    || cardGraphics || fromTitle
     || (titleGpu?.integrated || titleGpu?.mobile ? { gpu: titleGpu, noGpu: !!titleGpu.integrated } : null)
     || declaredGraphics(detail, apu, variantUnconfirmed);
   const fallback = titleGpu || apu || findGpu(summary, variantUnconfirmed) || integratedGpu(summary, integratedOnly.test(summary));
@@ -387,15 +431,30 @@ export function parseSpecs({ title = '', summary = '', components = [], attribut
   if (graphics?.row) byRole.gpu = [graphics.row];
   else delete byRole.gpu;
   const capacities = title.match(/\b(\d{1,3})\s*GB\s*\/\s*(\d+(?:\.\d+)?)\s*TB\b/i);
-  let ram = (variationAspects && byRole.ram?.length ? findRam('', byRole.ram.join(' ')) : null) || findRam(all, (byRole.ram || []).join(' ')) || findRam(title)
+  // Memory the title states ("16GB DDR5") wins over eBay's "RAM Size" box, which sellers sometimes fill with the
+  // graphics card's memory.
+  const titleRamStated = !variationAspects && /(?<!up to\s*)\b\d{1,3}\s*GB\s*(?:DDR\d|RAM|memory)\b/i.test(title);
+  let ram = (titleRamStated ? findRam(title) : null)
+    || (variationAspects && byRole.ram?.length ? findRam('', byRole.ram.join(' ')) : null) || findRam(all, (byRole.ram || []).join(' ')) || findRam(title)
     || (capacities && Number(capacities[1]) >= 4 && Number(capacities[1]) <= 256 ? findRam('', `${capacities[1]}GB`) : null);
   // eBay's "RAM: 32 GB" field often drops the type the title states ("32GB DDR5"): fill type and speed from the
   // title or the description when the size agrees.
   if (ram && (!ram.type || !ram.speed)) for (const extra of [findRam(title), findRam(baseSummary), facts?.ram || null]) {
     if (extra && Number(extra.gb) === ram.gb) ram = { ...ram, type: ram.type || extra.type || null, speed: ram.speed || extra.speed || null };
   }
-  const titledStorage = findStorage(title);
-  const storage = byRole.storage?.length ? findStorage('', byRole.storage) : titledStorage.length ? titledStorage : findStorage(baseSummary);
+  const titledStorage = findStorage(title, [], true);
+  // Order of trust: the title, the seller's own part rows, the description, then eBay's capacity boxes.
+  // A hard drive the description adds to the title's SSD (or the other way round) is kept too.
+  const boxStorage = fieldStorage([...(detail.roles.storageField || []), ...(card.roles.storageField || [])]);
+  const describedStorage = (Array.isArray(facts?.storage) ? facts.storage : []).filter(d => d.source === 'description');
+  const solid = d => d.kind !== 'hdd';
+  const withDescribed = drives => [...drives, ...describedStorage.filter(d => !drives.some(x => x.gb === d.gb || solid(x) === solid(d))).map(d => ({ ...d }))];
+  const summaryStorage = findStorage(baseSummary);
+  const storage = variationAspects && boxStorage.length ? boxStorage
+    : titledStorage.length ? withDescribed(titledStorage)
+    : byRole.storage?.length ? findStorage('', byRole.storage)
+    : describedStorage.length ? describedStorage.map(d => ({ ...d }))
+    : summaryStorage.length ? summaryStorage : boxStorage;
   const compactDriveGB = Number(capacities?.[2]) * 1000;
   if (!storage.length && compactDriveGB >= 120 && compactDriveGB <= 30000) storage.push({ gb: compactDriveGB, kind: 'unknown' });
   const psu = findPsu(all, first('psu') || '') || (first('psu') ? null : findPsu(baseSummary));

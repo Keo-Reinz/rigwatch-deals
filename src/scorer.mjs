@@ -1,4 +1,5 @@
 import { parseSpecs } from './analysis/specs.mjs';
+import { GPUS } from './analysis/parts-data.mjs';
 import { analyseDeal } from './analysis/analysis.mjs';
 import { partQuality } from './analysis/part-quality.mjs';
 import { scamCheck } from './analysis/scam-check.mjs';
@@ -29,7 +30,9 @@ export function productLine(title = '') {
 }
 
 // Used and refurbished PCs are priced against each other, never against new ones.
-const priceGroup = row => row.section === 'used' ? `${row.gpu}|used` : row.gpu;
+// A slower memory version of a card ("RTX 3060 8GB") is priced against the same version only.
+const variantOf = row => { const g = row.specs?.gpu; return g?.key && GPUS[g.key]?.variants?.[g.vram] ? ` ${g.vram}GB` : ''; };
+const priceGroup = row => `${row.gpu}${variantOf(row)}${row.section === 'used' ? '|used' : ''}`;
 
 export function scoreDeals(items, history = [], now = new Date()) {
   const since30 = now.getTime() - 30 * 86400000;

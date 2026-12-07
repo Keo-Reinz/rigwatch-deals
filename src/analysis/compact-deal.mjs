@@ -2,6 +2,10 @@
 import { ratePartQuality } from './part-quality-core.mjs';
 import { performanceBands } from './performance-core.mjs';
 import { rigScore } from './rig-score.mjs';
+import { GPUS } from './parts-data.mjs';
+
+// "RTX 3060 8GB" when the listing is the slower memory version of a card.
+const gpuLabel = x => { const g = x.specs?.gpu; return (x.gpu || '') + (g?.key && GPUS[g.key]?.variants?.[g.vram] ? ` ${g.vram}GB` : ''); };
 import { resolveLocation } from '../locate.mjs';
 
 const FAMILY_PERF = { 'Ryzen 3': 45, 'Ryzen 5': 60, 'Ryzen 7': 70, 'Ryzen 9': 84, 'Core i3': 45, 'Core i5': 60, 'Core i7': 72, 'Core i9': 84, 'Core Ultra 5': 64, 'Core Ultra 7': 76, 'Core Ultra 9': 86 };
@@ -21,7 +25,7 @@ export function cpuFamily(title = '') {
 }
 
 export function compactDeal(i, live = [i], rank = 0, places = []) {
-  const peers = live.filter(x => x.id !== i.id && x.gpu === i.gpu);
+  const peers = live.filter(x => x.id !== i.id && gpuLabel(x) === gpuLabel(i));
   const paid = Number(i.totalPrice ?? (i.price + (Number.isFinite(Number(i.shipping)) ? Number(i.shipping) : 0)));
   const specs = i.specs || {}, quality = ratePartQuality(specs), games = performanceBands(specs)?.games || [];
   const diy = i.diyEstimate, ramGb = specs.ram?.gb || i.ram || 0;
@@ -34,7 +38,7 @@ export function compactDeal(i, live = [i], rank = 0, places = []) {
   const coreStated = !!(specs.gpu?.key && specs.cpu && specs.ram && specs.storage?.length);
   const partsStatedCount = Number(!!specs.gpu) + Number(!!specs.cpu) + Number(!!specs.ram) + Number(!!specs.storage?.length) + Number(!!specs.psu) + Number(!!specs.motherboard) + Number(!!specs.caseName) + Number(!!specs.cooler);
   const rs = rigScore({ price: paid, typical: i.medianPrice || 0, peers: peers.length, valuePer1k: i.valuePer1k || 0,
-    partsTotal: diy?.total ?? null, partsShare, coreStated, weakSpots: quality.weakCount ? quality.weakCount : known >= 3 ? 0 : null, gpu: (i.section === 'used' ? 'used ' : '') + (i.gpu || '') });
+    partsTotal: diy?.total ?? null, partsShare, coreStated, weakSpots: quality.weakCount ? quality.weakCount : known >= 3 ? 0 : null, gpu: (i.section === 'used' ? 'used ' : '') + gpuLabel(i) });
   return {
     id: i.id, slug: slug(i.id), t: i.title, p: i.price, paid, ship: i.shipping ?? null, img: i.image || null, url: i.url ?? null,
     st: location.state, loc: location.city ? `${location.city}${location.state ? ', ' + location.state : ''}` : location.state, ll: location.ll ? location.ll.map(n => Math.round(n * 100) / 100) : null, llq: location.llq,

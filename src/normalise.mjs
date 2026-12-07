@@ -71,11 +71,14 @@ export function normaliseItem(item, now = new Date()) {
   const preOwned = cond === 'Used' || cond === 'Refurbished';
   const section = noCard ? 'nogpu' : (!gpu || cpuMissing) ? 'vague' : preOwned ? 'used' : 'full';
   const igpu = igpuMatch ? igpuMatch[0].replace(/\s+/g, ' ').replace(/^(?:Intel\s*)?(?:Arc\s*)?Graphics$/i, 'Intel Graphics').trim() : null;
-  if (/panel\s*pc|all.?in.?one|\bAIO\b|ProOne|industrial|embedded/i.test(title)) reasons.push('excluded title');
+  if (/panel\s*pc|all.?in.?one|\bAIO\b|ProOne|Surface\s+Studio|\biMac\b|industrial|embedded/i.test(title)) reasons.push('excluded title');
   // Graphics card upgrade add-ons sold against a store's own builds aren't PCs.
   if (/graphics?\s+card\s+upgrade|\bupgrade\s+for\s+(?:our|your)\b|\bsystem\s+add\s/i.test(title)) reasons.push('excluded title');
   // Low-power chips (Intel N-series, Celeron, Pentium, Athlon) are office machines however they're titled.
   if (/\b(?:N(?:95|97|100|150|200|250|300|305|355)|Celeron|Pentium|Athlon)\b/i.test(details)) reasons.push('low-power CPU');
+  // Network storage boxes and retro machines (Windows 98/XP era) aren't gaming PCs; nor are AMD A-series or FX chips.
+  if (/\bNAS\b|\b\d-Bay\b|\bretro\s+gaming\b|\bwindows\s*(?:9[58]|xp|me)\b/i.test(title)) reasons.push('excluded title');
+  if (/\bA(?:4|6|8|10|12)[\s-]\d{4}[A-Z]?\b|\bFX[\s-]?\d{4}\b/i.test(title)) reasons.push('old CPU');
   if (amount(item) < (preOwned ? 300 : 400) || amount(item) > 8000) reasons.push('outside price range');
   if (oldCpu) reasons.push('old CPU');
   // Seller rule: 98% positive feedback from at least 20 ratings. "Established seller" is kept for 100+ ratings.

@@ -214,7 +214,7 @@ export function matchParts(specs, livePrices = {}, overrides = {}, now = Date.no
   const gpu = specs.suspect || specs.noGpu ? null : specs.gpu;
   if (gpu?.key) {
     const key = gpuPriceKey(gpu.key, gpu.vram);
-    const name = GPUS[gpu.key]?.vramOptions && gpu.vram ? gpu.name + ' ' + gpu.vram + ' GB' : gpu.name;
+    const name = (GPUS[gpu.key]?.vramOptions || GPUS[gpu.key]?.variants) && gpu.vram ? gpu.name + ' ' + gpu.vram + ' GB' : gpu.name;
     add('gpu', 'Graphics card', name, overrides.gpu?.[key] ?? overrides.gpu?.[gpu.key], typicalGpuPrice(gpu.key, gpu.vram), gpu, key, listed('gpu'));
   }
   if (specs.cpu?.key) {

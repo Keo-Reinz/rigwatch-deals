@@ -49,3 +49,9 @@ test('graphics picker lists every model in a series, even with no PCs', () => {
   assert.deepEqual(rtx50.models.map(m => m[0]), ['RTX 5050', 'RTX 5060', 'RTX 5060 Ti', 'RTX 5070', 'RTX 5070 Ti', 'RTX 5080', 'RTX 5090']);
   assert.equal(rtx50.n, 2); assert.equal(rtx50.models.find(m => m[0] === 'RTX 5090')[1], 0);
 });
+
+test('graphics card upgrade add-ons are not PCs', () => {
+  assert.ok(item('DD Computer System Add nVidia RTX 5060 8GB Gaming Graphics Display').excludeReasons.includes('excluded title'));
+  assert.ok(item('RTX Graphic Card Upgrade for our Custom Build Systems').excludeReasons.includes('excluded title'));
+  assert.equal(item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB DDR5 1TB').excluded, false);
+});

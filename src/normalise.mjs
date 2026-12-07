@@ -65,6 +65,8 @@ export function normaliseItem(item, now = new Date()) {
   const section = noCard ? 'nogpu' : (!gpu || cpuMissing) ? 'vague' : 'full';
   const igpu = igpuMatch ? igpuMatch[0].replace(/\s+/g, ' ').replace(/^(?:Intel\s*)?(?:Arc\s*)?Graphics$/i, 'Intel Graphics').trim() : null;
   if (/panel\s*pc|all.?in.?one|\bAIO\b|ProOne|industrial|embedded/i.test(title)) reasons.push('excluded title');
+  // Graphics card upgrade add-ons sold against a store's own builds aren't PCs.
+  if (/graphics?\s+card\s+upgrade|\bupgrade\s+for\s+(?:our|your)\b|\bsystem\s+add\s/i.test(title)) reasons.push('excluded title');
   // Low-power chips (Intel N-series, Celeron, Pentium, Athlon) are office machines however they're titled.
   if (/\b(?:N(?:95|97|100|150|200|250|300|305|355)|Celeron|Pentium|Athlon)\b/i.test(details)) reasons.push('low-power CPU');
   if (amount(item) < (section === 'nogpu' ? 400 : 800) || amount(item) > 6000) reasons.push('outside price range');

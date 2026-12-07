@@ -71,6 +71,7 @@ syncWatch();
 const PAGE = 24;
 const params = new URLSearchParams(location.search);
 var state = { budget: params.get('budget') || 'any', gpus: (params.get('gpu') || '').split(',').filter(Boolean), toggles: new Set((params.get('only') || '').split(',').filter(Boolean)), sort: params.get('sort') === 'nearest' && !get('rw-loc', null) ? 'score' : params.get('sort') || (get('rw-loc', null) ? 'nearest' : 'score'), vram: +params.get('vram') || 0, sec: ['nogpu', 'vague'].includes(params.get('sec')) ? params.get('sec') : 'full', band: params.get('band') || 'any', view: 'cards', q: params.get('q') || '', limit: PAGE, only: null, onlySet: null };
+if (state.sec !== 'full' && state.sort === 'score') state.sort = 'price'; // unscored tabs list cheapest first
 const query = $('#query'), query2 = $('#q2'); if (query) query.value = state.q; if (query2) query2.value = state.q; if ($('#price')) $('#price').value = state.budget; if ($('#sort')) $('#sort').value = state.sort; if ($('#vram')) $('#vram').value = String(state.vram);
 const cards = $$('#deal-grid [data-deal]');
 const secOf = c => c.dataset.sec || 'full';

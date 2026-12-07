@@ -39,14 +39,20 @@ export async function fetchEbayItems({ fixture = !process.env.EBAY_CLIENT_ID || 
   if (process.env.EPN_CAMPAIGN_ID) headers['X-EBAY-C-ENDUSERCTX'] = `affiliateCampaignId=${process.env.EPN_CAMPAIGN_ID}`;
   // Page through each search until eBay has no more results or the call budget runs out.
   const totals = {};
-  for (const query of siteConfig.queries) {
-    // eBay serves at most 10,000 results per search. Conditions: new, open box, refurbished and used ("for parts" is left out).
+  // Two passes: new listings (the proven NEW condition filter, which includes open box) and used or refurbished ones
+  // (condition IDs 2000-3000; "for parts" is left out). Newest first keeps the pages stable while paging.
+  const searches = [
+    ...siteConfig.queries.map(q => ({ q, key: q, condition: 'conditions:{NEW}', price: '400..8000' })),
+    ...(siteConfig.usedQueries || []).map(q => ({ q, key: `${q} (used)`, condition: 'conditionIds:{2000|2010|2020|2030|2500|3000}', price: '300..8000' }))
+  ];
+  for (const { q: query, key, condition, price } of searches) {
+    // eBay serves at most 10,000 results per search.
     for (let offset = 0; offset < 9800 && budget.used < budget.max; offset += 200) {
-      const params = new URLSearchParams({ q: query, limit: '200', offset: String(offset), filter: 'price:[300..8000],priceCurrency:AUD,conditionIds:{1000|1500|1750|2000|2010|2020|2030|2500|3000},buyingOptions:{FIXED_PRICE},itemLocationCountry:AU' });
+      const params = new URLSearchParams({ q: query, limit: '200', offset: String(offset), sort: 'newlyListed', filter: `price:[${price}],priceCurrency:AUD,${condition},buyingOptions:{FIXED_PRICE},itemLocationCountry:AU` });
       if (!siteConfig.categoryId.startsWith('TODO_')) params.set('category_ids', siteConfig.categoryId);
       const result = await request(`${API}/buy/browse/v1/item_summary/search?${params}`, headers, 0, { budget });
       const page = result.itemSummaries || [];
-      totals[query] = result.total ?? page.length;
+      totals[key] = result.total ?? page.length;
       items.push(...page.map(item => ({ ...item, itemLocation: cleanItemLocation(item.itemLocation) })));
       if (page.length < 200 || offset + 200 >= (result.total || 0)) break;
     }

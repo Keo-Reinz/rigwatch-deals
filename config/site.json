@@ -6,11 +6,18 @@
   "maxCallsPerRun": 90,
   "maxDetailCallsPerRun": 50,
   "queries": [
-    "gaming",
+    "gaming pc",
+    "gaming desktop",
+    "gaming computer",
     "rtx",
     "radeon",
     "gtx",
-    "geforce",
-    "gaming computer"
+    "geforce"
+  ],
+  "usedQueries": [
+    "gaming",
+    "rtx",
+    "gtx",
+    "radeon"
   ]
 }

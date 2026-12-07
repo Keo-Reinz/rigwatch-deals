@@ -35,7 +35,7 @@ function covered() {
 const map = initMap(stage, getDeals, {
   fill: covered,
   onOpen: open,
-  onView: deals => { state.inView = deals; if (!state.picked) render(); },
+  onView: deals => { const key = deals.map(d => d.slug).join(); if (key === state.viewKey) return; state.viewKey = key; state.inView = deals; if (!state.picked) render(); },
   onPick: (title, deals) => { state.picked = { title, deals }; render(); },
 });
 

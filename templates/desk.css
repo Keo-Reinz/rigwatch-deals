@@ -1201,7 +1201,7 @@ html[data-theme="light"] .gpu-pick select option{background:#fff}
 .m-grat line{stroke:var(--line);stroke-width:1;stroke-dasharray:2 5}
 .m-land{fill:color-mix(in srgb,var(--accent) 7%,transparent)}
 .m-half{fill:color-mix(in srgb,var(--accent) 34%,transparent)}
-.m-states path{fill:url(#mHalf);stroke:color-mix(in srgb,var(--accent) 50%,transparent);stroke-width:1;stroke-linejoin:round;transition:filter .2s}
+.m-states path{fill:url(#mHalf);stroke:color-mix(in srgb,var(--accent) 50%,transparent);stroke-width:1;stroke-linejoin:round}
 .m-states [data-st=NSW],.m-states [data-st=SA],.m-states [data-st=NT]{fill-opacity:.62}
 .m-states [data-st=ACT]{fill-opacity:1}
 .m-states path.hot{filter:brightness(1.5) saturate(1.2)}
@@ -1248,13 +1248,13 @@ html[data-theme="light"] .gpu-pick select option{background:#fff}
 .mpg{position:fixed;left:0;right:0;bottom:0;top:var(--mpg-top,104px);z-index:1;overflow:hidden}
 .mpg-map.map-stage{position:absolute;inset:0;width:auto;max-width:none;max-height:none;aspect-ratio:auto;margin:0;border-radius:0;
   background:radial-gradient(60% 70% at 50% 50%,color-mix(in srgb,var(--accent) 6%,transparent),transparent 75%),var(--bg,#06080b)}
-.mpg-map .m-states{filter:drop-shadow(0 0 22px color-mix(in srgb,var(--accent) 22%,transparent))}
+.m-coast{display:none}.mpg-map .m-coast{display:block}.mpg-map .m-coast path{fill:none;stroke:color-mix(in srgb,var(--accent) 16%,transparent);stroke-width:12;stroke-linejoin:round}
 .mpg-map .m-states path{stroke:color-mix(in srgb,var(--accent) 62%,transparent);stroke-width:1.2}
 .mpg-map .m-land{fill:color-mix(in srgb,var(--accent) 11%,var(--bg,#06080b))}.mpg-map .m-half{fill:color-mix(in srgb,var(--accent) 30%,transparent)}.mpg-map .m-grat line{stroke:color-mix(in srgb,var(--line) 70%,transparent)}
 .mpg-map .m-ctl{top:auto;left:auto;right:calc(min(370px,34vw) + 32px);bottom:18px}
-.mpg-map .m-ctl button{width:36px;height:36px;font-size:17px;border-radius:10px;backdrop-filter:blur(10px)}
-.mpg-map .m-hint{left:50%;transform:translateX(-50%);bottom:18px;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,var(--panel,#0d1418) 70%,transparent);backdrop-filter:blur(8px)}
-.mpg-float{position:absolute;z-index:3;border:1px solid var(--line-2);border-radius:16px;background:color-mix(in srgb,var(--panel,#0d1418) 86%,transparent);backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 20px 50px rgba(0,0,0,.42)}
+.mpg-map .m-ctl button{width:36px;height:36px;font-size:17px;border-radius:10px;background:var(--panel,#0d1418)}
+.mpg-map .m-hint{left:50%;transform:translateX(-50%);bottom:18px;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,var(--panel,#0d1418) 88%,transparent)}
+.mpg-float{position:absolute;z-index:3;border:1px solid var(--line-2);border-radius:16px;background:color-mix(in srgb,var(--panel,#0d1418) 96%,var(--bg,#06080b));box-shadow:0 20px 50px rgba(0,0,0,.42)}
 .mpg-side{top:16px;left:16px;width:272px;max-height:calc(100% - 32px);overflow:auto;padding:16px;display:grid;gap:14px;align-content:start;scrollbar-width:thin}
 .mpg-head{position:relative}.mpg-head h1{margin:0 0 6px;font-size:17px;line-height:1.25;letter-spacing:-.01em}
 .mpg-head p{margin:0;font-size:12px;line-height:1.45;color:var(--text-3)}
@@ -1294,7 +1294,7 @@ html[data-theme="light"] .gpu-pick select option{background:#fff}
 .mpg-more[hidden]{display:none}
 @media (max-width:1100px){.mpg-side{width:240px}.mpg-list{width:min(330px,36vw)}.mpg-map .m-ctl{right:calc(min(330px,36vw) + 32px)}.mpg-map .m-hint{display:none}}
 @media (max-width:760px){
-  .mpg-chip{display:block;position:absolute;z-index:4;top:10px;left:10px;border:1px solid var(--line-2);border-radius:999px;background:color-mix(in srgb,var(--panel,#0d1418) 88%,transparent);backdrop-filter:blur(10px);color:var(--text);font-weight:600;font-size:13px;padding:9px 16px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+  .mpg-chip{display:block;position:absolute;z-index:4;top:10px;left:10px;border:1px solid var(--line-2);border-radius:999px;background:var(--panel,#0d1418);color:var(--text);font-weight:600;font-size:13px;padding:9px 16px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)}
   .mpg-side{display:none;top:8px;left:8px;right:8px;width:auto;max-height:calc(100% - 16px);z-index:6}
   .mpg-side.is-open{display:grid}
   .mpg-x{display:block}

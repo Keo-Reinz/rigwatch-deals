@@ -54,6 +54,7 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView, fill } = {}) 
     </defs>
     <g class="m-world">
       <g class="m-grat">${Array.from({ length: 19 }, (_, i) => 85 + i * 5).map(lo => `<line x1="${px(lo)}" y1="${py(15)}" x2="${px(lo)}" y2="${py(-70)}"/>`).join('')}${Array.from({ length: 17 }, (_, i) => 15 - i * 5).map(la => `<line x1="${px(80)}" y1="${py(la)}" x2="${px(180)}" y2="${py(la)}"/>`).join('')}</g>
+      <g class="m-coast"><path d="${path([...COAST.wa, ...COAST.sa.slice(1), ...COAST.vic.slice(1), ...COAST.nsw.slice(1), ...COAST.qld.slice(1), ...COAST.nt.slice(1)])}"/><path d="${path(SHAPES.TAS)}"/></g>
       <g class="m-states">${Object.entries(SHAPES).map(([st, pts]) => `<path d="${path(pts)}" data-st="${st}" vector-effect="non-scaling-stroke"/>`).join('')}</g>
     </g>
     <g class="m-over"></g>
@@ -121,32 +122,41 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView, fill } = {}) 
     return out;
   }
 
-  function draw(quiet = false) {
+  // While the map moves, only the marks' positions change (no rebuilding, no re-merging), which keeps zooming steady.
+  // The full redraw, with merging and labels, runs once the move ends.
+  let pos = [], patScale = 0;
+  function frame() {
     world.setAttribute('transform', `translate(${B.x + B.s * view.x} ${B.y + B.s * view.y}) scale(${B.s * view.s})`);
-    half.setAttribute("patternTransform", `scale(${1 / (B.s * view.s)})`);
-    svg.style.touchAction = fill || view.s > 1.05 ? 'none' : 'pan-y';
+    const ps = 2 ** Math.round(Math.log2(1 / (B.s * view.s))); // halftone dots change size in steps, not every frame
+    if (ps !== patScale) { patScale = ps; half.setAttribute('patternTransform', `scale(${ps})`); }
+  }
+  function draw(quiet = false, moving = false) {
+    frame();
     const k = (small() ? 0.74 : 1) / unit(); // keep marks a steady size on screen
-    let html = '';
+    if (moving && pos.length && over.children.length === pos.length) {
+      for (let i = 0; i < pos.length; i++) { const [x, y] = toScreen(pos[i][0], pos[i][1]); over.children[i].setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${k})`); }
+      return;
+    }
+    svg.style.touchAction = fill || view.s > 1.05 ? 'none' : 'pan-y';
+    let html = ''; pos = [];
+    const phase = `animation-delay:-${Math.round(performance.now() % 2600)}ms`; // the pulse carries on instead of restarting
     for (const [name, lo, la] of CITIES) {
-      const [x, y] = toScreen(px(lo), py(la));
-      if (x < -40 || y < -20 || x > SW + 40 || y > SH + 20) continue;
+      const [x, y] = toScreen(px(lo), py(la)); pos.push([px(lo), py(la)]);
       html += `<g class="m-city" transform="translate(${x} ${y}) scale(${k})"><circle r="2.5"/><text x="6" y="3.5">${esc(name)}</text></g>`;
     }
     for (const [st, [lo, la]] of Object.entries(LABELS)) {
-      const [x, y] = toScreen(px(lo), py(la));
-      if (x < -60 || y < -30 || x > SW + 60 || y > SH + 30) continue;
+      const [x, y] = toScreen(px(lo), py(la)); pos.push([px(lo), py(la)]);
       const loose = P.byState.get(st)?.length || 0;
       html += `<g class="m-region" transform="translate(${x} ${y}) scale(${k})"><text class="m-st-name" text-anchor="middle">${st}</text>${loose ? `<g class="m-loose" data-loose="${st}" tabindex="0" role="button" aria-label="${loose} PCs in ${st} with no suburb given">${small() ? `<rect x="-17" y="7" width="34" height="17" rx="8.5"/><text y="19.5" text-anchor="middle">+${loose}</text>` : `<rect x="-38" y="7" width="76" height="17" rx="8.5"/><text y="19.5" text-anchor="middle">+${loose} no suburb</text>`}</g>` : ''}</g>`;
     }
     const groups = clusters();
     for (const [i, c] of groups.entries()) {
-      const [x, y] = toScreen(c.x, c.y);
-      if (x < -30 || y < -30 || x > SW + 30 || y > SH + 30) continue;
+      const [x, y] = toScreen(c.x, c.y); pos.push([c.x, c.y]);
       const single = c.members.length === 1;
       const r = single && c.n === 1 ? 5 : clamp(8 + Math.sqrt(c.n) * 2.6, 9, 26);
       const label = single && view.s >= 6 ? `<text class="m-name" x="${r + 5}" y="4">${esc(c.members[0].name.replace(/,\s*[A-Z]{2,3}$/, ''))}</text>` : '';
       const on = (active && c.members.includes(active)) || (hot && c.members.some(m => m.key === hot)) ? ' on' : '';
-      html += `<g class="m-dot${single ? ' one' : ''}${on}" data-c="${i}" transform="translate(${x} ${y}) scale(${k})" tabindex="0" role="button" aria-label="${c.n} PCs ${single ? 'in ' + esc(c.members[0].name) : 'in ' + c.members.length + ' suburbs'}"><circle class="m-halo" r="${r + 6}"/><circle r="${r}"/>${c.n > 1 ? `<text y="4" text-anchor="middle">${c.n}</text>` : ''}${label}</g>`;
+      html += `<g class="m-dot${single ? ' one' : ''}${on}" data-c="${i}" transform="translate(${x} ${y}) scale(${k})" tabindex="0" role="button" aria-label="${c.n} PCs ${single ? 'in ' + esc(c.members[0].name) : 'in ' + c.members.length + ' suburbs'}"><circle class="m-halo" r="${r + 6}"${single ? ` style="${phase}"` : ''}/><circle r="${r}"/>${c.n > 1 ? `<text y="4" text-anchor="middle">${c.n}</text>` : ''}${label}</g>`;
     }
     over.innerHTML = html;
     over._clusters = groups;
@@ -160,7 +170,7 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView, fill } = {}) 
     const step = now => {
       const t = Math.min(1, (now - t0) / ms), e = 1 - (1 - t) ** 3;
       view = { s: from.s + (target.s - from.s) * e, x: from.x + (target.x - from.x) * e, y: from.y + (target.y - from.y) * e };
-      draw();
+      draw(false, t < 1);
       if (t < 1) anim = requestAnimationFrame(step); else goal = null;
     };
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) { view = target; goal = null; draw(); } else anim = requestAnimationFrame(step);
@@ -170,7 +180,7 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView, fill } = {}) 
     const s = clamp(from.s * factor, fill ? 0.7 : 1, MAX), f = s / from.s;
     const next = { s, x: cx - (cx - from.x) * f, y: cy - (cy - from.y) * f };
     const keep = view; view = next; fix(); const target = view; view = keep;
-    smooth ? animateTo(target) : (view = target, draw());
+    smooth ? animateTo(target) : (view = target, draw(false, true));
   };
   const fitTo = members => {
     const xs = members.map(m => m.x), ys = members.map(m => m.y);
@@ -230,9 +240,9 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView, fill } = {}) 
     if (!fill && e.pointerType === 'touch' && view.s <= 1.05) return; // let the page scroll
     const dx = now[0] - prev[0], dy = now[1] - prev[1];
     if (Math.hypot(now[0] - start[0], now[1] - start[1]) > 5) moved = true;
-    view.x += dx; view.y += dy; fix(); draw();
+    view.x += dx; view.y += dy; fix(); draw(false, true);
   });
-  const up = e => { ptrs.delete(e.pointerId); if (ptrs.size < 2) pinch = null; };
+  const up = e => { const had = ptrs.delete(e.pointerId); if (ptrs.size < 2) pinch = null; if (had && moved && !ptrs.size) draw(); };
   svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
   svg.addEventListener('wheel', e => { e.preventDefault(); const [cx, cy] = local(e); zoomAt(e.deltaY < 0 ? 1.35 : 1 / 1.35, cx, cy); }, { passive: false });
   svg.addEventListener('dblclick', e => { const [cx, cy] = local(e); zoomAt(2, cx, cy); });

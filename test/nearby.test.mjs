@@ -29,7 +29,7 @@ test('seller threshold accepts 100 at 98 percent and rejects weaker feedback', a
   const accepted = normaliseItem({ ...fixture, _fakeStore:'', seller:{ feedbackPercentage:'98.0', feedbackScore:100 } });
   const rejected = normaliseItem({ ...fixture, _fakeStore:'', seller:{ feedbackPercentage:'97.9', feedbackScore:5000 } });
   assert.equal(accepted.excluded,false);
-  assert.equal(accepted.sellerFeedbackCount,100);
+  assert.equal(accepted.sellerRatings,100);
   assert.equal(rejected.excluded,true);
 });
 

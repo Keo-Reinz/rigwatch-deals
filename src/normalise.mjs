@@ -55,7 +55,7 @@ export function normaliseItem(item, now = new Date()) {
   return {
     id: item.itemId || item.id || '', title, price: amount(item), currency: item.price?.currency || 'AUD', seller,
     image, shipping: Number.isFinite(shippingValue) ? shippingValue : null,
-    ...(percentage >= 98 && feedbackCount >= 100 ? { sellerLabel: 'Established seller' } : {}), sellerFeedbackPercentage: Number.isFinite(percentage) ? percentage : 0, sellerFeedbackCount: Number.isFinite(feedbackCount) ? feedbackCount : 0,
+    ...(percentage >= 98 && feedbackCount >= 100 ? { sellerLabel: 'Established seller' } : {}), sellerFeedbackPercentage: Number.isFinite(percentage) ? percentage : 0, sellerRatings: Number.isFinite(feedbackCount) ? feedbackCount : 0,
     location, store, gpu, ram: ram || parsed.ram?.gb || 0,
     storageTb: storageTb || storageGb / 1000 || (parsed.storageTotalGB || 0) / 1000, cpu: cpu || parsed.cpu?.name || '',
     ...(item.options ? { options: item.options } : {}),

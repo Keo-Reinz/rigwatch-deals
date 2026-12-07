@@ -38,7 +38,7 @@ export function compactDeal(i, live = [i], rank = 0, places = []) {
   return {
     id: i.id, slug: slug(i.id), t: i.title, p: i.price, paid, ship: i.shipping ?? null, img: i.image || null, url: i.url ?? null,
     st: location.state, loc: location.city ? `${location.city}${location.state ? ', ' + location.state : ''}` : location.state, ll: location.ll ? location.ll.map(n => Math.round(n * 100) / 100) : null, llq: location.llq,
-    sellerPct: Number(i.sellerFeedbackPercentage) || 0, sellerCount: Number(i.sellerFeedbackCount) || 0,
+    sellerPct: Number(i.sellerFeedbackPercentage) || 0, sellerCount: Number(i.sellerRatings) || 0,
     seller: i.store || i.sellerLabel || 'eBay seller', known: !!i.store,
     g: i.gpu || 'Graphics not stated', vr: specs.gpu?.vram || null, gp: specs.gpu?.perf || 0,
     c: specs.cpu?.name || i.cpu || (fam ? `${fam} (model not listed)` : 'Processor not stated'), cp: specs.cpu?.perf || (fam ? FAMILY_PERF[fam.replace(/ \d+th gen$/, '')] || 0 : 0), socket: specs.cpu?.socket || null,

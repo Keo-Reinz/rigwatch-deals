@@ -49,22 +49,21 @@ try {
   const why = {};
   for (const item of decorated) for (const r of normaliseItem(item, now).excludeReasons) why[r] = (why[r] || 0) + 1;
   const sections = {}; for (const item of normal) sections[item.section] = (sections[item.section] || 0) + 1;
-  // Counts only: what happened to the full-spec PCs listed after the previous refresh.
+  // Counts only (no seller identity): how many more PCs each seller cut-off would let in, by tab.
+  // Only listings whose sole problem is the seller rule are counted, repeats removed.
   {
-    const rawById = new Map(decorated.map(item => [item.itemId, item])), keptIds = new Set(normal.map(item => item.id));
-    const dayAgo = now.getTime() - 86400000;
-    const recentIds = new Set((await readJson('data/history.json').catch(() => [])).filter(row => Date.parse(row.date) >= dayAgo).map(row => row.id));
-    const before = [...new Map([...(previous.items || []).filter(item => (item.section || 'full') === 'full'), ...[...recentIds].map(id => ({ id }))].map(item => [item.id, item])).values()];
-    const fate = { kept: 0, notReturned: 0, droppedAsRepeat: 0, excluded: {} };
-    for (const item of before) {
-      const raw = rawById.get(item.id);
-      if (!raw) { fate.notReturned++; continue; }
-      if (keptIds.has(item.id)) { fate.kept++; continue; }
-      const reasons = normaliseItem(raw, now).excludeReasons;
-      if (!reasons.length) fate.droppedAsRepeat++;
-      for (const r of reasons) fate.excluded[r] = (fate.excluded[r] || 0) + 1;
+    const cutoffs = [[98, 100], [98, 50], [98, 20], [97, 100], [97, 50], [97, 30], [96, 30], [95, 20], [95, 10], [90, 10], [0, 0]];
+    const seen = new Set(normal.map(item => item.id));
+    const sellerOnly = decorated.map(item => ({ item, n: normaliseItem(item, now) }))
+      .filter(({ n }) => n.excludeReasons.length === 1 && n.excludeReasons[0] === 'seller below threshold')
+      .filter(({ item, n }) => { const key = `${n.title.toLowerCase().replace(/\s+/g, ' ')}|${n.price}`; if (seen.has(n.id) || seen.has(key)) return false; seen.add(n.id); seen.add(key); return true; });
+    const extra = {};
+    for (const [pct, count] of cutoffs) {
+      const passing = sellerOnly.filter(({ n }) => n.sellerFeedbackPercentage >= pct && n.sellerRatings >= count);
+      const bySection = {}; for (const { n } of passing) bySection[n.section] = (bySection[n.section] || 0) + 1;
+      extra[`${pct}%/${count}+`] = { total: passing.length, ...bySection };
     }
-    console.log(`PCs listed in the last day (${before.length}): ${JSON.stringify(fate)}`);
+    console.log(`Seller cut-offs, extra PCs each would add: ${JSON.stringify(extra)}`);
   }
   console.log(`Fetched ${raw.length} listings; kept ${normal.length} ${JSON.stringify(sections)}. Left out: ${JSON.stringify(why)}`);
   const history = await readJson('data/history.json').catch(() => []);

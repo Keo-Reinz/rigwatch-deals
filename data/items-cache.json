@@ -489429,6 +489429,4626 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-07"
   },
+  "v1|287785102013|0": {
+    "itemId": "v1|287785102013|0",
+    "title": "AMD Ryzen Gaming PC - As New - 3 Months Old",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "GAMING"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "1599.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/287785102013",
+    "itemCreationDate": "2026-12-07T13:04:50.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 9060 xt",
+        "name": "RX 9060 XT",
+        "brand": "AMD",
+        "vram": 16,
+        "perf": 42,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": "ryzen 5 9600",
+        "name": "Ryzen 5 9600",
+        "refName": "Ryzen 5 9600",
+        "brand": "AMD",
+        "perf": 74,
+        "cores": 6,
+        "socket": "AM5",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 9600",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": null,
+        "brand": "Gigabyte",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B850",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "Gigabyte Aorus B850M Aorus Elite WiFi",
+        "name": "Gigabyte Aorus B850M Aorus Elite WiFi",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "model": "Lian Li 360mm RGB Liquid Cooler",
+        "name": "Lian Li 360mm RGB Liquid Cooler",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Lian Li Vector V100R",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|116087066433|0": {
+    "itemId": "v1|116087066433|0",
+    "title": "Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "3130.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/116087066433",
+    "itemCreationDate": "2024-03-01T13:41:22.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Ashmore",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2080 super",
+        "name": "RTX 2080 Super",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": "core i5 13600k",
+        "name": "Core i5-13600KF",
+        "refName": "Core i5-13600K",
+        "brand": "Intel",
+        "perf": 77,
+        "cores": 14,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i5-13600KF",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR4",
+        "speed": 3600,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": "Bronze",
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "cxm",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B660",
+        "socket": "LGA1700",
+        "tier": 1,
+        "formFactor": "ATX",
+        "wifi": true,
+        "model": "MSI MAG B660 TOMAHAWK WIFI DDR4 LGA 1700 ATX Motherb",
+        "name": "MSI MAG B660 TOMAHAWK WIFI DDR4 LGA 1700 ATX Motherb",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 6000,
+          "kind": "hdd",
+          "interface": "sata",
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Deepcool Matrexx 70 3F RGB Tempered Glass",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|196238439474|0": {
+    "itemId": "v1|196238439474|0",
+    "title": "High End Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3060 Ti"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.60 GHz"
+      }
+    ],
+    "price": {
+      "value": "3130.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/196238439474",
+    "itemCreationDate": "2024-02-11T11:27:51.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Greenacre",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060 ti",
+        "name": "RTX 3060 Ti",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 33,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "description"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "rmx",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "ATX",
+        "wifi": false,
+        "model": "MSI B550-A PRO AM4 ATX CPU: AMD Ryzen 5 5600x 4.60 G",
+        "name": "MSI B550-A PRO AM4 ATX CPU: AMD Ryzen 5 5600x 4.60 G",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "model": "Corsair iCUE H150i Elite CAPELLIX l MOTHERBOARD: M",
+        "name": "Corsair iCUE H150i Elite CAPELLIX l MOTHERBOARD: M",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Razer Limited Edition Dynamic RAM: Corsair vengean",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|225981789711|0": {
+    "itemId": "v1|225981789711|0",
+    "title": "4k Gaming PC- Intel i9 | RTX 4070 | 32GB | 1TB",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "5 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4070"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.20 Ghz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, USB 3.2"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10 Pro for Workstation"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Speakers, Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "3650.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/225981789711?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8A4vx%2BMWOIgwDEXHACkR8qgmTScyT207QT2EOEyuRD1HbWDtFE3%2Bd8GisSALMNKF8CIhTDqoaGUTuCDqlSy4DA9NUDJSWYVRBSSfbFNltfWUS%2BzlbsVKOuaDxitqNek474AjBvJO8kLqrm7PpYM3JlYeP%2Bq9LQf82FKrqj2AQg9E7klNA2jmW0q8K6YCoN3pQ%3D",
+    "itemCreationDate": "2024-01-30T21:09:05.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Bexley",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4070",
+        "name": "RTX 4070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 51,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i9 12900k",
+        "name": "Core i9-12900KF",
+        "refName": "Core i9-12900K",
+        "brand": "Intel",
+        "perf": 76,
+        "cores": 16,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i9-12900KF",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": 6000,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|296169665448|0": {
+    "itemId": "v1|296169665448|0",
+    "title": "Fractal Design Gaming Desktop PC Tower",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Fractal Design"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      }
+    ],
+    "price": {
+      "value": "686.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/296169665448",
+    "itemCreationDate": "2024-01-17T01:18:13.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Sydenham",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-4930",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-4930",
+        "unknown": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|225866542449|0": {
+    "itemId": "v1|225866542449|0",
+    "title": "High End Gaming PC- Intel i9 | RTX 4070 | 32GB | 1TB",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "5 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA Geforce RTX 4070"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.20 Ghz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, USB 3.2"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10 Pro for Workstation"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Speakers, Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "3630.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/225866542449?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BFd1mOCU6uOvxsLCas4uoBLKRTvADs9uPyYK6BxkRkkeIFl51O2AOJf796NxDzb%2BDB1f8vMGqZBeWdXTqFxICKBdtT8jgLNPi8tN7%2F6VSYqcMsx9D%2Fk530hrzJGe1dwRc8y%2Fy6efKE70Di9Jt%2FSwdij49VwdpB29rKSAt%2BLam8ctzAvbYX84NJWzfqhFvfOV0%3D",
+    "itemCreationDate": "2023-11-11T09:55:09.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Bexley",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4070",
+        "name": "RTX 4070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 51,
+        "approximate": false,
+        "source": "title"
+      },
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|256218519596|556217619562": {
+    "itemId": "v1|256218519596|556217619562",
+    "title": "HP ProDesk SFF Business Desktop Intel i5 @ 3.90GHz 16GB RAM 256GB SSD Win 10 Pro",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Select your Storage",
+        "value": "256GB SSD (Included)"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Quad Core i5"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "Intel"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.90 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Series",
+        "value": "Optiplex"
+      },
+      {
+        "name": "Form Factor",
+        "value": "ProDesk 600"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "HP EliteDesk"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD and/or HDD"
+      }
+    ],
+    "price": {
+      "value": "499.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/256218519596?var=556217619562",
+    "itemCreationDate": "2023-09-14T05:10:53.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Maroubra",
+      "stateOrProvince": "nsw",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|256218515648|556217471335": {
+    "itemId": "v1|256218515648|556217471335",
+    "title": "HP ProDesk SFF Business Desktop Intel i5 @ 3.70GHz 16GB RAM 256GB SSD Win 10 Pro",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Select your Storage",
+        "value": "256GB SSD (Included)"
+      },
+      {
+        "name": "Non-Domestic Product",
+        "value": "No"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Quad Core i5"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "Bundle Description",
+        "value": "Power cord included"
+      },
+      {
+        "name": "Custom Bundle",
+        "value": "Yes"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "Intel"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "Modified Item",
+        "value": "No"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Series",
+        "value": "Optiplex"
+      },
+      {
+        "name": "Form Factor",
+        "value": "ProDesk 600"
+      },
+      {
+        "name": "Operating System Edition",
+        "value": "Professional"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "32 GB"
+      },
+      {
+        "name": "Model",
+        "value": "HP EliteDesk"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD and/or HDD"
+      },
+      {
+        "name": "Product Line",
+        "value": "EliteDesk"
+      }
+    ],
+    "price": {
+      "value": "479.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/256218515648?var=556217471335",
+    "itemCreationDate": "2023-09-14T05:03:19.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Maroubra",
+      "stateOrProvince": "nsw",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|266403118364|566216610915": {
+    "itemId": "v1|266403118364|566216610915",
+    "title": "HP Performance Office PC Intel Core i7 @4GHz 16GB RAM 256GB SSD 1TB Win 10 WIFI",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Select your Memory",
+        "value": "16GB RAM"
+      },
+      {
+        "name": "Select your Storage",
+        "value": "240GB SSD (Included)"
+      },
+      {
+        "name": "Select your Video Card",
+        "value": "Intel HD Graphics 530 (Included)"
+      },
+      {
+        "name": "Non-Domestic Product",
+        "value": "No"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated or Nvidia GT 2GB"
+      },
+      {
+        "name": "Bundle Description",
+        "value": "Power cord included"
+      },
+      {
+        "name": "Custom Bundle",
+        "value": "Yes"
+      },
+      {
+        "name": "RAM Size",
+        "value": "Up to 64GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "Intel or Nvidia"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.00 GHz"
+      },
+      {
+        "name": "Modified Item",
+        "value": "No"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Series",
+        "value": "Elite Desk"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Small Form Factor (SFF)"
+      },
+      {
+        "name": "Operating System Edition",
+        "value": "Professional"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Model",
+        "value": "HP EliteDesk 800 G2"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "Up to 2TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD and/or HDD"
+      },
+      {
+        "name": "Product Line",
+        "value": "EliteDesk"
+      }
+    ],
+    "price": {
+      "value": "579.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610915",
+    "itemCreationDate": "2023-09-07T05:39:20.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Maroubra",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|225720721923|0": {
+    "itemId": "v1|225720721923|0",
+    "title": "5060 Super fast Gaming PC - Fresh Build",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "rtx 5060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.90 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Model",
+        "value": "amd"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, DisplayPort"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Microphone, Built-in Speakers, Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2200.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/225720721923",
+    "itemCreationDate": "2023-08-11T03:23:33.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Bexley",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR4",
+        "speed": 3200,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "Asus Prime B550M -A WIFI II",
+        "name": "Asus Prime B550M -A WIFI II",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|225720152880|0": {
+    "itemId": "v1|225720152880|0",
+    "title": "High End Gaming PC- Intel i9 | RTX 4070 | 32GB | 2TB",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i9 12th Gen."
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "5 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA Geforce RTX 4070"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.20 Ghz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS ROG Strix"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, USB 3.2"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Speakers, Built-in Wi-Fi Adapter, Built-in Bluetooth Adapter"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "3859.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/225720152880",
+    "itemCreationDate": "2023-08-10T20:27:39.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Bexley",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4070",
+        "name": "RTX 4070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 51,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i9 12900k",
+        "name": "Core i9-12900KS",
+        "refName": "Core i9-12900K",
+        "brand": "Intel",
+        "perf": 76,
+        "cores": 16,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i9-12900KS",
+        "source": "description"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": "MSI",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "mpg",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B660",
+        "socket": "LGA1700",
+        "tier": 1,
+        "formFactor": "ATX",
+        "wifi": true,
+        "model": "Asus ROG Strix Gaming B660 DDR4 WIFI ATX Motherboard",
+        "name": "Asus ROG Strix Gaming B660 DDR4 WIFI ATX Motherboard",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "model": "Cooler Master Liquid Cooler",
+        "name": "Cooler Master Liquid Cooler",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|225698713801|0": {
+    "itemId": "v1|225698713801|0",
+    "title": "AMD  RX 6600 Gaming PC - Fresh Build",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "rx 6600"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.40 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, DisplayPort"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Microphone, Built-in Speakers, Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1380.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/225698713801",
+    "itemCreationDate": "2023-07-30T04:35:25.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Bexley",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 6600",
+        "name": "RX 6600",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 24,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600",
+        "name": "Ryzen 5 5600",
+        "refName": "Ryzen 5 5600",
+        "brand": "AMD",
+        "perf": 55,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 8,
+        "type": "DDR4",
+        "speed": 3200,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 550,
+        "rating": "Bronze",
+        "brand": "MSI",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "model": "MSI B550M PRO - P AM4 with Bluetooth",
+        "name": "MSI B550M PRO - P AM4 with Bluetooth",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "stock",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 3,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|225686616823|0": {
+    "itemId": "v1|225686616823|0",
+    "title": "3060 Super fast Gaming PC - Fresh Build",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Casual Computing, Graphic Design, Office, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.90 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Asus b550"
+      },
+      {
+        "name": "Release Year",
+        "value": "2023"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Model",
+        "value": "amd"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, DisplayPort"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Microphone, Built-in Speakers, Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1599.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/225686616823",
+    "itemCreationDate": "2023-07-23T03:25:07.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Bexley",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060",
+        "name": "RTX 3060",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 25,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600g",
+        "name": "Ryzen 5 5600G",
+        "refName": "Ryzen 5 5600G",
+        "brand": "AMD",
+        "perf": 47,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600G",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": "Bronze",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": false,
+        "model": "Asus b550",
+        "name": "Asus b550",
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "stock",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|325670136223|0": {
+    "itemId": "v1|325670136223|0",
+    "title": "Desktop Gaming Computer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 3"
+      },
+      {
+        "name": "RAM Size",
+        "value": "8 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Office"
+      },
+      {
+        "name": "GPU",
+        "value": "Radeon 6670"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.90 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Series",
+        "value": "custom"
+      },
+      {
+        "name": "Form Factor",
+        "value": "amd"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "gaming"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, VGA, DVI-D"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "240 GB"
+      },
+      {
+        "name": "Features",
+        "value": "Optical Drive"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "749.10",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/325670136223",
+    "itemCreationDate": "2023-05-26T12:47:41.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Stanthorpe",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "nvme",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|235023534958|534933201592": {
+    "itemId": "v1|235023534958|534933201592",
+    "title": "Intel Core i7 16GB RAM DDR4 512GB SSD RTX 2060 Gaming PC Desktop Computer Win 11",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Cases",
+        "value": "Antec VSK-4000B-U3"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 6th Gen."
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 2060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.40 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Series",
+        "value": "6700 CPU"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "Intel i7"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7, Gaming PC"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1299.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/235023534958?var=534933201592",
+    "itemCreationDate": "2023-05-24T07:57:46.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Strathpine",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2060",
+        "name": "RTX 2060",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 19,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|235023522041|534933212592": {
+    "itemId": "v1|235023522041|534933212592",
+    "title": "Intel Core i7 16GB RAM DDR4 512GB SSD GTX 1650 Desktop PC Computer GAMING OFFICE",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Cases",
+        "value": "Antec VSK-4000B-U3"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 6th Gen."
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1650"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.40 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Series",
+        "value": "6700 CPU"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "Intel i7"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1199.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/235023522041?var=534933212592",
+    "itemCreationDate": "2023-05-24T07:44:39.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Strathpine",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1650",
+        "name": "GTX 1650",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 10,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-6700",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-6700",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|256082962384|0": {
+    "itemId": "v1|256082962384|0",
+    "title": "Gaming Computer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3060 Ti"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.00 GHz"
+      }
+    ],
+    "price": {
+      "value": "2090.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/256082962384",
+    "itemCreationDate": "2023-05-21T05:52:12.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Brunswick East",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060 ti",
+        "name": "RTX 3060 Ti",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 33,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 18,
+        "type": "DDR4",
+        "speed": 3200,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": "Bronze",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|404263443375|0": {
+    "itemId": "v1|404263443375|0",
+    "title": "Computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 11800H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Office, Casual Computing, Industrial, Engineering Coding, Graphic Design, Gaming, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3070"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.30 - 5.30 Ghz"
+      },
+      {
+        "name": "Brand",
+        "value": "GIGABYTE"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Model",
+        "value": "Aorus 15p XD"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 3.0, USB 2.0, HDMI, Micro-USB, Mini-USB, USB-C, DisplayPort, USB 3.1, Micro-HDMI"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Speakers, Built-in Wi-Fi Adapter, Built-in Bluetooth Adapter, Built-in Microphone, Built-in Camera, Memory Card(s) Reader, SD Card Slot, Virtual Reality Ready"
+      },
+      {
+        "name": "Storage Type",
+        "value": "Nvme Gen 4 1TB Ssd"
+      }
+    ],
+    "price": {
+      "value": "2713.66",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/404263443375?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9IggkP9gWawvvP4ZoS8xRga8%2BWVqSBFBYMiyn2aGTC1pFpIFv8mmcqg85xNzAEcGbCU%2Fb9%2BRraSpyuNrz28xYhUD6zS%2BVm5pyvP7MuWIb1H%2FYxWA%2BuDkyusfm%2BbyqCYEEFnv%2BwnmGo2UnJHYZOIA4THe3wcTUHQmYgYaJEjekRgAIM2oTUG8bLpRKYo7lswzQ%3D",
+    "itemCreationDate": "2023-04-27T10:15:12.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Sunshine West",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3070",
+        "name": "RTX 3070",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 39,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-11800H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-11800H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|234967613761|0": {
+    "itemId": "v1|234967613761|0",
+    "title": "AMD Dual Core 3000G 16GB RAM 512GB SSD Home Office Gaming PC Destop Computer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Athlon"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Home Computer, Industrial, Medical, Office, Office Computer, Reception Computer, Student, University, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon Vega 3"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.40 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Series",
+        "value": "Computer"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2023"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "AMD Dual Core"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, DisplayPort, Ethernet Gigabit LAN, HD Audio Ports"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Professionally Custom Built, 3 Year Warranty, Workstation Computer, Home and Office Computer"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "799.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/234967613761",
+    "itemCreationDate": "2023-04-11T03:28:38.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Strathpine",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|134511516151|0": {
+    "itemId": "v1|134511516151|0",
+    "title": "scorptec Gaming PC - SS TESSERACT GTX 1060",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Brand",
+        "value": "Scorptec"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "1362.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/134511516151",
+    "itemCreationDate": "2023-03-30T00:50:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Romsey",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1060",
+        "name": "GTX 1060",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 10,
+        "approximate": false,
+        "source": "title"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|385436881372|0": {
+    "itemId": "v1|385436881372|0",
+    "title": "gaming desktop pc",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon Graphics"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.20 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Tower"
+      },
+      {
+        "name": "Series",
+        "value": "amd"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "amd"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 2.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "750 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD (Hard Disk Drive)"
+      }
+    ],
+    "price": {
+      "value": "998.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/385436881372?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde88k2xlJP5mciH26%2FQ%2B5K0ZqqUaFHcBXR%2FSVQZCc9hfDBvr%2Bhyzys2LHTXsw5H2pAdiR96f6VGHACo4KkF%2BPEm2T8SG0vHgjxty1hcY4PJPiojZo1Y1QclMHIDg5VyID6VGvpLw8VFSgedc0%2BvXRerMwS7DATQ742vdH6Wtmw%2FTZa5%2B%2BiYTU9tAgFK2jkCNKfQ%3D",
+    "itemCreationDate": "2023-02-23T11:34:15.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Kialla",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 6600",
+        "name": "RX 6600",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 24,
+        "approximate": false,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|134454087446|433923448043": {
+    "itemId": "v1|134454087446|433923448043",
+    "title": "New/Rfb Gaming PC Computer for Esports, Rendering, Work - Custom Built To Order",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "Xeon 2666v3 RTX 3070"
+      },
+      {
+        "name": "Brand",
+        "value": "Microm Gaming Systems"
+      },
+      {
+        "name": "Series",
+        "value": "Microm Systems"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "1699.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/134454087446?var=433923448043",
+    "itemCreationDate": "2023-02-17T02:23:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Campsie",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3070",
+        "name": "RTX 3070",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 39,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|144926322336|0": {
+    "itemId": "v1|144926322336|0",
+    "title": "Mini-ITX Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "1153.66",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/144926322336",
+    "itemCreationDate": "2023-02-01T20:40:07.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Howrah",
+      "stateOrProvince": "TAS",
+      "postalCode": "7***",
+      "country": "AU"
+    },
+    "facts": {
+      "psu": {
+        "watts": 750,
+        "rating": null,
+        "brand": "EVGA",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B450",
+        "socket": "AM4",
+        "tier": 1,
+        "formFactor": null,
+        "wifi": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 240,
+        "model": "NZXT X53 Liquid Cooled AIO CPU Cooler",
+        "name": "NZXT X53 Liquid Cooled AIO CPU Cooler",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "case": {
+        "value": "NZXT H210 Case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|204220031815|0": {
+    "itemId": "v1|204220031815|0",
+    "title": "Used AMD Ryzen 3 Desktop RTX570 8GB Graphics Card",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Hard Drive Capacity",
+        "value": "8 GB"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom, Whitebox"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 3"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Office, Casual Computing"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/204220031815",
+    "itemCreationDate": "2023-01-19T22:16:56.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Doonside",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 570",
+        "name": "RX 570",
+        "brand": "AMD",
+        "vram": 4,
+        "perf": 8.5,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 3 4100",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 3 4100",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B450",
+        "socket": "AM4",
+        "tier": 1,
+        "formFactor": null,
+        "wifi": true,
+        "model": "MSI B450 Tomahawk Max II Max II (MS-7C02) Motherboar",
+        "name": "MSI B450 Tomahawk Max II Max II (MS-7C02) Motherboar",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|175566416403|0": {
+    "itemId": "v1|175566416403|0",
+    "title": "Powerful Gaming Computer",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "1700.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/175566416403?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8q2Kcjp8JrkaSnBdUAQwFhj9jnLJ0qisby40KfXZr57YdJlDAKqVslsJnAKQOyS%2BRDJXgpSKbVTNhOFjfuLoAJpIOF%2FHiFGTJn%2BpRFBlxl9bWmae85KyMcJmYxnfEkArXOqLrQcqUvPtx2sS9bK%2B1acS2ZGwj2vV7YP%2Fn2mhU8AyA37iDG%2FVa%2FeRiXtb7mpVY%3D",
+    "itemCreationDate": "2023-01-09T08:41:15.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Cannonvale",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": 3200,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 1000,
+        "rating": null,
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "rmx",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B450",
+        "socket": "AM4",
+        "tier": 1,
+        "formFactor": null,
+        "wifi": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|234691308283|0": {
+    "itemId": "v1|234691308283|0",
+    "title": "Full PC Gaming setup - RTX 3060 - R5 5600x",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "Screen Size",
+        "value": "24 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA Geforce RTX 3060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS ROG Strix"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "4014.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/234691308283",
+    "itemCreationDate": "2022-09-11T05:15:26.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Greensborough",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060",
+        "name": "RTX 3060",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 25,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": null,
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "rmx",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": false,
+        "model": "Asus Rog Strix B550-F Motherboard",
+        "name": "Asus Rog Strix B550-F Motherboard",
+        "source": "description"
+      },
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "case": {
+        "value": "Corsair Carbide 275R Case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|185565523905|0": {
+    "itemId": "v1|185565523905|0",
+    "title": "AMD Ryzen 9 5900X RTX 3080 Gaming Compute 2TB SSD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 9"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Custom Bundle",
+        "value": "Yes"
+      },
+      {
+        "name": "MPN",
+        "value": "sys152"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Casual Computing"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Item Length",
+        "value": "55cm"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3080"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Ryzen and NVIDIA"
+      },
+      {
+        "name": "Series",
+        "value": "Ryzen"
+      },
+      {
+        "name": "Form Factor",
+        "value": "ATX Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "ASUS Crosshair Dark viii"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "32 GB"
+      },
+      {
+        "name": "Item Height",
+        "value": "60cm"
+      },
+      {
+        "name": "Primary Drive",
+        "value": "DVD+/-RW"
+      },
+      {
+        "name": "Model",
+        "value": "Ryzen 9 5900x"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Item Width",
+        "value": "25cm"
+      }
+    ],
+    "price": {
+      "value": "4170.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/185565523905",
+    "itemCreationDate": "2022-09-04T12:15:25.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Sunbury",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3080",
+        "name": "RTX 3080",
+        "brand": "NVIDIA",
+        "vram": 10,
+        "perf": 48,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 9 5900x",
+        "name": "Ryzen 9 5900X",
+        "refName": "Ryzen 9 5900X",
+        "brand": "AMD",
+        "perf": 60,
+        "cores": 12,
+        "socket": "AM4",
+        "tdp": 105,
+        "approximate": false,
+        "label": "Ryzen 9 5900X",
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|265853593910|0": {
+    "itemId": "v1|265853593910|0",
+    "title": "3080 MSI Gaming X Trio RTX 10GB DDR6X Full Hash Rate FHR not LHR Graphics Card",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Type",
+        "value": "All-in-One"
+      }
+    ],
+    "price": {
+      "value": "1600.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/265853593910",
+    "itemCreationDate": "2022-08-27T15:55:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "6020",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3080",
+        "name": "RTX 3080",
+        "brand": "NVIDIA",
+        "vram": 10,
+        "perf": 48,
+        "approximate": false,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 340,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|265829628215|566216164128": {
+    "itemId": "v1|265829628215|566216164128",
+    "title": "HP ProDesk SFF Business Desktop Intel i7 @ 4.00GHz 32GB RAM 256GB SSD Win 10 Pro",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Select your Storage",
+        "value": "256GB SSD (Included)"
+      },
+      {
+        "name": "Select your CPU",
+        "value": "Intel Core i7 @4.00GHz Max Turbo"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Quad Core i7"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "Intel"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.00 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Series",
+        "value": "Optiplex"
+      },
+      {
+        "name": "Form Factor",
+        "value": "ProDesk 600"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Model",
+        "value": "HP EliteDesk 600 G2"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "upto 2TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD and/or HDD"
+      }
+    ],
+    "price": {
+      "value": "549.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/265829628215?var=566216164128",
+    "itemCreationDate": "2022-08-14T03:41:25.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Maroubra",
+      "stateOrProvince": "nsw",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|385040438436|0": {
+    "itemId": "v1|385040438436|0",
+    "title": "Custom built High end office/ Entry level gaming Desktop Computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Operating System",
+        "value": "Windows 10 Home"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.40 GHz"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1650"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 3rd Gen."
+      }
+    ],
+    "price": {
+      "value": "842.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/385040438436",
+    "itemCreationDate": "2022-08-03T10:49:38.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Clontarf",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1650",
+        "name": "GTX 1650",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 10,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-3770",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-3770",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": null,
+        "brand": "Cougar",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|265753622994|0": {
+    "itemId": "v1|265753622994|0",
+    "title": "Desktop Gaming Computer good condition barley used parts work fantastically ",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "842.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/265753622994",
+    "itemCreationDate": "2022-06-26T08:12:26.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Balgowlah",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1050 ti",
+        "name": "GTX 1050 Ti",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 6.5,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|134118176552|433561350493": {
+    "itemId": "v1|134118176552|433561350493",
+    "title": "GPU Upgrade",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "GPU",
+        "value": "GTX 1050 4G"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.30 GHz"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Office"
+      }
+    ],
+    "price": {
+      "value": "400.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/134118176552?var=433561350493&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BBMXgeIlh7YvZ6FrWLNlYHLq%2Fu5ENxANb1RpexG7kqJ8W%2BRY1RFpKONh2hU6jJ19xhpGq7rn91QE1dDF0i%2BrK%2FL%2BWyV5EN7eQ20kV%2FEy5ZARJMysr3Idha5QRqHnR3BB9QgxDAjlHCbm3DhuD8M6uhI6JU3VCspRK38g07uyl2pXhlfG4XmB05lWjL184kxW4%3D",
+    "itemCreationDate": "2022-05-14T07:07:43.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "park ridge",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|134118176552|433561350495": {
+    "itemId": "v1|134118176552|433561350495",
+    "title": "GPU Upgrade",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "GPU",
+        "value": "GeForce RTX 2060 6G"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.30 GHz"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Office"
+      }
+    ],
+    "price": {
+      "value": "550.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/134118176552?var=433561350495&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BBMXgeIlh7YvZ6FrWLNlYHLq%2Fu5ENxANb1RpexG7kqJxPY%2FdrPYP9z4MS2csJ4kYd6YNR8heEeVerZuVk8llJCSFCzRldplxos3sDO%2BQ7VgAvprbwlFhkocmGXw3iBdg9szSrdcS%2FtKOb7g3Ha%2FCD%2BBvh%2BSFIMdopohE4BdpIQCd5h%2B6iXpyT7Wj--LpFy1JM%3D",
+    "itemCreationDate": "2022-05-14T07:07:43.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "park ridge",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2060",
+        "name": "RTX 2060",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 19,
+        "approximate": false,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|134118005763|0": {
+    "itemId": "v1|134118005763|0",
+    "title": "🔥Ryzen 3500X Esports Gaming PC🔥16gb RAM🔥RTX 3050/RX 6600🔥Fortnite🔥SSD🔥AIR ",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD RYZEN 5 3500X"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16gb"
+      },
+      {
+        "name": "Custom Bundle",
+        "value": "Yes"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Light Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3050"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Small Form Factor (SFF)"
+      },
+      {
+        "name": "Operating System Edition",
+        "value": "Professional"
+      },
+      {
+        "name": "Release Year",
+        "value": "2024"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10 (11 compatible or installed by request)"
+      },
+      {
+        "name": "Features",
+        "value": "2.5 inch SSD bay, 3.5 Inch HDD Bay"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "None"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.90 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "MICROM"
+      },
+      {
+        "name": "Series",
+        "value": "MATX"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "B450M"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "32 GB"
+      },
+      {
+        "name": "Model",
+        "value": "ACOLYTE CLASS"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, DisplayPort, DVI-D, Front Panel USB, Ethernet, PCIEx1 x 1, PCIEx16 x 1 (in use)"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVME"
+      }
+    ],
+    "price": {
+      "value": "1100.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/134118005763",
+    "itemCreationDate": "2022-05-14T01:07:52.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Campsie",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 600,
+        "rating": "Bronze",
+        "brand": "XPG",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B450",
+        "socket": "AM4",
+        "tier": 1,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|134086623327|0": {
+    "itemId": "v1|134086623327|0",
+    "title": "GPU Upgrade to GeForce RTX 3080  10G",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      }
+    ],
+    "price": {
+      "value": "1600.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/134086623327?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8z%2F7gi9Sc0WLPmKskQQQlY8ENPr0612FvhfB12wwuz2EVzp3AEWSCeP1q%2Fkuv40G4sQUkZEa8kb%2BQzji3ljXbzy6I05AO%2B395bJvFqYEQiACHk2EtkRXa0WZaiWPWLoCTrOJpsUPBQ7NU8o1CLAA4NPTCxZ2OGT7sPj21fw%2FsoGZBDDbD9mk8wZmfnfVO4yEc%3D",
+    "itemCreationDate": "2022-04-15T07:20:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Salisbury",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|134086609088|0": {
+    "itemId": "v1|134086609088|0",
+    "title": "GPU Upgrade to GeForce RTX 3070 8G",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      }
+    ],
+    "price": {
+      "value": "1200.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/134086609088?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8FRpd8CgMUC%2Bu4zG8LnIi0hFkspFQ7Ax4%2BPH3cmBlOeiqL5ixyKhoRScK7hi57gRUCQibUDMfWak%2BZqNf7yZLuPL1meNZmzU4byB%2BeVw8DjxY6wqyjLNh48LZEclYZfgBEhr3XC03BVd4eaxBKecJ%2F4Nv3wE24kvul7LEDwXO9WKRgwKCTiZjzvZ6f%2F8tblPo%3D",
+    "itemCreationDate": "2022-04-15T06:51:24.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Salisbury",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|134086608792|0": {
+    "itemId": "v1|134086608792|0",
+    "title": "GPU Upgrade to GeForce RTX 3060  12G",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      }
+    ],
+    "price": {
+      "value": "700.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/134086608792?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FwDo641ZrSQlEK8VIYbNOF7UmQ1IqfC1%2By%2FYRNzf0Pxs%2FBnWFSvfUbmqfXXHNjcZTnvUEAbaOIo2pvMG5MbjP6AWMBJY15VWok6LUTzrcoqO%2BDzj8Dzj%2FWB76qWwiw3J%2Bau6Qi7nv1IbM4iHh5arneoDaWuqk046puqbQnW5mhlLpiNozGjMYABrjIOHBG1qw%3D",
+    "itemCreationDate": "2022-04-15T06:49:59.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Salisbury",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|134086608532|0": {
+    "itemId": "v1|134086608532|0",
+    "title": "GPU Upgrade to GeForce  RTX 3050 8G Graphics Card",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      }
+    ],
+    "price": {
+      "value": "580.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/134086608532?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2F8yy6%2BNwFRnY1f0mmc6FpAgXkdJ0wWnn78u8El92WZa7SajbrwBDN%2B65wFW7NuuDs6uHT6ix%2BbGLaVDTH8iHBKsXaWIQbuvcjEgsTivQfe49WDqXXmUgZuSHqC4SLQf2hATUoE5tTAFcpk5NC5iuBtw0OO6a6vCq7oT380Ms8z486Px8n76R91fu5Hg4TQQs0%3D",
+    "itemCreationDate": "2022-04-15T06:48:45.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Salisbury",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|134086608187|0": {
+    "itemId": "v1|134086608187|0",
+    "title": "GPU Upgrade to GeForce RTX 2060 6G ",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      }
+    ],
+    "price": {
+      "value": "550.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/134086608187?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BBzGuKuFjdxyXlXOtGXnMjbS0qQdkN9B%2BU2BOa4q28rM7RAffGY9QXjLAP8QRRswi3KztCddoN1bnYzWCSJzlhxk2rklWFnaigmRFBDJu6IxXs0VA72M0o2DVNRhW7VXRE2C3D7L%2BMbQtoDfz4fT2uUZPlWnTcMtZbLvoKb5FoUyKCCzoGsnZ6WI%2BkbJquBKU%3D",
+    "itemCreationDate": "2022-04-15T06:47:29.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Salisbury",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|134086606637|0": {
+    "itemId": "v1|134086606637|0",
+    "title": "GPU Upgrade to GTX 1660 6G",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      }
+    ],
+    "price": {
+      "value": "460.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/134086606637?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FXlyjOqXmzkfzuWBaNO9zrypY4%2Ftqw9HfN0XbO9F6BrdcixAv%2FThGakbPlNtlXMWiowL2TKce72WUx3dDMfw%2BthnEkt4OIqlO7fEtNfnQm5ZNgpezjCGU2ixYNa2XNB%2F6zSdcsB%2FKXJzWZEs36RnCgrkH%2BfyF8JexwVnkZfQMmZpa7ESq%2F%2BRQf6a60zSozfUM%3D",
+    "itemCreationDate": "2022-04-15T06:44:12.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Salisbury",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|255022097770|557200489686": {
+    "itemId": "v1|255022097770|557200489686",
+    "title": "Intel Core i5 Home Office Performance Desktop PC U\\T 32GB RAM SSD GeForce Win 11",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Select your RAM",
+        "value": "16GB (Included)"
+      },
+      {
+        "name": "Select your Storage",
+        "value": "240GB SSD"
+      },
+      {
+        "name": "Video card",
+        "value": "Intel HD On-Board Graphics"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i5 10th Gen."
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "Up to 64GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Series",
+        "value": "Dark Player"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Model",
+        "value": "Dark Player ONE"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, VGA"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD and/or SSD"
+      }
+    ],
+    "price": {
+      "value": "799.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/255022097770?var=557200489686",
+    "itemCreationDate": "2021-06-19T01:42:52.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Maroubra",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i5-10400T",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-10400T",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|233748107531|0": {
+    "itemId": "v1|233748107531|0",
+    "title": "HP CORE i7 3GHz 16Gb RAM 1TERABYTE (1000GB) HARD DRIVE + WIFI & Win7 Pro",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 Processor"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Business, Home, School, Uni, Casual Computing, Graphic Design, Light Gaming, Office, Gaming, Industrial, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "Intel HD Integrated"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.00 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Small Form Factor (SFF)"
+      },
+      {
+        "name": "Series",
+        "value": "Compaq 6200 Pro"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Model",
+        "value": "HP Compaq 6200 Pro"
+      },
+      {
+        "name": "Primary Drive",
+        "value": "DVD+/-RW"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 2.0, USB 3.0, VGA, WIFI USB, WIFI NETWORK"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 7 Professional"
+      },
+      {
+        "name": "Features",
+        "value": "Optical Drive"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD (Hard Disk Drive)"
+      },
+      {
+        "name": "Product Line",
+        "value": "Compaq Pro"
+      }
+    ],
+    "price": {
+      "value": "325.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/233748107531?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BfNE2JXhnvWyrsvb5hGdWiU%2BJhaXu2YZ2pDA737XYh9pYFR0H8ZxqK7ieFNpm3Hxc05djXyq6%2B1XsdCxDtnTtpSsP8BDJAeYuLtnVhyOu72AVQYyXJ%2Fm9ippmNwRxfWZRnptxovFHccVYtGzDKid6jcGPkSVz%2FgGskptjSEG8h0gZeDOD7UuB%2FqoDqIrHb6w4%3D",
+    "itemCreationDate": "2020-10-16T16:59:23.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Auburn",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|293694363807|0": {
+    "itemId": "v1|293694363807|0",
+    "title": "Intel QuadCore i5 Gaming PC 16GB RAM 480GB SSD+500GB HDD NVIDIA GTX 1050 4GB W10",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Model",
+        "value": "Dell Optiplex 9020"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10 Pro"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, VGA, DisplayPort"
+      },
+      {
+        "name": "Series",
+        "value": "Dell Optiplex"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "Features",
+        "value": "Optical Drive"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GTX 1050 4GB Ti (NEW)"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "RAM Size",
+        "value": "8 GB"
+      },
+      {
+        "name": "Brand",
+        "value": "Dell"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Tower"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Serious Gaming"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i5 4th Gen."
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "500 GB"
+      }
+    ],
+    "price": {
+      "value": "949.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/293694363807?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9UF1lz5zfAVlyCTpxLM%2BOoZJqTtN75BYsWKJCBFYF6pzgOao7yQ9opz9%2FdLgA2ccEWVERaakGhxGb7tw7gcPcnK4Kc9YhMAV6L8857wYBm287Rhll4eaPRAPDU%2F%2B7R9JwNSNbjQLnBN5sYguB6JgwMx0MPs9xTsD4oF9SGfXLs8oq72juan1fGQkwaqvREJ%2B0%3D",
+    "itemCreationDate": "2020-08-17T10:04:23.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sydney",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i5-3470",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-3470",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 480,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 500,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
   "__groups": {
     "227598870364": {
       "items": [
@@ -670161,6 +674781,2952 @@
         }
       ],
       "fetchedAt": "2026-12-07T11:03:34.875Z"
+    },
+    "256218519596": {
+      "items": [
+        {
+          "itemId": "v1|256218519596|556217619562",
+          "localizedAspects": [
+            {
+              "name": "Select your Storage",
+              "value": "256GB SSD (Included)"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Quad Core i5"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated/On-Board Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.90 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Optiplex"
+            },
+            {
+              "name": "Form Factor",
+              "value": "ProDesk 600"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "256 GB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            }
+          ],
+          "price": {
+            "value": "499.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/256218519596?var=556217619562"
+        },
+        {
+          "itemId": "v1|256218519596|556217619563",
+          "localizedAspects": [
+            {
+              "name": "Select your Storage",
+              "value": "256GB SSD + 2TB HHD"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Quad Core i5"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated/On-Board Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.90 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Optiplex"
+            },
+            {
+              "name": "Form Factor",
+              "value": "ProDesk 600"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "256 GB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            }
+          ],
+          "price": {
+            "value": "579.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/256218519596?var=556217619563"
+        }
+      ],
+      "fetchedAt": "2026-12-07T13:55:40.580Z"
+    },
+    "256218515648": {
+      "items": [
+        {
+          "itemId": "v1|256218515648|556217471335",
+          "localizedAspects": [
+            {
+              "name": "Select your Storage",
+              "value": "256GB SSD (Included)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Quad Core i5"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated/On-Board Graphics"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.70 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Optiplex"
+            },
+            {
+              "name": "Form Factor",
+              "value": "ProDesk 600"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "32 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "256 GB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "479.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/256218515648?var=556217471335"
+        },
+        {
+          "itemId": "v1|256218515648|556217471336",
+          "localizedAspects": [
+            {
+              "name": "Select your Storage",
+              "value": "256GB SSD + 2TB HHD"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Quad Core i5"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated/On-Board Graphics"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.70 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Optiplex"
+            },
+            {
+              "name": "Form Factor",
+              "value": "ProDesk 600"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "32 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "256 GB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "579.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/256218515648?var=556217471336"
+        }
+      ],
+      "fetchedAt": "2026-12-07T13:55:40.873Z"
+    },
+    "266403118364": {
+      "items": [
+        {
+          "itemId": "v1|266403118364|566216610915",
+          "localizedAspects": [
+            {
+              "name": "Select your Memory",
+              "value": "16GB RAM"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD (Included)"
+            },
+            {
+              "name": "Select your Video Card",
+              "value": "Intel HD Graphics 530 (Included)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated or Nvidia GT 2GB"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel or Nvidia"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Elite Desk"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Small Form Factor (SFF)"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 800 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Built-in Wi-Fi Adapter"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "Up to 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "579.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610915"
+        },
+        {
+          "itemId": "v1|266403118364|566216610916",
+          "localizedAspects": [
+            {
+              "name": "Select your Memory",
+              "value": "16GB RAM"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD (Included)"
+            },
+            {
+              "name": "Select your Video Card",
+              "value": "Nvidia GT - 2GB (Upgrade)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated or Nvidia GT 2GB"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel or Nvidia"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Elite Desk"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Small Form Factor (SFF)"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 800 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Built-in Wi-Fi Adapter"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "Up to 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "679.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610916"
+        },
+        {
+          "itemId": "v1|266403118364|566216610917",
+          "localizedAspects": [
+            {
+              "name": "Select your Memory",
+              "value": "16GB RAM"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD +500GB HDD (Upgrade)"
+            },
+            {
+              "name": "Select your Video Card",
+              "value": "Intel HD Graphics 530 (Included)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated or Nvidia GT 2GB"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel or Nvidia"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Elite Desk"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Small Form Factor (SFF)"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 800 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Built-in Wi-Fi Adapter"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "Up to 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "609.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610917"
+        },
+        {
+          "itemId": "v1|266403118364|566216610918",
+          "localizedAspects": [
+            {
+              "name": "Select your Memory",
+              "value": "16GB RAM"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD +500GB HDD (Upgrade)"
+            },
+            {
+              "name": "Select your Video Card",
+              "value": "Nvidia GT - 2GB (Upgrade)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated or Nvidia GT 2GB"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel or Nvidia"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Elite Desk"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Small Form Factor (SFF)"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 800 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Built-in Wi-Fi Adapter"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "Up to 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "709.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610918"
+        },
+        {
+          "itemId": "v1|266403118364|566216610919",
+          "localizedAspects": [
+            {
+              "name": "Select your Memory",
+              "value": "16GB RAM"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD +2TB HDD (Upgrade)"
+            },
+            {
+              "name": "Select your Video Card",
+              "value": "Intel HD Graphics 530 (Included)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated or Nvidia GT 2GB"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel or Nvidia"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Elite Desk"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Small Form Factor (SFF)"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 800 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Built-in Wi-Fi Adapter"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "Up to 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "669.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610919"
+        },
+        {
+          "itemId": "v1|266403118364|566216610920",
+          "localizedAspects": [
+            {
+              "name": "Select your Memory",
+              "value": "16GB RAM"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD +2TB HDD (Upgrade)"
+            },
+            {
+              "name": "Select your Video Card",
+              "value": "Nvidia GT - 2GB (Upgrade)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated or Nvidia GT 2GB"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel or Nvidia"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Elite Desk"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Small Form Factor (SFF)"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 800 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Built-in Wi-Fi Adapter"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "Up to 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "779.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610920"
+        },
+        {
+          "itemId": "v1|266403118364|566216610921",
+          "localizedAspects": [
+            {
+              "name": "Select your Memory",
+              "value": "32GB RAM"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD (Included)"
+            },
+            {
+              "name": "Select your Video Card",
+              "value": "Intel HD Graphics 530 (Included)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated or Nvidia GT 2GB"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel or Nvidia"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Elite Desk"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Small Form Factor (SFF)"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 800 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Built-in Wi-Fi Adapter"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "Up to 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "679.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610921"
+        },
+        {
+          "itemId": "v1|266403118364|566216610922",
+          "localizedAspects": [
+            {
+              "name": "Select your Memory",
+              "value": "32GB RAM"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD (Included)"
+            },
+            {
+              "name": "Select your Video Card",
+              "value": "Nvidia GT - 2GB (Upgrade)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated or Nvidia GT 2GB"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel or Nvidia"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Elite Desk"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Small Form Factor (SFF)"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 800 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Built-in Wi-Fi Adapter"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "Up to 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "779.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610922"
+        },
+        {
+          "itemId": "v1|266403118364|566216610923",
+          "localizedAspects": [
+            {
+              "name": "Select your Memory",
+              "value": "32GB RAM"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD +500GB HDD (Upgrade)"
+            },
+            {
+              "name": "Select your Video Card",
+              "value": "Intel HD Graphics 530 (Included)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated or Nvidia GT 2GB"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel or Nvidia"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Elite Desk"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Small Form Factor (SFF)"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 800 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Built-in Wi-Fi Adapter"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "Up to 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "719.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610923"
+        },
+        {
+          "itemId": "v1|266403118364|566216610924",
+          "localizedAspects": [
+            {
+              "name": "Select your Memory",
+              "value": "32GB RAM"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD +500GB HDD (Upgrade)"
+            },
+            {
+              "name": "Select your Video Card",
+              "value": "Nvidia GT - 2GB (Upgrade)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated or Nvidia GT 2GB"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel or Nvidia"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Elite Desk"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Small Form Factor (SFF)"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 800 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Built-in Wi-Fi Adapter"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "Up to 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "819.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610924"
+        },
+        {
+          "itemId": "v1|266403118364|566216610925",
+          "localizedAspects": [
+            {
+              "name": "Select your Memory",
+              "value": "32GB RAM"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD +2TB HDD (Upgrade)"
+            },
+            {
+              "name": "Select your Video Card",
+              "value": "Intel HD Graphics 530 (Included)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated or Nvidia GT 2GB"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel or Nvidia"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Elite Desk"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Small Form Factor (SFF)"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 800 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Built-in Wi-Fi Adapter"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "Up to 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "739.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610925"
+        },
+        {
+          "itemId": "v1|266403118364|566216610926",
+          "localizedAspects": [
+            {
+              "name": "Select your Memory",
+              "value": "32GB RAM"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD +2TB HDD (Upgrade)"
+            },
+            {
+              "name": "Select your Video Card",
+              "value": "Nvidia GT - 2GB (Upgrade)"
+            },
+            {
+              "name": "Non-Domestic Product",
+              "value": "No"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated or Nvidia GT 2GB"
+            },
+            {
+              "name": "Bundle Description",
+              "value": "Power cord included"
+            },
+            {
+              "name": "Custom Bundle",
+              "value": "Yes"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel or Nvidia"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Modified Item",
+              "value": "No"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Elite Desk"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Small Form Factor (SFF)"
+            },
+            {
+              "name": "Operating System Edition",
+              "value": "Professional"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 800 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Built-in Wi-Fi Adapter"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "Up to 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            },
+            {
+              "name": "Product Line",
+              "value": "EliteDesk"
+            }
+          ],
+          "price": {
+            "value": "889.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/266403118364?var=566216610926"
+        }
+      ],
+      "fetchedAt": "2026-12-07T13:55:41.190Z"
+    },
+    "134454087446": {
+      "items": [
+        {
+          "itemId": "v1|134454087446|433923448042",
+          "localizedAspects": [
+            {
+              "name": "MPN",
+              "value": "i5 6400 GTX 1060/970/RX580"
+            },
+            {
+              "name": "Brand",
+              "value": "Microm Gaming Systems"
+            },
+            {
+              "name": "Series",
+              "value": "Microm Systems"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Gaming"
+            }
+          ],
+          "price": {
+            "value": "1000.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/134454087446?var=433923448042"
+        },
+        {
+          "itemId": "v1|134454087446|433923448043",
+          "localizedAspects": [
+            {
+              "name": "MPN",
+              "value": "Xeon 2666v3 RTX 3070"
+            },
+            {
+              "name": "Brand",
+              "value": "Microm Gaming Systems"
+            },
+            {
+              "name": "Series",
+              "value": "Microm Systems"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Gaming"
+            }
+          ],
+          "price": {
+            "value": "1699.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/134454087446?var=433923448043"
+        },
+        {
+          "itemId": "v1|134454087446|433923448044",
+          "localizedAspects": [
+            {
+              "name": "MPN",
+              "value": "i7 4770 RTX 3060"
+            },
+            {
+              "name": "Brand",
+              "value": "Microm Gaming Systems"
+            },
+            {
+              "name": "Series",
+              "value": "Microm Systems"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Gaming"
+            }
+          ],
+          "price": {
+            "value": "1149.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/134454087446?var=433923448044"
+        },
+        {
+          "itemId": "v1|134454087446|433923448045",
+          "localizedAspects": [
+            {
+              "name": "MPN",
+              "value": "i9 11980 '0000' Engineering Samp RTX 3070"
+            },
+            {
+              "name": "Brand",
+              "value": "Microm Gaming Systems"
+            },
+            {
+              "name": "Series",
+              "value": "Microm Systems"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Gaming"
+            }
+          ],
+          "price": {
+            "value": "1999.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/134454087446?var=433923448045"
+        },
+        {
+          "itemId": "v1|134454087446|433923448046",
+          "localizedAspects": [
+            {
+              "name": "MPN",
+              "value": "i9 12900k RTX 4070ti"
+            },
+            {
+              "name": "Brand",
+              "value": "Microm Gaming Systems"
+            },
+            {
+              "name": "Series",
+              "value": "Microm Systems"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Gaming"
+            }
+          ],
+          "price": {
+            "value": "3699.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/134454087446?var=433923448046"
+        },
+        {
+          "itemId": "v1|134454087446|433923448047",
+          "localizedAspects": [
+            {
+              "name": "MPN",
+              "value": "i5 12400f RTX 3060"
+            },
+            {
+              "name": "Brand",
+              "value": "Microm Gaming Systems"
+            },
+            {
+              "name": "Series",
+              "value": "Microm Systems"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Gaming"
+            }
+          ],
+          "price": {
+            "value": "1799.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/134454087446?var=433923448047"
+        }
+      ],
+      "fetchedAt": "2026-12-07T13:55:41.504Z"
+    },
+    "265829628215": {
+      "items": [
+        {
+          "itemId": "v1|265829628215|566216164128",
+          "localizedAspects": [
+            {
+              "name": "Select your Storage",
+              "value": "256GB SSD (Included)"
+            },
+            {
+              "name": "Select your CPU",
+              "value": "Intel Core i7 @4.00GHz Max Turbo"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Quad Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated/On-Board Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "32 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Optiplex"
+            },
+            {
+              "name": "Form Factor",
+              "value": "ProDesk 600"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 600 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "upto 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            }
+          ],
+          "price": {
+            "value": "549.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/265829628215?var=566216164128"
+        },
+        {
+          "itemId": "v1|265829628215|566216164129",
+          "localizedAspects": [
+            {
+              "name": "Select your Storage",
+              "value": "256GB SSD (Included)"
+            },
+            {
+              "name": "Select your CPU",
+              "value": "Downgrade to  i5 @3.60GHz Max Turbo"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Quad Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated/On-Board Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "32 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Optiplex"
+            },
+            {
+              "name": "Form Factor",
+              "value": "ProDesk 600"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 600 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "upto 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            }
+          ],
+          "price": {
+            "value": "499.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/265829628215?var=566216164129"
+        },
+        {
+          "itemId": "v1|265829628215|566216164130",
+          "localizedAspects": [
+            {
+              "name": "Select your Storage",
+              "value": "256GB SSD + 2TB HHD"
+            },
+            {
+              "name": "Select your CPU",
+              "value": "Intel Core i7 @4.00GHz Max Turbo"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Quad Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated/On-Board Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "32 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Optiplex"
+            },
+            {
+              "name": "Form Factor",
+              "value": "ProDesk 600"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 600 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "upto 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            }
+          ],
+          "price": {
+            "value": "639.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/265829628215?var=566216164130"
+        },
+        {
+          "itemId": "v1|265829628215|566216164131",
+          "localizedAspects": [
+            {
+              "name": "Select your Storage",
+              "value": "256GB SSD + 2TB HHD"
+            },
+            {
+              "name": "Select your CPU",
+              "value": "Downgrade to  i5 @3.60GHz Max Turbo"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Quad Core i7"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Integrated/On-Board Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "32 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Intel"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "4.00 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "Optiplex"
+            },
+            {
+              "name": "Form Factor",
+              "value": "ProDesk 600"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "HP EliteDesk 600 G2"
+            },
+            {
+              "name": "Connectivity",
+              "value": "USB 2.0, USB 3.0, VGA, DisplayPort"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 10"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "upto 2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD and/or HDD"
+            }
+          ],
+          "price": {
+            "value": "589.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/265829628215?var=566216164131"
+        }
+      ],
+      "fetchedAt": "2026-12-07T13:55:41.809Z"
+    },
+    "255022097770": {
+      "items": [
+        {
+          "itemId": "v1|255022097770|557200489686",
+          "localizedAspects": [
+            {
+              "name": "Select your RAM",
+              "value": "16GB (Included)"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD"
+            },
+            {
+              "name": "Video card",
+              "value": "Intel HD On-Board Graphics"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i5 10th Gen."
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Dedicated Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.60 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "Dark Player"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "Dark Player ONE"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 2.0, USB 3.0, VGA"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "HDD and/or SSD"
+            }
+          ],
+          "price": {
+            "value": "799.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/255022097770?var=557200489686"
+        },
+        {
+          "itemId": "v1|255022097770|557200489687",
+          "localizedAspects": [
+            {
+              "name": "Select your RAM",
+              "value": "16GB (Included)"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD"
+            },
+            {
+              "name": "Video card",
+              "value": "Nvidia GeForce 2GB (upgrade)"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i5 10th Gen."
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Dedicated Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.60 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "Dark Player"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "Dark Player ONE"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 2.0, USB 3.0, VGA"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "HDD and/or SSD"
+            }
+          ],
+          "price": {
+            "value": "849.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/255022097770?var=557200489687"
+        },
+        {
+          "itemId": "v1|255022097770|557200489688",
+          "localizedAspects": [
+            {
+              "name": "Select your RAM",
+              "value": "16GB (Included)"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "480GB SSD + 2TB HDD"
+            },
+            {
+              "name": "Video card",
+              "value": "Intel HD On-Board Graphics"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i5 10th Gen."
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Dedicated Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.60 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "Dark Player"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "Dark Player ONE"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 2.0, USB 3.0, VGA"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "HDD and/or SSD"
+            }
+          ],
+          "price": {
+            "value": "899.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/255022097770?var=557200489688"
+        },
+        {
+          "itemId": "v1|255022097770|557200489689",
+          "localizedAspects": [
+            {
+              "name": "Select your RAM",
+              "value": "16GB (Included)"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "480GB SSD + 2TB HDD"
+            },
+            {
+              "name": "Video card",
+              "value": "Nvidia GeForce 2GB (upgrade)"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i5 10th Gen."
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Dedicated Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.60 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "Dark Player"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "Dark Player ONE"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 2.0, USB 3.0, VGA"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "HDD and/or SSD"
+            }
+          ],
+          "price": {
+            "value": "949.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/255022097770?var=557200489689"
+        },
+        {
+          "itemId": "v1|255022097770|557200489690",
+          "localizedAspects": [
+            {
+              "name": "Select your RAM",
+              "value": "32GB (Upgrade)"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD"
+            },
+            {
+              "name": "Video card",
+              "value": "Intel HD On-Board Graphics"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i5 10th Gen."
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Dedicated Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.60 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "Dark Player"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "Dark Player ONE"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 2.0, USB 3.0, VGA"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "HDD and/or SSD"
+            }
+          ],
+          "price": {
+            "value": "889.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/255022097770?var=557200489690"
+        },
+        {
+          "itemId": "v1|255022097770|557200489691",
+          "localizedAspects": [
+            {
+              "name": "Select your RAM",
+              "value": "32GB (Upgrade)"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "240GB SSD"
+            },
+            {
+              "name": "Video card",
+              "value": "Nvidia GeForce 2GB (upgrade)"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i5 10th Gen."
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Dedicated Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.60 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "Dark Player"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "Dark Player ONE"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 2.0, USB 3.0, VGA"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "HDD and/or SSD"
+            }
+          ],
+          "price": {
+            "value": "929.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/255022097770?var=557200489691"
+        },
+        {
+          "itemId": "v1|255022097770|557200489692",
+          "localizedAspects": [
+            {
+              "name": "Select your RAM",
+              "value": "32GB (Upgrade)"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "480GB SSD + 2TB HDD"
+            },
+            {
+              "name": "Video card",
+              "value": "Intel HD On-Board Graphics"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i5 10th Gen."
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Dedicated Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.60 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "Dark Player"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "Dark Player ONE"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 2.0, USB 3.0, VGA"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "HDD and/or SSD"
+            }
+          ],
+          "price": {
+            "value": "989.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/255022097770?var=557200489692"
+        },
+        {
+          "itemId": "v1|255022097770|557200489693",
+          "localizedAspects": [
+            {
+              "name": "Select your RAM",
+              "value": "32GB (Upgrade)"
+            },
+            {
+              "name": "Select your Storage",
+              "value": "480GB SSD + 2TB HDD"
+            },
+            {
+              "name": "Video card",
+              "value": "Nvidia GeForce 2GB (upgrade)"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i5 10th Gen."
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Dedicated Graphics"
+            },
+            {
+              "name": "RAM Size",
+              "value": "Up to 64GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.60 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "Dark Player"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "Dark Player ONE"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 2.0, USB 3.0, VGA"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "2TB"
+            },
+            {
+              "name": "Storage Type",
+              "value": "HDD and/or SSD"
+            }
+          ],
+          "price": {
+            "value": "1039.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/255022097770?var=557200489693"
+        }
+      ],
+      "fetchedAt": "2026-12-07T13:55:42.078Z"
     }
   }
 }

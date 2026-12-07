@@ -1,3 +1,4 @@
+import { topHeader } from './shell.mjs';
 import { esc, money, icon, gpuColour, dealHref, photo, condBadge } from '../web/desk-render.js';
 import { GPUS } from './analysis/parts-data.mjs';
 
@@ -314,16 +315,7 @@ export function homeDeck(deals, summary, base, extras = [], tickerMarkup) {
   const tableRows = [...ordered, ...usedList, ...extraList].map(d => `<tr data-table-row data-id="${esc(d.id)}" hidden><td><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></td><td>${d.sec && d.sec !== 'used' ? 'Not scored' : `${score(d)} · ${esc(band(d))}`}</td><td>${esc(d.g)}</td><td>${esc(d.c || 'Not stated')}</td><td>${esc(d.ram || 'Not stated')}</td><td>${esc(storageName(d) || 'Not stated')}</td><td>${money(d.p)}</td></tr>`).join('');
   const ticker = tickerMarkup || '';
   return `<canvas id="bg" aria-hidden="true"></canvas><div class="bg-grid" aria-hidden="true"></div><div class="bg-grain" aria-hidden="true"></div><div class="progress" aria-hidden="true"></div>
-<header class="top" id="top"><div class="hdr">
-  <a class="brand" href="/" aria-label="Rigwatch Deals home"><span class="brand-mark">R</span>Rigwatch <b>Deals</b></a>
-  <form class="search" id="search" action="/#all" role="search"><label class="sr-only" for="query">Search PCs</label>${icon('search', 16)}<input id="query" type="search" name="q" autocomplete="off" placeholder="Try 5070 under 3500 or x3d 32gb" aria-label="Search PCs"><kbd>/</kbd></form>
-  <div class="status"><span class="pulse"></span><span><b>Checked ${checked}</b><small>next check within 30 minutes</small></span></div>
-  <nav class="nav site-nav" id="site-nav" aria-label="Main navigation">
-    <a class="btn btn-accent" href="#all">Find a PC</a><a href="#score">How we score</a><a href="/map/">Map</a><a href="/check/">Check a listing</a>
-    <a href="/compare/">Compare <span class="count" id="compare-count">0</span></a><a href="/watchlist/">Watch list <span class="count" id="watch-count">0</span></a>
-    <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme">${icon('clock', 15)}</button>
-  </nav><button class="menu-btn icon-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-menu><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-</div>${ticker}</header>
+${topHeader({ refreshedAt: summary.refreshedAt, ticker, home: true })}
 <nav class="rail" aria-label="Sections"><a href="#hero" data-sec="hero" class="on"><span>RADAR</span><i></i></a><a href="#picks" data-sec="picks"><span>01 PICKS</span><i></i></a><a href="#all" data-sec="all"><span>02 EVERY PC</span><i></i></a><a href="#board" data-sec="board"><span>03 SPEED</span><i></i></a><a href="#score" data-sec="score"><span>04 SCORE</span><i></i></a></nav>
 <main id="main" class="home-main">
 <section id="hero" class="wrap hero"><div>

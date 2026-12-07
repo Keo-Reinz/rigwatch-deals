@@ -7,6 +7,8 @@ import { readJson, root, siteConfig } from './util.mjs';
 import { compactDeals, compactExtras, deskSummary, hiddenLowRam } from './desk-data.mjs';
 import { homeDesk, dealDesk, listDesk, boxingDayDesk, checkPage } from './desk-page.mjs';
 import { mapPage } from './map-page.mjs';
+import { setTopBar } from './shell.mjs';
+import { ticker as tickerMarkup } from './desk-page.mjs';
 import { page, homePage, gpuPage, budgetPage, calculators, aboutPage, privacyPage, notFoundPage, dealCard, dealSlug, esc } from './render.mjs';
 import { buildGamePages, gamePageUrls, gamesHub } from './game-pages.mjs';
 import { aiModelsPage, AI_PAGE_URL } from './ai-pages.mjs';
@@ -38,6 +40,7 @@ const deals = compactDeals(data.items, places), summary = deskSummary(deals, dat
 summary.hidden = hiddenLowRam(data.items);
 const extras = comingSoon ? [] : compactExtras(data.items, places);
 const used = comingSoon ? [] : compactDeals(data.items, places, 'used');
+setTopBar({ refreshedAt: data.refreshedAt, ticker: comingSoon ? '' : tickerMarkup(deals, summary, Object.fromEntries(deals.map(d => [d.id, d]))) });
 summary.extras = { used: used.length, nogpu: extras.filter(d => d.sec === 'nogpu').length, vague: extras.filter(d => d.sec === 'vague').length };
 const month = new Date(data.refreshedAt || Date.now()).toLocaleDateString('en-AU', { month: 'long', year: 'numeric', timeZone: 'Australia/Sydney' });
 tiers = Object.keys(summary.tiers);

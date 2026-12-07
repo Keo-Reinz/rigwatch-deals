@@ -6,15 +6,30 @@ const nextCheck = refreshedAt => refreshedAt
   ? { text: 'Checked recently', sub: 'checked every 30 minutes' }
   : { text: 'Deals are checked every 30 minutes', sub: '' };
 
-function standardHeader({ title, ticker = '', fresh }) {
-  return `<div class="wallpaper" aria-hidden="true"><div class="wallpaper-fallback"></div><canvas></canvas></div><div class="atmos" aria-hidden="true"></div>
-<header class="site-header"><div class="hdr">
-<a class="brand" href="/" aria-label="Rigwatch Deals home"><img src="/assets/logo.svg" alt="" width="36" height="36"><span>Rigwatch <em>Deals</em></span></a>
-<form class="search" id="search" action="/" role="search"><label class="sr-only" for="query">Search deals</label>${icon('radar', 16)}<input id="query" name="q" type="search" autocomplete="off" placeholder="Try 5070 under 3500 or x3d 32gb"><kbd>/</kbd></form>
-<div class="fresh" data-refreshed="${esc(fresh.at || '')}"><i class="fresh-dot"></i><span><b data-fresh-text>${esc(fresh.text)}</b><small data-fresh-sub>${esc(fresh.sub)}</small></span></div>
-<button class="menu-btn icon-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-menu><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-<nav id="site-nav" class="site-nav"><a class="btn btn-primary" href="/guide/">Find me a PC</a><a class="btn btn-quiet" href="/map/">Map</a><a class="btn btn-quiet" href="/check/">Check a listing</a><a class="btn btn-quiet" href="/compare/">Compare <b class="count" id="compare-count">0</b></a><a class="btn btn-quiet" href="/watchlist/">${icon('star', 14)}Watch list <b class="count amber" id="watch-count">0</b></a><button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme">${icon('clock', 16)}</button></nav>
+/** The top bar on every page (the home page's design). On the home page its links jump within the page. */
+// The build shares the latest check time and the newest-listings ticker, so every page's top bar shows them.
+const shared = { refreshedAt: null, ticker: '' };
+export const setTopBar = ({ refreshedAt = null, ticker = '' } = {}) => Object.assign(shared, { refreshedAt, ticker });
+
+export function topHeader({ refreshedAt = null, ticker = '', home = false } = {}) {
+  refreshedAt ||= shared.refreshedAt; ticker ||= shared.ticker;
+  const checked = refreshedAt ? new Date(refreshedAt).toLocaleString('en-AU', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Australia/Sydney' }) : 'not checked yet';
+  const to = id => home ? `#${id}` : `/#${id}`;
+  return `<header class="top" id="top"><div class="hdr">
+  <a class="brand" href="/" aria-label="Rigwatch Deals home"><span class="brand-mark">R</span>Rigwatch <b>Deals</b></a>
+  <form class="search" id="search" action="/#all" role="search"><label class="sr-only" for="query">Search PCs</label>${icon('search', 16)}<input id="query" type="search" name="q" autocomplete="off" placeholder="Try 5070 under 3500 or x3d 32gb" aria-label="Search PCs"><kbd>/</kbd></form>
+  <div class="status"><span class="pulse"></span><span><b>Checked ${esc(checked)}</b><small>next check within 30 minutes</small></span></div>
+  <nav class="nav site-nav" id="site-nav" aria-label="Main navigation">
+    <a class="btn btn-accent" href="${to('all')}">Find a PC</a><a href="${to('score')}">How we score</a><a href="/map/">Map</a><a href="/check/">Check a listing</a>
+    <a href="/compare/">Compare <span class="count" id="compare-count">0</span></a><a href="/watchlist/">Watch list <span class="count" id="watch-count">0</span></a>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme">${icon('clock', 15)}</button>
+  </nav><button class="menu-btn icon-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-menu><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>${ticker}</header>`;
+}
+
+function standardHeader({ ticker = '', fresh }) {
+  return `<div class="wallpaper" aria-hidden="true"><div class="wallpaper-fallback"></div><canvas></canvas></div><div class="atmos" aria-hidden="true"></div>
+${topHeader({ refreshedAt: fresh.at, ticker })}`;
 }
 
 function standardFooter() {

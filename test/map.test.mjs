@@ -38,3 +38,13 @@ test('the full map page is built, linked and listed in the sitemap', () => {
   assert.match(fs.readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8'), /href="\/map\/"/);
   for (const p of ['boxing-day/index.html', 'gpu/rtx-5060/index.html']) assert.ok(!/function panelShell/.test(fs.readFileSync(new URL('../dist/' + p, import.meta.url), 'utf8')), p);
 });
+
+test('every page uses the home page top bar, with the check time and ticker', () => {
+  for (const p of ['index.html', 'map/index.html', 'calculators/index.html', 'gpu/rtx-5060/index.html', 'check/index.html']) {
+    const html = fs.readFileSync(new URL('../dist/' + p, import.meta.url), 'utf8');
+    assert.match(html, /<header class="top" id="top">/, p);
+    assert.match(html, /class="brand-mark">R</, p);
+    assert.ok(!/Checked not checked yet/.test(html), p);
+    assert.ok(!/class="site-header"/.test(html), p);
+  }
+});

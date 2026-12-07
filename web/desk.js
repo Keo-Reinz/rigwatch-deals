@@ -227,7 +227,7 @@ if (isHome) {
   $('#secTabs')?.addEventListener('click', e => { const b = e.target.closest('[data-sec-tab]'); if (!b || b.dataset.secTab === state.sec) return; state.sec = b.dataset.secTab; state.limit = PAGE; if (state.sort !== 'nearest') state.sort = scored() ? 'score' : 'price'; if ($('#sort')) $('#sort').value = state.sort; nearby.state = 'all'; state.gpus = gpuSel.brand ? gpuNames() : []; renderPicker(); apply(); });
   query?.addEventListener('input', () => { state.q = query.value; if (query2) query2.value = query.value; state.limit = PAGE; apply(); });
   query2?.addEventListener('input', () => { state.q = query2.value; if (query) query.value = query2.value; state.limit = PAGE; apply(); });
-  $('#search')?.addEventListener('submit', e => { e.preventDefault(); $('#all')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' }); });
+  $('#search')?.addEventListener('submit', e => { e.preventDefault(); const all = $('#all'); if (all) all.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' }); else location.href = `/?q=${encodeURIComponent(query?.value || '')}#all`; });
   const fo = $('[data-filters-open]'); fo?.addEventListener('click', () => { const open = !$('#filters').classList.contains('is-open'); $('#filters').classList.toggle('is-open', open); fo.setAttribute('aria-expanded', String(open)); });
   apply(false);
 }

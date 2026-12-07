@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080b0c">
+<title>Rigwatch — Every PC, measured</title>
+<style>
+:root{color-scheme:dark;--bg:#080b0c;--panel:#0e1315;--panel2:#141a1c;--ink:#eff3ef;--muted:#a3afaa;--soft:#64706a;--line:#27312d;--green:#3bf0a0;--green-dim:#183d2c;--max:1380px;--ease:cubic-bezier(.2,.75,.25,1);font-family:"Segoe UI Variable Display","Segoe UI",Inter,system-ui,sans-serif;font-synthesis:none;text-rendering:optimizeLegibility;font-feature-settings:"tnum" 1,"ss01" 1;font-kerning:normal}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 74% 6%,#17221d 0,transparent 34rem),linear-gradient(180deg,#0a0d0e 0,#080b0c 49rem,#0a0e0f 100%);font-size:15px;line-height:1.55;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.16;background-image:linear-gradient(#9fb4a408 1px,transparent 1px),linear-gradient(90deg,#9fb4a408 1px,transparent 1px);background-size:80px 80px;mask-image:linear-gradient(to bottom,#000,transparent 82%)}
+a{color:inherit;text-decoration:none}button,select,input{font:inherit;color:inherit}button,a,select{touch-action:manipulation}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.wrap{width:min(var(--max),calc(100% - 72px));margin-inline:auto}
+.topbar{position:sticky;top:0;z-index:20;height:70px;border-bottom:1px solid #d5e1d512;background:#090d0eea;backdrop-filter:blur(16px)}
+.topbar-in{height:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{display:inline-flex;align-items:center;gap:11px;font-size:15px;font-weight:700;letter-spacing:-.05em}
+.brand-mark{width:28px;height:28px;border:1px solid #3bf0a080;border-radius:9px;display:grid;place-items:center;color:var(--green);font-size:14px;box-shadow:inset 0 0 15px #3bf0a012}
+.brand small{color:#8c9a93;font-weight:500;letter-spacing:.01em;margin-left:2px}
+.nav{display:flex;align-items:center;gap:32px;font-size:12px;color:#b4beb8}
+.nav a{transition:color .2s}.nav a:hover{color:var(--green)}
+.nav-signal{display:flex;align-items:center;gap:8px;color:#b7c5bd;font-variant-numeric:tabular-nums;font-size:11px}
+.nav-signal i,.live-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 11px #3bf0a080}
+.hero-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(420px,1.1fr);gap:28px;align-items:start}
+.story-copy{min-width:0}
+.hero-copy{min-height:min(850px,calc(100vh - 70px));padding:clamp(76px,10vh,132px) 10px 70px 0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.kicker{display:flex;align-items:center;gap:10px;color:#b9c7bf;font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:650}
+.kicker:before{content:"";width:24px;height:1px;background:var(--green)}
+h1{width:100%;max-width:720px;margin:29px 0 22px;font-size:clamp(54px,6.7vw,94px);line-height:.98;letter-spacing:-.075em;font-weight:720}
+h1 em{font-style:normal;color:var(--green)}
+.hero-copy p{width:100%;max-width:490px;margin:0;color:#b0bcb5;font-size:16px;line-height:1.75}
+.mobile-break{display:none}
+.hero-actions{display:flex;align-items:center;gap:13px;margin-top:32px;flex-wrap:wrap}
+.button{min-height:46px;padding:0 18px;border:1px solid var(--line);border-radius:5px;display:inline-flex;align-items:center;justify-content:center;gap:15px;font-size:12px;font-weight:650;transition:background .2s,border-color .2s,transform .2s}
+.button:hover{transform:translateY(-2px);border-color:#617269}
+.button-primary{background:var(--green);color:#07110c;border-color:var(--green)}
+.button-primary:hover{background:#66f6b6;border-color:#66f6b6}
+.button-quiet{color:#e3eae5;background:#0d1213}
+.button-arrow{font-size:17px;line-height:0}
+.hero-proof{margin-top:38px;display:flex;align-items:center;gap:11px;color:#98a69e;font-size:11px}
+.hero-proof b{color:#e1eae4;font-weight:620}.live-dot{width:5px;height:5px}
+.proof-divider{height:14px;width:1px;background:#46524b;margin-inline:2px}
+.scene-rail{height:calc(100vh - 84px);min-height:620px;position:sticky;top:78px;align-self:start;padding:22px 0 28px}
+.scene-frame{position:relative;width:100%;height:100%;min-height:580px;overflow:hidden;isolation:isolate}
+.scene-frame:before{content:"";position:absolute;inset:4% 4% 7%;border:1px solid #b6cdc112;border-radius:48% 48% 3px 3px/32% 32% 3px 3px;pointer-events:none}
+.scene-frame:after{content:"";position:absolute;left:7%;right:7%;bottom:7%;height:1px;background:linear-gradient(90deg,transparent,#a9c6b422 18%,#9be9bf50 50%,#a9c6b422 82%,transparent);box-shadow:0 9px 35px #3bf0a026;pointer-events:none}
+#pcCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;touch-action:pan-y;cursor:grab}
+#pcCanvas:active{cursor:grabbing}
+.scene-grid{position:absolute;left:7%;right:7%;bottom:7%;height:24%;opacity:.42;background-image:linear-gradient(#b4d4bf16 1px,transparent 1px),linear-gradient(90deg,#b4d4bf16 1px,transparent 1px);background-size:36px 18px;transform:perspective(190px) rotateX(56deg);transform-origin:bottom;mask-image:linear-gradient(to top,#000,transparent)}
+.scene-orbit{position:absolute;width:64%;aspect-ratio:1;border:1px solid #d8e6dc0b;border-radius:50%;left:18%;top:12%;transform:rotate(-25deg) scaleY(.5)}
+.scene-orbit:before,.scene-orbit:after{content:"";position:absolute;inset:10%;border:1px dashed #cae4d512;border-radius:50%}
+.scene-orbit:after{inset:21%;border-style:solid;opacity:.6}
+.scene-kicker,.scene-caption{position:absolute;z-index:3;left:5%;right:5%;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.scene-kicker{top:4%;font-size:9px;color:#8e9c94;letter-spacing:.14em;text-transform:uppercase}
+.scene-kicker b{font-weight:550;color:#bac8c0;letter-spacing:.08em}
+.scene-index{color:var(--green)!important;font-variant-numeric:tabular-nums}
+.scene-caption{bottom:3%;color:#90a098;font-size:10px;letter-spacing:.02em}
+.scene-caption b{color:#d0d9d2;font-weight:550}
+.scene-caption span:last-child{font-variant-numeric:tabular-nums;color:#a5b4ab}
+.fallback-pc{position:absolute;z-index:1;inset:10% 14% 13%;width:72%;height:77%;overflow:visible;filter:drop-shadow(0 28px 38px #020706a8)}
+.fallback-pc[hidden]{display:none}
+.has-img>svg{display:none}
+html,body{overflow-x:clip}
+.build-note{position:absolute;z-index:4;right:3%;bottom:14%;padding:10px 12px;border-left:1px solid #3bf0a080;color:#a9b9af;background:#09100dd9;font-size:9px;line-height:1.5}
+.build-note b{display:block;color:var(--green);font-weight:600;font-size:10px}
+.part-callouts{position:absolute;z-index:5;inset:0;pointer-events:none}
+.part-callout{position:absolute;display:flex;align-items:center;gap:8px;color:#dce7de;opacity:0;transform:translateY(7px);transition:opacity .3s,transform .4s var(--ease)}
+.part-callout:before{content:"";display:block;width:0;height:1px;background:linear-gradient(90deg,#3bf0a0aa,#d8ebdd55);transition:width .38s var(--ease)}
+.part-callout.is-active:before{width:clamp(24px,4vw,62px)}
+.part-callout b{display:block;color:var(--green);font-size:18px;line-height:1.1;font-variant-numeric:tabular-nums;font-weight:630}
+.part-callout small{display:block;margin-top:3px;color:#91a096;font-size:8px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.part-callout.gpu{left:3%;top:37%}.part-callout.cpu{right:3%;top:46%;flex-direction:row-reverse}.part-callout.ram{right:3%;top:25%;flex-direction:row-reverse}.part-callout.storage{left:4%;top:63%}.part-callout.psu{right:6%;bottom:24%;flex-direction:row-reverse}.part-callout.parts{left:5%;bottom:15%}
+.part-callout.is-active{opacity:1;transform:translateY(0)}
+.scene-frame.exploded .build-note{opacity:0}
+.measure-beat{min-height:65vh;padding:9vh 30px 9vh 0;display:flex;flex-direction:column;justify-content:center;border-top:1px solid #d5e1d514;position:relative}
+.measure-beat:before{content:"";position:absolute;left:0;top:-1px;width:74px;height:1px;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.measure-beat.active:before{transform:scaleX(1)}
+.beat-index{display:flex;align-items:center;gap:12px;color:#87958d;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.beat-index b{color:var(--green);font-weight:600;font-variant-numeric:tabular-nums}
+.measure-beat h2{max-width:450px;margin:22px 0 14px;font-size:clamp(38px,4.6vw,58px);line-height:1.04;letter-spacing:-.065em;font-weight:650}
+.measure-beat p{max-width:425px;margin:0;color:#a4b0a8;font-size:14px;line-height:1.7}
+.beat-fact{display:flex;align-items:baseline;gap:12px;margin-top:30px;color:#78867e;font-size:11px}
+.beat-fact strong{color:#e5eee8;font-size:25px;letter-spacing:-.045em;font-weight:620;font-variant-numeric:tabular-nums}
+.beat-fact i{font-style:normal;color:#66746b}
+.section-wrap{width:min(var(--max),calc(100% - 72px));margin-inline:auto}
+.shelf-section{position:relative;padding:92px 0 110px;overflow:hidden;border-top:1px solid #c7dbce16;border-bottom:1px solid #c7dbce16;background:linear-gradient(180deg,#0b1010 0,#0a0e0e 78%,#0b1010 100%)}
+.shelf-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:30px}
+.shelf-head h2,.catalog-head h2{margin:13px 0 0;font-size:clamp(38px,5vw,64px);line-height:1;letter-spacing:-.07em;font-weight:670}
+.shelf-head p{max-width:340px;margin:0;color:#96a49b;font-size:12px;line-height:1.65}
+.shelf-head .kicker{font-size:10px}
+.shelf-stage{position:relative;min-height:515px;display:flex;align-items:center}
+.shelf-stage:before{content:"";position:absolute;left:0;right:0;bottom:42px;height:2px;background:linear-gradient(90deg,#2c4035,#3bf0a0a3 36%,#506156 70%,#29342e);box-shadow:0 7px 26px #3bf0a02b}
+.shelf-stage:after{content:"";position:absolute;left:0;right:0;bottom:14px;height:28px;background:linear-gradient(180deg,#3bf0a016,transparent);filter:blur(9px);pointer-events:none}
+.shelf-track{position:relative;z-index:1;width:max-content;display:flex;align-items:stretch;gap:19px;padding:15px 32px 63px 2px;will-change:transform}
+.shelf-card{--gpu:#3bf0a0;position:relative;width:252px;min-height:424px;flex:none;padding:0 0 17px;text-align:left;background:linear-gradient(180deg,#131a19,#0d1212 73%);border:1px solid #c8d7ce1c;border-radius:6px;color:var(--ink);cursor:pointer;transform-style:preserve-3d;transition:border-color .25s,box-shadow .25s;overflow:visible}
+.shelf-card:before{content:"";position:absolute;left:11%;right:11%;bottom:-16px;height:20px;background:var(--gpu);opacity:0;filter:blur(21px);transition:opacity .25s;pointer-events:none}
+.shelf-card:hover,.shelf-card:focus-visible{border-color:color-mix(in srgb,var(--gpu) 54%,#aab8ae);box-shadow:0 16px 44px #0009,0 0 0 1px color-mix(in srgb,var(--gpu) 18%,transparent)}
+.shelf-card:hover:before,.shelf-card:focus-visible:before{opacity:.5}
+.shelf-photo{position:relative;height:192px;margin:8px 8px 0;background:linear-gradient(145deg,#e8eae6,#bfc8c1);border-radius:3px;overflow:hidden;display:grid;place-items:center}
+.shelf-photo img{position:absolute;z-index:1;inset:0;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.shelf-photo svg{width:90%;height:88%;opacity:.92}
+.shelf-number{display:flex;justify-content:space-between;padding:18px 16px 8px;color:#8b9990;font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+.shelf-number b{color:var(--gpu);font-weight:650}
+.shelf-title{height:50px;margin:0;padding:0 16px;color:#e3ebe5;font-size:12px;font-weight:600;line-height:1.45;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.shelf-spec{padding:11px 16px 0;color:#91a097;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shelf-bottom{display:flex;align-items:end;justify-content:space-between;margin:15px 16px 0;padding-top:12px;border-top:1px solid #e1eee51b}
+.shelf-price{color:#f2f6f2;font-size:23px;line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums;font-weight:640}
+.shelf-price small{display:block;color:#6f7d74;font-size:9px;letter-spacing:0;font-weight:450;margin-top:6px}
+.shelf-score{text-align:right;color:#8f9e94;font-size:9px}
+.shelf-score b{display:block;color:#e1ebe4;font-size:19px;line-height:1.1;font-weight:630;font-variant-numeric:tabular-nums}
+.shelf-hint{position:absolute;z-index:2;right:3px;bottom:0;color:#7f8e84;font-size:10px}
+.shelf-hint span{color:var(--green);font-size:15px;vertical-align:-1px;margin-left:6px}
+.shelf-controls{display:flex;align-items:center;gap:8px}
+.shelf-control{width:34px;height:34px;border-radius:50%;background:#0e1512;border:1px solid #4b5a50;color:#cad7ce;cursor:pointer;transition:border .2s,color .2s}
+.shelf-control:hover{border-color:var(--green);color:var(--green)}
+.catalog-section{padding:106px 0 118px}
+.catalog-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:31px}
+.catalog-head p{margin:13px 0 0;color:#95a39a;font-size:12px}
+.catalog-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.select-control{height:38px;min-width:148px;padding:0 34px 0 12px;border:1px solid #354139;border-radius:4px;background:#0d1311;color:#d4ded6;font-size:11px}
+.view-toggle{display:flex;align-items:center;padding:3px;gap:2px;border:1px solid #354139;border-radius:5px;background:#0d1311}
+.view-toggle button{border:0;border-radius:3px;padding:6px 10px;color:#91a097;background:transparent;font-size:10px;cursor:pointer}
+.view-toggle button[aria-pressed=true]{background:#25352b;color:#e7f3e9}
+.catalog-meta{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;color:#829188;font-size:10px}
+.catalog-meta strong{color:#ced9d1;font-weight:580;font-variant-numeric:tabular-nums}
+.table-wrap{overflow-x:auto;border-top:1px solid #38433c;border-bottom:1px solid #2d3831}
+table{width:100%;min-width:760px;border-collapse:collapse;text-align:left}
+thead th{height:42px;padding:0 12px;color:#819087;font-size:9px;font-weight:550;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+thead th:first-child,tbody td:first-child{padding-left:16px}
+tbody tr{height:76px;border-top:1px solid #d9e4dc12;cursor:pointer;transition:background .18s}
+tbody tr:hover{background:#14201a}
+tbody td{padding:9px 12px;color:#c2cdc5;font-size:11px;vertical-align:middle}
+.asset-cell{display:flex;align-items:center;gap:12px;min-width:300px}
+.catalog-thumb{position:relative;width:66px;height:48px;flex:none;border:1px solid #354039;border-radius:3px;overflow:hidden;background:#d1d5d1}
+.catalog-thumb img{position:absolute;z-index:1;inset:0;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.catalog-thumb svg{width:100%;height:100%}
+.asset-title{max-width:370px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#edf3ee;font-size:11px;font-weight:570}
+.asset-sub{display:block;margin-top:4px;color:#87958b;font-size:9px}
+.gpu-cell{white-space:nowrap}
+.price-cell{color:#f0f5f1;font-size:13px;font-weight:620;font-variant-numeric:tabular-nums;white-space:nowrap}
+.market-cell{min-width:170px}
+.market-read{display:flex;align-items:center;gap:10px;color:#aeb9b1;font-size:9px;font-variant-numeric:tabular-nums}
+.market-strip{position:relative;width:119px;height:3px;background:linear-gradient(90deg,#526d5b,#26332a);border-radius:3px}
+.market-strip:before,.market-strip:after{content:"";position:absolute;top:-3px;width:1px;height:9px;background:#647269}
+.market-strip:before{left:0}.market-strip:after{right:0}
+.market-strip i{position:absolute;top:50%;left:var(--rank);width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 2px #0c120f;transform:translate(-50%,-50%)}
+.score-cell{font-size:15px;font-weight:650;font-variant-numeric:tabular-nums;color:#e7f3ea}
+.score-cell small{font-size:9px;font-weight:450;color:#7d8b81}
+.open-mark{color:#7d8b81;font-size:17px}
+.catalog-cards{display:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.catalog-cards.on{display:grid}
+.catalog-card{--gpu:#3bf0a0;position:relative;display:grid;grid-template-columns:100px minmax(0,1fr);gap:13px;min-height:124px;padding:12px;text-align:left;border:1px solid #2c3830;border-radius:4px;background:#0e1411;cursor:pointer;transition:border-color .2s,transform .2s}
+.catalog-card:hover{border-color:color-mix(in srgb,var(--gpu) 55%,#354139);transform:translateY(-2px)}
+.catalog-card .catalog-thumb{width:100px;height:92px}
+.catalog-card-copy{min-width:0}
+.catalog-card-copy .asset-title{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;max-height:44px}
+.catalog-card-footer{display:flex;align-items:end;justify-content:space-between;margin-top:11px}
+.catalog-card-footer b{font-size:15px;color:#edf5ef;font-weight:630}
+.catalog-card-footer span{color:var(--gpu);font-size:10px}
+.empty{display:none;padding:42px;border-bottom:1px solid var(--line);text-align:center;color:#9ba99f;font-size:12px}
+.disclosure{padding:28px 0 70px;border-top:1px solid #c8d9ce19;display:flex;justify-content:space-between;align-items:start;gap:30px;color:#85938a;font-size:10px;line-height:1.7}
+.disclosure p{max-width:700px;margin:0}.disclosure b{color:#c7d4cb;font-weight:550}
+.disclosure-meta{white-space:nowrap;color:#7b8a80}
+.disclosure-rail{position:fixed;z-index:30;bottom:0;left:0;right:0;min-height:31px;padding:6px 24px calc(6px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;background:#080b0cf2;border-top:1px solid #b6c8bb1e;color:#aebbb2;font-size:9px;line-height:1.4;text-align:center;backdrop-filter:blur(12px)}
+.disclosure-rail b{color:#e3ece5;font-weight:600}
+.detail-backdrop{position:fixed;inset:0;z-index:40;background:#010403bd;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.detail-backdrop.open{opacity:1;visibility:visible}
+.detail-sheet{position:fixed;z-index:41;right:0;top:0;bottom:0;width:min(780px,100%);overflow:auto;background:#0c1110;border-left:1px solid #39443d;transform:translateX(34px);opacity:.6;visibility:hidden;transition:transform .36s var(--ease),opacity .28s,visibility .36s;overscroll-behavior:contain}
+.detail-sheet.open{transform:translateX(0);opacity:1;visibility:visible}
+.detail-top{position:sticky;z-index:5;top:0;display:flex;align-items:center;justify-content:space-between;height:58px;padding:0 29px;background:#0b100fee;border-bottom:1px solid #d1dfd51c;backdrop-filter:blur(14px)}
+.detail-top span{color:#a5b1a8;font-size:11px}
+.detail-close{width:30px;height:30px;border-radius:50%;border:1px solid #4a574e;background:#121a15;color:#dce6de;font-size:18px;line-height:1;cursor:pointer}
+.detail-content{padding:25px 30px 58px}
+.detail-hero{display:grid;grid-template-columns:minmax(230px,.84fr) minmax(0,1fr);gap:25px;align-items:center}
+.detail-photo{position:relative;aspect-ratio:1.48;border-radius:4px;overflow:hidden;background:#d3d7d3;border:1px solid #667068}
+.detail-photo img{position:absolute;z-index:1;inset:0;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.detail-photo svg{width:100%;height:100%}
+.detail-copy h2{margin:0 0 11px;font-size:19px;line-height:1.3;letter-spacing:-.035em;font-weight:620}
+.detail-price{font-size:28px;line-height:1;font-weight:650;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
+.detail-price small{margin-left:7px;color:#8a978e;font-size:10px;letter-spacing:0;font-weight:450}
+.detail-tags{display:flex;align-items:center;gap:8px;margin-top:12px;color:#94a197;font-size:10px}
+.gpu-tag{--gpu:#3bf0a0;color:var(--gpu)}
+.detail-actions{display:flex;align-items:center;gap:15px;margin-top:18px}
+.ebay-link{min-height:39px;padding:0 14px;display:inline-flex;align-items:center;gap:12px;border-radius:4px;background:var(--green);color:#07110c;font-size:11px;font-weight:670}
+.detail-actions span{color:#85938a;font-size:9px}
+.score-panel{margin-top:31px;padding:20px 0 0;border-top:1px solid #d0ddd51e}
+.score-head{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.score-head h3,.detail-section h3{margin:0;font-size:17px;letter-spacing:-.035em;font-weight:610}
+.preview-label{display:inline-flex;align-items:center;gap:7px;padding:5px 8px;border:1px solid #3c4b41;border-radius:2px;color:#b6c5bb;font-size:9px}
+.preview-label:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--green)}
+.score-lead{display:flex;align-items:center;gap:17px;margin:20px 0 19px}
+.score-dial{width:87px;height:87px;flex:none;position:relative;display:grid;place-items:center}
+.score-dial svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.dial-bg,.dial-value{fill:none;stroke-width:3}
+.dial-bg{stroke:#2d3730}.dial-value{stroke:var(--green);stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 4px #3bf0a056)}
+.dial-number{position:relative;color:#f0f6f1;font-size:27px;line-height:1;font-weight:670;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.dial-number small{display:block;margin-top:4px;color:#839187;font-size:8px;letter-spacing:.03em;font-weight:500;text-align:center}
+.score-verdict{color:#e3ede6;font-size:16px;font-weight:620;letter-spacing:-.025em}
+.score-verdict span{display:block;margin-top:4px;color:#91a096;font-size:10px;font-weight:450;letter-spacing:0}
+.score-rows{display:grid;grid-template-columns:1fr 1fr;gap:15px 24px}
+.score-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;align-items:center}
+.score-row-name{color:#adb9b0;font-size:10px}.score-row-name small{color:#718076;font-size:9px}
+.score-row-value{color:#e3eee6;font-size:12px;font-variant-numeric:tabular-nums;font-weight:630}
+.score-track{grid-column:1/-1;height:3px;background:#202a23;border-radius:3px;overflow:hidden}
+.score-track i{display:block;width:0;height:100%;background:var(--green);border-radius:inherit;box-shadow:0 0 10px #3bf0a075;transition:width .9s var(--ease)}
+.detail-section{margin-top:29px;padding-top:18px;border-top:1px solid #d0ddd51b}
+.detail-section-head{display:flex;justify-content:space-between;align-items:baseline;gap:18px;margin-bottom:14px}
+.detail-section-head small{color:#78867d;font-size:9px}
+.parts-list{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.part-row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #d6e2d812;color:#8f9d93;font-size:10px}
+.part-row b{color:#d2ddd4;font-weight:550;text-align:right}
+.flag-list{margin:11px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.flag-list li{padding-left:12px;position:relative;color:#aeb9b0;font-size:10px}
+.flag-list li:before{content:"";position:absolute;left:0;top:.65em;width:4px;height:4px;border-radius:50%;background:#e5bf69}
+.flag-list li.good:before{background:var(--green)}
+.fps-table{min-width:0;width:100%}
+.fps-table th{height:29px;padding:0 8px;color:#7d8c82;text-transform:none;font-size:9px;letter-spacing:0}
+.fps-table td{height:34px;padding:7px 8px;border-top:1px solid #d6e2d812;color:#d2ddd4;font-size:10px}
+.fps-table td:not(:first-child){color:#a4c7ad;font-variant-numeric:tabular-nums;text-align:right}
+.history{height:74px;margin-top:8px}
+.history svg{width:100%;height:100%;overflow:visible}
+.history polyline{fill:none;stroke:var(--green);stroke-width:2;vector-effect:non-scaling-stroke}
+.history-caption{display:flex;justify-content:space-between;color:#87958b;font-size:9px;font-variant-numeric:tabular-nums}
+.detail-disclosure{margin:27px 0 0;color:#8b988e;font-size:9px;line-height:1.6}
+.detail-disclosure b{color:#cbd8ce;font-weight:550}
+.toast{position:fixed;z-index:50;left:50%;bottom:48px;padding:9px 14px;border:1px solid #47584b;border-radius:3px;background:#101813;color:#dbe6dd;font-size:10px;transform:translate(-50%,12px);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+::view-transition-group(deal-photo){animation-duration:420ms}
+::view-transition-old(deal-photo),::view-transition-new(deal-photo){object-fit:contain}
+@media(max-width:1050px){.wrap,.section-wrap{width:min(var(--max),calc(100% - 48px))}.hero-grid{grid-template-columns:minmax(0,.92fr) minmax(360px,1.08fr);gap:10px}.hero-copy{padding-right:0}h1{font-size:clamp(52px,7vw,78px)}.nav{gap:20px}.shelf-card{width:238px}.catalog-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.wrap,.section-wrap{width:calc(100% - 36px)}.topbar{height:62px}.nav a{display:none}.nav{gap:0}.nav-signal span{display:none}.hero-grid{display:grid;grid-template-columns:1fr;gap:0}.story-copy{display:contents}.hero-copy{grid-row:1;min-height:unset;padding:57px 0 27px;justify-content:flex-start}.kicker{font-size:9px}h1{max-width:560px;margin:20px 0 16px;font-size:clamp(42px,11.4vw,58px);line-height:.98}.hero-copy p{max-width:490px;font-size:14px;line-height:1.65}.hero-actions{gap:9px;margin-top:23px}.button{min-height:43px;padding:0 13px;font-size:10px}.hero-proof{margin-top:22px;flex-wrap:wrap;gap:9px;font-size:9px}.scene-rail{grid-row:2;position:relative;top:auto;height:49vh;min-height:340px;max-height:470px;padding:0;margin:0 -9px 25px}.scene-frame{min-height:340px}.scene-frame:before{inset:7% 6% 9%}.fallback-pc{inset:10% 21% 14%;width:58%;height:75%}.scene-kicker{top:6%;font-size:8px}.scene-caption{bottom:5%;font-size:8px}.build-note{display:none}.measure-beat{grid-column:1;min-height:unset;padding:31px 0 38px;display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:14px;align-items:start}.measure-beat:before{width:45px}.beat-index{grid-row:1/5;flex-direction:column;align-items:flex-start;gap:8px;font-size:8px}.measure-beat h2{margin:0 0 9px;font-size:35px}.measure-beat p{font-size:12px;line-height:1.6}.beat-fact{grid-column:2;margin-top:14px;font-size:9px}.beat-fact strong{font-size:21px}.shelf-section{padding:61px 0 70px}.shelf-head{display:block;margin-bottom:19px}.shelf-head h2,.catalog-head h2{font-size:43px}.shelf-head p{margin-top:12px;max-width:400px}.shelf-controls{display:none}.shelf-stage{min-height:unset;display:block;margin-inline:-18px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-snap-type:x mandatory}.shelf-stage::-webkit-scrollbar{display:none}.shelf-stage:before{bottom:31px}.shelf-stage:after{bottom:4px}.shelf-track{width:max-content;gap:12px;padding:12px 18px 46px;overflow:visible}.shelf-card{width:224px;min-height:402px;scroll-snap-align:start}.shelf-photo{height:173px}.shelf-title{font-size:11px}.shelf-hint{right:18px;font-size:9px}.catalog-section{padding:72px 0 80px}.catalog-head{display:block;margin-bottom:22px}.catalog-head p{margin-top:10px}.catalog-controls{margin-top:19px;display:grid;grid-template-columns:1fr 1fr;gap:7px}.select-control{min-width:0;width:100%;height:36px;font-size:10px}.view-toggle{grid-column:1/-1;justify-self:start}.catalog-meta{font-size:9px}.table-wrap{margin-right:-18px;border-bottom:0}.table-wrap table{min-width:0}.table-wrap thead{display:none}.table-wrap tbody{display:block}.table-wrap tbody tr{height:auto;min-height:76px;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto;padding:11px 18px 11px 0;column-gap:12px}.table-wrap tbody td{padding:0}.table-wrap tbody td:first-child{grid-column:1;grid-row:1/3}.table-wrap tbody td:nth-child(2),.table-wrap tbody td:nth-child(4){display:none}.table-wrap tbody td:nth-child(3){grid-column:2;grid-row:1;align-self:center;text-align:right}.table-wrap tbody td:nth-child(5){grid-column:2;grid-row:2;align-self:center;text-align:right}.table-wrap tbody td:nth-child(6){display:none}.asset-cell{min-width:0;gap:9px}.catalog-thumb{width:54px;height:48px}.asset-title{max-width:calc(100vw - 165px);font-size:10px}.asset-sub{max-width:calc(100vw - 165px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:8px}.score-cell{font-size:13px}.open-mark{display:none}.catalog-cards.on{grid-template-columns:1fr}.catalog-card{min-height:112px;grid-template-columns:92px minmax(0,1fr)}.catalog-card .catalog-thumb{width:92px;height:86px}.disclosure{display:block;padding:23px 0 64px}.disclosure-meta{margin-top:8px}.disclosure-rail{min-height:36px;padding-inline:10px;font-size:8px}.detail-sheet{width:100%;border-left:0}.detail-top{height:54px;padding:0 17px}.detail-content{padding:17px 17px 58px}.detail-hero{grid-template-columns:1fr;gap:16px}.detail-photo{aspect-ratio:1.8}.detail-copy h2{font-size:16px}.detail-price{font-size:25px}.score-panel{margin-top:24px;padding-top:16px}.score-head h3,.detail-section h3{font-size:15px}.score-rows{gap:13px 15px}.parts-list{grid-template-columns:1fr;column-gap:0}.detail-section{margin-top:24px;padding-top:15px}.fps-table th:first-child,.fps-table td:first-child{padding-left:2px}.fps-table th,.fps-table td{padding-right:5px;padding-left:5px}.toast{bottom:46px}}
+@media(max-width:380px){.wrap,.section-wrap{width:calc(100% - 30px)}.brand small{display:none}.hero-copy{padding-top:45px}.hero-actions{gap:7px}.button{padding-inline:10px}.hero-proof{font-size:8px}.scene-rail{height:45vh;min-height:320px;margin-inline:-7px}.scene-frame{min-height:320px}.measure-beat{grid-template-columns:34px minmax(0,1fr);column-gap:11px}.measure-beat h2{font-size:32px}.shelf-card{width:214px}.catalog-controls{grid-template-columns:1fr 1fr}.score-rows{grid-template-columns:1fr}}
+@media(max-width:760px){.hero-grid{width:calc(100% - 36px);max-width:var(--max);grid-template-columns:minmax(0,1fr)}.hero-copy{width:100%;min-width:0}.hero-copy h1{width:100%;max-width:100%;min-width:0;font-size:clamp(38px,10.1vw,46px);overflow-wrap:anywhere}.hero-copy p{width:100%;max-width:100%;min-width:0}}
+@media(max-width:760px){.mobile-break{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}#pcCanvas{cursor:default}}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in wrap">
+    <a class="brand" href="#top" aria-label="Rigwatch home"><span class="brand-mark">R</span><span>rigwatch</span><small>deals, measured</small></a>
+    <nav class="nav" aria-label="Main navigation"><a href="#shelf">The shelf</a><a href="#catalogue">All PCs</a><a href="#how-it-works">How we score</a></nav>
+    <div class="nav-signal"><i></i><span>Market signal: live</span></div>
+  </div>
+</header>
+<main id="top">
+  <section class="hero-grid wrap" aria-label="Rigwatch deal desk">
+    <div class="story-copy">
+      <div class="hero-copy">
+        <div class="kicker">The gaming PC market, made legible</div>
+        <h1>Every gaming <br class="mobile-break">PC on <em>eBay<br class="mobile-break"> Australia.</em><br class="mobile-break"> Measured.</h1>
+        <p>We check 3,000+ listings every 6 hours<br class="mobile-break"> and score each one on what you<br class="mobile-break"> actually get for the money.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#shelf">See today's best deals <span class="button-arrow">↘</span></a><a class="button button-quiet" href="#catalogue">Check a listing <span class="button-arrow">↗</span></a></div>
+        <div class="hero-proof"><span class="live-dot"></span><span><b id="trackedCount">—</b> PCs tracked</span><span class="proof-divider"></span><span>Last checked <b id="checkedTime">—</b></span></div>
+      </div>
+      <div id="how-it-works" aria-label="How Rigwatch measures a gaming PC">
+        <article class="measure-beat active" data-beat="0">
+          <div class="beat-index"><b>01</b><span>Graphics</span></div>
+          <h2>Start with the part that moves frames.</h2>
+          <p>Graphics cards set the pace. We compare like-for-like PCs, then weigh gaming speed against the asking price.</p>
+          <div class="beat-fact"><strong id="factGpu">—</strong><i>the GPU to watch today</i></div>
+        </article>
+        <article class="measure-beat" data-beat="1">
+          <div class="beat-index"><b>02</b><span>Build</span></div>
+          <h2>Look inside the spec sheet.</h2>
+          <p>Memory, storage, power and warranty details change a build's real value. Unlisted parts stay unknown; weak spots get called out.</p>
+          <div class="beat-fact"><strong id="factParts">—</strong><i>parts considered for each PC</i></div>
+        </article>
+        <article class="measure-beat" data-beat="2">
+          <div class="beat-index"><b>03</b><span>Value</span></div>
+          <h2>Know what the price is buying.</h2>
+          <p>A score preview draws four signals into one useful comparison, with estimated parts value and game performance close at hand.</p>
+          <div class="beat-fact"><strong>4 signals</strong><i>one clear comparison</i></div>
+        </article>
+      </div>
+    </div>
+    <div class="scene-rail" aria-label="Animated three dimensional gaming PC">
+      <div class="scene-frame">
+        <div class="scene-grid"></div><div class="scene-orbit"></div>
+        <div class="scene-kicker"><b>RIGWATCH / BUILD 001</b><span class="scene-index" id="scenePhase">ASSEMBLED</span></div>
+        <canvas id="pcCanvas" aria-label="A gaming PC case assembling from its components. Drag to rotate."></canvas>
+        <div class="part-callouts" aria-hidden="true"><div class="part-callout gpu" data-at=".14"><span><b id="callGpuValue" data-target="0" data-format="index">0</b><small>GPU performance index</small></span></div><div class="part-callout cpu" data-at=".25"><span><b id="callCpuValue" data-target="0" data-format="index">0</b><small>CPU reference index</small></span></div><div class="part-callout ram" data-at=".36"><span><b id="callRamValue" data-target="0" data-format="gb">0 GB</b><small>Memory listed</small></span></div><div class="part-callout storage" data-at=".47"><span><b id="callStorageValue" data-target="0" data-format="gb">0 GB</b><small>Storage listed</small></span></div><div class="part-callout psu" data-at=".58"><span><b id="callPsuValue">—</b><small>Power supply</small></span></div><div class="part-callout parts" data-at=".69"><span><b id="callPartsValue" data-target="0" data-format="money">$0</b><small>Estimated parts value</small></span></div></div>
+        <svg class="fallback-pc" id="fallbackPC" viewBox="0 0 360 520" role="img" aria-label="Illustrated gaming PC showing graphics card, memory and cooling">
+          <defs><linearGradient id="glass" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#283b33" stop-opacity=".7"/><stop offset="1" stop-color="#101715" stop-opacity=".88"/></linearGradient><linearGradient id="edge" x1="0" x2="1"><stop stop-color="#e5f2e9"/><stop offset="1" stop-color="#34473b"/></linearGradient></defs>
+          <path d="M90 66 264 39l28 20v399l-201 31z" fill="#0d1311" stroke="url(#edge)" stroke-width="3"/>
+          <path d="M90 66 264 39v382L91 447z" fill="url(#glass)" stroke="#829789" stroke-width="2"/>
+          <path d="m264 39 28 20v399l-28-37z" fill="#121a17" stroke="#53665a"/>
+          <path d="m104 82 145-22v365l-145 23z" fill="#0b1110" stroke="#53635a"/>
+          <path d="m112 91 126-19v18l-126 19z" fill="#304038" opacity=".8"/>
+          <path d="M119 115h116v98H119z" fill="#131d18" stroke="#3bf0a080"/>
+          <path d="m130 132 17-5v70l-17 5zM154 128l17-5v70l-17 5zM178 125l17-5v70l-17 5z" fill="#1a2720" stroke="#52705e"/>
+          <path d="m199 246 37-6v21l-37 6zM199 278l37-6v19l-37 6z" fill="#3bf0a0" opacity=".58"/>
+          <path d="m121 235 119-18v75l-119 19z" fill="#18221d" stroke="#738a78"/>
+          <circle cx="148" cy="264" r="20" fill="#0c1210" stroke="#3bf0a0" stroke-width="2"/><circle cx="148" cy="264" r="5" fill="#3bf0a0"/>
+          <circle cx="210" cy="255" r="20" fill="#0c1210" stroke="#3bf0a0" stroke-width="2"/><circle cx="210" cy="255" r="5" fill="#3bf0a0"/>
+          <path d="m121 316 117-18v55l-117 19z" fill="#142019" stroke="#586b5c"/>
+          <path d="m121 386 117-18v31l-117 19z" fill="#101613" stroke="#667568"/>
+          <g fill="none" stroke="#3bf0a0" opacity=".75"><circle cx="143" cy="420" r="21"/><circle cx="197" cy="411" r="21"/></g><g fill="#23392c"><circle cx="143" cy="420" r="5"/><circle cx="197" cy="411" r="5"/></g>
+          <path d="m74 478 202-29 16 10-204 31z" fill="#0a0f0d" stroke="#53665a"/>
+          <path d="m87 470 169-24" stroke="#3bf0a0" stroke-opacity=".55"/>
+        </svg>
+        <div class="build-note"><b>BUILT TO BE COMPARED</b>Every part in its place.<br>Every price in context.</div>
+        <div class="scene-caption"><span><b>RTX 50 SERIES</b> / RGB TUNED TO THE GPU</span><span>DRAG TO EXPLORE</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="shelf-section" id="shelf" aria-labelledby="shelfTitle">
+    <div class="section-wrap">
+      <div class="shelf-head">
+        <div><div class="kicker">Today's signal / 01—08</div><h2 id="shelfTitle">The deal shelf.</h2></div>
+        <p>Eight PCs worth a closer look. Prices, specs and scores are drawn from the listings we track today.</p>
+        <div class="shelf-controls" aria-label="Scroll deal shelf"><button type="button" class="shelf-control" id="shelfPrev" aria-label="Previous deals">←</button><button type="button" class="shelf-control" id="shelfNext" aria-label="Next deals">→</button></div>
+      </div>
+      <div class="shelf-stage" id="shelfStage"><div class="shelf-track" id="shelfTrack" aria-label="Today's top eight deals"></div><div class="shelf-hint">Hover to lift · select to inspect <span>↗</span></div></div>
+    </div>
+  </section>
+
+  <section class="catalog-section section-wrap" id="catalogue" aria-labelledby="catalogueTitle">
+    <div class="catalog-head">
+      <div><div class="kicker">One market / no guesswork</div><h2 id="catalogueTitle">Every listing. In context.</h2><p>Filter the catalogue, compare the market position, then open any build for its score preview.</p></div>
+      <div class="catalog-controls">
+        <select id="budgetFilter" class="select-control" aria-label="Filter by maximum budget"><option value="all">Any budget</option><option value="2000">Under $2,000</option><option value="2500">Under $2,500</option><option value="3500">Under $3,500</option><option value="5000">Under $5,000</option></select>
+        <select id="gpuFilter" class="select-control" aria-label="Filter by graphics card"><option value="all">All graphics cards</option></select>
+        <div class="view-toggle" aria-label="Catalogue view"><button type="button" data-view="table" aria-pressed="true">Table</button><button type="button" data-view="cards" aria-pressed="false">Cards</button></div>
+      </div>
+    </div>
+    <div class="catalog-meta"><span id="catalogCount">—</span><span>Prices shown before postage · <strong>AUD</strong></span></div>
+    <div class="table-wrap" id="tableView"><table aria-label="Gaming PC deals catalogue"><thead><tr><th>PC / listing</th><th>Graphics card</th><th>Price</th><th>Market position</th><th>Score preview</th><th aria-label="Open listing"></th></tr></thead><tbody id="catalogRows"></tbody></table></div>
+    <div class="catalog-cards" id="catalogCards" aria-label="PC deals as cards"></div>
+    <div class="empty" id="catalogEmpty">No PCs match these filters.</div>
+  </section>
+  <footer class="disclosure section-wrap">
+    <p><b>Affiliate disclosure.</b> Rigwatch may earn a commission when you buy through an eBay link, at no extra cost to you. This never changes a score. Prices, availability and listing details can change; check the listing before you buy.</p>
+    <div class="disclosure-meta">Australian dollars · eBay Australia listings</div>
+  </footer>
+</main>
+<div class="disclosure-rail"><b>Affiliate disclosure:</b>&nbsp; we may earn a commission from eBay purchases. It never changes a score.</div>
+<div class="detail-backdrop" id="detailBackdrop"></div>
+<aside class="detail-sheet" id="detailSheet" role="dialog" aria-modal="true" aria-label="Deal score preview" aria-hidden="true">
+  <div class="detail-top"><span>RIGWATCH / DEAL INSPECTION</span><button type="button" class="detail-close" id="detailClose" aria-label="Close deal details">×</button></div>
+  <div class="detail-content" id="detailContent"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="v5-data.js"></script>
+<script src="./vendor/gsap.min.js"></script>
+<script src="./vendor/ScrollTrigger.min.js"></script>
+<script src="./vendor/lenis.min.js"></script>
+<script type="module">
+import * as THREE from 'three';
+import {RoundedBoxGeometry} from 'three/addons/RoundedBoxGeometry.js';
+
+const deals = window.RW_DEALS || [];
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mobile = matchMedia('(max-width: 760px)').matches;
+const $ = s => document.querySelector(s);
+const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const money = value => '$' + Math.round(Number(value) || 0).toLocaleString('en-AU');
+const gpuColours = {'RTX 5050':'#4cc9ff','RTX 5060':'#3bf0a0','RTX 5060 Ti':'#2dd4bf','RTX 5070':'#a58bff','RTX 5070 Ti':'#ffb547','RTX 5080':'#ff5d73','RTX 5090':'#ff4fd8'};
+const spareColours = ['#7dd3fc','#c4b5fd','#fda4af','#fcd34d','#86efac','#f0abfc'];
+function gpuColour(g){if(gpuColours[g])return gpuColours[g];if(/RTX 40/.test(g))return '#94a3b8';let h=0;for(const ch of String(g||''))h=(h*31+ch.charCodeAt(0))>>>0;return spareColours[h%spareColours.length]}
+const CASE = '<rect x="1" y="1" width="298" height="188" rx="12" fill="#101820" stroke="#34424f"/><path d="M15 38h270M15 166h270M15 38v128M285 38v128" fill="none" stroke="#26343f" stroke-width=".7"/><path d="M15 52h270M15 66h270M15 80h270M15 94h270M15 108h270M15 122h270M15 136h270M15 150h270M29 38v128M43 38v128M57 38v128M71 38v128M85 38v128M99 38v128M113 38v128M127 38v128M141 38v128M155 38v128M169 38v128M183 38v128M197 38v128M211 38v128M225 38v128M239 38v128M253 38v128M267 38v128" fill="none" stroke="#1b2934" stroke-width=".45"/><path d="M53 49l31-8 22 9v91l-31 9-22-9z" fill="#111b24" stroke-width="1.4" style="stroke:var(--gpu)"/><path d="M84 41v99M53 49l31 9 22-8M53 140l31-9 22 9" fill="none" stroke="#80909d" stroke-width="1"/><path d="M60 56l18 5v68l-18 5z" fill="#0b1218" stroke="#53616d" stroke-width=".8"/><path d="M64 65l10 3v12l-10-3zM64 86l10 3v12l-10-3zM64 107l10 3v12l-10-3z" fill="none" stroke-width="1.1" style="stroke:var(--gpu)"/><path d="M88 55l12-3v74l-12 4z" fill="none" stroke="#53616d" stroke-width=".8"/><path d="M90 66h7M90 78h7M90 90h7M90 102h7M90 114h7" stroke-width="1" style="stroke:var(--gpu);opacity:.65"/><circle cx="79" cy="145" r="2" fill="#aeb9c2"/><rect x="40" y="36" width="35" height="22" rx="6" fill="#101820" stroke="#71808c" stroke-width=".9"/><path d="M49 43h4l2-2h5l2 2h3v9H49zM52 43l11 8M63 43l-11 8" fill="none" stroke-width="1.2" style="stroke:var(--gpu)"/><circle cx="57" cy="47.5" r="2" fill="none" stroke="#d1d9df" stroke-width=".8"/><path d="M126 56h154" stroke-width="1.2" style="stroke:var(--gpu);opacity:.75"/><text x="126" y="82" fill="#f0f4f7" style="font:600 14px system-ui">No photo listed</text><text x="126" y="101" fill="#bac5ce" style="font:400 10px system-ui">See the listing on eBay</text><path d="M126 116h112" stroke="#53616d" stroke-width=".8"/><circle cx="130" cy="135" r="2" style="fill:var(--gpu)"/><text x="138" y="138" fill="#96a5b1" style="font:500 8px system-ui;letter-spacing:.8px">IMAGE UNAVAILABLE</text>';
+function caseSVG(d){return '<svg viewBox="0 0 300 190" aria-hidden="true" style="--gpu:'+gpuColour(d.g)+'"><g>'+CASE+'</g></svg>'}
+function photo(d,kind){return '<div class="'+kind+(d.img?' has-img':'')+'" style="--gpu:'+gpuColour(d.g)+'">'+(d.img?'<img src="'+esc(d.img)+'" alt="'+esc(d.t)+'" width="500" height="340" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.remove(\'has-img\');this.remove()">':'')+caseSVG(d)+'</div>'}
+function checkedLabel(){let raw=deals.map(d=>d.checked).filter(Boolean).sort().at(-1);if(!raw)return 'recently';let ms=Date.now()-new Date(raw).getTime();if(!Number.isFinite(ms)||ms<0)return 'today';let h=Math.floor(ms/3600000);if(h<1)return 'just now';if(h<24)return h+' hours ago';let days=Math.floor(h/24);return days===1?'yesterday':days+' days ago'}
+function ranked(){return [...deals].sort((a,b)=>(rsOf(b)||0)-(rsOf(a)||0)||(Number(b.vpk)||0)-(Number(a.vpk)||0)||(Number(a.p)||0)-(Number(b.p)||0))}
+function deltaText(d){let delta=Number(d.med||0)-Number(d.p||0);if(!d.med)return 'similar price unavailable';return (delta>=0?'−':'+')+money(Math.abs(delta))+' vs similar'}
+function marketPosition(d){let rank=Math.max(3,Math.min(97,Number(d.pRank)||50));return '<div class="market-read"><span class="market-strip" style="--rank:'+rank+'%"><i></i></span><span>'+rank+'th</span></div>'}
+function shelfCard(d,i){return '<button class="shelf-card" type="button" data-id="'+esc(d.id)+'" aria-label="Inspect '+esc(d.t)+'" style="--gpu:'+gpuColour(d.g)+'">'+photo(d,'shelf-photo')+'<span class="shelf-number"><span>Signal / '+String(i+1).padStart(2,'0')+'</span><b>'+esc(d.g||'Gaming PC')+'</b></span><span class="shelf-title">'+esc(d.t)+'</span><span class="shelf-spec">'+esc(d.c||'Processor not listed')+' · '+esc(d.ram||'Memory not listed')+'</span><span class="shelf-bottom"><span class="shelf-price">'+money(d.p)+'<small>'+esc(deltaText(d))+'</small></span><span class="shelf-score"><b>'+Math.round(rsOf(d)||0)+'</b>score / 100</span></span></button>'}
+function catalogRow(d){let title=esc(d.t),sub=esc((d.c||'Processor not stated')+' · '+(d.ram||'Memory not stated'));return '<tr tabindex="0" role="button" aria-label="Inspect '+title+'" data-id="'+esc(d.id)+'"><td><div class="asset-cell">'+photo(d,'catalog-thumb')+'<div><span class="asset-title">'+title+'</span><span class="asset-sub">'+sub+'</span></div></div></td><td class="gpu-cell">'+esc(d.g||'—')+(d.vr?' '+esc(d.vr)+' GB':'')+'</td><td class="price-cell">'+money(d.p)+'</td><td class="market-cell">'+marketPosition(d)+'</td><td class="score-cell">'+Math.round(rsOf(d)||0)+'<small> / 100</small></td><td class="open-mark">↗</td></tr>'}
+function catalogCard(d){return '<button class="catalog-card" type="button" data-id="'+esc(d.id)+'" style="--gpu:'+gpuColour(d.g)+'">'+photo(d,'catalog-thumb')+'<span class="catalog-card-copy"><span class="asset-title">'+esc(d.t)+'</span><span class="asset-sub">'+esc((d.g||'Gaming PC')+' · '+(d.ram||'Memory not listed'))+'</span><span class="catalog-card-footer"><b>'+money(d.p)+'</b><span>'+Math.round(rsOf(d)||0)+' score</span></span></span></button>'}
+let currentView='table', sortKey='vpk', sortDir=-1, lastFocus=null, detailOpen=false;
+const dealMap=new Map(deals.map(d=>[d.id,d]));
+function sortDeals(list){return list.sort((a,b)=>{let av=a[sortKey],bv=b[sortKey];if(sortKey==='g')return sortDir*String(av||'').localeCompare(String(bv||''),undefined,{numeric:true});return sortDir*((Number(av)||0)-(Number(bv)||0))})}
+function currentDeals(){let budget=$('#budgetFilter').value,gpu=$('#gpuFilter').value;return sortDeals(deals.filter(d=>(budget==='all'||Number(d.p)<Number(budget))&&(gpu==='all'||d.g===gpu)))}
+function renderCatalogue(){let list=currentDeals(),rows=$('#catalogRows'),cards=$('#catalogCards'),old=new Map([...rows.children,...cards.children].map(el=>[el.dataset.id,el.getBoundingClientRect()]));rows.innerHTML=list.map(catalogRow).join('');cards.innerHTML=list.map(catalogCard).join('');$('#tableView').style.display=currentView==='table'?'block':'none';cards.classList.toggle('on',currentView==='cards');$('#catalogEmpty').style.display=list.length?'none':'block';$('#catalogCount').innerHTML='<strong>'+list.length+'</strong> '+(list.length===1?'listing':'listings')+' in this view';if(!reduced&&window.gsap){[...rows.children,...cards.children].forEach((el,i)=>{let before=old.get(el.dataset.id);if(before){let after=el.getBoundingClientRect(),dy=before.top-after.top;if(Math.abs(dy)>1)gsap.fromTo(el,{y:dy},{y:0,duration:.45,ease:'power3.out',clearProps:'transform'})}else gsap.fromTo(el,{autoAlpha:0,y:8},{autoAlpha:1,y:0,duration:.28,delay:Math.min(i*.012,.18),ease:'power2.out'})})}}
+function fillFilters(){let select=$('#gpuFilter'),gpus=[...new Set(deals.map(d=>d.g).filter(Boolean))].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));select.innerHTML='<option value="all">All graphics cards</option>'+gpus.map(g=>'<option value="'+esc(g)+'">'+esc(g)+'</option>').join('')}
+function renderShelf(){let top=ranked().slice(0,8);$('#shelfTrack').innerHTML=top.map(shelfCard).join('');top.forEach(d=>{let check=document.querySelector('.shelf-card[data-id="'+CSS.escape(d.id)+'"] img');if(check)check.addEventListener('error',()=>{check.remove()},{once:true})})}
+function openById(id,source){let d=dealMap.get(id);if(d)openDetail(d,source)}
+function rigScale(value,low,high){return Math.round(Math.max(0,Math.min(100,(value-low)/(high-low)*100)))}
+function qualityScore(d){let qualities=d.q||[],weak=qualities.filter(q=>q[1]==='weak').length,known=qualities.filter(q=>q[1]!=='unknown').length;if(!qualities.length||!known)return 50;if(weak)return weak===1?60:30;return known>=3?90:50}
+function rsOf(d){return Array.isArray(d.rs)?Number(d.rs[0]):Number(d.sc)}
+function scoreParts(d){let p=Array.isArray(d.rs)?d.rs:null,market=p&&p[2]!=null?Number(p[2]):Number(d.med)>0&&Number(d.peers)>=3?rigScale(1-Number(d.p)/Number(d.med),-.45,.22):50,speed=p&&p[3]!=null?Number(p[3]):rigScale(Number(d.vpk)||0,5,16.5),parts=p&&p[4]!=null?Number(p[4]):Number(d.diy)>0?rigScale(1-Number(d.p)/Number(d.diy),-1.25,-.3):50,build=p&&p[5]!=null?Number(p[5]):qualityScore(d);return [['Price vs similar PCs',market,40],['Speed per dollar',speed,30],['Price vs parts',parts,20],['Build quality',build,10]]}
+function priceHistory(d){let values=Array.isArray(d.hist)?d.hist.slice(-24).map(Number).filter(Number.isFinite):[];if(values.length<2)values=[Number(d.p)||0,Number(d.p)||0];let low=Math.min(...values),high=Math.max(...values),span=high-low||1;return{values:values,low:low,high:high,points:values.map((v,i)=>(i/(values.length-1)*600).toFixed(1)+','+(84-(v-low)/span*66).toFixed(1)).join(' ')}}
+function scoreRows(d){return scoreParts(d).map(part=>'<div class="score-row"><span class="score-row-name">'+part[0]+' <small>· '+part[2]+'%</small></span><b class="score-row-value" data-score-to="'+part[1]+'">0</b><span class="score-track"><i data-fill-to="'+part[1]+'"></i></span></div>').join('')}
+function partRows(d){let parts=Array.isArray(d.parts)?d.parts:[],rows=[];if(parts.length){parts.forEach(p=>rows.push([p[0],p[1],p[2]]))}else{rows=[['Graphics card',(d.g||'Not stated')+(d.vr?' '+d.vr+' GB':''),null],['Processor',d.c,null],['Memory',d.ram,null],['Storage',d.st,null],['Power supply',d.psu,null],['Motherboard',d.board,null]]}rows.push(['Warranty',d.warranty?d.warranty+' years':'Not stated',null],['Windows',d.win?'Included':'Not stated',null]);return rows.map(p=>'<div class="part-row"><span>'+esc(p[0])+'</span><b>'+esc(p[1]||'Not stated')+(p[2]?' · '+money(p[2]):'')+'</b></div>').join('')}
+function gameRows(d){let games=Array.isArray(d.games)?d.games:[];if(!games.length)return '<p class="detail-disclosure">There is not enough listing detail to estimate game performance.</p>';return '<table class="fps-table" aria-label="Estimated game performance"><thead><tr><th>Game</th><th>1080p</th><th>1440p</th></tr></thead><tbody>'+games.slice(0,6).map(g=>'<tr><td>'+esc(g[0])+'</td><td>'+esc(g[1])+' FPS</td><td>'+esc(g[2])+' FPS</td></tr>').join('')+'</tbody></table>'}
+function verdict(score){return score>=90?'Excellent':score>=75?'Good':score>=60?'Fair':'Skip'}
+function openDetail(d,source){lastFocus=source||document.activeElement;detailOpen=true;let score=Math.max(0,Math.min(100,Math.round(rsOf(d)||0))),history=priceHistory(d),gap=Number(d.med||0)-Number(d.p||0),flags=Array.isArray(d.flags)?d.flags:[];let flagsHTML=flags.length?'<ul class="flag-list">'+flags.slice(0,4).map(f=>'<li class="'+(f[0]==='good'?'good':'')+'">'+esc(f[1])+'</li>').join('')+'</ul>':'';let html='<div class="detail-hero">'+photo(d,'detail-photo')+'<div class="detail-copy"><h2>'+esc(d.t)+'</h2><div class="detail-price">'+money(d.p)+(Number(d.ship)>0?'<small>+ '+money(d.ship)+' postage</small>':'')+'</div><div class="detail-tags"><span class="gpu-tag" style="--gpu:'+gpuColour(d.g)+'">'+esc(d.g||'Gaming PC')+'</span><span>·</span><span>'+esc(d.c||'Processor not listed')+'</span></div><div class="detail-actions"><a class="ebay-link" href="'+esc(d.url||'#')+'" target="_blank" rel="sponsored nofollow noopener">View on eBay <span>↗</span></a><span>Listing may change</span></div></div></div><section class="score-panel"><div class="score-head"><h3>Rigwatch Score</h3><span class="preview-label">Preview</span></div><div class="score-lead"><div class="score-dial"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="dial-bg" cx="50" cy="50" r="43"></circle><circle class="dial-value" id="dialValue" cx="50" cy="50" r="43" pathLength="100"></circle></svg><div class="dial-number"><span id="dialNumber">0</span><small>OUT OF 100</small></div></div><div class="score-verdict">'+verdict(score)+'<span>'+esc(deltaText(d))+' · '+Number(d.vpk||0).toFixed(1)+' gaming performance per $1,000</span></div></div><div class="score-rows">'+scoreRows(d)+'</div><p class="detail-disclosure">Four useful signals, weighted 40 / 30 / 20 / 10. This score is a preview for comparison, not a guarantee.</p></section><section class="detail-section"><div class="detail-section-head"><h3>Inside the build</h3><small>Unknown details stay unknown</small></div><div class="parts-list">'+partRows(d)+'</div>'+flagsHTML+'</section><section class="detail-section"><div class="detail-section-head"><h3>Estimated game performance</h3><small>High settings · approximate FPS</small></div>'+gameRows(d)+'</section><section class="detail-section"><div class="detail-section-head"><h3>Asking price history</h3><small>'+((d.hist||[]).length)+' checks</small></div><div class="history"><svg viewBox="0 0 600 100" preserveAspectRatio="none" role="img" aria-label="Price history line"><polyline points="'+history.points+'"></polyline></svg></div><div class="history-caption"><span>Low '+money(history.low)+'</span><span>Current '+money(d.p)+'</span><span>High '+money(history.high)+'</span></div></section><p class="detail-disclosure"><b>Affiliate disclosure.</b> We may earn a commission when you buy through this eBay link, at no extra cost to you. It never affects a score.</p>';
+  $('#detailContent').innerHTML=html;$('#detailSheet').classList.add('open');$('#detailBackdrop').classList.add('open');$('#detailSheet').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('#detailClose').focus();
+  let run=()=>{let dial=$('#dialValue'),num=$('#dialNumber'),rows=[...document.querySelectorAll('.score-row-value')];if(reduced){dial.style.strokeDashoffset=String(100-score);num.textContent=String(score);document.querySelectorAll('[data-fill-to]').forEach(el=>el.style.width=el.dataset.fillTo+'%');rows.forEach(el=>el.textContent=el.dataset.scoreTo);return}if(window.gsap){gsap.to(dial,{strokeDashoffset:100-score,duration:1.05,ease:'power2.out',delay:.08});let counter={n:0};gsap.to(counter,{n:score,duration:1.05,ease:'power2.out',delay:.08,onUpdate:()=>num.textContent=String(Math.round(counter.n))});rows.forEach((el,i)=>{let target=Number(el.dataset.scoreTo),obj={n:0};gsap.to(obj,{n:target,duration:.6,ease:'power2.out',delay:.25+i*.12,onUpdate:()=>el.textContent=String(Math.round(obj.n))});gsap.to(el.parentElement.querySelector('.score-track i'),{width:target+'%',duration:.72,ease:'power2.out',delay:.25+i*.12})})}};requestAnimationFrame(run);
+  if(source&&source.querySelector('.shelf-photo,.catalog-thumb')&&window.gsap&&!reduced){let sourcePhoto=source.querySelector('.shelf-photo,.catalog-thumb'),targetPhoto=$('.detail-photo'),from=sourcePhoto.getBoundingClientRect(),to=targetPhoto.getBoundingClientRect();gsap.fromTo(targetPhoto,{x:(from.left+from.width/2)-(to.left+to.width/2),y:(from.top+from.height/2)-(to.top+to.height/2),scaleX:from.width/to.width,scaleY:from.height/to.height,transformOrigin:'center center',opacity:.55},{x:0,y:0,scaleX:1,scaleY:1,opacity:1,duration:.48,ease:'power3.out',clearProps:'transform,opacity'})}
+}
+function closeDetail(){if(!detailOpen)return;detailOpen=false;$('#detailSheet').classList.remove('open');$('#detailBackdrop').classList.remove('open');$('#detailSheet').setAttribute('aria-hidden','true');document.body.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+function bindEvents(){document.addEventListener('click',e=>{let item=e.target.closest('[data-id]');if(item){openById(item.dataset.id,item);return}if(e.target.closest('#detailClose')||e.target===$('#detailBackdrop'))closeDetail();let view=e.target.closest('[data-view]');if(view){currentView=view.dataset.view;document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b===view)));renderCatalogue()}if(e.target.closest('#shelfPrev'))$('#shelfStage').scrollBy({left:-270,behavior:reduced?'auto':'smooth'});if(e.target.closest('#shelfNext'))$('#shelfStage').scrollBy({left:270,behavior:reduced?'auto':'smooth'})});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDetail();let row=e.target.closest('tr[data-id]');if(row&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openById(row.dataset.id,row)}});$('#budgetFilter').addEventListener('change',renderCatalogue);$('#gpuFilter').addEventListener('change',renderCatalogue);$('#detailBackdrop').addEventListener('click',closeDetail);$('#shelfTrack').addEventListener('pointermove',e=>{let card=e.target.closest('.shelf-card');if(!card||reduced||matchMedia('(hover: none)').matches||!window.gsap)return;let r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;gsap.to(card,{rotateY:x*7,rotateX:-y*5,z:13,duration:.22,ease:'power2.out',transformPerspective:900,overwrite:true})});$('#shelfTrack').addEventListener('pointerout',e=>{let card=e.target.closest('.shelf-card');if(card&&card.contains(e.relatedTarget))return;if(card&&window.gsap)gsap.to(card,{rotateY:0,rotateX:0,z:0,duration:.35,ease:'power3.out',overwrite:true})})}
+function initData(){if(!deals.length){$('#trackedCount').textContent='0';$('#checkedTime').textContent='unavailable';$('#catalogCount').textContent='No market data';return}$('#trackedCount').textContent=deals.length.toLocaleString('en-AU');$('#checkedTime').textContent=checkedLabel();let gpuCounts=new Map();deals.forEach(d=>gpuCounts.set(d.g,(gpuCounts.get(d.g)||0)+1));let topGpu=[...gpuCounts].sort((a,b)=>b[1]-a[1])[0];$('#factGpu').textContent=topGpu?topGpu[0]:'Measured';let partsCount=deals.find(d=>Array.isArray(d.q)&&d.q.length)?.q.length||9;$('#factParts').textContent=String(partsCount);initCallouts();fillFilters();renderShelf();renderCatalogue()}
+function initCallouts(){let d=ranked()[0]||{};$('#callGpuValue').dataset.target=String(Number(d.gp)||0);$('#callCpuValue').dataset.target=String(Number(d.cp)||0);$('#callRamValue').dataset.target=String(Number(d.ramGb)||0);$('#callStorageValue').dataset.target=String(Number(d.stGb)||0);$('#callPsuValue').textContent=d.psu||'Not stated';$('#callPartsValue').dataset.target=String(Number(d.diy)||0)}
+
+// One shared, low-poly scene carries the hero build and the scroll-driven exploded view.
+const canvas=$('#pcCanvas'),fallback=$('#fallbackPC'),colour=new THREE.Color(gpuColour(ranked()[0]?.g||'RTX 5060'));
+let renderer,scene,camera,root,turntable,active=false,raf=0,dragging=false,dragX=0,dragY=0,lastX=0,lastY=0,returnTween=null,explosion=0,scrollTrigger=null;
+const components=[],fans=[];
+function initScene(){
+  try{renderer=new THREE.WebGLRenderer({canvas:canvas,alpha:true,antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.75));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.22}catch(error){canvas.hidden=true;fallback.hidden=false;return}
+  scene=new THREE.Scene();camera=new THREE.PerspectiveCamera(34,1,.1,70);camera.position.set(5.4,3,8.2);camera.lookAt(0,.08,0);
+  scene.add(new THREE.HemisphereLight(0xb7d7c4,0x101713,2.0));
+  const key=new THREE.DirectionalLight(0xeaf5ed,3.1);key.position.set(-3,6,5);scene.add(key);
+  const rim=new THREE.DirectionalLight(0x8ca7bd,2.3);rim.position.set(4,2,-5);scene.add(rim);
+  const signal=new THREE.PointLight(colour,12,7,2);signal.position.set(1.4,.25,1.2);scene.add(signal);
+  const floorGlow=new THREE.Mesh(new THREE.CircleGeometry(2.15,48),new THREE.MeshBasicMaterial({color:colour,transparent:true,opacity:.045,depthWrite:false}));floorGlow.rotation.x=-Math.PI/2;floorGlow.position.y=-1.92;scene.add(floorGlow);
+  turntable=new THREE.Group();turntable.position.y=-.05;scene.add(turntable);root=new THREE.Group();turntable.add(root);
+  buildPC();
+  const size=()=>{let r=canvas.getBoundingClientRect();if(!r.width||!r.height)return;renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.75));renderer.setSize(r.width,r.height,false);camera.aspect=r.width/r.height;camera.updateProjectionMatrix();drawOnce()};
+  new ResizeObserver(size).observe(canvas);size();
+  const observer=new IntersectionObserver(entries=>{active=entries[0].isIntersecting;if(active)startRender();else stopRender()},{threshold:.02});observer.observe($('.scene-rail'));
+  setupSceneMotion();setupDrag();
+  if(!reduced){let tl=gsap.timeline({delay:.15});components.forEach((item,i)=>{let g=item.group,o=item.origin,fade={p:0};tl.to(g.position,{x:o.x,y:o.y,z:o.z,duration:.48,ease:'back.out(1.55)'},.07+i*.115);tl.to(fade,{p:1,duration:.28,ease:'power1.out',onUpdate:()=>{item.mats.forEach((m,n)=>m.opacity=item.targets[n]*fade.p);drawOnce()}},.16+i*.115);tl.to(item.wires,{opacity:0,duration:.38,ease:'power1.in',onUpdate:drawOnce},.33+i*.115)});tl.add(()=>{components.forEach(c=>c.mats.forEach(m=>{m.opacity=c.targets[c.mats.indexOf(m)];m.transparent=m.opacity<1}));drawOnce()},1.72)}else{components.forEach(c=>{c.group.position.copy(c.origin);c.mats.forEach((m,i)=>{m.opacity=c.targets[i];m.transparent=m.opacity<1});c.wires.forEach(m=>m.opacity=0)});drawOnce()}
+  fallback.hidden=true;startRender();
+}
+function makeMat(color,roughness,metalness,extra){return new THREE.MeshStandardMaterial(Object.assign({color:color,roughness:roughness==null ? .55 : roughness,metalness:metalness==null ? .25 : metalness},extra||{}))}
+const M={case:makeMat('#202925',.38,.68),dark:makeMat('#111715',.55,.38),board:makeMat('#17241c',.52,.25),silver:makeMat('#66766b',.35,.72),black:makeMat('#080c0a',.4,.38),white:makeMat('#d5e2d8',.29,.35),green:makeMat(colour,.32,.42),copper:makeMat('#bf8058',.32,.62),glass:new THREE.MeshPhysicalMaterial({color:'#c4d0c8',roughness:.12,metalness:.04,transparent:true,opacity:.09,transmission:.32,thickness:.1,depthWrite:false,side:THREE.DoubleSide})};
+function addMesh(group,geometry,mat,pos,rot){let m=new THREE.Mesh(geometry,mat.clone());m.position.set(pos[0],pos[1],pos[2]);if(rot)m.rotation.set(rot[0],rot[1],rot[2]);m.userData.finalOpacity=m.material.opacity;m.material.transparent=true;m.material.opacity=0;m.material.depthWrite=mat!==M.glass;group.add(m);return m}
+function box(group,size,pos,mat,radius){let geo=radius?new RoundedBoxGeometry(size[0],size[1],size[2],3,radius):new THREE.BoxGeometry(size[0],size[1],size[2]);return addMesh(group,geo,mat,pos)}
+function cylinder(group,r1,r2,len,pos,rot,mat,seg){return addMesh(group,new THREE.CylinderGeometry(r1,r2,len,seg||32),mat,pos,rot)}
+function torus(group,r,t,pos,rot,mat){return addMesh(group,new THREE.TorusGeometry(r,t,8,48),mat,pos,rot)}
+  function recordPart(key,origin,explode,build,offset){
+  let group=new THREE.Group();group.position.set(origin[0]+offset[0],origin[1]+offset[1],origin[2]+offset[2]);root.add(group);
+  const item={key:key,group:group,origin:new THREE.Vector3(origin[0],origin[1],origin[2]),explode:new THREE.Vector3(explode[0],explode[1],explode[2]),mats:[],targets:[],wires:[]};components.push(item);build(group);
+  group.traverse(obj=>{if(obj.isMesh&&obj.material){item.mats.push(obj.material);item.targets.push(obj.userData.finalOpacity==null?1:obj.userData.finalOpacity);try{let edges=new THREE.EdgesGeometry(obj.geometry,22),wire=new THREE.LineSegments(edges,new THREE.LineBasicMaterial({color:0xa7ffc9,transparent:true,opacity:.88,toneMapped:false}));obj.add(wire);item.wires.push(wire.material)}catch(_){}}});
+  return group;
+}
+function fan(parent,axis,radius,colorCode){
+  let face=new THREE.Group();parent.add(face);if(axis==='x')face.rotation.y=Math.PI/2;if(axis==='y')face.rotation.x=Math.PI/2;
+  torus(face,radius*.94,.027,[0,0,0],[0,0,0],makeMat(colorCode,.3,.2,{emissive:new THREE.Color(colorCode),emissiveIntensity:1.6}));
+  torus(face,radius*.78,.008,[0,0,.012],[0,0,0],makeMat('#bbcbbf',.38,.65));
+  let bladeRoot=new THREE.Group();bladeRoot.position.z=.026;face.add(bladeRoot);fans.push(bladeRoot);
+  const bladeGeo=new THREE.BufferGeometry();let verts=[.07,.045,0,.17,.11,0,radius*.89,radius*.49,0,radius*.85,radius*.23,0,.24,-.01,0,.12,-.06,0];bladeGeo.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));bladeGeo.setIndex([0,1,2,0,2,3,0,3,4,0,4,5]);bladeGeo.computeVertexNormals();
+  const bladeMat=makeMat('#151b19',.55,.2,{side:THREE.DoubleSide,transparent:true,opacity:.92});
+  for(let i=0;i<5;i++){let blade=addMesh(bladeRoot,bladeGeo,bladeMat,[0,0,0]);blade.rotation.z=i*Math.PI*2/5}
+  cylinder(face,radius*.16,radius*.16,.045,[0,0,.034],[0,0,0],makeMat('#1d2421',.35,.5),24);
+  cylinder(face,radius*.07,radius*.07,.05,[0,0,.061],[0,0,0],makeMat(colorCode,.28,.4),20);
+  return face;
+}
+function buildPC(){
+  const col=colour;
+  recordPart('case',[0,0,0],[0,0,0],g=>{
+    box(g,[1.94,3.49,.055],[-.03,0,-.77],M.case,.035);
+    for(let x of [-1.045,1.045])for(let z of [-.7,.7])box(g,[.055,3.47,.065],[x,0,z],x<0?M.case:M.silver,.02);
+    box(g,[1.97,.075,1.5],[0,-1.8,0],M.case,.025);
+    box(g,[1.97,.07,1.5],[0,1.8,0],M.case,.025);
+    box(g,[.025,3.34,1.33],[1.078,0,0],M.glass,.025);
+    for(let i=0;i<4;i++){let x=i<2?-.72:.72,y=i%2?-1.56:1.56;cylinder(g,.027,.027,.08,[x,y,.68],[Math.PI/2,0,0],M.silver,12)}
+    box(g,[.16,.12,.06],[.82,1.49,.81],M.green,.025);
+    box(g,[.16,.12,.06],[.82,1.25,.81],M.dark,.025);
+    box(g,[.03,2.5,.03],[-.88,0,.72],M.silver,.012);
+    box(g,[.03,2.5,.03],[.88,0,.72],M.silver,.012);
+  },[0,2.2,.15]);
+  recordPart('motherboard',[.78,0,-.09],[-1.04,.08,-.2],g=>{
+    box(g,[.105,2.83,1.28],[0,0,0],M.board,.035);
+    for(let i=0;i<6;i++)box(g,[.018,.018,.34],[.061,-1.15+i*.11,-.38],M.copper,.004);
+    box(g,[.055,.31,.35],[.09,.64,-.35],M.black,.022);
+    box(g,[.04,.17,.26],[.095,.11,-.38],M.silver,.018);
+    box(g,[.045,.21,.16],[.095,-.38,-.22],M.case,.016);
+    for(let i=0;i<5;i++){box(g,[.09,.055,.075],[.09,-.92+i*.24,.4],i%2?M.black:M.silver,.012)}
+    for(let i=0;i<8;i++){box(g,[.01,.23,.008],[.07,-1.08+i*.29,.52],M.copper,.003)}
+    for(let y of [-1.25,1.25])for(let z of [-.53,.53])cylinder(g,.035,.035,.022,[.065,y,z],[0,Math.PI/2,0],M.silver,12);
+  },[0,0,2.4]);
+  recordPart('graphics',[.59,.02,.21],[1.18,.08,.06],g=>{
+    box(g,[.33,.57,1.8],[.17,0,0],M.black,.09);
+    box(g,[.31,.06,1.58],[.18,.31,0],makeMat('#303b34',.3,.68),.025);
+    box(g,[.32,.19,.12],[.18,-.02,-.91],M.silver,.025);
+  box(g,[.025,.025,1.4],[.38,-.08,0],M.green,.012);
+    for(let i=0;i<3;i++)fan(g,'x',.225,col.getStyle());
+  },[0,1.1,.18]);
+  const gpuGroup=components[components.length-1].group;
+  const fanNodes=[];gpuGroup.traverse(o=>{if(o.isGroup&&o.children.some(c=>c.isMesh&&c.geometry&&c.geometry.type==='TorusGeometry'))fanNodes.push(o)});
+  fanNodes.forEach((f,i)=>{if(i<3){f.position.set(.36,0,-.47+i*.47);f.rotation.y=Math.PI/2}});
+  recordPart('cpu cooler',[.7,.92,-.35],[0,1.14,-.3],g=>{
+    box(g,[.32,.45,.52],[.12,.1,0],M.silver,.04);
+    for(let i=0;i<6;i++)box(g,[.035,.5,.56],[.3,.1,0],M.dark,.01);
+    box(g,[.15,.18,.2],[.02,-.28,0],M.copper,.025);
+    fan(g,'x',.18,col.getStyle()).position.set(.34,.1,0);
+  },[0,.9,.4]);
+  recordPart('memory',[.67,.76,.12],[0,1.02,.48],g=>{
+    for(let i=0;i<2;i++){let z=-.05+i*.23;box(g,[.12,.85,.095],[.04,.02,z],M.black,.025);box(g,[.13,.12,.098],[.04,.39,z],M.green,.018);for(let y=-.3;y<.3;y+=.1)box(g,[.135,.012,.099],[.04,y,z],M.silver,.004);for(let y of [-.42,.46])box(g,[.13,.025,.1],[.04,y,z],M.copper,.006)}
+  },[0,.7,1.3]);
+  recordPart('storage',[.78,.18,-.68],[-1.05,.2,-.7],g=>{
+    box(g,[.12,.065,.72],[0,0,0],M.silver,.028);box(g,[.02,.036,.31],[.071,0,-.17],M.dark,.012);box(g,[.018,.018,.12],[.075,0,.2],M.green,.006);cylinder(g,.028,.028,.018,[.08,0,.28],[0,Math.PI/2,0],M.copper,12);
+  },[-1.3,0,.5]);
+  recordPart('power supply',[.7,-1.23,-.3],[0,-1.04,-.35],g=>{
+    box(g,[.72,.45,.9],[0,0,0],M.black,.055);
+    box(g,[.04,.31,.58],[.38,0,0],M.case,.024);
+    for(let i=0;i<7;i++)box(g,[.008,.24,.016],[.405,-.11+i*.036,-.26],M.silver,.004);
+    cylinder(g,.17,.17,.028,[.05,.238,.06],[Math.PI/2,0,0],M.silver,32);
+    cylinder(g,.13,.13,.03,[.05,.255,.06],[Math.PI/2,0,0],M.black,32);
+  },[0,-.9,.5]);
+  recordPart('front fans',[0,0,.76],[0,.08,1.22],g=>{
+    for(let i=0;i<3;i++){let f=fan(g,'z',.42,col.getStyle());f.position.set(0,.86-i*.87,-.12)}
+    box(g,[1.68,3.28,.045],[0,0,.16],M.glass,.025);
+    for(let x of [-.82,.82])box(g,[.045,3.28,.06],[x,0,.19],M.case,.018);
+  },[0,-2.1,1.5]);
+  recordPart('io details',[-.4,.24,-.76],[-1.15,.05,-.3],g=>{
+    for(let i=0;i<5;i++){box(g,[.29,.1,.22],[0,.58-i*.27,0],M.silver,.02);box(g,[.22,.04,.24],[0,.58-i*.27,.03],i%2?M.dark:M.black,.01)}
+  },[1.6,0,-1.2]);
+}
+function draw(){if(renderer&&scene&&camera)renderer.render(scene,camera)}
+function drawOnce(){draw()}
+function animate(){raf=0;if(!active||!renderer)return;let time=performance.now()*.001;if(!dragging){turntable.rotation.y=dragY+Math.sin(time*.34)*.085;turntable.rotation.x=dragX+Math.sin(time*.23)*.018}fans.forEach((f,i)=>{f.rotation.z=time*(i%2?3.1:-3.8)});draw();raf=requestAnimationFrame(animate)}
+function startRender(){if(active&&!reduced&&!raf)raf=requestAnimationFrame(animate)}
+function stopRender(){if(raf){cancelAnimationFrame(raf);raf=0}}
+function setExplosion(p){explosion=p;components.forEach(c=>{c.group.position.set(c.origin.x+c.explode.x*p,c.origin.y+c.explode.y*p,c.origin.z+c.explode.z*p)});$('.scene-frame').classList.toggle('exploded',p>.08);document.querySelectorAll('.part-callout').forEach(callout=>{let progress=Math.max(0,Math.min(1,(p-Number(callout.dataset.at||0))/.18));callout.classList.toggle('is-active',progress>.04);let value=callout.querySelector('[data-target]');if(value){let n=Math.round(Number(value.dataset.target||0)*progress),format=value.dataset.format;value.textContent=format==='money'?money(n):format==='gb'?n+' GB':'#'+n}});let label=$('#scenePhase');if(label)label.textContent=p>.6?'PARTS / '+Math.round(p*100)+'%':p>.06?'MEASURED':'ASSEMBLED';if(!raf)drawOnce()}
+function setupSceneMotion(){if(reduced||mobile||!window.gsap||!window.ScrollTrigger)return;gsap.registerPlugin(ScrollTrigger);scrollTrigger=ScrollTrigger.create({trigger:'#how-it-works',start:'top 78%',end:'bottom 72%',scrub:.75,onUpdate:self=>setExplosion(self.progress)});let beats=[...document.querySelectorAll('.measure-beat')];ScrollTrigger.batch(beats,{start:'top 68%',end:'bottom 35%',onEnter:items=>items.forEach(b=>b.classList.add('active')),onEnterBack:items=>items.forEach(b=>b.classList.add('active')),onLeave:items=>items.forEach(b=>b.classList.remove('active')),onLeaveBack:items=>items.forEach(b=>b.classList.remove('active'))});let cards=$('#shelfTrack'),distance=()=>Math.max(0,cards.scrollWidth-window.innerWidth+80);if(distance()>0){gsap.to(cards,{x:()=>-distance(),ease:'none',scrollTrigger:{trigger:'#shelf',start:'top top+=70',end:()=>'+='+distance(),scrub:1,pin:'#shelf',pinSpacing:true,invalidateOnRefresh:true,anticipatePin:1}})}}
+function setupDrag(){canvas.addEventListener('pointerdown',e=>{dragging=true;lastX=e.clientX;lastY=e.clientY;canvas.setPointerCapture(e.pointerId);if(returnTween)returnTween.kill()});canvas.addEventListener('pointermove',e=>{if(!dragging)return;let dx=e.clientX-lastX,dy=e.clientY-lastY;lastX=e.clientX;lastY=e.clientY;dragY+=dx*.006;dragX=Math.max(-.28,Math.min(.28,dragX+dy*.003));turntable.rotation.y=dragY;turntable.rotation.x=dragX;drawOnce()});let end=()=>{if(!dragging)return;dragging=false;if(window.gsap&&!reduced)returnTween=gsap.to({v:0},{v:1,duration:.65,ease:'power2.out',onUpdate:function(){let t=this.targets()[0].v;turntable.rotation.x=dragX*(1-t);dragY*=1-t;drawOnce()},onComplete:()=>{dragX=0;dragY=0}})};canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end)}
+function initMotion(){if(!reduced&&window.gsap&&window.ScrollTrigger&&window.Lenis){gsap.registerPlugin(ScrollTrigger);const lenis=new Lenis({duration:1.1,smoothWheel:true,lerp:.09});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(time=>lenis.raf(time*1000));gsap.ticker.lagSmoothing(0);window.addEventListener('resize',()=>ScrollTrigger.refresh())}}
+initData();bindEvents();initScene();initMotion();
+</script>
+</body>
+</html>

@@ -1,0 +1,999 @@
+{
+  "fixture": true,
+  "notice": "Entirely synthetic examples. No actual eBay listings or sellers.",
+  "checkedAt": "2026-12-05T00:00:00.000Z",
+  "itemSummaries": [
+    {
+      "itemId": "v1|FAKEAU00001|0",
+      "title": "RTX 5050 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB NVMe Tower",
+      "price": {
+        "value": "1199",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "pccasegear_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00001",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00001?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": "PC Case Gear"
+    },
+    {
+      "itemId": "v1|FAKEAU00002|0",
+      "title": "RTX 5050 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "1354",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "centrecom_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00002",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00002?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00003|0",
+      "title": "RTX 5050 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "1509",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "umart_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00003",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00003?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00004|0",
+      "title": "RTX 5050 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "1664",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "ple_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00004",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00004?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00005|0",
+      "title": "RTX 5060 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB NVMe Tower",
+      "price": {
+        "value": "1499",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "computeralliance_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00005",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00005?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": "Computer Alliance"
+    },
+    {
+      "itemId": "v1|FAKEAU00006|0",
+      "title": "RTX 5060 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "1654",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "pccasegear_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00006",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00006?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00007|0",
+      "title": "RTX 5060 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "1809",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "centrecom_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00007",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00007?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00008|0",
+      "title": "RTX 5060 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "1964",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "umart_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00008",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00008?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00009|0",
+      "title": "RTX 5060 Ti Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB NVMe Tower",
+      "price": {
+        "value": "1799",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "ple_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00009",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00009?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": "PLE"
+    },
+    {
+      "itemId": "v1|FAKEAU00010|0",
+      "title": "RTX 5060 Ti Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "1954",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "computeralliance_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00010",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00010?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00011|0",
+      "title": "RTX 5060 Ti Gaming PC Ryzen 5 7600 32GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2109",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "pccasegear_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00011",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00011?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00012|0",
+      "title": "RTX 5060 Ti Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2264",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "centrecom_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00012",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00012?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00013|0",
+      "title": "RTX 5070 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB NVMe Tower",
+      "price": {
+        "value": "2199",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "umart_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00013",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00013?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": "Umart"
+    },
+    {
+      "itemId": "v1|FAKEAU00014|0",
+      "title": "RTX 5070 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2354",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "ple_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00014",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00014?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00015|0",
+      "title": "RTX 5070 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2509",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "computeralliance_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00015",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00015?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00016|0",
+      "title": "RTX 5070 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2664",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "pccasegear_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00016",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00016?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00017|0",
+      "title": "RTX 5070 Ti Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB NVMe Tower",
+      "price": {
+        "value": "2699",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "centrecom_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00017",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00017?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": "Centre Com"
+    },
+    {
+      "itemId": "v1|FAKEAU00018|0",
+      "title": "RTX 5070 Ti Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2854",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "umart_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00018",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00018?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00019|0",
+      "title": "RTX 5070 Ti Gaming PC Ryzen 5 7600 32GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "3009",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "ple_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00019",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00019?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00020|0",
+      "title": "RTX 5070 Ti Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "3164",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "computeralliance_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00020",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00020?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00021|0",
+      "title": "RTX 5080 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB NVMe Tower",
+      "price": {
+        "value": "3599",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "pccasegear_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00021",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00021?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": "PC Case Gear"
+    },
+    {
+      "itemId": "v1|FAKEAU00022|0",
+      "title": "RTX 5080 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "3754",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "centrecom_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00022",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00022?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00023|0",
+      "title": "RTX 5080 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "3909",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "umart_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00023",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00023?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00024|0",
+      "title": "RTX 5080 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "4064",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "ple_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00024",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00024?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00025|0",
+      "title": "RTX 5090 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB NVMe Tower",
+      "price": {
+        "value": "5399",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "computeralliance_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00025",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00025?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": "Computer Alliance"
+    },
+    {
+      "itemId": "v1|FAKEAU00026|0",
+      "title": "RTX 5090 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "5554",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "pccasegear_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00026",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00026?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00027|0",
+      "title": "RTX 5090 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "5709",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "centrecom_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00027",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00027?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00028|0",
+      "title": "RTX 5090 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "5864",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "umart_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00028",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00028?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00029|0",
+      "title": "RX 9060 XT Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB NVMe Tower",
+      "price": {
+        "value": "1499",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "ple_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00029",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00029?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": "PLE"
+    },
+    {
+      "itemId": "v1|FAKEAU00030|0",
+      "title": "RX 9060 XT Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "1654",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "computeralliance_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00030",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00030?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00031|0",
+      "title": "RX 9060 XT Gaming PC Ryzen 5 7600 32GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "1809",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "pccasegear_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00031",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00031?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00032|0",
+      "title": "RX 9060 XT Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "1964",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "centrecom_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00032",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00032?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00033|0",
+      "title": "RX 9070 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB NVMe Tower",
+      "price": {
+        "value": "1999",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "umart_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00033",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00033?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": "Umart"
+    },
+    {
+      "itemId": "v1|FAKEAU00034|0",
+      "title": "RX 9070 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2154",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "ple_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00034",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00034?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00035|0",
+      "title": "RX 9070 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2309",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "computeralliance_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00035",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00035?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00036|0",
+      "title": "RX 9070 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2464",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "pccasegear_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00036",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00036?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00037|0",
+      "title": "RX 9070 XT Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB NVMe Tower",
+      "price": {
+        "value": "2399",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "centrecom_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00037",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00037?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": "Centre Com"
+    },
+    {
+      "itemId": "v1|FAKEAU00038|0",
+      "title": "RX 9070 XT Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2554",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "umart_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00038",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00038?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00039|0",
+      "title": "RX 9070 XT Gaming PC Ryzen 5 7600 32GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2709",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "ple_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00039",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00039?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00040|0",
+      "title": "RX 9070 XT Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2864",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "computeralliance_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00040",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00040?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00041|0",
+      "title": "RTX 4070 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB NVMe Tower",
+      "price": {
+        "value": "1899",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "pccasegear_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00041",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00041?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": "PC Case Gear"
+    },
+    {
+      "itemId": "v1|FAKEAU00042|0",
+      "title": "RTX 4070 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2054",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "centrecom_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00042",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00042?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00043|0",
+      "title": "RTX 4070 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2209",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "umart_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00043",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00043?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00044|0",
+      "title": "RTX 4070 Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2364",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "ple_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00044",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00044?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00045|0",
+      "title": "RX 7800 XT Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB NVMe Tower",
+      "price": {
+        "value": "1699",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "computeralliance_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00045",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00045?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": "Computer Alliance"
+    },
+    {
+      "itemId": "v1|FAKEAU00046|0",
+      "title": "RX 7800 XT Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "1854",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "pccasegear_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00046",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00046?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00047|0",
+      "title": "RX 7800 XT Gaming PC Ryzen 5 7600 32GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2009",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "centrecom_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00047",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00047?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKEAU00048|0",
+      "title": "RX 7800 XT Gaming PC Ryzen 5 7600X 16GB DDR5 RAM 2TB NVMe Tower",
+      "price": {
+        "value": "2164",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "umart_demo",
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKEAU00048",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/FAKEAU00048?mkcid=1",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z",
+      "_fakeStore": ""
+    },
+    {
+      "itemId": "v1|FAKE-LAPTOP|0",
+      "title": "RTX 5070 Gaming laptop Ryzen 7 9800X 32GB DDR5 RAM 1TB SSD",
+      "price": {
+        "value": "1299",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "demo_seller",
+        "feedbackPercentage": "99.9",
+        "feedbackScore": 3000
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKE-LAPTOP",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "itemId": "v1|FAKE-MONITOR|0",
+      "title": "RTX 5060 Gaming PC bundle with monitor Ryzen 5 7600 32GB DDR5 RAM 1TB SSD",
+      "price": {
+        "value": "1399",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "demo_seller",
+        "feedbackPercentage": "99.9",
+        "feedbackScore": 3000
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKE-MONITOR",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "itemId": "v1|FAKE-PARTS|0",
+      "title": "RTX 5080 PC parts only no complete system",
+      "price": {
+        "value": "999",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "demo_seller",
+        "feedbackPercentage": "99.9",
+        "feedbackScore": 3000
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKE-PARTS",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "itemId": "v1|FAKE-USED|0",
+      "title": "RTX 5070 Gaming PC Ryzen 7 9700X 32GB DDR5 RAM 1TB SSD",
+      "price": {
+        "value": "1799",
+        "currency": "AUD"
+      },
+      "condition": "Used",
+      "seller": {
+        "username": "demo_seller",
+        "feedbackPercentage": "99.9",
+        "feedbackScore": 3000
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKE-USED",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "itemId": "v1|FAKE-REFURB|0",
+      "title": "RTX 5060 Gaming PC Ryzen 5 7600 16GB DDR5 RAM 1TB SSD",
+      "price": {
+        "value": "1199",
+        "currency": "AUD"
+      },
+      "condition": "Refurbished",
+      "seller": {
+        "username": "demo_seller",
+        "feedbackPercentage": "99.9",
+        "feedbackScore": 3000
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKE-REFURB",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "itemId": "v1|FAKE-PREORDER|0",
+      "title": "RTX 5090 Gaming PC pre-order Ryzen 9 9950X 64GB DDR5 RAM 4TB SSD",
+      "price": {
+        "value": "5899",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "demo_seller",
+        "feedbackPercentage": "99.9",
+        "feedbackScore": 3000
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKE-PREORDER",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "itemId": "v1|FAKE-LOWFEEDBACK|0",
+      "title": "RTX 5070 Gaming PC Ryzen 5 7600 32GB DDR5 RAM 1TB SSD",
+      "price": {
+        "value": "1499",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "demo_seller",
+        "feedbackPercentage": "95",
+        "feedbackScore": 20
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKE-LOWFEEDBACK",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "itemId": "v1|FAKE-UNKNOWNGPU|0",
+      "title": "Gaming desktop Ryzen 5 7600 32GB DDR5 RAM 1TB SSD",
+      "price": {
+        "value": "1099",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "seller": {
+        "username": "demo_seller",
+        "feedbackPercentage": "99.9",
+        "feedbackScore": 3000
+      },
+      "itemWebUrl": "https://www.ebay.com.au/itm/FAKE-UNKNOWNGPU",
+      "itemCreationDate": "2026-12-04T08:00:00.000Z"
+    }
+  ]
+}

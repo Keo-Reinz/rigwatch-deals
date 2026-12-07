@@ -1,0 +1,218 @@
+// Deal desk behaviour. Everything stays in this browser (localStorage); no network calls except /desk.json.
+import { parseCommand } from './smart-search.js';
+import { breakdown, money, esc } from './desk-render.js';
+import { compareIds, toggleCompare } from './compare-ui.js';
+
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const get = (k, f) => { try { return JSON.parse(localStorage.getItem(k) || 'null') ?? f; } catch { return f; } };
+const set = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const root = document.documentElement;
+const isHome = document.body.classList.contains('is-home');
+
+// Theme
+$('[data-theme-toggle]')?.addEventListener('click', () => { root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light'; set('rw-theme', root.dataset.theme); });
+
+// Toast
+let toastTimer;
+function toast(text) { const t = $('.toast'); if (!t) return; t.textContent = text; t.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, 2600); }
+
+// Freshness
+(function freshness() {
+  const box = $('.fresh'), at = box?.dataset.refreshed; if (!at) return;
+  const hours = (Date.now() - new Date(at).getTime()) / 3600000, h = Math.floor(hours);
+  const next = Math.max(0, Math.ceil(6 - (hours % 6)));
+  $('[data-fresh-text]', box).textContent = h < 1 ? 'Checked under an hour ago' : `Checked ${h} hour${h === 1 ? '' : 's'} ago`;
+  $('[data-fresh-sub]', box).textContent = hours > 13 ? 'checks are running late' : `next check in about ${next} hour${next === 1 ? '' : 's'}`;
+  box.classList.toggle('is-late', hours > 7 && hours <= 13); box.classList.toggle('is-stale', hours > 13);
+})();
+
+// Mobile menu
+const menuBtn = $('[data-menu]');
+menuBtn?.addEventListener('click', () => { const open = menuBtn.getAttribute('aria-expanded') !== 'true'; menuBtn.setAttribute('aria-expanded', String(open)); $('#site-nav')?.classList.toggle('is-open', open); });
+
+// Watch list and compare
+const watches = get('rw-watch', {});
+function syncWatch() {
+  const n = Object.keys(watches).length; const c = $('#watch-count'); if (c) { c.textContent = n; c.classList.toggle('is-zero', !n); }
+  for (const b of $$('[data-watch]')) { const on = !!watches[b.dataset.watch]; b.setAttribute('aria-pressed', String(on)); const l = $('[data-watch-label]', b); if (l) l.textContent = on ? 'Watching' : 'Watch'; }
+  const ids = compareIds(); const cc = $('#compare-count'); if (cc) cc.textContent = ids.length;
+  for (const b of $$('[data-compare]')) { const on = ids.includes(b.dataset.compare); b.setAttribute('aria-pressed', String(on)); const l = $('[data-compare-label]', b); if (l) l.textContent = on ? 'In compare' : 'Compare'; }
+}
+const priceOf = id => { const c = document.querySelector(`[data-deal][data-id="${CSS.escape(id)}"]`); return c ? +c.dataset.price : dealsById?.[id]?.p; };
+document.addEventListener('click', e => {
+  const w = e.target.closest('[data-watch]');
+  if (w) { e.preventDefault(); e.stopImmediatePropagation(); const id = w.dataset.watch; if (watches[id]) { delete watches[id]; toast('Removed from your watch list'); } else { watches[id] = { price: priceOf(id) ?? null, date: new Date().toISOString() }; toast('Added to your watch list'); } set('rw-watch', watches); syncWatch(); return; }
+  const c = e.target.closest('[data-compare]');
+  if (c) { const before = compareIds().length; const ids = toggleCompare(c.dataset.compare); toast(ids.includes(c.dataset.compare) ? `Added to compare (${ids.length} of 3)` : before >= 3 && !ids.includes(c.dataset.compare) ? 'Compare holds 3 PCs. Remove one first.' : 'Removed from compare'); syncWatch(); }
+});
+syncWatch();
+
+// Since you last looked (home only)
+(function since() {
+  const box = $('[data-since]'); if (!box || !isHome) return;
+  const now = Object.fromEntries($$('[data-deal]').map(c => [c.dataset.id, +c.dataset.price]));
+  const last = get('rw-last', null);
+  if (!last || Date.now() - new Date(last.at).getTime() > 3600000) set('rw-last', { at: new Date().toISOString(), prices: now });
+  if (!last?.prices) return;
+  const ids = Object.keys(now), fresh = ids.filter(id => !(id in last.prices)), drops = ids.filter(id => id in last.prices && now[id] < last.prices[id]);
+  const watched = Object.entries(watches).filter(([id, w]) => id in now && w.price && now[id] !== w.price);
+  const gone = Object.keys(watches).filter(id => !(id in now)).length;
+  if (!fresh.length && !drops.length && !watched.length && !gone) return;
+  const when = new Date(last.at).toLocaleString('en-AU', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+  const chip = (n, label, cls, filter) => n ? `<button type="button" class="since-chip ${cls}" ${filter ? `data-since-filter="${filter}"` : ''}><b>${n}</b> ${label}</button>` : '';
+  box.innerHTML = `<p class="eyebrow">Since you last looked · ${esc(when)}</p><div class="since-chips">${chip(fresh.length, fresh.length === 1 ? 'new PC' : 'new PCs', 'c-green', 'new')}${chip(drops.length, drops.length === 1 ? 'price drop' : 'price drops', 'c-blue', 'drops')}${chip(watched.length, 'watched PC' + (watched.length === 1 ? '' : 's') + ' changed price', 'c-amber', 'watch')}${gone ? `<span class="since-chip c-muted"><b>${gone}</b> watched PC${gone === 1 ? '' : 's'} no longer listed</span>` : ''}</div><p class="muted small">Worked out in your browser. No account needed.</p>`;
+  box.hidden = false;
+  const sets = { new: new Set(fresh), drops: new Set(drops), watch: new Set(watched.map(w => w[0])) };
+  box.addEventListener('click', e => { const b = e.target.closest('[data-since-filter]'); if (!b) return; state.only = state.only === b.dataset.sinceFilter ? null : b.dataset.sinceFilter; state.onlySet = sets[state.only] || null; $$('[data-since-filter]', box).forEach(x => x.classList.toggle('is-on', x.dataset.sinceFilter === state.only)); apply(); $('#all')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' }); });
+})();
+
+// Filters, sort, search
+const PAGE = 24;
+const params = new URLSearchParams(location.search);
+var state = { budget: params.get('budget') || 'any', gpus: (params.get('gpu') || '').split(',').filter(Boolean), toggles: new Set((params.get('only') || '').split(',').filter(Boolean)), sort: params.get('sort') || 'score', vram: +params.get('vram') || 0, band: params.get('band') || 'any', view: 'cards', q: params.get('q') || '', limit: PAGE, only: null, onlySet: null };
+const query = $('#query'), query2 = $('#q2'); if (query) query.value = state.q; if (query2) query2.value = state.q; if ($('#price')) $('#price').value = state.budget; if ($('#sort')) $('#sort').value = state.sort; if ($('#vram')) $('#vram').value = String(state.vram);
+const cards = $$('#deal-grid [data-deal]');
+const BANDS = { any: [0, Infinity], lt2: [0, 2000], b23: [2000, 3000], b34: [3000, 4000], gt4: [4000, Infinity] };
+function apply(push = true) {
+  if (!isHome) return;
+  const parsed = parseCommand(state.q || ''), f = parsed.filters || {}, [lo, hi] = BANDS[state.budget] || BANDS.any;
+  const t = state.toggles, words = (f.q || (parsed.tokens?.length ? '' : state.q) || '').toLowerCase().split(/\s+/).filter(Boolean);
+  const pass = c => {
+    const p = +c.dataset.price, ram = +c.dataset.ram, text = c.textContent.toLowerCase();
+    if (p < lo || p >= hi) return false;
+    if (state.band !== 'any' && c.dataset.band !== state.band) return false;
+    if (state.gpus.length && !state.gpus.includes(c.dataset.gpu)) return false;
+    if (state.vram && +c.dataset.vram < state.vram) return false;
+    if ((t.has('x3d') || f.x3dOnly) && !/x3d/i.test(c.dataset.cpu)) return false;
+    if (t.has('ram32') && ram < 32) return false;
+    if (t.has('tb1') && +c.dataset.storage < 1000) return false;
+    if (t.has('drops') && c.dataset.drops !== 'true') return false;
+    if (state.onlySet && !state.onlySet.has(c.dataset.id)) return false;
+    if (f.priceMax && p > f.priceMax) return false; if (f.priceMin && p < f.priceMin) return false; if (f.minRam && ram < f.minRam) return false;
+    if (f.gpus?.length && !f.gpus.some(g => c.dataset.gpu.toLowerCase() === g.toLowerCase())) return false;
+    if (words.length && !words.every(w => text.includes(w))) return false;
+    return true;
+  };
+  const sorted = [...cards].sort((a, b) => state.sort === 'price' ? a.dataset.price - b.dataset.price : state.sort === 'perf' ? b.dataset.perf - a.dataset.perf || a.dataset.price - b.dataset.price : state.sort === 'newest' ? new Date(b.dataset.created) - new Date(a.dataset.created) : b.dataset.score - a.dataset.score || a.dataset.price - b.dataset.price);
+  const grid = $('#deal-grid'); let shown = 0, matched = 0;
+  const matchedIds = new Set();
+  for (const c of sorted) { grid.append(c); const ok = pass(c); if (ok) { matched++; matchedIds.add(c.dataset.id); } const vis = ok && shown < state.limit; if (vis) shown++; c.hidden = !vis; }
+  const tableBody=$('[data-catalog-table] tbody');
+  for(const c of sorted){const row=$(`[data-table-row][data-id="${CSS.escape(c.dataset.id)}"]`);if(row){tableBody?.append(row);row.hidden=!matchedIds.has(c.dataset.id);}}
+  const table = $('[data-catalog-table]'); if (table) table.hidden = state.view !== 'table'; grid.hidden = state.view === 'table';
+  $('[data-shown]').textContent = Math.min(state.limit, matched); $('[data-empty]').hidden = matched > 0; $('[data-more]').hidden = matched <= state.limit; $('.more-row').hidden = matched <= state.limit;
+  const moreLabel = $('.more-row small'); if (moreLabel) moreLabel.textContent = `${Math.min(state.limit, matched)} of ${matched} shown`;
+  const moreBar = $('.more-bar i'); if (moreBar) moreBar.style.width = `${matched ? Math.min(state.limit, matched) / matched * 100 : 0}%`;
+  $$('[data-budget]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.budget === state.budget)));
+  $$('[data-toggle]').forEach(b => b.setAttribute('aria-pressed', String(t.has(b.dataset.toggle))));
+  $$('[data-sort]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.sort === state.sort)));
+  $$('[data-gpu-filter]').forEach(i => { i.checked = state.gpus.includes(i.value); });
+  $$('[data-gpu]').forEach(b => { b.classList.toggle('on', state.gpus.length ? state.gpus.includes(b.dataset.gpu) : b.dataset.gpu === 'all'); b.setAttribute('aria-pressed', String(state.gpus.length ? state.gpus.includes(b.dataset.gpu) : b.dataset.gpu === 'all')); });
+  $$('.r-dot').forEach(d => d.classList.toggle('is-dim', state.gpus.length > 0 && !state.gpus.includes(d.dataset.gpu)));
+  $$('#bandSeg [data-band]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.band === state.band)));
+  if (push) { const u = new URL(location.href); for (const [k, v] of [['q', state.q], ['budget', state.budget === 'any' ? '' : state.budget], ['gpu', state.gpus.join(',')], ['only', [...t].join(',')], ['band', state.band === 'any' ? '' : state.band], ['sort', state.sort === 'score' ? '' : state.sort], ['vram', state.vram ? String(state.vram) : '']]) v ? u.searchParams.set(k, v) : u.searchParams.delete(k); history.replaceState(history.state, '', u); }
+  reveal();
+}
+if (isHome) {
+  $$('[data-budget]').forEach(b => b.addEventListener('click', () => { state.budget = b.dataset.budget; state.limit = PAGE; apply(); }));
+  $$('[data-toggle]').forEach(b => b.addEventListener('click', () => { const k = b.dataset.toggle; state.toggles.has(k) ? state.toggles.delete(k) : state.toggles.add(k); state.limit = PAGE; apply(); }));
+  $$('[data-sort]').forEach(b => b.addEventListener('click', () => { state.sort = b.dataset.sort; apply(); }));
+  $$('#bandSeg [data-band]').forEach(b => b.addEventListener('click', () => { state.band = b.dataset.band; state.limit = PAGE; apply(); }));
+  $$('[data-view]').forEach(b => b.addEventListener('click', () => { state.view = b.dataset.view; $$('[data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); apply(false); }));
+  $$('[data-gpu-filter]').forEach(i => i.addEventListener('change', () => { state.gpus = $$('[data-gpu-filter]:checked').map(x => x.value); state.limit = PAGE; apply(); }));
+  const reset = () => { Object.assign(state, { budget: 'any', gpus: [], toggles: new Set(), band: 'any', q: '', sort: 'score', vram: 0, limit: PAGE, only: null, onlySet: null }); if ($('#vram')) $('#vram').value = '0'; if (query) query.value = ''; if (query2) query2.value = ''; if ($('#price')) $('#price').value = 'any'; if ($('#sort')) $('#sort').value = 'score'; $$('[data-since-filter]').forEach(x => x.classList.remove('is-on')); apply(); };
+  $('#filter-reset')?.addEventListener('click', reset); $('[data-reset-inline]')?.addEventListener('click', reset);
+  $('[data-more]')?.addEventListener('click', () => { state.limit += PAGE; apply(false); });
+  $('#price')?.addEventListener('change', e => { state.budget = e.target.value; state.limit = PAGE; apply(); });
+  $('#vram')?.addEventListener('change', e => { state.vram = +e.target.value || 0; state.limit = PAGE; apply(); });
+  $('#sort')?.addEventListener('change', e => { state.sort = e.target.value; state.limit = PAGE; apply(); });
+  $('#gpus')?.addEventListener('click', e => { const b = e.target.closest('[data-gpu]'); if (!b) return; state.gpus = b.dataset.gpu === 'all' ? [] : [b.dataset.gpu]; state.limit = PAGE; apply(); });
+  query?.addEventListener('input', () => { state.q = query.value; if (query2) query2.value = query.value; state.limit = PAGE; apply(); });
+  query2?.addEventListener('input', () => { state.q = query2.value; if (query) query.value = query2.value; state.limit = PAGE; apply(); });
+  $('#search')?.addEventListener('submit', e => { e.preventDefault(); $('#all')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' }); });
+  const fo = $('[data-filters-open]'); fo?.addEventListener('click', () => { const open = !$('#filters').classList.contains('is-open'); $('#filters').classList.toggle('is-open', open); fo.setAttribute('aria-expanded', String(open)); });
+  apply(false);
+}
+
+document.addEventListener('keydown', e => { if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement?.tagName) && !e.ctrlKey && !e.metaKey) { e.preventDefault(); query?.focus(); } });
+
+// Reveal motion: rings, meters and bars animate in once visible
+var io;
+function reveal() {
+  const targets = $$('.deal-card:not(.in),.panel:not(.in),.bd-sec:not(.in)');
+  if (reduced || !('IntersectionObserver' in window)) { targets.forEach(t => t.classList.add('in')); return; }
+  io ||= new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }, { threshold: .06, rootMargin: '0px 0px -5% 0px' });
+  targets.forEach(t => io.observe(t));
+}
+root.classList.add('js'); reveal();
+
+// Game picker (deal pages and panel)
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-game]'); if (!b) return;
+  const wrap = b.closest('.bd-sec'); b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true'));
+  const on = $$('[data-game][aria-pressed="true"]', wrap).map(x => x.dataset.game);
+  $$('[data-game-row]', wrap).forEach(r => { r.hidden = on.length > 0 && !on.includes(r.dataset.gameRow); });
+});
+
+// Share and Discord
+var dealsById = null, dealsBySlug = null, loading = null;
+function loadDeals() { return loading ||= fetch('/desk.json').then(r => r.json()).then(list => { dealsById = Object.fromEntries(list.map(d => [d.id, d])); dealsBySlug = Object.fromEntries(list.map(d => [d.slug, d])); return list; }); }
+const dealUrl = slug => `${location.origin}/deal/${slug}/`;
+async function copy(text) { try { await navigator.clipboard.writeText(text); return true; } catch { return false; } }
+document.addEventListener('click', async e => {
+  const s = e.target.closest('[data-share]');
+  if (s) { const url = dealUrl(s.dataset.share); if (navigator.share) { try { await navigator.share({ title: document.title, url }); } catch {} } else toast(await copy(url) ? 'Link copied' : url); return; }
+  const dc = e.target.closest('[data-discord]');
+  if (dc) {
+    await loadDeals(); const d = dealsBySlug[dc.dataset.discord]; if (!d) return;
+    const lines = [`**${d.t}**`, `${money(d.p)} · deal score ${d.sc}/100 · ${d.vpk.toFixed(1)} perf per $1k`, `${d.g}${d.vr ? ' ' + d.vr + ' GB' : ''} · ${d.c}${d.ram ? ' · ' + d.ram : ''}${d.st ? ' · ' + d.st : ''}`];
+    if (d.med && d.p < d.med) lines.push(`${money(d.med - d.p)} under the typical ${d.g} PC`);
+    if (d.diy) lines.push(`Parts would cost about ${money(d.diy)}`);
+    lines.push(`Breakdown: ${dealUrl(d.slug)}`);
+    toast(await copy(lines.join('\n')) ? 'Copied. Paste it into Discord.' : 'Copy failed. Use Share instead.');
+  }
+});
+
+// Breakdown panel
+const backdrop = $('[data-panel]'), drawer = $('.bd-drawer');
+let opener = null, current = null, tab = 'overview';
+function renderPanel() {
+  const d = current; if (!d) return;
+  $('[data-bd-seller]').textContent = `${d.seller} · eBay Australia`; $('[data-bd-title]').textContent = d.t; $('[data-bd-page]').href = `/deal/${d.slug}/`;
+  $('[data-bd-body]').innerHTML = breakdown(d, { byId: dealsById }, { mode: 'panel', tab });
+  syncWatch(); reveal();
+}
+async function openPanel(slug, t = 'overview', fromHash = false) {
+  if (!backdrop) return false;
+  await loadDeals().catch(() => null); const d = dealsBySlug?.[slug]; if (!d) return false;
+  if (!fromHash) opener = document.activeElement;
+  current = d; tab = ['overview', 'parts', 'history'].includes(t) ? t : 'overview';
+  renderPanel(); backdrop.hidden = false; document.body.classList.add('panel-open'); if (window.lenis) window.lenis.stop();
+  requestAnimationFrame(() => backdrop.classList.add('is-open')); drawer.scrollTop = 0; drawer.focus({ preventScroll: true });
+  const h = `#deal=${d.slug}${tab === 'overview' ? '' : '&tab=' + tab}`; if (location.hash !== h) history.replaceState(history.state, '', h);
+  return true;
+}
+window.rwOpenDeal = slug => openPanel(slug);
+function closePanel() {
+  if (!backdrop || backdrop.hidden) return;
+  backdrop.classList.remove('is-open'); document.body.classList.remove('panel-open');
+  setTimeout(() => { backdrop.hidden = true; }, reduced ? 0 : 260);
+  history.replaceState(history.state, '', location.pathname + location.search); current = null; if (window.lenis) window.lenis.start();
+  if (opener && document.contains(opener)) opener.focus({ preventScroll: true });
+}
+document.addEventListener('click', async e => {
+  const o = e.target.closest('[data-open]');
+  if (o && e.target.closest('a[rel~="sponsored"]')) return;
+  if (o && backdrop && !e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) { e.preventDefault(); if (!(await openPanel(o.dataset.open))) location.href = o.href; return; }
+  if (e.target.closest('[data-close]') || e.target === backdrop) { closePanel(); return; }
+  const t = e.target.closest('[data-tab]'); if (t && current) { tab = t.dataset.tab; renderPanel(); $(`[data-tab="${tab}"]`)?.focus(); history.replaceState(history.state, '', `#deal=${current.slug}${tab === 'overview' ? '' : '&tab=' + tab}`); }
+});
+document.addEventListener('keydown', e => {
+  if (!backdrop || backdrop.hidden) return;
+  if (e.key === 'Escape') { e.preventDefault(); closePanel(); return; }
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const t = e.target.closest?.('[data-tab]'); if (t) { const all = $$('[data-tab]'), n = (all.indexOf(t) + (e.key === 'ArrowRight' ? 1 : all.length - 1)) % all.length; all[n].click(); } }
+  if (e.key === 'Tab') { const f = $$('a[href],button:not([disabled]),input,[tabindex="0"]', drawer).filter(x => x.offsetParent !== null); if (!f.length) return; const first = f[0], last = f[f.length - 1]; if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); } else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); } }
+});
+function fromHash() { const m = location.hash.match(/^#deal=([A-Za-z0-9-]+)(?:&tab=(\w+))?/); if (m) openPanel(m[1], m[2], true); else closePanel(); }
+window.addEventListener('hashchange', fromHash); if (location.hash.startsWith('#deal=')) fromHash();

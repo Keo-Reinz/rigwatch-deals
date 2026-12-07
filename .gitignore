@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.*
+.codex-run/
+.wrangler/
+*.log
+reports/latest.md

@@ -1,0 +1,32 @@
+{
+  "verified": true,
+  "sellers": [
+    {
+      "store": "PC Case Gear",
+      "username": "pccasegear",
+      "storefront": "https://www.ebay.com.au/str/pccasegear"
+    },
+    {
+      "store": "Centre Com",
+      "username": "centrecom_aus",
+      "storefront": "https://www.ebay.com.au/str/centrecomaus"
+    },
+    {
+      "store": "Umart",
+      "username": "umart-online",
+      "storefront": "https://www.ebay.com.au/str/umartonline"
+    },
+    {
+      "store": "PLE",
+      "username": "plecomputers",
+      "storefront": "https://www.ebay.com.au/str/plecomputers"
+    },
+    {
+      "store": "Computer Alliance",
+      "username": "computer_alliance",
+      "storefront": "https://www.ebay.com.au/str/computeralliance"
+    }
+  ],
+  "verifiedOn": "2026-12-05",
+  "note": "Usernames read from each storefront's _ssn links in a browser. Category 179 = PC Desktops & All-In-Ones (eBay AU), confirmed from the search page title."
+}

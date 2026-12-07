@@ -1,0 +1,13 @@
+{
+  "name": "rigwatch-deals",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "refresh": "node src/refresh.mjs",
+    "build": "node src/build.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "report": "node scripts/report.mjs"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "itemId": "v1|fixture-1|0",
+  "title": "Example Desktop RTX 5070 32GB DDR5 2TB NVMe SSD",
+  "condition": "NEW",
+  "localizedAspects": [
+    { "name": "Memory", "value": "32 GB DDR5 (2 x 16 GB)" },
+    { "name": "Storage Type", "value": "2 TB NVMe SSD" },
+    { "name": "Power Supply", "value": "750 W 80+ Gold" }
+  ],
+  "seller": { "username": "must-not-be-cached", "feedbackPercentage": "100.0%" }
+}

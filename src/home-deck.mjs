@@ -1,0 +1,291 @@
+import { esc, money, icon, gpuColour, dealHref, photo } from '../web/desk-render.js';
+
+const REL = 'sponsored nofollow noopener';
+const PARTS = [
+  { key: 'Market', i: 2, w: 40, c: '#3df5a7', what: 'Price against similar PCs' },
+  { key: 'Speed', i: 3, w: 30, c: '#4cc9ff', what: 'Speed for every $1,000' },
+  { key: 'Parts', i: 4, w: 20, c: '#a58bff', what: 'Price against its parts' },
+  { key: 'Build', i: 5, w: 10, c: '#ffb547', what: 'Weak spots in the build' },
+];
+const score = d => d.rs?.[0] ?? d.sc ?? 0;
+const band = d => d.rs?.[1] || 'Skip';
+const BAND = { Excellent: '#3df5a7', Good: '#4cc9ff', Fair: '#ffb547', Skip: '#6d7d90' };
+const bandC = d => BAND[band(d)] || BAND.Skip;
+const median = xs => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[s.length >> 1] : 0; };
+const safePhoto = d => d.img && String(d.img).startsWith('https://i.ebayimg.com/') ? photo(d, 600, 380) : photo({ ...d, img: null });
+const underTag = d => {
+  if (!d.med) return '';
+  const gap = d.med - d.p;
+  if (Math.abs(gap) < 25) return `<span class="under flat">about typical</span>`;
+  return gap > 0 ? `<span class="under good">${money(gap)} under typical</span>` : `<span class="under bad">${money(-gap)} over typical</span>`;
+};
+const partsScore = (d, p) => d.rs?.[p.i] ?? null;
+
+function miniBars(d) {
+  return `<div class="mini-bars">${PARTS.map((p, k) => {
+    const v = partsScore(d, p);
+    return `<div class="mb"><small>${p.key}<b>${v == null ? '—' : v}</b></small><i style="--v:${v ?? 0};--pc:${p.c};--dl:${.15 + k * .12}s"></i></div>`;
+  }).join('')}</div>`;
+}
+
+function pickCards(deals) {
+  const used = new Set();
+  const take = (label, list) => {
+    const d = [...list].filter(x => !used.has(x.id)).sort((a, b) => score(b) - score(a) || a.p - b.p)[0];
+    if (d) used.add(d.id);
+    return d && [label, d];
+  };
+  const sets = [
+    take('Best under $1,500', deals.filter(d => d.p < 1500)),
+    take('Best $1,500 to $2,000', deals.filter(d => d.p >= 1500 && d.p < 2000)),
+    take('Best $2,000 to $3,000', deals.filter(d => d.p >= 2000 && d.p < 3000)),
+  ].filter(Boolean);
+  return sets.map(([label, d]) => `<article class="pick reveal" data-open="${esc(d.slug)}" style="--c:${bandC(d)}">
+    <div class="pick-in">
+      <div class="pick-media">${safePhoto(d)}<span class="pick-label">${icon('bolt', 12)}${label}</span>
+        <div class="pick-score"><b data-count="${score(d)}">${score(d)}</b><small>${esc(band(d))} · Rigwatch Score</small></div>
+      </div>
+      <div class="pick-body">
+        <h3>${esc(d.t)}</h3>
+        <div class="pick-price"><b>${money(d.p)}</b>${underTag(d)}</div>
+        <p class="pick-reason">${esc(d.rs?.[6] || 'Strong value for its price.')}</p>
+        <div class="chips">
+          <span class="chip" style="color:${gpuColour(d.g)}">${icon('gpu', 12)}${esc(d.g)}${d.vr ? ` ${d.vr} GB` : ''}</span>
+          <span class="chip">${icon('cpu', 12)}${esc(d.c || 'CPU not stated')}</span>
+          <span class="chip">${esc(d.ram || 'RAM not stated')}</span>
+          <span class="chip">${esc(d.st || 'Storage not stated')}</span>
+        </div>${miniBars(d)}
+      </div>
+    </div>
+  </article>`).join('');
+}
+
+function card(d, index, maxVpk) {
+  const gc = gpuColour(d.g), bc = bandC(d), s = score(d);
+  const qualityClass = /weak|bad/i.test(d.qs || '') ? 'weak' : /good|solid|no weak/i.test(d.qs || '') ? 'good' : '';
+  const warns = (d.flags || []).filter(f => f[0] === 'warn' || f[0] === 'bad').length;
+  const goods = (d.q || []).filter(x => x[1] === 'good').length + Number(d.known) + Number(d.win);
+  const signs = `${goods ? `<span class="g">✓ ${goods} good sign${goods === 1 ? '' : 's'}</span>` : ''}${warns ? `<span class="w">! ${warns} warning${warns === 1 ? '' : 's'}</span>` : ''}${!goods && !warns ? 'No warnings' : ''}`;
+  const hidden = index >= 24 ? ' hidden' : '';
+  return `<article class="card deal-card" data-deal data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="${s}" data-band="${esc(band(d))}" data-perf="${d.gp || 0}" data-vpk="${d.vpk || 0}" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" style="--gpu:${gc};--bc:${bc};--s:${s};--d:${(index % 24 * .035).toFixed(3)}s"${hidden}>
+    <div class="card-media">${safePhoto(d)}<span class="scan"></span>
+      <span class="seller-tag ${d.known ? 'known' : ''}">${icon('tag', 11)}${esc(d.seller || 'eBay seller')}</span>
+      <span class="ring" aria-label="Rigwatch Score ${s} out of 100"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="bg" cx="28" cy="28" r="23"/><circle class="fg" cx="28" cy="28" r="23" pathLength="100"/></svg><b>${s}</b></span>
+      <span class="badges"><span class="badge" style="--bc:${bc}">${esc(band(d))}</span>${d.top && d.top <= 10 ? `<span class="badge" style="--bc:#edf3f8">Top ${d.top}%</span>` : ''}</span>
+      <button class="watch" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this PC">${icon('star', 15)}</button>
+    </div>
+    <div class="card-body">
+      <h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3>
+      <div class="price-row"><b class="price">${money(d.p)}</b>${underTag(d)}</div>
+      ${d.rs?.[6] ? `<p class="reason">${esc(d.rs[6])}</p>` : ''}
+      <span class="q-chip ${qualityClass}">${icon('shield', 12)}${esc(`${d.statedParts ?? 0} of 8 parts stated`)}${d.qs ? ` · ${esc(d.qs)}` : ''}</span>
+      <div class="spec-lines">
+        <div class="spec-line">${icon('gpu', 15, ` style="color:${gc}"`)}<span>${esc(d.g)}${d.vr ? `<small>${d.vr} GB</small>` : ''}</span>${meter(d.gp, gc)}</div>
+        <div class="spec-line">${icon('cpu', 15)}<span class="${d.c ? '' : 'miss'}">${esc(d.c || 'Processor not stated')}</span>${meter(d.cp, '#3df5a7')}</div>
+      </div>
+      <div class="chips">
+        <span class="chip ${d.ram ? '' : 'miss'}">${icon('ram', 12)}${esc(d.ram || 'Memory not stated')}</span>
+        <span class="chip ${d.st ? '' : 'miss'}">${icon('disk', 12)}${esc(d.st || 'Storage not stated')}</span>
+        ${d.psu ? `<span class="chip">${icon('bolt', 12)}${esc(d.psu)}</span>` : ''}
+        ${d.diy ? `<span class="chip">${money(d.diy)} in parts</span>` : ''}
+      </div>
+      <div class="vpk"><div class="bar"><i style="--w:${Math.min(100, (+d.vpk || 0) / maxVpk * 100).toFixed(1)}"></i></div><span><b>${(+d.vpk || 0).toFixed(1)}</b> speed / $1k</span></div>
+      <div class="card-foot"><span class="signs">${signs}</span><a class="bd-btn" href="${dealHref(d)}" data-open="${esc(d.slug)}">Full breakdown</a><a class="icon-btn" href="${esc(d.url || '#')}" target="_blank" rel="${REL}" aria-label="View on eBay">${icon('out', 15)}</a></div>
+    </div>
+  </article>`;
+}
+
+function meter(value, colour) {
+  const count = Math.max(0, Math.min(5, Math.ceil((+value || 0) / 20)));
+  return `<span class="meter" style="--c:${colour}" aria-label="${count} of 5">${[0, 1, 2, 3, 4].map(i => `<i class="${i < count ? 'on' : ''}"></i>`).join('')}</span>`;
+}
+
+function leaderboard(deals) {
+  const list = deals.filter(d => score(d) >= 75 && d.vpk).sort((a, b) => b.vpk - a.vpk).slice(0, 8);
+  const max = list[0]?.vpk || 1;
+  return list.map((d, i) => `<div class="lb-row" data-open="${esc(d.slug)}" style="--c:${gpuColour(d.g)}">
+    <span class="lb-rank">${String(i + 1).padStart(2, '0')}</span>
+    <span class="lb-ph">${d.img && String(d.img).startsWith('https://i.ebayimg.com/') ? `<img src="${esc(d.img)}" alt="${esc(d.t)}" width="46" height="38" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '<svg class="case-art" viewBox="0 0 300 190" aria-hidden="true"><use href="#case-art"/></svg>'}</span>
+    <div class="lb-t"><p>${esc(d.t)}</p><div class="lb-bar"><i style="--w:${(d.vpk / max * 100).toFixed(1)}%;--dl:${(i * .08).toFixed(2)}s"></i></div></div>
+    <div class="lb-v"><b>${(+d.vpk).toFixed(1)}</b><span>${money(d.p)} · <span class="gpu-tag" style="--c:${gpuColour(d.g)}">${esc(d.g.replace(/^RTX /, ''))}</span></span></div>
+  </div>`).join('');
+}
+
+function marketPulse(deals) {
+  const all = new Map();
+  for (const d of deals) { if (!all.has(d.g)) all.set(d.g, []); all.get(d.g).push(d); }
+  const q = (ps, p) => ps[Math.min(ps.length - 1, Math.max(0, Math.round((ps.length - 1) * p)))];
+  // Most-listed graphics cards, shown cheapest first. The bar covers the middle 80% of prices so one odd listing can't stretch it.
+  const groups = [...all.entries()].filter(([, xs]) => xs.length >= 3).map(([g, xs]) => {
+    const ps = xs.map(d => d.p).sort((x, y) => x - y);
+    return { g, lo: ps[0], p10: q(ps, .1), p90: q(ps, .9), med: median(ps), n: ps.length, c: gpuColour(g) };
+  }).sort((x, y) => y.n - x.n).slice(0, 8).sort((x, y) => x.med - y.med);
+  if (!groups.length) return '<p class="sub">Not enough listings in each graphics card group to show a range.</p>';
+  const step = 500;
+  const lo = Math.floor(Math.min(...groups.map(g => g.lo)) / step) * step;
+  const hi = Math.ceil(Math.max(...groups.map(g => g.p90)) / step) * step;
+  const pos = v => hi === lo ? 50 : Math.min(100, Math.max(0, (v - lo) / (hi - lo) * 100));
+  const ticks = [0, 1, 2, 3, 4].map(i => lo + (hi - lo) * i / 4);
+  const k = v => v >= 1000 ? `$${(v / 1000).toFixed(v % 1000 ? 1 : 0)}k` : money(v);
+  return groups.map(g => `<div class="mp-row" style="--c:${g.c}">
+    <span class="gpu-tag" style="--c:${g.c}">${esc(g.g)}</span>
+    <div class="mp-track" title="${esc(g.g)}: most PCs ${money(g.p10)} to ${money(g.p90)}, typical ${money(g.med)}"><span class="mp-range" style="left:${pos(g.p10).toFixed(2)}%;width:${Math.max(1.5, pos(g.p90) - pos(g.p10)).toFixed(2)}%"></span><span class="mp-med" style="left:${pos(g.med).toFixed(2)}%"></span><span class="mp-low" style="left:${pos(g.lo).toFixed(2)}%"></span></div>
+    <div class="mp-v"><b>${money(g.lo)}</b>${g.n} PCs · typical ${k(g.med)}</div>
+  </div>`).join('') + `<div class="mp-row mp-axis" aria-hidden="true"><span></span><div class="mp-ticks">${ticks.map(t => `<span style="left:${pos(t)}%">${k(t)}</span>`).join('')}</div><span></span></div>`;
+}
+
+function dialMarkup(d) {
+  const c = 100, r = 82, start = 135, sweep = 270, gap = 5, usable = sweep - gap * (PARTS.length - 1);
+  const point = deg => [c + r * Math.cos(deg * Math.PI / 180), c + r * Math.sin(deg * Math.PI / 180)];
+  const arc = (a0, a1) => { const [x0, y0] = point(a0), [x1, y1] = point(a1); return `M${x0.toFixed(2)} ${y0.toFixed(2)} A${r} ${r} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${x1.toFixed(2)} ${y1.toFixed(2)}`; };
+  let angle = start;
+  const segs = PARTS.map((p, k) => {
+    const length = usable * p.w / 100, value = partsScore(d, p) ?? 0;
+    const row = `<path class="track" d="${arc(angle, angle + length)}"/><path class="seg" data-k="${k}" style="--c:${p.c};stroke:${p.c}" pathLength="100" stroke-dasharray="${value} 100" d="${arc(angle, angle + length)}"/>`;
+    angle += length + gap;
+    return row;
+  }).join('');
+  const ticks = Array.from({ length: 55 }, (_, k) => {
+    const deg = start + k / 54 * sweep, a = deg * Math.PI / 180, r1 = r + 16, r2 = r + (k % 9 === 0 ? 22 : 19);
+    return `<line class="tick" x1="${(c + r1 * Math.cos(a)).toFixed(2)}" y1="${(c + r1 * Math.sin(a)).toFixed(2)}" x2="${(c + r2 * Math.cos(a)).toFixed(2)}" y2="${(c + r2 * Math.sin(a)).toFixed(2)}"/>`;
+  }).join('');
+  return `<svg viewBox="0 0 200 200" aria-hidden="true">${ticks}${segs}</svg><div class="dial-num"><div><b class="dn">${score(d)}</b><small class="db" style="color:${bandC(d)}">${esc(band(d))}</small><span>out of 100</span></div></div>`;
+}
+
+function scoreStory(d, deals) {
+  if (!d) return '';
+  const peers = deals.filter(x => x.g === d.g).map(x => x.p);
+  const lo = Math.min(...peers, d.med || d.p) * .95, hi = Math.max(...peers, d.med || d.p) * 1.03;
+  const px = v => hi === lo ? 50 : (v - lo) / (hi - lo) * 100;
+  const market = `<div class="strip">${peers.map(p => `<i style="left:${px(p).toFixed(2)}%"></i>`).join('')}${d.med ? `<span class="typ" style="left:${px(d.med).toFixed(2)}%"></span><label style="left:${px(d.med).toFixed(2)}%">typical ${money(d.med)}</label>` : ''}<i class="me" style="left:${px(d.p).toFixed(2)}%"></i><label class="me" style="left:${px(d.p).toFixed(2)}%">this PC ${money(d.p)}</label></div>`;
+  const speeds = deals.map(x => +x.vpk || 0).filter(Boolean).sort((a, b) => a - b), medSpeed = median(speeds), max = Math.max(...speeds, 1);
+  const speed = `<div class="hbars">${[['This PC', d.vpk || 0, '#4cc9ff'], ['Typical PC', medSpeed, '#6d7d90'], ['Best today', max, '#a7b4c2']].map(([label, v, c]) => `<div><span>${label}</span><i style="width:${(v / max * 100).toFixed(1)}%;--c:${c}"></i><b>${(+v).toFixed(1)}</b></div>`).join('')}</div>`;
+  const parts = (d.parts || []).filter(p => p[2] > 0), diy = d.diy || parts.reduce((s, p) => s + p[2], 0);
+  const stack = `<div class="stack">${parts.map((p, k) => `<i title="${esc(p[0])} ${money(p[2])}" style="flex:${p[2]};--o:${(1 - k / Math.max(1, parts.length)).toFixed(2)}"></i>`).join('')}<i style="flex:${Math.max(0, d.p - diy)};background:rgba(255,255,255,.1);--o:1"></i></div><div class="stack-legend"><span>Parts <b>${money(diy)}</b></span><span>Seller's price <b>${money(d.p)}</b> (${diy ? `${d.p >= diy ? '+' : ''}${Math.round((d.p / diy - 1) * 100)}%` : 'not available'})</span></div>`;
+  const checks = `<div class="checks">${(d.q || []).slice(0, 9).map(x => `<span class="${esc(x[1])}"><i></i>${esc(x[0])}</span>`).join('')}</div>`;
+  const gap = (d.med || d.p) - d.p;
+  const markups = deals.filter(x => x.diy > 0).map(x => x.p / x.diy - 1);
+  const typicalMarkup = Math.round(median(markups) * 100);
+  const texts = [
+    `It's <b>${money(Math.abs(gap))} ${gap >= 0 ? 'under' : 'over'}</b> the typical ${esc(d.g)} PC today, out of ${peers.length} for sale. Worth up to 40 points.`,
+    `Our speed estimate per $1,000 is <b>${(+d.vpk || 0).toFixed(1)}</b>, against ${medSpeed.toFixed(1)} for a typical PC. Worth up to 30 points.`,
+    `Bought separately, the parts come to <b>${money(diy)}</b>. Most eBay prebuilts cost about ${typicalMarkup}% more than their parts. Worth up to 20 points.`,
+    `We read the listing for weak spots like a small drive or an unnamed power supply. Worth up to 10 points.`,
+  ];
+  const viz = [market, speed, stack, checks];
+  const stepHtml = PARTS.map((p, k) => {
+    const value = partsScore(d, p);
+    return `<div class="step" data-k="${k}" style="--c:${p.c}"><div class="step-h"><span class="n">0${k + 1}</span><h3>${p.what}</h3><span class="w">${p.w} pts</span><span class="v" data-v="${value ?? '—'}">${value ?? '—'}</span></div><p>${texts[k].replace(/<b>/g, '<b style="color:var(--text)">')}</p><div class="step-viz">${viz[k]}</div></div>`;
+  }).join('');
+  return `<div class="score-stage" id="scoreStage"><div class="dial-box"><div class="dial" id="bigDial">${dialMarkup(d)}</div><div class="dial-deal"><p>${esc(d.t)}</p><b>${money(d.p)}</b> <span class="gpu-tag" style="--c:${gpuColour(d.g)}">${esc(d.g)}</span></div></div><div><div class="steps" id="steps">${stepHtml}</div><div class="bands"><span style="--c:var(--accent)"><i></i>90+ Excellent</span><span style="--c:var(--cyan)"><i></i>75+ Good</span><span style="--c:var(--amber)"><i></i>60+ Fair</span><span style="--c:#6d7d90"><i></i>Below 60 Skip</span></div></div></div>`;
+}
+
+function targetLock(d, index, total) {
+  if (!d) return '<div class="lock" id="lock"><span class="muted">No listings to lock on to.</span></div>';
+  return `<div class="lock" id="lock">
+    <button class="lock-target" type="button" data-radar-open aria-label="Open breakdown for ${esc(d.t)}">
+      <span class="ph">${safePhoto(d)}</span><span class="meta"><small>Top ${index + 1} of ${total}<em>${esc(d.g)}</em></small><span class="lock-title">${esc(d.t)}</span><span class="row"><span>${money(d.p)}</span><b style="color:${bandC(d)}">${score(d)} · ${esc(band(d))}</b></span></span>
+    </button>
+    <span class="lock-nav"><button type="button" data-step="-1" aria-label="Previous top PC">‹</button><button type="button" data-step="1" aria-label="Next top PC">›</button></span>
+  </div>`;
+}
+
+function bandSeg(deals) {
+  const counts = { Excellent: 0, Good: 0, Fair: 0, Skip: 0 };
+  deals.forEach(d => { counts[band(d)] = (counts[band(d)] || 0) + 1; });
+  return [['any', 'All', deals.length], ...Object.entries(counts).map(([b, n]) => [b, b, n])].map(([v, label, n]) => `<button type="button" data-band="${v}" aria-pressed="${v === 'any'}">${label} <small data-band-count="${v}">${n}</small></button>`).join('');
+}
+
+function gpuButtons(deals) {
+  const families = new Map();
+  deals.forEach(d => families.set(d.g, (families.get(d.g) || 0) + 1));
+  return `<button type="button" data-gpu="all" class="on" style="--c:#edf3f8"><i></i>All graphics</button>${[...families].sort((a, b) => b[1] - a[1]).map(([g, n]) => `<button type="button" data-gpu="${esc(g)}" style="--c:${gpuColour(g)}"><i></i>${esc(g)} <small>${n}</small></button>`).join('')}`;
+}
+
+export function panelShell() {
+  return `<div class="bd-backdrop dw" data-panel hidden><div class="dw-scrim" data-close></div><aside class="bd-drawer dw-panel" role="dialog" aria-modal="true" aria-labelledby="bd-title" tabindex="-1"><div class="bd-top dw-top"><div class="bd-titles"><p class="eyebrow" data-bd-seller></p><h2 id="bd-title" data-bd-title></h2></div><a class="icon-btn" data-bd-page href="#" aria-label="Open the full deal page">${icon('out', 15)}</a><button type="button" class="icon-btn" data-close aria-label="Close breakdown">${icon('x', 16)}</button></div><div class="bd-body dw-body" data-bd-body></div></aside></div><div class="toast" role="status" aria-live="polite" hidden></div>`;
+}
+
+export function homeDeck(deals, summary, base, tickerMarkup) {
+  const ordered = [...deals].sort((a, b) => score(b) - score(a) || a.p - b.p);
+  const counts = { Excellent: 0, Good: 0, Fair: 0, Skip: 0 };
+  ordered.forEach(d => { counts[band(d)] = (counts[band(d)] || 0) + 1; });
+  const markups = ordered.filter(d => d.diy > 0).map(d => d.p / d.diy - 1);
+  const middleMarkup = markups.length ? median(markups) : 0;
+  const leader = ordered[0];
+  const bestScore = leader ? score(leader) : 0;
+  const maxVpk = Math.max(1, ...ordered.map(d => +d.vpk || 0));
+  const checking = summary.refreshedAt ? new Date(summary.refreshedAt).toLocaleString('en-AU', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Australia/Sydney' }) : 'not checked yet';
+  const radarFamilies = new Map();
+  ordered.forEach(d => { radarFamilies.set(d.g, (radarFamilies.get(d.g) || 0) + 1); });
+  const legends = [...radarFamilies].filter(([, n]) => n >= 5).map(([g]) => `<button type="button" style="--c:${gpuColour(g)}" data-g="${esc(g)}"><i></i>${esc(g.replace(/^RTX /, ''))}</button>`).join('');
+  const category = [
+    [ordered.length, 'gaming PCs tracked right now', '#edf3f8', ''],
+    [counts.Excellent, 'rated Excellent today', '#3df5a7', ''],
+    [Math.round(middleMarkup * 100), 'typical markup over the parts', '#ffb547', '%'],
+    [bestScore, 'best score today', '#4cc9ff', ''],
+  ];
+  const stats = category.map(([value, label, colour, suffix]) => `<div class="stat" style="--c:${colour}"><b data-count="${value}" data-suf="${suffix}">${value}${suffix}</b><span>${label}</span></div>`).join('');
+  const lock = targetLock(leader, 0, Math.min(6, ordered.length));
+  const lead = leaderboard(ordered);
+  const pulse = marketPulse(ordered);
+  const cards = ordered.map((d, i) => card(d, i, maxVpk)).join('');
+  const picks = pickCards(ordered);
+  const story = scoreStory(leader, ordered);
+  const checked = esc(checking);
+  const gpuList = gpuButtons(ordered);
+  const tableRows = ordered.map(d => `<tr data-table-row data-id="${esc(d.id)}" hidden><td><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></td><td>${score(d)} · ${esc(band(d))}</td><td>${esc(d.g)}</td><td>${esc(d.c || 'Not stated')}</td><td>${esc(d.ram || 'Not stated')}</td><td>${esc(d.st || 'Not stated')}</td><td>${money(d.p)}</td></tr>`).join('');
+  const ticker = tickerMarkup || '';
+  return `<canvas id="bg" aria-hidden="true"></canvas><div class="bg-grid" aria-hidden="true"></div><div class="bg-grain" aria-hidden="true"></div><div class="progress" aria-hidden="true"></div>
+<header class="top" id="top"><div class="hdr">
+  <a class="brand" href="/" aria-label="Rigwatch Deals home"><span class="brand-mark">R</span>Rigwatch <b>Deals</b></a>
+  <form class="search" id="search" action="/#all" role="search"><label class="sr-only" for="query">Search PCs</label>${icon('search', 16)}<input id="query" type="search" name="q" autocomplete="off" placeholder="Try 5070 under 3500 or x3d 32gb" aria-label="Search PCs"><kbd>/</kbd></form>
+  <div class="status"><span class="pulse"></span><span><b>Checked ${checked}</b><small>next check in about 6 hours</small></span></div>
+  <nav class="nav site-nav" id="site-nav" aria-label="Main navigation">
+    <a class="btn btn-accent" href="#all">Find a PC</a><a href="#score">How we score</a><a href="/check/">Check a listing</a>
+    <a href="/compare/">Compare <span class="count" id="compare-count">0</span></a><a href="/watchlist/">Watch list <span class="count" id="watch-count">0</span></a>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme">${icon('clock', 15)}</button>
+  </nav><button class="menu-btn icon-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-menu><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>${ticker}</header>
+<nav class="rail" aria-label="Sections"><a href="#hero" data-sec="hero" class="on"><span>RADAR</span><i></i></a><a href="#picks" data-sec="picks"><span>01 PICKS</span><i></i></a><a href="#all" data-sec="all"><span>02 EVERY PC</span><i></i></a><a href="#board" data-sec="board"><span>03 SPEED</span><i></i></a><a href="#score" data-sec="score"><span>04 SCORE</span><i></i></a></nav>
+<main id="main" class="home-main">
+<section id="hero" class="wrap hero"><div>
+  <span class="eyebrow"><span class="pulse"></span> Live <span class="sep">/</span> eBay Australia <span class="sep">/</span> <span id="eyeCount">${ordered.length}</span> PCs</span>
+  <h1 class="h1"><span class="ln"><span>Every gaming PC</span></span><span class="ln"><span>on eBay Australia,</span></span><span class="ln"><span class="hl" id="hl">scored.</span></span></h1>
+  <p class="lede">We check <b>3,000+ listings every 6 hours</b>, price every part, and score each PC out of 100 against everything else for sale. The good ones sit near the centre of the radar.</p>
+  <div class="ctas"><a class="btn btn-accent magnet" href="#picks">See today's best deals ${icon('out', 15)}</a><a class="btn magnet" href="#score">How the score works</a></div>
+  <div class="stats" id="stats">${stats}</div>
+</div><div class="radar-wrap"><div class="radar-panel" id="radarPanel">
+  <div class="rp-head"><span><b>Deal radar</b> &nbsp;closer to the centre = better deal</span><em id="sweepRead">SWEEP 000°</em></div>
+  <div class="radar-stage" id="radarStage"><canvas id="radar" tabindex="0" role="img" aria-label="Deal radar. Use arrow keys to cycle through the six top PCs, then press Enter to open a breakdown."></canvas><div class="rtip" id="rtip"></div></div>
+  <div class="rp-foot"><div class="legend" id="legend">${legends}</div>${lock}</div>
+</div></div></section>
+<section id="picks" class="wrap sec"><div class="sec-head"><div><div class="kicker reveal">01 <em>/ Today's picks</em></div><h2 class="h2 reveal">Best for <span class="dim">your budget.</span></h2><p class="sub reveal">The highest-scoring PC in each price range right now: under $1,500, $1,500 to $2,000, and $2,000 to $3,000.</p></div></div><div class="picks" id="picksGrid">${picks}</div></section>
+<section id="all" class="wrap sec cat-sec"><div class="kicker reveal">02 <em>/ Every PC</em></div><h2 class="h2 reveal">All <span id="allCount">${ordered.length}</span> PCs, <span class="dim">best first.</span></h2>
+  <div class="toolbar"><div class="tb"><div class="seg" id="bandSeg" role="group" aria-label="Score band">${bandSeg(ordered)}</div>
+    <select id="price" aria-label="Budget"><option value="any">Any budget</option><option value="lt2">Under $2,000</option><option value="b23">$2,000 to $3,000</option><option value="b34">$3,000 to $4,000</option><option value="gt4">$4,000 and up</option></select>
+    <select id="vram" aria-label="Graphics memory, for running AI models"><option value="0">Any graphics memory</option><option value="12">12 GB+ graphics memory</option><option value="16">16 GB+ graphics memory</option><option value="24">24 GB+ graphics memory</option></select>
+    <select id="sort" aria-label="Sort"><option value="score">Best score</option><option value="price">Lowest price</option><option value="perf">Fastest graphics</option><option value="newest">Newest</option></select>
+    <input type="search" id="q2" placeholder="Filter: 5070, 32GB, x3d…" aria-label="Filter PCs">
+    <span class="grow"></span><div class="seg" id="viewSeg" role="group" aria-label="View"><button type="button" class="on" data-view="cards" aria-pressed="true">Cards</button><button type="button" data-view="table" aria-pressed="false">Table</button></div>
+  </div>
+  <div class="catalog-extra"><div class="toggle-row" id="toggleRow"><span>Also show</span><button type="button" data-toggle="x3d" aria-pressed="false">X3D</button><button type="button" data-toggle="ram32" aria-pressed="false">32 GB+ memory</button><button type="button" data-toggle="tb1" aria-pressed="false">1 TB+ storage</button><button type="button" data-toggle="drops" aria-pressed="false">Price dropped</button></div><p class="small muted">PCs with under 16 GB of system memory (RAM) are hidden (${summary.hidden || 0}).</p></div>
+  </div>
+  <section class="since" data-since hidden aria-live="polite"></section>
+  <div class="gpus" id="gpus" aria-label="Graphics card">${gpuList}</div>
+  <div class="result-line"><span><b data-shown>${Math.min(24, ordered.length)}</b> of ${ordered.length} PCs</span><span>Prices include delivery. Scores update every 6 hours.</span></div>
+  <div id="results"><div class="grid" id="deal-grid">${cards}</div><div class="table-wrap catalog-table" data-catalog-table hidden><table class="tbl"><thead><tr><th>PC</th><th>Score</th><th>Graphics</th><th>Processor</th><th>Memory</th><th>Storage</th><th>Price</th></tr></thead><tbody>${tableRows}</tbody></table></div></div>
+  <p class="empty" data-empty hidden>No PCs match these filters. <button type="button" class="link-btn" data-reset-inline>Reset filters</button></p>
+  <div class="more-row" id="moreRow"><button type="button" class="btn" data-more>Show more PCs</button><div class="more-bar"><i></i></div><small>${Math.min(24, ordered.length)} of ${ordered.length} shown</small></div>
+</section>
+<section id="board" class="wrap sec"><div class="sec-head"><div><div class="kicker reveal">03 <em>/ Speed for the money</em></div><h2 class="h2 reveal">Most frames <span class="dim">per dollar.</span></h2><p class="sub reveal">Our speed estimate for each PC, divided by its price. Then what every graphics card is going for today.</p></div></div>
+  <div class="board-grid"><div class="panel reveal" id="lbPanel"><div class="panel-h"><b>Value leaderboard</b><span>speed per $1,000</span></div><div id="lb">${lead}</div></div>
+    <div class="panel reveal" id="mpPanel"><div class="panel-h"><b>Market pulse</b><span>price range by graphics card</span></div><div id="mp">${pulse}</div><div class="mp-key"><span><i style="width:18px;height:6px;border-radius:4px;background:rgba(148,178,210,.3)"></i>where most PCs sit</span><span><i style="width:2px;height:12px;background:#edf3f8"></i>typical</span><span><i style="width:9px;height:9px;border-radius:50%;background:var(--accent)"></i>cheapest</span></div></div>
+  </div>
+</section>
+<section id="score" class="score-sec"><div class="wrap"><div class="kicker reveal">04 <em>/ The Rigwatch Score</em></div><h2 class="h2 reveal">One number. <span class="dim">Four honest parts.</span></h2><p class="sub reveal">Scroll to watch today's top PC get scored. Every PC gets the same four checks, weighted by how much they matter to what you pay.</p></div><div class="wrap">${story}</div></section>
+${panelShell()}
+</main>
+<footer class="foot"><div class="wrap"><div class="foot-in"><div><p><b>Affiliate disclosure:</b> We may earn a commission when you buy through links on this site, at no extra cost to you. It never changes a score.</p><p>No accounts, cookies, analytics or trackers. Your watch list, compare list and theme stay in your browser. Listing photos load from eBay.</p><p class="mono" style="font-size:11.5px">Live deal data checked ${checked}.</p></div><nav aria-label="More pages"><a href="/boxing-day/">Boxing Day deals</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/calculators/">Calculators</a><a href="/budget/under-1500/">Under $1,500</a><a href="/budget/1500-2000/">$1,500–$2,000</a><a href="/budget/2000-3000/">$2,000–$3,000</a><a href="/gpu/rtx-5060/">RTX 5060 PCs</a><a href="/gpu/rtx-5070/">RTX 5070 PCs</a><a href="/games/">Gaming PCs by game</a><a href="/pcs-for-ai-models/">PCs for running AI models</a><a href="/guide/">Find me a PC</a><a href="/check/">Check a listing</a></nav></div><div class="big-word" aria-hidden="true"><span id="bigWord">RIGWATCH</span></div></div></footer>
+<a class="jump" id="jump" href="#all"><span id="jumpTxt">Jump to all PCs</span><b id="jumpN">${ordered.length}</b></a>`;
+}

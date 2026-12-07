@@ -47,7 +47,9 @@ export function compactExtras(items, places = []) {
     }
     const hint = /nvidia|geforce/i.test(title) ? 'NVIDIA graphics, model not named' : /\bradeon\b|\bamd\s+rx\b/i.test(title) ? 'AMD Radeon graphics, model not named' : 'Graphics card not named';
     const ig = i.igpu || (sec === 'nogpu' && /integrated|UHD|Iris|Vega|Radeon/i.test(i.gpu || '') ? i.gpu : null);
-    return { ...d, sec, rs: null, sc: 0, top: 100, vpk: 0, same: [], peers: 0, med: 0,
+    // Unscored tabs carry no quality, game, warning or option-list data, which keeps /desk.json small.
+    return { ...d, sec, rs: null, sc: 0, top: 100, vpk: 0, same: [], peers: 0, med: 0, q: [], qs: '', flags: [], games: [], parts: [],
+      ...(d.options ? { options: { count: d.options.count, chosen: d.options.chosen, others: [], titleMismatch: false } } : {}),
       g: sec === 'nogpu' ? (i.byoGpu ? 'No graphics card (add your own)' : ig && !/integrated|on-?board/i.test(ig) ? 'Built-in ' + ig.replace(/^AMD\s+/i, '').replace(/\s+Graphics$/i, ' graphics') : 'Built-in graphics') : (i.gpu || hint),
       ...(sec === 'nogpu' ? { igTier: i.byoGpu ? 'none' : BUILT_IN_TIER(ig || '') } : {}), miss: missing };
   });

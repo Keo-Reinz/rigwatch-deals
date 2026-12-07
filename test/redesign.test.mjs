@@ -130,7 +130,8 @@ test('v6 home build includes compact deal data and server-rendered sections and 
   assert.match(html, /<footer class="foot"[\s\S]*?<span id="bigWord">RIGWATCH<\/span>/);
   assert.equal([...html.matchAll(/class="step"/g)].length, 4, 'the score story has four server-rendered steps');
   const renderedCards = [...html.matchAll(/<article\b[^>]*\bdata-deal(?:\s|=)[^>]*>/g)].map(([tag]) => tag);
-  assert.equal(renderedCards.length, desk.length, 'every compact deal remains in the home HTML');
+  const usedDesk = JSON.parse(await fs.readFile('dist/desk-used.json', 'utf8'));
+  assert.equal(renderedCards.length, desk.length + usedDesk.length, 'every compact deal remains in the home HTML');
   assert.ok(renderedCards.filter(tag => !/\shidden(?:\s|=|>)/.test(tag)).length <= 24, 'at most 24 cards are initially visible');
   assert.ok(renderedCards.some(tag => /\shidden(?:\s|=|>)/.test(tag)), 'cards after the first page are server-rendered hidden');
   assert.ok(await fs.stat('dist/vendor/gsap.min.js'));

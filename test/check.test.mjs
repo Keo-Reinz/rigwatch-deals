@@ -7,7 +7,7 @@ import { compactDeal, compactDeals } from '../src/desk-data.mjs';
 
 test('shared compact helper preserves the existing compact desk record', async () => {
   const data = JSON.parse(await fs.readFile('data/deals.json', 'utf8'));
-  const candidate = data.items.find(item => item.gpu && item.specs?.gpu && item.specs?.cpu);
+  const candidate = data.items.find(item => (item.section || 'full') === 'full' && item.gpu && item.specs?.gpu && item.specs?.cpu);
   assert.ok(candidate, 'fixture data contains a complete deal');
   const originalProjection = compactDeals([candidate])[0];
   assert.deepEqual(compactDeal(candidate), originalProjection);

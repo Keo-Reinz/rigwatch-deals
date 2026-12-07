@@ -49,6 +49,21 @@ try {
   const why = {};
   for (const item of decorated) for (const r of normaliseItem(item, now).excludeReasons) why[r] = (why[r] || 0) + 1;
   const sections = {}; for (const item of normal) sections[item.section] = (sections[item.section] || 0) + 1;
+  // Counts only: what happened to the full-spec PCs listed after the previous refresh.
+  {
+    const rawById = new Map(decorated.map(item => [item.itemId, item])), keptIds = new Set(normal.map(item => item.id));
+    const before = (previous.items || []).filter(item => (item.section || 'full') === 'full');
+    const fate = { kept: 0, notReturned: 0, droppedAsRepeat: 0, excluded: {} };
+    for (const item of before) {
+      const raw = rawById.get(item.id);
+      if (!raw) { fate.notReturned++; continue; }
+      if (keptIds.has(item.id)) { fate.kept++; continue; }
+      const reasons = normaliseItem(raw, now).excludeReasons;
+      if (!reasons.length) fate.droppedAsRepeat++;
+      for (const r of reasons) fate.excluded[r] = (fate.excluded[r] || 0) + 1;
+    }
+    console.log(`Previously listed full-spec PCs (${before.length}): ${JSON.stringify(fate)}`);
+  }
   console.log(`Fetched ${raw.length} listings; kept ${normal.length} ${JSON.stringify(sections)}. Left out: ${JSON.stringify(why)}`);
   const history = await readJson('data/history.json').catch(() => []);
   const deals = scoreDeals(normal, history, now);

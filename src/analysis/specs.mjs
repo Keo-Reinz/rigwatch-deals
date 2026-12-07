@@ -46,7 +46,7 @@ export function findGpu(text, variantUnconfirmed = false) {
     if (!GPUS[key] && m[4]) key = key.replace(' super', '');
     push(key, m.index, m.index + m[0].length);
   }
-  for (const m of t.matchAll(/\b(?:Radeon\s+)?RX\s?-?(\d{4})\s?(XTX|XT|GRE)?(?![\d])/gi)) {
+  for (const m of t.matchAll(/\b(?:Radeon\s+)?RX\s?-?(\d{3,4})\s?(XTX|XT|GRE)?(?![\d])/gi)) {
     let key = `rx ${m[1]}`; if (m[2]) key += ' ' + m[2].toLowerCase();
     push(key, m.index, m.index + m[0].length);
   }
@@ -100,7 +100,7 @@ export function findCpu(text) {
       : [base + (suffix.startsWith('K') ? 'k' : suffix === 'F' ? 'f' : ''), base + (suffix.startsWith('K') ? 'k' : ''), base, base + 'k'];
     return resolveCpu(keys, `Core i${tier}-${m[2]}${suffix}`);
   }
-  m = t.match(/\b(?:AMD\s+)?(?:Ryzen|R)\s?([3579])?\s?-?([4-9]\d{3})(HX3D|X3D2|X3D|HX|HS|H|U|XT|X|GT|G|F)?\b/i) || t.match(/\b()([5-9]\d{3})(X3D2?)\b/i);
+  m = t.match(/\b(?:AMD\s+)?(?:Ryzen|R)\s?([3579])?\s?-?([4-9]\d{3})(HX3D|X3D2|X3D|HX|HS|H|U|XT|X|GT|G|F)?\b/i) || t.match(/(?<!\b(?:RX|RTX|GTX)\s?-?)\b()([5-9]\d{3})(X3D2?|X)\b/i); // a bare "7600X" or "9800X3D" is a Ryzen
   if (m) {
     const suffix = (m[3] || '').toUpperCase();
     const tier = m[1] || guessRyzenTier(m[2]);

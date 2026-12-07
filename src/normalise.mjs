@@ -1,4 +1,5 @@
 import { normaliseState } from './locate.mjs';
+import { GPUS } from './analysis/parts-data.mjs';
 
 const GPU_PATTERNS = [
   ['RTX 5090', /RTX\s*5090/i], ['RTX 5080', /RTX\s*5080/i], ['RTX 5070 Ti', /RTX\s*5070\s*TI/i], ['RTX 5070', /RTX\s*5070(?!\s*TI)/i], ['RTX 5060 Ti', /RTX\s*5060\s*TI/i], ['RTX 5060', /RTX\s*5060(?!\s*TI)/i], ['RTX 5050', /RTX\s*5050/i],
@@ -23,6 +24,9 @@ export function normaliseItem(item, now = new Date()) {
     : /\bquad\b|\b(?:[4-9]th|1[01]th)\s*gen|\bi[3579][\s-]?(?:[4-9]\d{3}|1[01]\d{3})\b|ryzen\s*[3579]\s*[1-4]\d{3}\b/i.test(details)
       || /\b(?:[4-9]th|1[01]th)\s*gen|\bi[3579][\s-]?(?:[4-9]\d{3}|1[01]\d{3})\b|ryzen\s*[3579]\s*[1-4]\d{3}\b/i.test(parsed.cpu?.name || '');
   const modernCpu = /core\s+ultra|\b1[2-4]th\s*gen|\bi[3579][\s-]?1[2-4]\d{3}/i.test(details) || !!parsed.cpu;
+  // A processor family without the model ("Ryzen 5", "Core i7") is accepted only alongside a 2020-or-newer graphics card.
+  // The card then shows "Ryzen 5 (model not listed)" and the parts score counts it as not stated.
+  const familyOnly = !modernCpu && /\b(?:ryzen\s*[579]|core\s*i[579]|core\s*ultra\s*[579])\b/i.test(details) && (GPUS[parsed.gpu?.key]?.year || 0) >= 2020;
   const knownBuilder = /lenovo|legion|\bloq\b|\bhp\b|omen|victus|dell|alienware|asus|\brog\b|\bmsi\b|gigabyte|aorus|acer|predator|nitro|centre com|aftershock|\bple\b/i.test(details);
   // No eBay member data is kept: known stores show their store name, everyone else shows a generic label.
   const seller = 'eBay seller';
@@ -48,7 +52,7 @@ export function normaliseItem(item, now = new Date()) {
   if (amount(item) < 800 || amount(item) > 6000) reasons.push('outside price range');
   if (!gpu) reasons.push('unknown GPU');
   if (oldCpu) reasons.push('old CPU');
-  else if (!modernCpu && !knownBuilder && !item._fakeStore) reasons.push('CPU not stated');
+  else if (!modernCpu && !familyOnly && !knownBuilder && !item._fakeStore) reasons.push('CPU not stated');
   if (!store && !(percentage >= 98 && feedbackCount >= 100)) reasons.push('seller below threshold');
   const itemLocation = item.itemLocation || {};
   const location = { city: String(itemLocation.city || '').trim(), state: normaliseState(itemLocation.stateOrProvince), postcode: String(itemLocation.postalCode || '').trim() };

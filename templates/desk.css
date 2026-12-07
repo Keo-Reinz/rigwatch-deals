@@ -1186,3 +1186,57 @@ html[data-theme="light"] .gpu-pick select option{background:#fff}
 .cond-badge.cond-open-box{color:#a58bff;background:rgba(165,139,255,.1);border-color:rgba(165,139,255,.35)}
 .bd-main .cond-badge{align-self:flex-start}
 @media (min-width:721px){.sec-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* Radar | Map switch and the map of where PCs are sold */
+.rp-views{position:absolute;top:14px;right:18px;z-index:4;display:inline-flex;padding:3px;border:1px solid var(--line-2);border-radius:999px;background:var(--glass-hi,rgba(255,255,255,.04))}
+.rp-views button{border:0;border-radius:999px;background:transparent;color:var(--text-2);font:600 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;cursor:pointer}
+.rp-views button[aria-selected=true]{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 45%,transparent)}
+.radar-panel .rp-head{padding-right:150px}
+.radar-panel.is-map :is(.radar-near,#radarNote,.radar-stage,.radar-controls,#sweepRead,.rp-foot){display:none!important}
+.map-stage{position:relative;width:min(100%,620px);aspect-ratio:790/690;margin:6px auto 14px;border-radius:18px;overflow:hidden;background:radial-gradient(80% 70% at 60% 45%,color-mix(in srgb,var(--accent) 7%,transparent),transparent 70%)}
+.map-stage[hidden]{display:none}
+.m-svg{display:block;width:100%;height:100%;cursor:grab;user-select:none;-webkit-user-select:none}
+.m-svg:active{cursor:grabbing}
+.m-svg :is(line,path){vector-effect:non-scaling-stroke}
+.m-grat line{stroke:var(--line);stroke-width:1;stroke-dasharray:2 5}
+.m-land{fill:color-mix(in srgb,var(--accent) 7%,transparent)}
+.m-half{fill:color-mix(in srgb,var(--accent) 34%,transparent)}
+.m-states path{fill:url(#mHalf);stroke:color-mix(in srgb,var(--accent) 50%,transparent);stroke-width:1;stroke-linejoin:round;transition:filter .2s}
+.m-states [data-st=NSW],.m-states [data-st=SA],.m-states [data-st=NT]{fill-opacity:.62}
+.m-states [data-st=ACT]{fill-opacity:1}
+.m-states path.hot{filter:brightness(1.5) saturate(1.2)}
+.m-city circle{fill:var(--bg);stroke:var(--text-3);stroke-width:1.2}
+.m-city text{font:500 10px/1 var(--mono);fill:var(--text-3);letter-spacing:.02em;pointer-events:none}
+.m-st-name{font:700 15px/1 var(--display,var(--font));letter-spacing:.28em;fill:color-mix(in srgb,var(--text) 26%,transparent);pointer-events:none}
+.m-loose{cursor:pointer}.m-loose rect{fill:var(--panel,#0d1418);stroke:var(--line-2)}.m-loose text{font:500 9.5px/1 var(--mono);fill:var(--text-2)}
+.m-loose:hover rect,.m-loose:focus rect{stroke:var(--accent)}
+.m-dot{cursor:pointer;outline:none}
+.m-dot circle:not(.m-halo){fill:var(--accent);stroke:color-mix(in srgb,var(--bg) 70%,transparent);stroke-width:1.5}
+.m-dot .m-halo{fill:var(--accent);opacity:.14;transition:opacity .2s}
+.m-dot.one circle:not(.m-halo){fill:color-mix(in srgb,var(--accent) 80%,#fff)}
+.m-dot.one .m-halo{animation:mPulse 2.6s ease-out infinite}
+.m-dot:hover .m-halo,.m-dot:focus .m-halo,.m-dot.on .m-halo{opacity:.38}
+.m-dot.on circle:not(.m-halo){stroke:var(--text);stroke-width:2}
+.m-dot text{font:700 11px/1 var(--mono);fill:var(--accent-ink,#04130c);pointer-events:none}
+.m-dot .m-name{font:600 11px/1 var(--font);fill:var(--text);paint-order:stroke;stroke:var(--bg);stroke-width:3px;text-anchor:start}
+@keyframes mPulse{0%{opacity:.32;transform:scale(.6)}100%{opacity:0;transform:scale(1.6)}}
+@media (prefers-reduced-motion:reduce){.m-dot.one .m-halo{animation:none}}
+.m-ctl{position:absolute;top:10px;left:10px;display:flex;flex-direction:column;gap:4px}
+.m-ctl button{width:30px;height:30px;border:1px solid var(--line-2);border-radius:8px;background:color-mix(in srgb,var(--panel,#0d1418) 85%,transparent);color:var(--text);font:600 15px/1 var(--mono);cursor:pointer}
+.m-ctl button:hover{border-color:var(--accent);color:var(--accent)}
+.m-hint{position:absolute;left:12px;bottom:10px;font:500 10.5px/1.3 var(--mono);color:var(--text-3);pointer-events:none}
+.m-list{position:absolute;top:8px;right:10px;bottom:10px;width:min(300px,82%);display:flex;flex-direction:column;border:1px solid var(--line-2);border-radius:14px;background:color-mix(in srgb,var(--panel,#0d1418) 94%,transparent);backdrop-filter:blur(10px);box-shadow:0 18px 40px rgba(0,0,0,.35);overflow:hidden}
+.m-list[hidden]{display:none}
+.m-list header{display:flex;align-items:center;gap:8px;padding:10px 10px 10px 14px;border-bottom:1px solid var(--line)}
+.m-list header b{flex:1;min-width:0;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m-list header span{font:500 11px/1 var(--mono);color:var(--text-3)}
+.m-list header button{border:0;background:transparent;color:var(--text-2);font-size:20px;line-height:1;cursor:pointer;padding:0 4px}
+.m-list ol{list-style:none;margin:0;padding:6px;overflow:auto}
+.m-list li button{display:grid;gap:3px;width:100%;text-align:left;border:0;border-radius:10px;background:transparent;color:var(--text);padding:9px 10px;cursor:pointer}
+.m-list li button:hover,.m-list li button:focus-visible{background:color-mix(in srgb,var(--accent) 9%,transparent)}
+.m-list li b{color:var(--accent);font-size:13px}
+.m-list .m-t{font-size:12.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.m-list small{font-size:11px;color:var(--text-3)}
+@media (max-width:760px){.radar-panel .rp-head{padding-right:16px;padding-top:52px}.rp-views{left:16px;right:auto}.m-list{left:8px;right:8px;top:auto;width:auto;height:62%}.m-hint{display:none}}
+.radar-panel.is-map .map-stage{margin-top:22px}
+@media (max-width:760px){.radar-panel.is-map #radarSub{display:block;margin-top:4px}.radar-panel.is-map .map-stage{margin-top:8px}}

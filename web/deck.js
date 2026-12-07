@@ -219,7 +219,7 @@ function initRadar() {
     if (hover) { ctx.strokeStyle = '#edf3f8'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(hover.x, hover.y, 9, 0, TAU); ctx.stroke(); ctx.setLineDash([3, 4]); ctx.strokeStyle = 'rgba(237,243,248,.35)'; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(hover.x, hover.y); ctx.stroke(); ctx.setLineDash([]); }
     ctx.fillStyle = '#3df5a7'; ctx.shadowColor = '#3df5a7'; ctx.shadowBlur = 14; ctx.beginPath(); ctx.arc(cx, cy, 3.5, 0, TAU); ctx.fill(); ctx.shadowBlur = 0;
     const deg = Math.round(((sweep + Math.PI / 2) % TAU + TAU) % TAU / TAU * 360);
-    if (near) { $('#radarTitle').textContent=`Nearby radar · ${nearRadius===4000?'Australia':nearRadius.toLocaleString('en-AU')+' km'} · ${visibleCount} PCs`; $('#radarSub').textContent=''; $('#radarNote').hidden=false; $('#radarNote').textContent=beyondCount?`${beyondCount} more PCs are beyond this radius. Zoom out to see them.`:'Showing all PCs with a clear location in range.'; $('#radarMode').hidden=false; $('#radarMode').textContent='Deal radar'; $('#radarZoomIn').hidden=false; $('#radarZoomOut').hidden=false; $('#radarZoomIn').disabled=nearRadius===25; $('#radarZoomOut').disabled=nearRadius===4000; $('#sweepRead').textContent=`${visibleCount} PCs nearby`; }
+    if (panel.classList.contains('is-map')) { /* the map owns the header */ } else if (near) { $('#radarTitle').textContent=`Nearby radar · ${nearRadius===4000?'Australia':nearRadius.toLocaleString('en-AU')+' km'} · ${visibleCount} PCs`; $('#radarSub').textContent=''; $('#radarNote').hidden=false; $('#radarNote').textContent=beyondCount?`${beyondCount} more PCs are beyond this radius. Zoom out to see them.`:'Showing all PCs with a clear location in range.'; $('#radarMode').hidden=false; $('#radarMode').textContent='Deal radar'; $('#radarZoomIn').hidden=false; $('#radarZoomOut').hidden=false; $('#radarZoomIn').disabled=nearRadius===25; $('#radarZoomOut').disabled=nearRadius===4000; $('#sweepRead').textContent=`${visibleCount} PCs nearby`; }
     else { $('#radarTitle').textContent='Deal radar'; $('#radarSub').textContent='closer to the centre = better deal'; $('#radarNote').hidden=true; $('#radarMode').hidden=!window.rwNearbyState?.location; $('#radarMode').textContent='Nearby radar'; $('#radarZoomIn').hidden=true; $('#radarZoomOut').hidden=true; if (frameNo++ % 6 === 0) $('#sweepRead').textContent = `SWEEP ${String(deg).padStart(3, '0')}° · ${D.length} PCs`; }
     if (!reduced) requestAnimationFrame(frame);
   }
@@ -442,3 +442,28 @@ function initMotion(story) {
 initShader();
 initRadar();
 initMotion(initScoreStory());
+
+// Radar | Map switch: the map shows where every PC in the catalogue is sold.
+import('./au-map.js').then(({ initMap }) => {
+  const panel = $('#radarPanel'), stage = $('#mapStage');
+  if (!panel || !stage) return;
+  const getDeals = async () => {
+    const load = url => fetch(url).then(r => r.ok ? r.json() : []).catch(() => []);
+    const [main, used] = await Promise.all([load('/desk.json'), load('/desk-used.json')]);
+    return [...main, ...used];
+  };
+  const map = initMap(stage, getDeals, { onOpen: slug => window.rwOpenDeal ? window.rwOpenDeal(slug) : (location.href = '/deal/' + slug + '/') });
+  const title = $('#radarTitle').textContent, sub = $('#radarSub').textContent;
+  $$('.rp-views [data-view]', panel).forEach(b => b.addEventListener('click', async () => {
+    const isMap = b.dataset.view === 'map';
+    $$('.rp-views [data-view]', panel).forEach(x => x.setAttribute('aria-selected', String(x === b)));
+    panel.classList.toggle('is-map', isMap);
+    stage.hidden = !isMap;
+    if (isMap) {
+      $('#radarTitle').textContent = 'Where they’re sold';
+      $('#radarSub').textContent = 'loading…';
+      const n = await map.show();
+      $('#radarSub').textContent = `${n.placed} PCs in ${n.suburbs} suburbs`;
+    } else { $('#radarTitle').textContent = title; $('#radarSub').textContent = sub; }
+  }));
+});

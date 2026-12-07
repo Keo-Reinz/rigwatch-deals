@@ -6,6 +6,7 @@ import { performanceBands } from './analysis/performance.mjs';
 import { readJson, root, siteConfig } from './util.mjs';
 import { compactDeals, compactExtras, deskSummary, hiddenLowRam } from './desk-data.mjs';
 import { homeDesk, dealDesk, listDesk, boxingDayDesk, checkPage } from './desk-page.mjs';
+import { mapPage } from './map-page.mjs';
 import { page, homePage, gpuPage, budgetPage, calculators, aboutPage, privacyPage, notFoundPage, dealCard, dealSlug, esc } from './render.mjs';
 import { buildGamePages, gamePageUrls, gamesHub } from './game-pages.mjs';
 import { aiModelsPage, AI_PAGE_URL } from './ai-pages.mjs';
@@ -43,7 +44,7 @@ tiers = Object.keys(summary.tiers);
 await write('site.css', css);
 for (const asset of ['favicon.png','apple-touch-icon.png']) await fs.copyFile(path.join(root,'web/assets',asset),path.join(output,asset));
 await fs.mkdir(path.join(output,'assets'),{recursive:true}); await fs.copyFile(path.join(root,'web/assets/logo.svg'),path.join(output,'assets/logo.svg'));
-for (const asset of ['site.js','desk.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','au-map.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
+for (const asset of ['site.js','desk.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','au-map.js','map-page.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
 await fs.cp(path.join(root, 'web/vendor'), path.join(output, 'vendor'), { recursive: true });
 await fs.cp(path.join(root, 'src/analysis'), path.join(output, 'analysis'), { recursive: true, filter: async source => (await fs.stat(source)).isDirectory() || source.endsWith('.mjs') });
 await write('deals.json', JSON.stringify(data.items.map(item => ({
@@ -85,8 +86,9 @@ await write('guide/index.html',page('Find me a PC',guideBody,siteConfig.siteUrl,
 await write('watchlist/index.html',page('Watch list','<h1>Your watch list</h1><p>Saved only in this browser.</p><div id="watch-items"></div>',siteConfig.siteUrl,'/watchlist/'));
 await write('compare/index.html',page('Compare PCs','<h1>Compare shortlist</h1><p>Choose up to three deals using Compare on the cards. Saved in this browser.</p><div id="compare-items"></div>',siteConfig.siteUrl,'/compare/'));
 await write('check/index.html', checkPage(siteConfig.siteUrl));
+if (!comingSoon) await write('map/index.html', mapPage({ deals, extras, used, summary, base: siteConfig.siteUrl }));
 await write('404.html', notFoundPage(siteConfig.siteUrl));
-const urls = ['/', ...(comingSoon ? [] : ['/boxing-day/']), '/calculators/', '/calculators/psu/', '/calculators/monitor/', '/about/', '/privacy/','/guide/','/watchlist/','/compare/','/check/', ...tiers.map(t => `/gpu/${encodeURIComponent(t.toLowerCase().replaceAll(' ', '-'))}/`), ...gamePageUrls(gamePages), AI_PAGE_URL, ...(comingSoon ? [] : bands.map(b => `/budget/${b[0]}/`)),...deals.map(d=>`/deal/${d.slug}/`)];
+const urls = ['/', ...(comingSoon ? [] : ['/boxing-day/']), '/calculators/', '/calculators/psu/', '/calculators/monitor/', '/about/', '/privacy/','/guide/','/watchlist/','/compare/','/check/', ...(comingSoon ? [] : ['/map/']), ...tiers.map(t => `/gpu/${encodeURIComponent(t.toLowerCase().replaceAll(' ', '-'))}/`), ...gamePageUrls(gamePages), AI_PAGE_URL, ...(comingSoon ? [] : bands.map(b => `/budget/${b[0]}/`)),...deals.map(d=>`/deal/${d.slug}/`)];
 await write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(url => `<url><loc>${siteConfig.siteUrl}${url}</loc></url>`).join('')}</urlset>\n`);
 // Google Search Console ownership file. Keep it, or the site loses verification.
 await write('google3d719f88d22f606e.html', 'google-site-verification: google3d719f88d22f606e.html');

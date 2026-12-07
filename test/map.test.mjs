@@ -27,3 +27,14 @@ test('the home page has the Radar | Map switch and ships the map script', () => 
   assert.match(html, /id="mapStage"/);
   assert.ok(fs.existsSync(new URL('../dist/au-map.js', import.meta.url)));
 });
+
+test('the full map page is built, linked and listed in the sitemap', () => {
+  const page = fs.readFileSync(new URL('../dist/map/index.html', import.meta.url), 'utf8');
+  assert.match(page, /id="mpMap"/);
+  assert.match(page, /data-panel/); // PCs open in the breakdown panel without leaving the map
+  assert.ok(!/function panelShell/.test(page));
+  assert.ok(fs.existsSync(new URL('../dist/map-page.js', import.meta.url)));
+  assert.match(fs.readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8'), /\/map\/<\/loc>/);
+  assert.match(fs.readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8'), /href="\/map\/"/);
+  for (const p of ['boxing-day/index.html', 'gpu/rtx-5060/index.html']) assert.ok(!/function panelShell/.test(fs.readFileSync(new URL('../dist/' + p, import.meta.url), 'utf8')), p);
+});

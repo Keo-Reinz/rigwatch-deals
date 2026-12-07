@@ -20,7 +20,7 @@ export function homeDesk(deals, summary, base, extras = []) {
 export function dealDesk(d, deals, summary, base) {
   const byId = Object.fromEntries(deals.map(x => [x.id, x]));
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> / ${d.sec ? `<a href="/?sec=${d.sec}#all">${d.sec === 'nogpu' ? 'PCs without a graphics card' : d.sec === 'used' ? 'Used and refurbished PCs' : 'PCs with vague specs'}</a>` : `<a href="/gpu/${gpuSlug(d.g)}/">${esc(d.g)} PCs</a>`}</nav>
-<article class="deal-file panel" style="--acc:${gpuColour(d.g)}"><p class="eyebrow">${icon(d.known ? 'store' : 'tag', 13)} ${esc(d.seller)} · eBay Australia</p><h1>${esc(d.t)}</h1>${breakdown(d, { byId }, { mode: 'static' })}</article>${panelShell}`;
+<article class="deal-file panel" style="--acc:${gpuColour(d.g)}"><p class="eyebrow">${icon(d.known ? 'store' : 'tag', 13)} ${esc(d.seller)} · eBay Australia</p><h1>${esc(d.t)}</h1>${breakdown(d, { byId }, { mode: 'static' })}</article>${panelShell()}`;
   return shell({ title: d.t, body, base, path: dealHref(d), description: d.sec && d.sec !== 'used' ? `${d.t}: ${money(d.p)} from a reliable Australian eBay seller. ${d.sec === 'nogpu' ? 'No graphics card included.' : 'The listing doesn’t name every main part.'}` : `${d.t}: ${money(d.p)}, deal score ${d.sc}/100. What you get, what the parts would cost and how it compares with other ${d.g} PCs in Australia.`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-deal' });
 }
 
@@ -68,7 +68,7 @@ export function listDesk({ title, intro, list, deals, summary, base, path, label
   const ordered = [...list].sort((a, b) => b.sc - a.sc || a.p - b.p);
   const g = guide(ordered, label, summary, base);
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a></nav><section class="title-row"><div><p class="eyebrow live"><i></i>${ordered.length} PC${ordered.length === 1 ? '' : 's'} · eBay Australia · updated every 30 minutes</p><h1>${esc(heading || title)}</h1></div><p class="muted">${esc(intro)}</p></section>
-${g.html}<section class="deals is-list" aria-label="Deals"><div class="grid" id="deal-grid">${ordered.map(card).join('') || '<p class="muted">No PCs here right now. Deals are checked every 30 minutes.</p>'}</div></section>${faqHtml(g.faq)}${ordered.length ? schema(ordered, g.faq, base, title) : ''}${panelShell}`;
+${g.html}<section class="deals is-list" aria-label="Deals"><div class="grid" id="deal-grid">${ordered.map(card).join('') || '<p class="muted">No PCs here right now. Deals are checked every 30 minutes.</p>'}</div></section>${faqHtml(g.faq)}${ordered.length ? schema(ordered, g.faq, base, title) : ''}${panelShell()}`;
   return shell({ title, body, base, path, description: intro, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
 }
 
@@ -105,7 +105,7 @@ ${g.html}
 <section class="panel" style="--acc:#a58bff"><p class="eyebrow">${icon('shield', 13)} Spotting a fake discount</p><ul class="signs-list"><li class="warn">The "was" price is often a price the PC never sold at. Check the price we recorded earlier in December instead.</li><li class="warn">A big percentage off can still be above the typical price for that graphics card. Compare it with the table above.</li><li class="good">A genuine deal costs less than its parts, or close to it. Every PC here shows its parts value.</li></ul></section>
 <section class="panel" style="--acc:#4cc9ff"><p class="eyebrow">${icon('trophy', 13)} Best deal at every budget</p><div class="grid">${perBand.map(([slug, label, d]) => `<div class="band-pick"><a class="band-h" href="/budget/${slug}/">${esc(label)} →</a>${card(d)}</div>`).join('')}</div></section>
 <section class="deals is-list" aria-label="Top deals"><h2 class="pane-h">Top ${Math.min(12, ordered.length)} deals right now</h2><div class="grid" id="deal-grid">${ordered.slice(0, 12).map(card).join('')}</div><a class="btn more" href="/#all">See all ${deals.length} PCs</a></section>
-${faqHtml(g.faq)}${schema(ordered, g.faq, base, title)}${panelShell}`;
+${faqHtml(g.faq)}${schema(ordered, g.faq, base, title)}${panelShell()}`;
   return shell({ title, body, base, path: '/boxing-day/', description: `Boxing Day ${year} gaming PC deals in Australia, with real price drops measured every 30 minutes. See which sale prices are actually lower before you buy.`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
 }
 

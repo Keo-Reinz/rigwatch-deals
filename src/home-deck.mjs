@@ -319,7 +319,7 @@ export function homeDeck(deals, summary, base, extras = [], tickerMarkup) {
   <form class="search" id="search" action="/#all" role="search"><label class="sr-only" for="query">Search PCs</label>${icon('search', 16)}<input id="query" type="search" name="q" autocomplete="off" placeholder="Try 5070 under 3500 or x3d 32gb" aria-label="Search PCs"><kbd>/</kbd></form>
   <div class="status"><span class="pulse"></span><span><b>Checked ${checked}</b><small>next check within 30 minutes</small></span></div>
   <nav class="nav site-nav" id="site-nav" aria-label="Main navigation">
-    <a class="btn btn-accent" href="#all">Find a PC</a><a href="#score">How we score</a><a href="/check/">Check a listing</a>
+    <a class="btn btn-accent" href="#all">Find a PC</a><a href="#score">How we score</a><a href="/map/">Map</a><a href="/check/">Check a listing</a>
     <a href="/compare/">Compare <span class="count" id="compare-count">0</span></a><a href="/watchlist/">Watch list <span class="count" id="watch-count">0</span></a>
     <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme">${icon('clock', 15)}</button>
   </nav><button class="menu-btn icon-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-menu><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>

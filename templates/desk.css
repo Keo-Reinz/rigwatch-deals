@@ -1241,11 +1241,25 @@ html[data-theme="light"] .gpu-pick select option{background:#fff}
 .radar-panel.is-map .map-stage{margin-top:22px}
 @media (max-width:760px){.radar-panel.is-map #radarSub{display:block;margin-top:4px}.radar-panel.is-map .map-stage{margin-top:8px}}
 
-/* Full map page */
-.mpg-head{margin:8px 0 22px}.mpg-head h1{margin:6px 0 8px}.mpg-head .sub{max-width:760px;color:var(--text-2)}
-.mpg{display:grid;grid-template-columns:250px minmax(0,1fr) 360px;gap:16px;align-items:start;margin-bottom:40px}
-.mpg-side,.mpg-list,.mpg-mapwrap{border:1px solid var(--line-2);border-radius:18px;background:var(--glass,rgba(10,16,20,.7))}
-.mpg-side{display:grid;gap:16px;padding:16px;position:sticky;top:84px}
+/* Full map page: the map is the page (like a weather map), panels float over it */
+.is-map-page{overflow:hidden;overscroll-behavior:none}
+.is-map-page :is(.site-footer,.scroll-progress){display:none}
+.is-map-page main.wrap{max-width:none;width:auto;margin:0;padding:0}
+.mpg{position:fixed;left:0;right:0;bottom:0;top:var(--mpg-top,104px);z-index:1;overflow:hidden}
+.mpg-map.map-stage{position:absolute;inset:0;width:auto;max-width:none;max-height:none;aspect-ratio:auto;margin:0;border-radius:0;
+  background:radial-gradient(60% 70% at 50% 50%,color-mix(in srgb,var(--accent) 6%,transparent),transparent 75%),var(--bg,#06080b)}
+.mpg-map .m-states{filter:drop-shadow(0 0 22px color-mix(in srgb,var(--accent) 22%,transparent))}
+.mpg-map .m-states path{stroke:color-mix(in srgb,var(--accent) 62%,transparent);stroke-width:1.2}
+.mpg-map .m-land{fill:color-mix(in srgb,var(--accent) 11%,var(--bg,#06080b))}.mpg-map .m-half{fill:color-mix(in srgb,var(--accent) 30%,transparent)}.mpg-map .m-grat line{stroke:color-mix(in srgb,var(--line) 70%,transparent)}
+.mpg-map .m-ctl{top:auto;left:auto;right:calc(min(370px,34vw) + 32px);bottom:18px}
+.mpg-map .m-ctl button{width:36px;height:36px;font-size:17px;border-radius:10px;backdrop-filter:blur(10px)}
+.mpg-map .m-hint{left:50%;transform:translateX(-50%);bottom:18px;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,var(--panel,#0d1418) 70%,transparent);backdrop-filter:blur(8px)}
+.mpg-float{position:absolute;z-index:3;border:1px solid var(--line-2);border-radius:16px;background:color-mix(in srgb,var(--panel,#0d1418) 86%,transparent);backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 20px 50px rgba(0,0,0,.42)}
+.mpg-side{top:16px;left:16px;width:272px;max-height:calc(100% - 32px);overflow:auto;padding:16px;display:grid;gap:14px;align-content:start;scrollbar-width:thin}
+.mpg-head{position:relative}.mpg-head h1{margin:0 0 6px;font-size:17px;line-height:1.25;letter-spacing:-.01em}
+.mpg-head p{margin:0;font-size:12px;line-height:1.45;color:var(--text-3)}
+.mpg-x{display:none;position:absolute;top:-6px;right:-6px;border:0;background:transparent;color:var(--text-2);font-size:24px;line-height:1;padding:4px 8px;cursor:pointer}
+.mpg-chip{display:none}
 .mpg-go label,.mpg-secs legend,.mpg-field{font:600 11px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
 .mpg-go-row{display:flex;gap:6px;margin-top:6px}
 .mpg-go input,.mpg-field select,.mpg-list select{width:100%;min-width:0;border:1px solid var(--line-2);border-radius:10px;background:var(--glass-hi,rgba(255,255,255,.04));color:var(--text);padding:8px 10px;font:500 13px/1.3 var(--font);text-transform:none;letter-spacing:0}
@@ -1254,22 +1268,21 @@ html[data-theme="light"] .gpu-pick select option{background:#fff}
 .mpg-go small{display:block;margin-top:6px;font-size:11.5px;color:var(--text-3)}
 .mpg-secs{display:grid;gap:5px;border:0;margin:0;padding:0}
 .mpg-secs legend{margin-bottom:6px}
-.mpg-secs button{display:flex;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--text-2);padding:8px 10px;font:500 13px/1.2 var(--font);cursor:pointer;text-align:left}
+.mpg-secs button{display:flex;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--text-2);padding:7px 10px;font:500 13px/1.2 var(--font);cursor:pointer;text-align:left}
 .mpg-secs button b{font:600 11px/1.2 var(--mono);color:var(--text-3)}
 .mpg-secs button[aria-pressed=true]{border-color:color-mix(in srgb,var(--accent) 50%,transparent);background:color-mix(in srgb,var(--accent) 10%,transparent);color:var(--text)}
 .mpg-secs button[aria-pressed=true] b{color:var(--accent)}
 .mpg-field{display:grid;gap:6px}
-.mpg-note{margin:0;font-size:12px;color:var(--text-3);line-height:1.45}
-.mpg-mapwrap{padding:10px;position:sticky;top:84px}
-.mpg-map.map-stage{width:100%;max-width:none;max-height:calc(100vh - 120px);margin:0 auto;aspect-ratio:790/690}
-.mpg-list{display:flex;flex-direction:column;max-height:calc(100vh - 100px);position:sticky;top:84px;overflow:hidden}
-.mpg-list header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.mpg-note{margin:0;font-size:11.5px;color:var(--text-3);line-height:1.45}
+.mpg-list{top:16px;right:16px;bottom:16px;width:min(370px,34vw);display:flex;flex-direction:column;overflow:hidden}
+.mpg-list header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);position:relative}
 .mpg-list header div{display:grid;gap:2px;min-width:0}
 .mpg-list header b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mpg-list header select{width:auto;padding:6px 8px;font-size:12px}
-#mpBack{justify-self:start;border:0;background:none;color:var(--accent);font:600 12px/1.4 var(--font);padding:0;cursor:pointer}
+.mpg-grab{display:none}
+#mpBack{justify-self:start;border:0;background:transparent;color:var(--accent);font-size:12px;padding:0;cursor:pointer}
 #mpBack[hidden]{display:none}
-.mpg-list ol{list-style:none;margin:0;padding:6px;overflow:auto}
+.mpg-list ol{list-style:none;margin:0;padding:6px;overflow:auto;flex:1;scrollbar-width:thin}
 .mpg-list li>button{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:center;width:100%;border:0;border-radius:12px;background:transparent;color:var(--text);padding:8px;text-align:left;cursor:pointer}
 .mpg-list li>button:hover,.mpg-list li>button:focus-visible{background:color-mix(in srgb,var(--accent) 9%,transparent)}
 .mpg-list img,.mpg-noimg{width:64px;height:48px;border-radius:8px;object-fit:cover;background:var(--panel-3,#1a242b);display:block}
@@ -1279,9 +1292,20 @@ html[data-theme="light"] .gpu-pick select option{background:#fff}
 .mpg-empty{padding:18px;color:var(--text-3);font-size:13px}
 .mpg-more{margin:0;padding:10px 14px;border-top:1px solid var(--line);font-size:12px;color:var(--text-3)}
 .mpg-more[hidden]{display:none}
-@media (max-width:1280px){.mpg{grid-template-columns:240px minmax(0,1fr)}.mpg-list{grid-column:1/-1;position:static;max-height:none}.mpg-list ol{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}}
-@media (max-width:860px){.mpg{grid-template-columns:1fr}.mpg-side,.mpg-mapwrap{position:static}.mpg-side{grid-template-columns:1fr 1fr}.mpg-go,.mpg-secs,.mpg-note{grid-column:1/-1}.mpg-secs{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.mpg-secs legend{grid-column:1/-1}.mpg-mapwrap{padding:6px}}
-@media (max-width:860px){.mpg-mapwrap{order:-1}}
+@media (max-width:1100px){.mpg-side{width:240px}.mpg-list{width:min(330px,36vw)}.mpg-map .m-ctl{right:calc(min(330px,36vw) + 32px)}.mpg-map .m-hint{display:none}}
+@media (max-width:760px){
+  .mpg-chip{display:block;position:absolute;z-index:4;top:10px;left:10px;border:1px solid var(--line-2);border-radius:999px;background:color-mix(in srgb,var(--panel,#0d1418) 88%,transparent);backdrop-filter:blur(10px);color:var(--text);font-weight:600;font-size:13px;padding:9px 16px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+  .mpg-side{display:none;top:8px;left:8px;right:8px;width:auto;max-height:calc(100% - 16px);z-index:6}
+  .mpg-side.is-open{display:grid}
+  .mpg-x{display:block}
+  .mpg-list{top:auto;left:8px;right:8px;bottom:8px;width:auto;height:34%;transition:height .25s ease}
+  .mpg-list.is-open{height:78%}
+  .mpg-list header{padding-top:18px}
+  .mpg-grab{display:block;position:absolute;inset:0 0 auto 0;height:18px;border:0;background:transparent;cursor:pointer}
+  .mpg-grab::after{content:"";position:absolute;left:50%;top:7px;width:38px;height:4px;margin-left:-19px;border-radius:4px;background:var(--line-2)}
+  .mpg-map .m-ctl{right:10px;top:10px;bottom:auto}
+  .mpg-map .m-ctl button{width:34px;height:34px}
+}
 
 /* Top bar search: one clean box (the input), no second frame around it from the older header design */
 .top .search{flex:1 1 auto;max-width:420px;height:auto;padding:0;margin-left:12px;border:0;border-radius:0;background:none;box-shadow:none;position:relative}

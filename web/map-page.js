@@ -20,7 +20,20 @@ const load = url => fetch(url).then(r => r.ok ? r.json() : []).catch(() => []);
 const getDeals = async () => { const [main, used] = await Promise.all([load('/desk.json'), load('/desk-used.json')]); return [...main, ...used]; };
 const passes = d => (!state.sec || (d.sec || 'full') === state.sec) && (!state.gpu || d.g === state.gpu) && (!state.max || d.p <= state.max);
 
-const map = initMap($('#mpMap'), getDeals, {
+// The map fills the space under the top bar; the floating panels' footprint keeps Australia in the open part.
+const stage = $('#mpMap'), side = $('#mpSide'), listBox = $('#mpList');
+const setTop = () => document.documentElement.style.setProperty('--mpg-top', `${Math.round($('#top')?.getBoundingClientRect().bottom || 0)}px`);
+setTop();
+function covered() {
+  const s = stage.getBoundingClientRect(), p = { l: 0, r: 0, t: 0, b: 0 };
+  const L = listBox.getBoundingClientRect();
+  if (L.width && L.width < s.width * 0.6) p.r = s.right - L.left + 12; else if (L.height) p.b = s.bottom - L.top + 8;
+  const S = side.getBoundingClientRect();
+  if (S.width && S.width < s.width * 0.6 && getComputedStyle(side).display !== 'none') p.l = S.right - s.left + 12; else p.t = 52;
+  return p;
+}
+const map = initMap(stage, getDeals, {
+  fill: covered,
   onOpen: open,
   onView: deals => { state.inView = deals; if (!state.picked) render(); },
   onPick: (title, deals) => { state.picked = { title, deals }; render(); },
@@ -91,5 +104,16 @@ $('#mpNear').addEventListener('click', () => {
     () => { $('#mpGoStatus').textContent = 'Location was not shared. Type a suburb or postcode instead.'; }, { maximumAge: 600000, timeout: 10000 });
 });
 
+// Phones: filters open over the map; the list is a sheet that grows when you tap its handle.
+const phone = () => matchMedia('(max-width: 760px)').matches;
+const setSide = open => { side.classList.toggle('is-open', open); $('#mpFiltersBtn').setAttribute('aria-expanded', String(open)); };
+$('#mpFiltersBtn').addEventListener('click', () => setSide(!side.classList.contains('is-open')));
+$('#mpSideClose').addEventListener('click', () => setSide(false));
+$('#mpGoForm').addEventListener('submit', () => { if (phone()) setSide(false); });
+$('#mpNear').addEventListener('click', () => { if (phone()) setSide(false); });
+$('#mpGrab').addEventListener('click', () => { const open = !listBox.classList.contains('is-open'); listBox.classList.toggle('is-open', open); $('#mpGrab').setAttribute('aria-expanded', String(open)); });
+addEventListener('resize', () => { setTop(); map.refit(); });
+
 await map.show();
+map.refit();
 applyFilters();

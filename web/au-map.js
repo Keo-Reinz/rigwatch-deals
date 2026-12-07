@@ -40,15 +40,20 @@ const MAX_ZOOM = 48;
 
 // Options: onOpen(slug) opens a PC; onPick(title, deals) replaces the built-in list (the full map page has its own);
 // onView(deals) hears which PCs are in view after every move.
-export function initMap(stage, getDeals, { onOpen, onPick, onView } = {}) {
+// fill(): the map fills its box (any shape) instead of a fixed frame; it returns the space panels cover on each side,
+// { l, r, t, b } in pixels, so Australia fits and centres in the open part.
+export function initMap(stage, getDeals, { onOpen, onPick, onView, fill } = {}) {
   let all = [], deals = [], filter = () => true, view = { s: 1, x: 0, y: 0 }, active = null, hot = null, built = false, anim = 0, viewTimer = 0;
+  // SW×SH: the drawing's size on screen. B places the W×H frame inside it. R: the open area, in frame units.
+  let SW = W, SH = H, B = { s: 1, x: 0, y: 0 }, R = { x0: 0, y0: 0, x1: W, y1: H };
+  const MAX = fill ? 140 : MAX_ZOOM;
   stage.innerHTML = `<svg class="m-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Map of Australia showing where PCs are for sale">
     <defs>
       <pattern id="mHalf" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" class="m-land"/><circle cx="3" cy="3" r=".9" class="m-half"/></pattern>
       <radialGradient id="mGlow"><stop offset="0" class="m-glow-in"/><stop offset="1" class="m-glow-out"/></radialGradient>
     </defs>
     <g class="m-world">
-      <g class="m-grat">${Array.from({ length: 9 }, (_, i) => 115 + i * 5).map(lo => `<line x1="${px(lo)}" y1="0" x2="${px(lo)}" y2="${H}"/>`).join('')}${Array.from({ length: 7 }, (_, i) => -10 - i * 5).map(la => `<line x1="0" y1="${py(la)}" x2="${W}" y2="${py(la)}"/>`).join('')}</g>
+      <g class="m-grat">${Array.from({ length: 19 }, (_, i) => 85 + i * 5).map(lo => `<line x1="${px(lo)}" y1="${py(15)}" x2="${px(lo)}" y2="${py(-70)}"/>`).join('')}${Array.from({ length: 17 }, (_, i) => 15 - i * 5).map(la => `<line x1="${px(80)}" y1="${py(la)}" x2="${px(180)}" y2="${py(la)}"/>`).join('')}</g>
       <g class="m-states">${Object.entries(SHAPES).map(([st, pts]) => `<path d="${path(pts)}" data-st="${st}" vector-effect="non-scaling-stroke"/>`).join('')}</g>
     </g>
     <g class="m-over"></g>
@@ -60,15 +65,29 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView } = {}) {
   const half = svg.querySelector('#mHalf'), list = stage.querySelector('.m-list');
 
   // Screen units per SVG unit (the SVG scales to its box).
-  const unit = () => svg.getBoundingClientRect().width / W || 1;
+  const unit = () => svg.getBoundingClientRect().width / SW || 1;
   const small = () => svg.getBoundingClientRect().width < 480; // phones: smaller marks, tighter merging
-  const toScreen = (x, y) => [x * view.s + view.x, y * view.s + view.y];
+  const toScreen = (x, y) => [B.x + B.s * (x * view.s + view.x), B.y + B.s * (y * view.s + view.y)];
+  const between = (v, a, b) => clamp(v, Math.min(a, b), Math.max(a, b));
   const fix = () => {
-    const pad = 80;
-    view.s = clamp(view.s, 1, MAX_ZOOM);
-    view.x = clamp(view.x, W - W * view.s - pad, pad);
-    view.y = clamp(view.y, H - H * view.s - pad, pad);
+    const padX = fill ? (R.x1 - R.x0) * 0.4 : 80, padY = fill ? (R.y1 - R.y0) * 0.4 : 80;
+    view.s = clamp(view.s, fill ? 0.7 : 1, MAX);
+    view.x = between(view.x, R.x1 - W * view.s - padX, R.x0 + padX);
+    view.y = between(view.y, R.y1 - H * view.s - padY, R.y0 + padY);
   };
+  const mid = () => [(R.x0 + R.x1) / 2, (R.y0 + R.y1) / 2];
+  function measure() {
+    if (!fill) return;
+    const box = stage.getBoundingClientRect();
+    SW = Math.max(1, box.width); SH = Math.max(1, box.height);
+    const p = { l: 0, r: 0, t: 0, b: 0, ...fill() };
+    const ow = Math.max(80, SW - p.l - p.r), oh = Math.max(80, SH - p.t - p.b);
+    B.s = Math.min(ow / W, oh / H) * 0.94;
+    B.x = p.l + (ow - W * B.s) / 2; B.y = p.t + (oh - H * B.s) / 2;
+    R = { x0: (p.l - B.x) / B.s, x1: (p.l + ow - B.x) / B.s, y0: (p.t - B.y) / B.s, y1: (p.t + oh - B.y) / B.s };
+    svg.setAttribute('viewBox', `0 0 ${SW} ${SH}`);
+    svg.setAttribute('preserveAspectRatio', 'none');
+  }
 
   function points() {
     const bySuburb = new Map(), byState = new Map();
@@ -103,26 +122,26 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView } = {}) {
   }
 
   function draw(quiet = false) {
-    world.setAttribute('transform', `translate(${view.x} ${view.y}) scale(${view.s})`);
-    half.setAttribute("patternTransform", `scale(${1 / view.s})`);
-    svg.style.touchAction = view.s > 1.05 ? 'none' : 'pan-y';
+    world.setAttribute('transform', `translate(${B.x + B.s * view.x} ${B.y + B.s * view.y}) scale(${B.s * view.s})`);
+    half.setAttribute("patternTransform", `scale(${1 / (B.s * view.s)})`);
+    svg.style.touchAction = fill || view.s > 1.05 ? 'none' : 'pan-y';
     const k = (small() ? 0.74 : 1) / unit(); // keep marks a steady size on screen
     let html = '';
     for (const [name, lo, la] of CITIES) {
       const [x, y] = toScreen(px(lo), py(la));
-      if (x < -40 || y < -20 || x > W + 40 || y > H + 20) continue;
+      if (x < -40 || y < -20 || x > SW + 40 || y > SH + 20) continue;
       html += `<g class="m-city" transform="translate(${x} ${y}) scale(${k})"><circle r="2.5"/><text x="6" y="3.5">${esc(name)}</text></g>`;
     }
     for (const [st, [lo, la]] of Object.entries(LABELS)) {
       const [x, y] = toScreen(px(lo), py(la));
-      if (x < -60 || y < -30 || x > W + 60 || y > H + 30) continue;
+      if (x < -60 || y < -30 || x > SW + 60 || y > SH + 30) continue;
       const loose = P.byState.get(st)?.length || 0;
       html += `<g class="m-region" transform="translate(${x} ${y}) scale(${k})"><text class="m-st-name" text-anchor="middle">${st}</text>${loose ? `<g class="m-loose" data-loose="${st}" tabindex="0" role="button" aria-label="${loose} PCs in ${st} with no suburb given">${small() ? `<rect x="-17" y="7" width="34" height="17" rx="8.5"/><text y="19.5" text-anchor="middle">+${loose}</text>` : `<rect x="-38" y="7" width="76" height="17" rx="8.5"/><text y="19.5" text-anchor="middle">+${loose} no suburb</text>`}</g>` : ''}</g>`;
     }
     const groups = clusters();
     for (const [i, c] of groups.entries()) {
       const [x, y] = toScreen(c.x, c.y);
-      if (x < -30 || y < -30 || x > W + 30 || y > H + 30) continue;
+      if (x < -30 || y < -30 || x > SW + 30 || y > SH + 30) continue;
       const single = c.members.length === 1;
       const r = single && c.n === 1 ? 5 : clamp(8 + Math.sqrt(c.n) * 2.6, 9, 26);
       const label = single && view.s >= 6 ? `<text class="m-name" x="${r + 5}" y="4">${esc(c.members[0].name.replace(/,\s*[A-Z]{2,3}$/, ''))}</text>` : '';
@@ -134,36 +153,38 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView } = {}) {
     if (onView && !quiet) { clearTimeout(viewTimer); viewTimer = setTimeout(() => onView(inView()), 120); }
   }
 
+  let goal = null; // where the running animation is heading, so quick wheel steps add up
   function animateTo(target, ms = 420) {
-    cancelAnimationFrame(anim);
+    cancelAnimationFrame(anim); goal = target;
     const from = { ...view }, t0 = performance.now();
     const step = now => {
       const t = Math.min(1, (now - t0) / ms), e = 1 - (1 - t) ** 3;
       view = { s: from.s + (target.s - from.s) * e, x: from.x + (target.x - from.x) * e, y: from.y + (target.y - from.y) * e };
       draw();
-      if (t < 1) anim = requestAnimationFrame(step);
+      if (t < 1) anim = requestAnimationFrame(step); else goal = null;
     };
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { view = target; draw(); } else anim = requestAnimationFrame(step);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { view = target; goal = null; draw(); } else anim = requestAnimationFrame(step);
   }
-  const zoomAt = (factor, cx = W / 2, cy = H / 2, smooth = true) => {
-    const s = clamp(view.s * factor, 1, MAX_ZOOM), f = s / view.s;
-    const next = { s, x: cx - (cx - view.x) * f, y: cy - (cy - view.y) * f };
+  const zoomAt = (factor, cx = mid()[0], cy = mid()[1], smooth = true) => {
+    const from = smooth && goal ? goal : view;
+    const s = clamp(from.s * factor, fill ? 0.7 : 1, MAX), f = s / from.s;
+    const next = { s, x: cx - (cx - from.x) * f, y: cy - (cy - from.y) * f };
     const keep = view; view = next; fix(); const target = view; view = keep;
     smooth ? animateTo(target) : (view = target, draw());
   };
   const fitTo = members => {
     const xs = members.map(m => m.x), ys = members.map(m => m.y);
     const w = Math.max(...xs) - Math.min(...xs), h = Math.max(...ys) - Math.min(...ys);
-    const s = clamp(Math.min(W / (w * 1.8 + 1), H / (h * 1.8 + 1)), view.s * 1.6, MAX_ZOOM);
+    const s = clamp(Math.min((R.x1 - R.x0) / (w * 1.8 + 1), (R.y1 - R.y0) / (h * 1.8 + 1)), view.s * 1.6, MAX);
     const cx = (Math.max(...xs) + Math.min(...xs)) / 2, cy = (Math.max(...ys) + Math.min(...ys)) / 2;
-    const keep = view; view = { s, x: W / 2 - cx * s, y: H / 2 - cy * s }; fix(); const target = view; view = keep;
+    const keep = view; view = { s, x: mid()[0] - cx * s, y: mid()[1] - cy * s }; fix(); const target = view; view = keep;
     animateTo(target);
   };
 
   // PCs whose suburb is on screen; at the whole-country view, PCs with only a state count too.
   function inView() {
     const out = [];
-    for (const p of P.suburbs) { const [x, y] = toScreen(p.x, p.y); if (x >= 0 && y >= 0 && x <= W && y <= H) out.push(...p.deals); }
+    for (const p of P.suburbs) { const [x, y] = toScreen(p.x, p.y); if (x >= B.x + B.s * R.x0 && y >= B.y + B.s * R.y0 && x <= B.x + B.s * R.x1 && y <= B.y + B.s * R.y1) out.push(...p.deals); }
     if (view.s <= 1.05) for (const list of P.byState.values()) out.push(...list);
     return out;
   }
@@ -183,7 +204,7 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView } = {}) {
     const c = over._clusters?.[+g.dataset.c];
     if (!c) return;
     const many = c.members.length > 1;
-    if (many && view.s < MAX_ZOOM * 0.95) { fitTo(c.members); return; }
+    if (many && view.s < MAX * 0.95) { fitTo(c.members); return; }
     active = c.members[0];
     showList(many ? `${c.members.length} suburbs` : c.members[0].name, c.members.flatMap(m => m.deals));
     draw();
@@ -191,9 +212,10 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView } = {}) {
 
   // Pointer: drag to pan, two fingers to pinch, wheel to zoom.
   const ptrs = new Map(); let moved = false, pinch = null, start = [0, 0];
-  const local = e => { const r = svg.getBoundingClientRect(); return [(e.clientX - r.left) / r.width * W, (e.clientY - r.top) / r.height * H]; };
+  const local = e => { const r = svg.getBoundingClientRect(); return [((e.clientX - r.left) / r.width * SW - B.x) / B.s, ((e.clientY - r.top) / r.height * SH - B.y) / B.s]; };
   svg.addEventListener('pointerdown', e => {
-    if (e.pointerType === 'touch' && view.s <= 1.05 && !ptrs.size) { moved = false; ptrs.set(e.pointerId, local(e)); return; }
+    if (!fill && e.pointerType === 'touch' && view.s <= 1.05 && !ptrs.size) { moved = false; ptrs.set(e.pointerId, local(e)); return; }
+    cancelAnimationFrame(anim); goal = null;
     ptrs.set(e.pointerId, local(e)); moved = false; start = local(e); svg.setPointerCapture?.(e.pointerId);
     if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), s: view.s }; }
   });
@@ -205,7 +227,7 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView } = {}) {
       const [a, b] = [...ptrs.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
       zoomAt((pinch.s * d / pinch.d) / view.s, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2, false); moved = true; return;
     }
-    if (e.pointerType === 'touch' && view.s <= 1.05) return; // let the page scroll
+    if (!fill && e.pointerType === 'touch' && view.s <= 1.05) return; // let the page scroll
     const dx = now[0] - prev[0], dy = now[1] - prev[1];
     if (Math.hypot(now[0] - start[0], now[1] - start[1]) > 5) moved = true;
     view.x += dx; view.y += dy; fix(); draw();
@@ -236,10 +258,11 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView } = {}) {
     const slug = e.target.closest('[data-slug]')?.dataset.slug;
     if (slug) onOpen ? onOpen(slug) : (location.href = `/deal/${slug}/`);
   });
-  addEventListener('resize', () => built && draw());
+  addEventListener('resize', () => { measure(); fix(); if (built) draw(); });
+  measure();
 
   const flyTo = (lat, lon, s = 14) => {
-    const keep = view; view = { s, x: W / 2 - px(lon) * s, y: H / 2 - py(lat) * s }; fix(); const target = view; view = keep;
+    const keep = view; view = { s, x: mid()[0] - px(lon) * s, y: mid()[1] - py(lat) * s }; fix(); const target = view; view = keep;
     animateTo(target, 650);
   };
 
@@ -251,6 +274,7 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView } = {}) {
     },
     setFilter(fn) { filter = fn || (() => true); deals = all.filter(filter); P = points(); active = null; draw(); return deals.length; },
     flyTo,
+    refit() { measure(); fix(); draw(true); },
     highlight(ll) { hot = ll ? ll.join(',') : null; draw(true); },
     get deals() { return all; },
   };

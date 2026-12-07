@@ -52,7 +52,9 @@ try {
   // Counts only: what happened to the full-spec PCs listed after the previous refresh.
   {
     const rawById = new Map(decorated.map(item => [item.itemId, item])), keptIds = new Set(normal.map(item => item.id));
-    const before = (previous.items || []).filter(item => (item.section || 'full') === 'full');
+    const dayAgo = now.getTime() - 86400000;
+    const recentIds = new Set((await readJson('data/history.json').catch(() => [])).filter(row => Date.parse(row.date) >= dayAgo).map(row => row.id));
+    const before = [...new Map([...(previous.items || []).filter(item => (item.section || 'full') === 'full'), ...[...recentIds].map(id => ({ id }))].map(item => [item.id, item])).values()];
     const fate = { kept: 0, notReturned: 0, droppedAsRepeat: 0, excluded: {} };
     for (const item of before) {
       const raw = rawById.get(item.id);
@@ -62,7 +64,7 @@ try {
       if (!reasons.length) fate.droppedAsRepeat++;
       for (const r of reasons) fate.excluded[r] = (fate.excluded[r] || 0) + 1;
     }
-    console.log(`Previously listed full-spec PCs (${before.length}): ${JSON.stringify(fate)}`);
+    console.log(`PCs listed in the last day (${before.length}): ${JSON.stringify(fate)}`);
   }
   console.log(`Fetched ${raw.length} listings; kept ${normal.length} ${JSON.stringify(sections)}. Left out: ${JSON.stringify(why)}`);
   const history = await readJson('data/history.json').catch(() => []);

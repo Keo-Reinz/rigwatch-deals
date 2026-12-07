@@ -347,77 +347,62 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "Intel Core i5 12th Gen."
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Integrated/On-Board Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "32 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Gaming"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "Nvidia GeForce RTX 5050"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "4.40 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Intel"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "Signature Gaming"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 2.0, USB 3.0, DisplayPort"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "NVMe (Non-Volatile Memory Express)"
       }
@@ -426,11 +411,16 @@
       "value": "1599.00",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/267535106892?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FUVp2iwtr9q%2Fc1LO0uIl3rctjEMXw1KpG70RH5H%2FEXt3IRackrA7%2BgXccvxnyAEpOk0NGF6rg2MWv49D86NumBqcw%2FdipaSyBHaok1L84a8Stv0CdHXe5Q9Fh1tXkXnm8%2Bmie4SSnLFh%2BlB8Z1C8EKjqVSOQlF4Exlg5lvFkHPaNRno2CAXPF3ncfZtYuvhsY%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/267535106892?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FUVp2iwtr9q%2Fc1LO0uIl3rctjEMXw1KpG70RH5H%2FEXt8SwBXxAWUElvCIwaN7PDPgVuQ7bJKXYn%2FJXwF7rScE--i16W3MQaiwDCYbiNKqe6272WZV056WOa5EpwmxTVbVgzSI37iVciZHtvE8vh8waFr1XNmxK%2Frxy%2FC9kYS51CxvaSMTAoaOGPdheQMeK6sA%3D",
     "itemCreationDate": "2026-01-06T00:30:59.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Maroubra",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5050",
@@ -839,92 +829,74 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5 5500"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "32 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Casual Computing, Gaming"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "Item Length",
         "value": "425mm"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "Gigabyte GeForce RTX 5050"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "4.20 GHz"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Custom Gaming Tower Computer"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD 520"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "32 GB"
       },
       {
-        "type": "STRING",
         "name": "Item Height",
         "value": "397mm"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 2.0, USB 3.0, DisplayPort, RJ-45"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Item Width",
         "value": "210mm"
       }
@@ -933,11 +905,16 @@
       "value": "2000.00",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/137462987200?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FGv4AMOwCy2HXqxVQDdTmwFD67bNeZPE8MOuuWlhncWijybIfsG6b9gNMPvkLmhs%2BQ736K4ysW4S9TYqpLy37%2FleoAUqKyVoEvvr63HSbLfnjZoF1s9vaA1Sh1u7wflWS%2BIcmK5pM6TAayejuLh%2F8IoHOO9yIbazu30%2BVbaaF9QlW6ZZapdfZqf80YlXXyllM%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/137462987200?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FGv4AMOwCy2HXqxVQDdTmwFD67bNeZPE8MOuuWlhncWoM%2BzYqknEcn%2FPLthugMyi3ibJKLmHv2icpdkwnn%2FKzS7xcY5WIzbYv78ToUXdNbeBiMWcntdiFRsefDRl2RlGU%2Bu%2BRIaEbWGNvd%2Fn0NUFlxGq%2FemNsT4%2Ftmu3p%2FC84vOdRILmOITUOyezvrBOiixnQ%3D",
     "itemCreationDate": "2026-06-29T02:32:35.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Devon Park",
+      "postalCode": "5***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5050",
@@ -1022,77 +999,62 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "Intel Core i7-12700KF"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Gaming, Graphic Design, Industrial, Workstation"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "Nvidia RTX 5050"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "5.20 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Intel"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "Dark Player"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "1st Player"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "M.2 NVMe SSD"
       }
@@ -1106,6 +1068,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Maroubra",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5050",
@@ -1867,92 +1835,74 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Casual Computing, Gaming, Graphic Design, Industrial, Office, Workstation"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "Radeon RX 9060 XT OC"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "4.40 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "Dark Player Gaming"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "1 Year"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "Antec"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 2.0, USB 3.0, DisplayPort"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "Built-in Wi-Fi Adapter"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2 TB"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "Nvme M.2"
       }
@@ -1961,11 +1911,17 @@
       "value": "1899.00",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/267631958641?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9koIuv7JkkE6jPC7WJttjmJ8xppeSA8Tl6dxoT2N9CWDQnp1aRyw--uAIpOOWqFOckH5OIC3bWyfcdy9IvhYWfjuJgX61axngquoRdInFaXv%2Fq7DbQJxdSunGvfD0g6bFE77Ril9%2BUzaF0DLofW1KAMfmay9%2FUo9w8xXlhFY7%2FX21E0377PqaaHuOqwP14Q7Q%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/267631958641?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9koIuv7JkkE6jPC7WJttjmJ8xppeSA8Tl6dxoT2N9CWDUJ8xLJWowG6IOi2Bqtkcat%2BMoaGBT0NcICJSoC54FxRkxKsXy3yBniE46pNR5xaFa%2FFacwjyR6iz78Y8d7phVyp6Ol2r8zbzFtfE%2FnWbX6s5%2B5xBXgbxLClLcqKWwJhBnBZRRhXcQi6749o7HaOIU%3D",
     "itemCreationDate": "2026-04-07T07:52:04.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Maroubra",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rx 9060 xt",
@@ -4330,137 +4286,110 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Total Usb Ports",
         "value": "7"
       },
       {
-        "type": "STRING",
         "name": "Specific uses for product",
         "value": "Gaming, Multitasking"
       },
       {
-        "type": "STRING",
         "name": "RAM Memory Technology",
         "value": "DDR5"
       },
       {
-        "type": "STRING",
         "name": "Cooling Method",
         "value": "Air"
       },
       {
-        "type": "STRING",
         "name": "RAM Memory Installed",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Graphics Ram Type",
         "value": "GDDR5"
       },
       {
-        "type": "STRING",
         "name": "Graphics coprocessor",
         "value": "NVIDIA RTX 5060"
       },
       {
-        "type": "STRING",
         "name": "Personal computer design type",
         "value": "Computer Tower"
       },
       {
-        "type": "STRING",
         "name": "Hard Disk Description",
         "value": "SSD"
       },
       {
-        "type": "STRING",
         "name": "Wireless Compability",
         "value": "802.11ax"
       },
       {
-        "type": "STRING",
         "name": "Graphics Card Interface",
         "value": "PCI Express"
       },
       {
-        "type": "STRING",
         "name": "Processor Socket",
         "value": "Socket AM5"
       },
       {
-        "type": "STRING",
         "name": "RAM Type",
         "value": "DDR5 RAM"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Home"
       },
       {
-        "type": "STRING",
         "name": "RAM memory installed size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Graphics Description",
         "value": "NVIDIA RTX 5060 8GB"
       },
       {
-        "type": "STRING",
         "name": "Total Number of HDMI Ports",
         "value": "2"
       },
       {
-        "type": "STRING",
         "name": "Cache Memory Installed Size",
         "value": "32 MB"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Branded"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "See Description"
       },
       {
-        "type": "STRING",
         "name": "CPU speed",
         "value": "3.7 GHz"
       },
       {
-        "type": "STRING",
         "name": "Graphics Card Ram",
         "value": "8 GB"
       },
       {
-        "type": "STRING",
         "name": "Wireless Technology",
         "value": "Wi-Fi"
       },
       {
-        "type": "STRING",
         "name": "Processor Count",
         "value": "1"
       },
       {
-        "type": "STRING",
         "name": "Graphics card description",
         "value": "NVIDIA RTX 5060 8GB"
       },
       {
-        "type": "STRING",
         "name": "Power Consumption",
         "value": "650 Watts"
       },
       {
-        "type": "STRING",
         "name": "Connectivity Technology",
         "value": "Wi-Fi"
       }
@@ -4474,6 +4403,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Schofields",
+      "stateOrProvince": "NSW,, Australia",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -5687,107 +5622,86 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Case Options",
         "value": "AZZA Torrent"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 7"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 5060"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "Upto 4.60 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "AMD Ryzen"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD B550"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "AMD Ryzen 7 5700X RTX 5060 16GB 512GB SSD Windows 11 Gaming PC De"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       }
@@ -5801,6 +5715,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -8982,107 +8901,86 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Case Options",
         "value": "Deepcool CF550 4F"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 7 5700X3D"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation, Music Production, Video Editing, 3D CAD, Flight Simulator, Race Sim, Photography"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 5060"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "4.10 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "AMD Ryzen 7 X3D"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD B550"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "AMD Ryzen 7 5700X3D RTX 5060 16GB 512GB SSD"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, VGA, DisplayPort, DVI, RJ-45, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "RGB Lighting, High Performance, Home PC, Music Production, Office PC, Professtionally Cutom Built,, Windows 11 Pro, 3 Year Warranty, AMD X3D"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       }
@@ -9096,6 +8994,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Strathpine",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -9880,82 +9784,66 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5 9600X"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "32 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Gaming, Graphic Design, Industrial, Office"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "AMD RX 6500 XT OC"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "5.40 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Intel"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "Dark Player"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "Fusion Plus Core"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 2.0, USB 3.0, DisplayPort, RJ-45, USB 3.2, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Liquid Cooling, RGB Lighting"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "NVMe (Non-Volatile Memory Express)"
       }
@@ -9964,11 +9852,17 @@
       "value": "1949.00",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/267654867655?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8G88nGz%2BAdNPfFEO%2BN9EYHogQmQloaTSDLcXoguQF4v1BRSnJlt91jbZdMuLYjBjGYi3zbqTjO38EQ5Cho8KP%2BKbIm0sF%2F2dMcf9vv26jY5VjNEIK0GvX%2FIN4MNQFUVK%2BpZJfMNk1OBhjdxDRS5Nvz83ehpyq2x0kpscb3ipCPt1DW2VzHYEXVsdtt%2BILspuU%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/267654867655?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8G88nGz%2BAdNPfFEO%2BN9EYHogQmQloaTSDLcXoguQF4v1%2F1bQGoWFD4r9QBH6EKs18z%2FHHb6VfuWsWupGc0LabxOnjozp6mzmoIiLmeO2gCCgkECxk0RNmvvopslS7K%2B3m3ZXm2%2BcnkF%2FT6Gb2X1agdANNbg0BGlGR2xZPuBF0uMcw1PqeKjsOxrOUvwXPw5Ds%3D",
     "itemCreationDate": "2026-04-30T09:42:23.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Maroubra",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rx 6500 xt",
@@ -33499,107 +33393,86 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Case Options",
         "value": "Thermaltake H330"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 7"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation, Music Production, Video Editing, 3D CAD, Flight Simulator, Race Sim, Photography"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 5060"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "Upto 4.60 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "AMD Ryzen 7"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD B550"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "AMD Ryzen 7 5700X RTX 5060 16GB 512GB SSD Windows 11"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, VGA, DisplayPort, DVI, RJ-45, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "RGB Lighting, High Performance, Home PC, Music Production, Office PC, Professtionally Cutom Built,, Windows 11 Pro, 3 Year Warranty"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       }
@@ -33613,6 +33486,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Strathpine",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -35242,107 +35121,86 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Case Options",
         "value": "Gamemax Diamond Black"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 7"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 5060"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "4.10 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "AMD Ryzen"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD B550"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "AMD Ryzen 7 5700X3D"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       }
@@ -35356,6 +35214,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -35436,107 +35299,86 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Case Options",
         "value": "Thermaltake H330"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 7"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 5060"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "4.10 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "AMD Ryzen"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD B550"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "AMD Ryzen 7 5700X3D"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       }
@@ -35550,6 +35392,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -36842,107 +36689,86 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Case Options",
         "value": "CX500M Black"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD RYZEN 7 9800X3D"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 5070 12GB"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "Upto 5.20 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "AMD Ryzen"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD B650"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "AMD Ryzen 7 9800X3D RTX 5070 16GB 512G SSD Windows 11 Gaming PC"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       }
@@ -36956,6 +36782,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5070",
@@ -37436,107 +37267,86 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Case Options",
         "value": "AZZA Torrent"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD RYZEN 7 9800X3D"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 5060"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "Upto 5.20 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "AMD Ryzen"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD B650"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "AMD Ryzen 7 9800X3D RTX 5060 16GB 512G SSD Windows 11 Gaming PC"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       }
@@ -37550,6 +37360,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -37828,107 +37643,86 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Case Options",
         "value": "Antec NX500M"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 7"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 5060"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "Upto 4.60 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "AMD Ryzen"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD B550"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "AMD Ryzen 7 5700X RTX 5060 16GB 512GB SSD Windows 11 Gaming PC De"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       }
@@ -37942,6 +37736,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -38224,107 +38023,86 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Case Options",
         "value": "CX500M Black"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 7"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 5060"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "Upto 4.60 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "AMD Ryzen"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD B550"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "AMD Ryzen 7 5700X RTX 5060 16GB 512GB SSD Windows 11 Gaming PC De"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       }
@@ -38338,6 +38116,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -38418,17 +38201,14 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Gigabyte"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "PC-AP3A5N6T-5113-AU"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Not supplied"
       }
@@ -38442,6 +38222,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060 ti",
@@ -38536,17 +38321,14 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Gigabyte"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "PC-AP3A7N7-5100-AU"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Not supplied"
       }
@@ -38560,6 +38342,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5070",
@@ -38863,72 +38650,58 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ASUS"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "SFF"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 3050 6GB"
       },
       {
-        "type": "STRING",
         "name": "Internet Connectivity",
         "value": "Wifi"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "D701SERES-514400052X"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years Manufacturer's Warranty"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "D701MERE"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "Intel"
       },
       {
-        "type": "STRING",
         "name": "Processor Model",
         "value": "Intel Core i7-14700"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "4.70 GHz"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       }
@@ -38937,11 +38710,17 @@
       "value": "1434.00",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/307074361611?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8lehYJMtJLiyZ3iPbSaNv2m9g2yvllpJXo%2FkxqCJkuJqiFT62BOM53B8FLvDEyFMuIK8MHF7vfG64cD2%2BYRlsdlOEx9GKyVW%2Bzjwm74Riwhchltxioj%2FQ2EvTKLTOJCuCnRCavWc1%2BKBdZQsJdHXZPnmlptnik40B4hJ%2BE2DNbh81VywRSEzU2h2nBw4CB2Gs%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/307074361611?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8lehYJMtJLiyZ3iPbSaNv2m9g2yvllpJXo%2FkxqCJkuJnRMQ4IBaV5Gi%2FYRSxdq5YDhhHr7tvpiIuphWdExYVt1Bt8n6CSB0oUbkrfClG0ik8okgfv%2FQ8SMWMPchVSI8EEnkn%2B8WZHY7Ik%2BO1EhkzggI3b%2BBobFjvKDVB2BaKLrSeGqPdLR8NrAt3zD7sW6BZI%3D",
     "itemCreationDate": "2026-07-20T06:37:29.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3050",
@@ -39022,72 +38801,58 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ASUS"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "SFF"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 3050 6GB"
       },
       {
-        "type": "STRING",
         "name": "Internet Connectivity",
         "value": "Wifi"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "D701MERES-714700365X"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years Manufacturer's Warranty"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "D701MERE"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "Intel"
       },
       {
-        "type": "STRING",
         "name": "Processor Model",
         "value": "Intel Core i7-14700"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "5.30 GHz"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       }
@@ -39096,11 +38861,17 @@
       "value": "2269.00",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/307074361540?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9o49jPcg92Mj9T9kc9uMQjDhafUmr9ckkAgcDr0KqfenDa2vvPePKjvcSINwpmjlj1cJ2uI6W%2ByiwEhhrXGsdbEUyXexA7GsmSdpj9es3eEyEWe%2Fq0D0pgrgdLGmlj5RleumrfFmUK6%2BZIa5SzFPY9FyJyddDRhSqakqEkoFub0%2FqFCkzEczj9d6MhfbSttdY%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/307074361540?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9o49jPcg92Mj9T9kc9uMQjDhafUmr9ckkAgcDr0Kqfevc379P9Tf7O3HygcjHMearO%2BWmMosgfy408m6g0zsyzkh7GYSMS%2FOOsB0VuM2GF3Z%2B6w1ovP0VTDqvuume%2FpTVx%2BqRvlE74eBtjAhPuT5m2araH6k7v2z93ubRxmK3%2B%2FGUQpz%2FjUzBylHlPcq14Zh0%3D",
     "itemCreationDate": "2026-07-20T06:37:24.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3050",
@@ -39180,37 +38951,30 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Lenovo"
       },
       {
-        "type": "STRING",
         "name": "Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Storage Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "Platform",
         "value": "PC"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "Wireless - Bluetooth,Wireless - Wi-Fi,Wired (AV) -"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "199272949916"
       }
@@ -39224,6 +38988,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Penshurst",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060 ti",
@@ -39288,27 +39058,22 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Unbranded"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "SeeDescription"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "SeeDescription"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Gaming Mini PC, AMD Ryzen 7 8845HS, Radeon 780M Graphic, 16GB DD"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "SeeDescription"
       }
@@ -39317,11 +39082,17 @@
       "value": "1276.65",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/298266477443?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8xmyFfI0LEQIj6DchbrFkLrIV3%2B1Xs60wS5PblTx%2BrEDsCUxWefmWAfXj4bmVCUWkExhZQcARAqqGDyhumyeOvZl6lhnTFU1mVhqcxg0iBFFdEKVsF7YQJnh5UEbsOlrQ%2FwqGOEIp500bB2yfOxKio%2FOvKYwKpZUi3zhMtpd0b7G1naQD3Bcvsk%2BaKzoHTLzA%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/298266477443?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8xmyFfI0LEQIj6DchbrFkLrIV3%2B1Xs60wS5PblTx%2BrEA8Iqpm9A2lPeBdLKf5MCzpoleqIFyYEPJ0rRhoPpGYUAnvcO4rBHhKmZx41SCeZT4Jj3NDhrjN0dGgvKGwUuYnpCqlo2CuRPG0qHvwMw7wRY0nrKVP0cdETzQZYRrzMvh2mHbv85RonIvky73Vgg0o%3D",
     "itemCreationDate": "2026-04-27T10:46:58.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glenroy",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "cpu": {
         "key": null,
@@ -39628,37 +39399,30 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Lenovo"
       },
       {
-        "type": "STRING",
         "name": "Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Storage Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "Platform",
         "value": "PC"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "Wireless - Wi-Fi,Wireless - Bluetooth,Wired (Data)"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "199272949923"
       }
@@ -39672,6 +39436,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Penshurst",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -39736,37 +39506,30 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "GMR"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "GMR-KESTREL-01-5060TI"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "32 GB"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5 7500X3D 6 Core Processor (6 Cores/12 Threads)"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "GMR-KESTREL-01-5060TI"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "00290088880179"
       }
@@ -39780,6 +39543,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060 ti",
@@ -39861,82 +39630,66 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "Intel Core i5 12th Gen."
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Integrated/On-Board Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Gaming"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "RX 6500 XT"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "4.40 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Intel"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "Signature Gaming"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 2.0, USB 3.0, DisplayPort"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "M.2 SSD + SATA"
       }
@@ -39945,11 +39698,16 @@
       "value": "1299.00",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/257295149555?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FRwMnRVvlyejfATTzrHD%2F130ki6cGOWj2dEruaw2%2Bys2P8qS2JYgyNGttJXEyDGCSZy6LgH893BU%2FmTMWyZxa1Xi9XWj%2Bxt4Zj5jKqC2yfO3Moq0dPu7605s7iSXgNsyUkuAk2cFvmekvdzD8zZ6f8NVfuYMR39vzVixayp3GwNEV3Qootj4GrM2aNtv1kjZY%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/257295149555?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FRwMnRVvlyejfATTzrHD%2F130ki6cGOWj2dEruaw2%2BysxXYZHyvJqAWQ7UzZLm1tlav5jlKVlarLWdZd8nlE6VG78hPQgP444w3axrx0YsaVTqg0vb%2B%2FREC%2B8w%2Fa%2Fxa0Y1A5F32hJUs1VxXlgyGlXtHQYkoJ7DoSh6%2FpbNisHeSuHCzcZlL5vYPnzUao4EgO5g%3D",
     "itemCreationDate": "2026-01-06T00:00:46.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Maroubra",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rx 6500 xt",
@@ -40038,37 +39796,30 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "GMR"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "GMR-KEPLER-01-5070"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "32 GB"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5 7500X3D 6 Core Processor (6 Cores/12 Threads)"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "GMR-KEPLER-01-5070"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "00290088880247"
       }
@@ -40082,6 +39833,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5070",
@@ -132798,107 +132555,86 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Case Options",
         "value": "Deepcool MACUBE 110"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 7 5800X3D"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "32 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1 TB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 5070Ti 16GB"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "4.50 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "AMD Ryzen"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD B550"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "AMD Ryzen 7 5800X3D"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       }
@@ -132912,6 +132648,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5070 ti",
@@ -133202,107 +132943,86 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Case Options",
         "value": "CX500M Black"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD RYZEN 7 9800X3D"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 5060"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "Upto 5.20 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "AMD Ryzen"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD B650"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "AMD Ryzen 7 9800X3D RTX 5060 16GB 512G SSD Windows 11 Gaming PC"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       }
@@ -133316,6 +133036,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -158305,97 +158030,78 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Color",
         "value": "i9 10980HK"
       },
       {
-        "type": "STRING",
         "name": "Size",
         "value": "32GB RAM 2TB SSD"
       },
       {
-        "type": "STRING",
         "name": "Memory Capacity",
         "value": "16GB/32GB"
       },
       {
-        "type": "STRING",
         "name": "SSD",
         "value": "M.2 NGFF SATA"
       },
       {
-        "type": "STRING",
         "name": "Gender",
         "value": "Unisex"
       },
       {
-        "type": "STRING",
         "name": "Model Number",
         "value": "mini pc computer"
       },
       {
-        "type": "STRING",
         "name": "System",
         "value": "Windows 11"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "branded"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Mini Desktop PC bag"
       },
       {
-        "type": "STRING",
         "name": "BT",
         "value": "BT5.2"
       },
       {
-        "type": "STRING",
         "name": "CPU2",
         "value": "Intel N150"
       },
       {
-        "type": "STRING",
         "name": "CPU1",
         "value": "Intel i9 10980HK"
       },
       {
-        "type": "STRING",
         "name": "Ethernet",
         "value": "10/100/1000Mbps"
       },
       {
-        "type": "STRING",
         "name": "Water Resistance Level",
         "value": "Not water resistant"
       },
       {
-        "type": "STRING",
         "name": "Style",
         "value": "Multi-use Design"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "256GB/512GB/1TB/2TB"
       },
       {
-        "type": "STRING",
         "name": "Package",
         "value": "Yes"
       },
       {
-        "type": "STRING",
         "name": "WIFI",
         "value": "WiFi6"
       },
       {
-        "type": "STRING",
         "name": "Finish Type",
         "value": "Others"
       }
@@ -158404,11 +158110,16 @@
       "value": "1098.99",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/407148044989?var=677320050254&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FfLpIE00of1Sj79NxLiUh8veT%2F8tQxM%2BXYKeOTJyx3rtoy9qeljO%2B6aMxP5g1jAgbNUCWmYrJ2jpd4QA224Or981VsQjM%2Bnz5sMYCiQEeZA0Q9sSoXF20iU5DY7S1J0ZIq5XrBKCYrDZFUHGSpjZ%2FGKlqNdRdczrwj2%2B6mUugwzgn8%2BBmrveOpoE%2FoeZdnm20%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/407148044989?var=677320050254&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FfLpIE00of1Sj79NxLiUh8veT%2F8tQxM%2BXYKeOTJyx3rrMe26zktQISIIyVL1aOOpqtostGUOH%2BCWqXA3TAaz6WJRmeZ2ZqkDMJsyRX0RlpQATqpUhqak5a7oz5B140hkljmzemC%2BtQ%2Fx2ESkyJtkMS8OY8JSSXEGcgjiG%2Fx%2FsDbgxEP0yhe%2BgHiKv1pynZqv8%3D",
     "itemCreationDate": "2026-08-16T04:06:14.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "SYDNEY,NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "cpu": {
         "key": null,
@@ -158467,62 +158178,50 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Color",
         "value": "32GB RAM 2TB SSD"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "branded"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Memory Capacity",
         "value": "16/32 GB"
       },
       {
-        "type": "STRING",
         "name": "BT",
         "value": "BT5.2"
       },
       {
-        "type": "STRING",
         "name": "SSD",
         "value": "M.2 NGFF SATA"
       },
       {
-        "type": "STRING",
         "name": "Ethernet",
         "value": "10/100/1000Mbps"
       },
       {
-        "type": "STRING",
         "name": "CPU",
         "value": "Core i9-10980HK"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "1 TB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "UHD Graphics"
       },
       {
-        "type": "STRING",
         "name": "WIFI",
         "value": "WIFI6"
       },
       {
-        "type": "STRING",
         "name": "System",
         "value": "Windows 11"
       }
@@ -158531,11 +158230,16 @@
       "value": "1050.99",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/407148022120?var=677319945109&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BeHnpW8Z1HblxzvxPpzPfBU3wOWInnOVjR9kOgYY%2B2rSdvGPD1LeqnaF0kJOCxJC2AF9MxJ0xRNqtKwQxCOC8ZaWLfqHEzHnDm2%2BG5QS6pLgwAD2Vfad61iXyq9U%2FNy8y5FU7XvGFFNLwPxS%2F2vbWlP7eiD7Zz1aAarbADHf0SsFZd7UwO%2FO88PDeijWsEA7Y%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/407148022120?var=677319945109&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BeHnpW8Z1HblxzvxPpzPfBU3wOWInnOVjR9kOgYY%2B2rUZINSKYbad50cTbTWVdSnjpYLcEsbCZDwnN7lFluCvBRziXCsyIgPti71hqPF6MbhejTnRHPZ75J5Ez35ajgBfJMvT7QxJ3DXzREuSqlaruxYpGcZ4mB1%2BBZvi6MwibmsxKUuaI2RLcuJpCsuO5owc%3D",
     "itemCreationDate": "2026-08-16T03:51:07.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "SYDNEY,NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "cpu": {
         "key": null,
@@ -158583,62 +158287,50 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Color",
         "value": "32GB RAM 1TB SSD"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "branded"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Memory Capacity",
         "value": "16/32 GB"
       },
       {
-        "type": "STRING",
         "name": "BT",
         "value": "BT5.2"
       },
       {
-        "type": "STRING",
         "name": "SSD",
         "value": "M.2 NGFF SATA"
       },
       {
-        "type": "STRING",
         "name": "Ethernet",
         "value": "10/100/1000Mbps"
       },
       {
-        "type": "STRING",
         "name": "CPU",
         "value": "Core i9-10980HK"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "1 TB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "UHD Graphics"
       },
       {
-        "type": "STRING",
         "name": "WIFI",
         "value": "WIFI6"
       },
       {
-        "type": "STRING",
         "name": "System",
         "value": "Windows 11"
       }
@@ -158647,11 +158339,16 @@
       "value": "870.99",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/407148022120?var=677319945106&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BeHnpW8Z1HblxzvxPpzPfBU3wOWInnOVjR9kOgYY%2B2rV4%2Bj8x4joRAYXXiXEDQdepN2h4WVTu94zkejDZKWap1QSJC2nf4s%2FIDpoORiIcbAss%2F4Ae%2FMek2wKi7BmOT2fe7PMW%2FsjOwz6op1bYBiA4oSz7rN6CxwVDigKcFFV5%2FGl1tePKmlZamyvuM1F8CdOM%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/407148022120?var=677319945106&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BeHnpW8Z1HblxzvxPpzPfBU3wOWInnOVjR9kOgYY%2B2rYLWnHrwAbqP0m3hvODoQtcKvXVOijUwNeX4r%2BjE%2FYsy02tutUDXJqsYwOOr0Uu80EyuAi1PQECtf9bJmLdvqADXCu2gGShaud9%2FrULIOOydFxooS67eI2MQb%2Fnqw4F5GZs7rpPjUkTI0Uzhe5EwFWg%3D",
     "itemCreationDate": "2026-08-16T03:51:07.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "SYDNEY,NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "cpu": {
         "key": null,
@@ -158958,132 +158655,106 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 7"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA RTX 3060 12GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Office"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "500 GB"
       },
       {
-        "type": "STRING",
         "name": "Item Length",
         "value": "510mm"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "Gigabyte Aorus Elite 3060 12GB"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Pink"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2025"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "1 Year"
       },
       {
-        "type": "STRING",
         "name": "Item Height",
         "value": "485mm"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Dust Shield, RGB Lighting"
       },
       {
-        "type": "STRING",
         "name": "Item Width",
         "value": "255mm"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "4.40 Ghz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ASUS ROG STRIX Hyte X50 Purple with Black RGB"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "ASUS REPUBLIC OF GAMING"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "GAMING PC"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "ASUS ROG STRIX B550 A-GAMING"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "ASUS ROG"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 1.0/1.1, USB 2.0, USB 3.0, USB 3.1, USB-C, DisplayPort, RJ-45"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "HDD + SSD"
       },
       {
-        "type": "STRING",
         "name": "Country of Origin",
         "value": "Australia"
       }
@@ -159097,6 +158768,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "North Richmond",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -159159,132 +158836,106 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA RTX 3060 12GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Office"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "500 GB"
       },
       {
-        "type": "STRING",
         "name": "Item Length",
         "value": "510mm"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "Gigabyte Vision 3060 12GB"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Pink"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2025"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "1 Year"
       },
       {
-        "type": "STRING",
         "name": "Item Height",
         "value": "485mm"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Dust Shield, RGB Lighting"
       },
       {
-        "type": "STRING",
         "name": "Item Width",
         "value": "255mm"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "4.60 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ASUS ROG STRIX in Hyte X50 Pink with White RGB"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "ASUS REPUBLIC OF GAMING"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "GAMING PC"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "ASUS ROG STRIX B550 A-GAMING"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "ASUS ROG"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 1.0/1.1, USB 2.0, USB 3.0, USB 3.1, USB-C, DisplayPort, RJ-45"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "HDD + SSD"
       },
       {
-        "type": "STRING",
         "name": "Country of Origin",
         "value": "Australia"
       }
@@ -159298,6 +158949,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "North Richmond",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -159848,17 +159505,14 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Gigabyte"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "PC-AP3A5N6-5104-AU"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Not supplied"
       }
@@ -159872,6 +159526,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -160130,23 +159789,20 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Gigabyte"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "PC/AP3A5N6T-5113 AU"
       }
     ],
     "price": {
-      "value": "2852.00",
+      "value": "3003.00",
       "currency": "AUD"
     },
     "itemWebUrl": "https://www.ebay.com.au/itm/298508220806",
@@ -160154,6 +159810,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Homebush West",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060 ti",
@@ -160240,23 +159902,20 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Gigabyte"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "PC/AP3A5N6-5104 AU"
       }
     ],
     "price": {
-      "value": "2634.00",
+      "value": "2812.00",
       "currency": "AUD"
     },
     "itemWebUrl": "https://www.ebay.com.au/itm/236940997511",
@@ -160264,6 +159923,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Homebush West",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -160340,23 +160005,20 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Gigabyte"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "PC/AP3A7N7-5100 AU"
       }
     ],
     "price": {
-      "value": "4158.00",
+      "value": "4264.00",
       "currency": "AUD"
     },
     "itemWebUrl": "https://www.ebay.com.au/itm/366545113881",
@@ -160364,6 +160026,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Homebush West",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5070",
@@ -160448,52 +160116,42 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Custom, Whitebox"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "windows 11"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Dust Shield, Liquid Cooling, RGB Lighting, Virtual Reality Ready"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Gaming"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "4.20 GHz"
       }
@@ -160507,6 +160165,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Mitchell",
+      "stateOrProvince": "ACT",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -160852,25 +160516,28 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Gigabyte"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Gaming, Systems - NUC/SFF/AIO"
       }
     ],
     "price": {
-      "value": "2810.99",
+      "value": "2995.99",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/327253994648?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde99Ely7c8OYWmVa6OdMaYP49jEgDR%2B9l3poKmY2CPdl7HXuNMfAf4tPzGxNcupN0y15lPlbVdSq9S5FByCXa%2B8lwQu1pF2I0TLtatba14GH1roUEShrTKiuEGK7H2sQolcpBPLcMddwDFWh0xy4YLkccxtRkP6UqlPUOreXLFdhIvViA1seKDBrJUK4ai1ZAGo%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/327253994648?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde99Ely7c8OYWmVa6OdMaYP49jEgDR%2B9l3poKmY2CPdl7PWA1Ihj2uXRxilTELbbwuMyqT0uYfrpHFYZeSqa%2B95mEvSHfGO%2Fb11aJwGQA55ncmnGK3wGhadOZ3rDLGDnDF9bd6G6Fx8eYxwqIcmj%2B%2FtxN%2BCU5XwwIXcI4AOgP2za9dnsro0%2BXJzwIKOI7dyF6T4%3D",
     "itemCreationDate": "2026-07-09T02:48:36.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Crestwood",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -161408,67 +161075,54 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ATG"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA GeForce RTX 3060"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "5500-16G1S2H-3060-WO"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "5500-16G1S2H-3060-WO"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Home"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Not Included"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "723497454407"
       }
@@ -161482,6 +161136,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -161574,67 +161233,54 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ATG"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA GeForce RTX 3060"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "5500-16G1S2H-3060-NO"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "5500-16G1S2H-3060-NO"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Not Included (10)"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Not Included"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "723497454391"
       }
@@ -161648,6 +161294,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -161740,67 +161391,54 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ATG"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA GeForce RTX 3060"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "5500-16G1S2H-3060-W11P"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "5500-16G1S2H-3060-W11P"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Not Included"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "965639519234"
       }
@@ -161814,6 +161452,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -161961,67 +161604,54 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ATG"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA GeForce RTX 3060"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "5500-16G1S2H-3060-NO"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "5500-16G1S2H-3060-NO"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Not Included (10)"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Not Included"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "723497454391"
       }
@@ -162030,11 +161660,16 @@
       "value": "2811.44",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/227394369171?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9BzBXmUt63vJgWEgANmZsCkLZkVgqX%2Bhzh5AAs%2BUkbNpjLc3CP%2FU3lOf0ldn8pJm0meZ%2FBuA8YWegFiw%2FB1Hapn82O8FJ%2FzuivxPYkf3XuzqEwn2XovhY1UE2P0cRgS6r2kQwo0Pf5OQbLtMZbN76DfTnnxhwUnvn2Ss8hqB%2FHXVXzmWnfZd478xjjrinc3x4%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/227394369171?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9BzBXmUt63vJgWEgANmZsCkLZkVgqX%2Bhzh5AAs%2BUkbNne%2BKHa7ESmp8pYQUewcBc4GerJh9HoJ7C8WgiXwlTYzF9f2I%2FmS9y4KgFKXFgNuRb%2BQjkCs1mvBHupK5lkJ6625e4S0g1uvvimGXqr%2BbPSz5SZMQpYPm78Qpd%2FhQSX9xlzhmrnMgLStm4yp8bbwS9Q%3D",
     "itemCreationDate": "2026-06-18T13:05:23.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -162127,67 +161762,54 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ATG"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA GeForce RTX 3060"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "5500-16G1S2H-3060-WO"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "5500-16G1S2H-3060-WO"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Home"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Not Included"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "723497454407"
       }
@@ -162196,11 +161818,16 @@
       "value": "2840.74",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/227394369168?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8309FOjrlhLnbRHnCuza9KttsDm6BYMBdWcLyDFmdYPkra9kvkymxmo4iTQ6I65f7%2BU%2BDv1Ax6Y4i2bSC8ehDicuLjqMhoNgvMTYENFzlZWkKM6uwT8nm6uEBzJyvWPRQthiae6D4LX7eRgRli9rqST9HYEIRnMRXkTc8yrrXc8RBcNhyPG7DjF%2BTBEA45%2Bl8%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/227394369168?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8309FOjrlhLnbRHnCuza9KttsDm6BYMBdWcLyDFmdYPksomCXWOO5ZdK7NXeL3Yf%2FxQ0Ar9ihSmId4FbPlLK1nc9NYKPm3ByIeX8rfgcXAS8aDWnxGMq%2BjRUUqmRki67eSPHrTLfQmecklUqOKNXg4D7njiXWFBxAAldOOGRCATrCq9bFPJyQ5ls6hEgi6DkY%3D",
     "itemCreationDate": "2026-06-18T13:05:23.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -162293,67 +161920,54 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ATG"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA GeForce RTX 3060"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "5500-16G1S2H-3060-W11P"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "5500-16G1S2H-3060-W11P"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Not Included"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "965639519234"
       }
@@ -162362,11 +161976,16 @@
       "value": "2872.63",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/227394369156?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8aTHXppQR%2F5YWydSdLgSUx6aBUlgp05fS6qqYp0M8%2FLlce3KvZModyZwRC1HiuPw2zPbLh5l29nWITe1ROuj7x2w6PFppHTj45lFK0UQ6edLG3JRC6idKLMQK%2FNu56yy5FO8yA6qQaqAoz3hkVFEZnuHbTZ65mD7Da3HgvNUBU0%2FUpypDcyazePtcI97bqHco%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/227394369156?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8aTHXppQR%2F5YWydSdLgSUx6aBUlgp05fS6qqYp0M8%2FLpJkGqgDt%2FB9jkwlh7IKVk3cy%2BAchb8GLazdJXgspP3fIhb58Uy93Nlxm6d7qhPcDZYwal5PDYT3jaRDKEQLH76m%2FwGAcT6CJMfLRpL6tUWSS9idji2TiI8jUzNeoZR%2BDxNKSpSTgYBul8d6jZq1jXI%3D",
     "itemCreationDate": "2026-06-18T13:05:23.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -162619,67 +162238,54 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ATG"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA GeForce RTX 3060"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "5500-16G1S2H-3060-NO"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "5500-16G1S2H-3060-NO"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Not Included (10)"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Not Included"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "723497454391"
       }
@@ -162693,6 +162299,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -162785,67 +162396,54 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ATG"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA GeForce RTX 3060"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "5500-16G1S2H-3060-WO"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "5500-16G1S2H-3060-WO"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Home"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Not Included"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "723497454407"
       }
@@ -162859,6 +162457,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -162951,67 +162554,54 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ATG"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA GeForce RTX 3060"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "5500-16G1S2H-3060-W11P"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "5500-16G1S2H-3060-W11P"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Not Included"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "965639519234"
       }
@@ -163025,6 +162615,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -163330,67 +162925,54 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ATG"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA GeForce RTX 3060"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "5500-16G1S2H-3060-WO"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "5500-16G1S2H-3060-WO"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Home"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Not Included"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "723497454407"
       }
@@ -163404,6 +162986,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -163496,67 +163083,54 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ATG"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA GeForce RTX 3060"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "5500-16G1S2H-3060-NO"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "5500-16G1S2H-3060-NO"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Not Included (10)"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Not Included"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "723497454391"
       }
@@ -163570,6 +163144,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -163795,67 +163374,54 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "ATG"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "NVIDIA GeForce RTX 3060"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "2TB"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "5500-16G1S2H-3060-W11P"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "5500-16G1S2H-3060-W11P"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 5"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16GB"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Not Included"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "965639519234"
       }
@@ -163869,6 +163435,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "postalCode": "3***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 3060",
@@ -178598,192 +178169,154 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Blackview"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Casual Computing, Gaming, Workstation, Industrial, Office, Graphic Design"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "Blackview MP100 Pro"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Mini Pc"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "MP100 Pro"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB(Max 64GB)"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "Intel Alder Lake-H  I5-12450H"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "Max 2TB M.2 2280 NVME SSD(Not inclued)"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "Intel® UHD Graphics for 12th Gen Intel® Processors"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Ultra-Slim, VESA Mount"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "Up to 4.40 GHz"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "Bluetooth 5.2, USB 3.2, DisplayPort, HDMI, USB-C, RJ-45, 5.5/2.1mm DC Jack, 3.5mm Phone Jack, WiFi 2.4+5G, WIFI 6.0"
       },
       {
-        "type": "STRING",
         "name": "Screen Size",
         "value": "Without Screen"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "MP100 PRO"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "64 GB"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Integrated/On-Board Graphics"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "Intel Alder Lake-H  I5-12450H"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "2 Years"
       },
       {
-        "type": "STRING",
         "name": "Item Height",
         "value": "1.65in"
       },
       {
-        "type": "STRING",
         "name": "Item Length",
         "value": "5.81in"
       },
       {
-        "type": "STRING",
         "name": "Item Width",
         "value": "5.81in"
       },
       {
-        "type": "STRING",
         "name": "WIFI Protocol",
         "value": "IEEE 802.11 a, b/g, n, ac,ax"
       },
       {
-        "type": "STRING",
         "name": "Bluetooth Protocol",
         "value": "Support Bluetooth 5.2"
       },
       {
-        "type": "STRING",
         "name": "Ethernet",
         "value": "10M/100M/1000M Self-adaption"
       },
       {
-        "type": "STRING",
         "name": "CPU Cores",
         "value": "8 cores"
       },
       {
-        "type": "STRING",
         "name": "CPU Threads",
         "value": "12 threads"
       },
       {
-        "type": "STRING",
         "name": "Cache",
         "value": "12 MB Intel® Smart Cache"
       },
       {
-        "type": "STRING",
         "name": "Power Consumption",
         "value": "45W"
       },
       {
-        "type": "STRING",
         "name": "Memory Model",
         "value": "SODIMM  DDR4,3200MHz"
       },
       {
-        "type": "STRING",
         "name": "TPM",
         "value": "Support for TPM 2.0"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "6931548323433"
       },
       {
-        "type": "STRING",
         "name": "Country of Origin",
         "value": "China"
       }
@@ -178792,12 +178325,18 @@
       "value": "889.00",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/227273179700?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8BzC42UjmUqJhvoWbQtcEBnoTraDv6P4uE6Cw%2FrumbWcdLsOCQH%2B5HeHcpXi7RQtetmROQLNt93Io2rY71BQsBtBtm2N7zR9RE27FSimY3uEyn%2B2oT%2BVZfX4tCv9FnbcFR1u%2BWp%2BYjGagZaLW562hHXFSVfaB3zHlz1RhEgFBXlhYvR78YcgChAv5mOGR5GfY%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/227273179700?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8BzC42UjmUqJhvoWbQtcEBnoTraDv6P4uE6Cw%2FrumbWRQkzhnoYjtiaS8sfkcnqT0vsabB5zU0hP7mgD%2B1hxsJglXbLLX2fbMvc33yxTzxUMTGCnz0z2%2FgCW1qVQfo8dnzkNhQubmfAuPgjmRd0Zq5aQKc53b2cLn8rAlXQ8KQK9aWMujfmonl8dQ8Z4Jhznw%3D",
     "itemCreationDate": "2026-03-25T22:00:49.000Z",
     "buyingOptions": [
       "FIXED_PRICE",
       "BEST_OFFER"
     ],
+    "itemLocation": {
+      "city": "SOUTH GRANVILLE",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "cpu": {
         "key": null,
@@ -181013,197 +180552,158 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Plug",
         "value": "AU Plug"
       },
       {
-        "type": "STRING",
         "name": "Max Resolution (HDMI)",
         "value": "3840x2160@60Hz"
       },
       {
-        "type": "STRING",
         "name": "Max Resolution (DP)",
         "value": "3440x1440@144Hz"
       },
       {
-        "type": "STRING",
         "name": "Power Consumption",
         "value": "15W"
       },
       {
-        "type": "STRING",
         "name": "CPU Cores",
         "value": "6"
       },
       {
-        "type": "STRING",
         "name": "Processor Thread",
         "value": "12 Threads"
       },
       {
-        "type": "STRING",
         "name": "Memory Type",
         "value": "SODIMM  LPDDR4,3200MHz"
       },
       {
-        "type": "STRING",
         "name": "Cache",
         "value": "L2 cache 3MB，L3 cache 16MB"
       },
       {
-        "type": "STRING",
         "name": "WIFI",
         "value": "IEEE 802.11 a, b/g, n, ac,ax"
       },
       {
-        "type": "STRING",
         "name": "Bluetooth",
         "value": "Support Bluetooth 5.2"
       },
       {
-        "type": "STRING",
         "name": "Theme",
         "value": "Birthday gifts,Christmas gifts,Halloween gifts"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "Blackview"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "Blackview MP100"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Casual Computing, Gaming, Workstation, Industrial, Office, Graphic Design, Engineering Coding"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Mini Pc"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "MP100 7430"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen™ 5 7430U"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "AMD Radeon™ Graphics"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "Max 4 TB(not included)"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "up to 4.30 GHz"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Ultra-Slim, VESA Mount"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "Bluetooth 5.2, USB 2.0 Type A, HDMI, Type-C, RJ45, DC Jack, Phone Jack, WiFi 2.4+5G, WIFI 6.0, USB 3.2 Gen2 Type-A"
       },
       {
-        "type": "STRING",
         "name": "MPN",
         "value": "MP100 7430"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Integrated/On-Board Graphics"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "64 GB"
       },
       {
-        "type": "STRING",
         "name": "Colour",
         "value": "Black"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2024"
       },
       {
-        "type": "STRING",
         "name": "Country of Origin",
         "value": "China"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD Radeon™ Graphics"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "2 Years"
       },
       {
-        "type": "STRING",
         "name": "Item Height",
         "value": "5in"
       },
       {
-        "type": "STRING",
         "name": "Item Length",
         "value": "5in"
       },
       {
-        "type": "STRING",
         "name": "Item Width",
         "value": "1.77in"
       },
       {
-        "type": "STRING",
         "name": "UPC",
         "value": "6931548323297"
       }
@@ -181212,12 +180712,18 @@
       "value": "1099.00",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/206079512009?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde90TcmvFPqpv%2FTPv6qxlX3BkPcv%2BIqQ2IktU8RV6WTxnjXY9Vqpn9ULUC1%2Fb9baS3zeYyVtBjP3gQNQDe1ajna%2BFdL8Qy5LBE3IE6sdt86%2Bog8%2Bbkufxg4K2McInlplKCXGYOXQgsQXlPRuSvY3VuRvG%2BwHiiYEq539vpyrFYF5p9jiLe%2F224ljMNgeh3nuTjY%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/206079512009?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde90TcmvFPqpv%2FTPv6qxlX3BkPcv%2BIqQ2IktU8RV6WTxnhGoeDxmra08K1y0%2Fk%2BHRUGPoocO6FGQ9vK9bh9ZlRHty%2FxQfiGePEHfwlYolv69Zus6SDDHwY%2B9QvNhVJxB9dtjZV7EjN4HmjoRuzX8a2VSXjbzC1%2BBhWhM9fmUz5rb07zhxBOXy5Xvb2rZPadAabU%3D",
     "itemCreationDate": "2026-02-19T02:00:43.000Z",
     "buyingOptions": [
       "FIXED_PRICE",
       "BEST_OFFER"
     ],
+    "itemLocation": {
+      "city": "SOUTH GRANVILLE",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "cpu": {
         "key": null,
@@ -181726,77 +181232,62 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD Ryzen 7"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "32 GB"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "1 TB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "AMD Radeon 780M"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "5.1Ghz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "GMKtec"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Mini Pc"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Mini PC"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "GMKtec Mini PC"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB-C, USB 3.2"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "1TB"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       },
       {
-        "type": "STRING",
         "name": "Country of Origin",
         "value": "China"
       }
@@ -181810,6 +181301,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "cpu": {
         "key": null,
@@ -253565,7 +253061,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-07"
   },
   "v1|336825009777|546145102739": {
     "itemId": "v1|336825009777|546145102739",
@@ -305299,107 +304795,86 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Case Options",
         "value": "Gamemax Diamond Black"
       },
       {
-        "type": "STRING",
         "name": "Processor",
         "value": "AMD RYZEN 7 9800X3D"
       },
       {
-        "type": "STRING",
         "name": "Graphics Processing Type",
         "value": "Dedicated Graphics"
       },
       {
-        "type": "STRING",
         "name": "RAM Size",
         "value": "16 GB"
       },
       {
-        "type": "STRING",
         "name": "Most Suitable For",
         "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
       },
       {
-        "type": "STRING",
         "name": "SSD Capacity",
         "value": "512 GB"
       },
       {
-        "type": "STRING",
         "name": "GPU",
         "value": "NVIDIA GeForce RTX 5060"
       },
       {
-        "type": "STRING",
         "name": "Processor Speed",
         "value": "Upto 5.20 GHz"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "AMD"
       },
       {
-        "type": "STRING",
         "name": "Series",
         "value": "AMD Ryzen"
       },
       {
-        "type": "STRING",
         "name": "Form Factor",
         "value": "Tower"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       },
       {
-        "type": "STRING",
         "name": "Motherboard Model",
         "value": "AMD B650"
       },
       {
-        "type": "STRING",
         "name": "Release Year",
         "value": "2026"
       },
       {
-        "type": "STRING",
         "name": "Maximum RAM Capacity",
         "value": "128 GB"
       },
       {
-        "type": "STRING",
         "name": "Manufacturer Warranty",
         "value": "3 Years"
       },
       {
-        "type": "STRING",
         "name": "Model",
         "value": "AMD Ryzen 7 9800X3D RTX 5060 16GB 512G SSD Windows 11 Gaming PC"
       },
       {
-        "type": "STRING",
         "name": "Connectivity",
         "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
       },
       {
-        "type": "STRING",
         "name": "Operating System",
         "value": "Windows 11 Pro"
       },
       {
-        "type": "STRING",
         "name": "Features",
         "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
       },
       {
-        "type": "STRING",
         "name": "Storage Type",
         "value": "SSD (Solid State Drive)"
       }
@@ -305413,6 +304888,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -368689,97 +368169,78 @@
     "condition": "Brand New",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Color",
         "value": "i9 10980HK"
       },
       {
-        "type": "STRING",
         "name": "Size",
         "value": "32GB RAM 1TB SSD"
       },
       {
-        "type": "STRING",
         "name": "Memory Capacity",
         "value": "16GB/32GB"
       },
       {
-        "type": "STRING",
         "name": "SSD",
         "value": "M.2 NGFF SATA"
       },
       {
-        "type": "STRING",
         "name": "Gender",
         "value": "Unisex"
       },
       {
-        "type": "STRING",
         "name": "Model Number",
         "value": "mini pc computer"
       },
       {
-        "type": "STRING",
         "name": "System",
         "value": "Windows 11"
       },
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "branded"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Mini Desktop PC bag"
       },
       {
-        "type": "STRING",
         "name": "BT",
         "value": "BT5.2"
       },
       {
-        "type": "STRING",
         "name": "CPU2",
         "value": "Intel N150"
       },
       {
-        "type": "STRING",
         "name": "CPU1",
         "value": "Intel i9 10980HK"
       },
       {
-        "type": "STRING",
         "name": "Ethernet",
         "value": "10/100/1000Mbps"
       },
       {
-        "type": "STRING",
         "name": "Water Resistance Level",
         "value": "Not water resistant"
       },
       {
-        "type": "STRING",
         "name": "Style",
         "value": "Multi-use Design"
       },
       {
-        "type": "STRING",
         "name": "Hard Drive Capacity",
         "value": "256GB/512GB/1TB/2TB"
       },
       {
-        "type": "STRING",
         "name": "Package",
         "value": "Yes"
       },
       {
-        "type": "STRING",
         "name": "WIFI",
         "value": "WiFi6"
       },
       {
-        "type": "STRING",
         "name": "Finish Type",
         "value": "Others"
       }
@@ -368788,11 +368249,16 @@
       "value": "1050.99",
       "currency": "AUD"
     },
-    "itemWebUrl": "https://www.ebay.com.au/itm/407148044989?var=677320050253&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FfLpIE00of1Sj79NxLiUh8veT%2F8tQxM%2BXYKeOTJyx3ro3Xf5tpfW6JkQjxqmNrAgW2z%2FICrCsRzt6t3MfvY2bHMq5vQE6SRBUGhD52nkQ1nFbHM7AhmcTVzF1AVClpOjrhlOrNx4Azhb3Xt0qXI7TJaSjEjFFJ84W1LSNySbH5xjjZU3hC5gy%2FpqLPexduA6Y%3D",
+    "itemWebUrl": "https://www.ebay.com.au/itm/407148044989?var=677320050253&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FfLpIE00of1Sj79NxLiUh8veT%2F8tQxM%2BXYKeOTJyx3rv7%2B8Umr7TwVjBDO3D9%2BWh0S9tw0ssvWf9piVhsrHZxg9tqVXCi6DO836ms%2BuGuPC%2BbJM8m2q3kBibvDlLV37oTJeY9uEXi1wI7%2Bu0V7XJwen01VQXGCqG6nZG5Od5xrmpHVIUm7L8dEap6PYW9hTkA%3D",
     "itemCreationDate": "2026-08-16T04:06:14.000Z",
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "SYDNEY,NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
     "facts": {
       "cpu": {
         "key": null,
@@ -408270,6 +407736,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5070",
@@ -419732,6 +419203,12 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "Strathpine",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5060",
@@ -419905,6 +419382,11 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
     "facts": {
       "gpu": {
         "key": "rtx 5070",
@@ -435039,6 +434521,346 @@
       },
       "wifi": {
         "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|237093424957|537490880368": {
+    "itemId": "v1|237093424957|537490880368",
+    "title": "AMD Ryzen 7 5800X3D RTX 5070Ti 16GB 512GB SSD Gaming PC Desktop Computer Win 11",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Case Options",
+        "value": "Okinos Uno Black/Red"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 5800X3D"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5070Ti 16GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.50 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Series",
+        "value": "AMD Ryzen"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "AMD B550"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "AMD Ryzen 7 5800X3D"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "3999.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/237093424957?var=537490880368",
+    "itemCreationDate": "2026-09-27T13:17:44.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 5800x3d",
+        "name": "Ryzen 7 5800X3D",
+        "refName": "Ryzen 7 5800X3D",
+        "brand": "AMD",
+        "perf": 69,
+        "cores": 8,
+        "socket": "AM4",
+        "tdp": 105,
+        "approximate": false,
+        "label": "Ryzen 7 5800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 700,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|137603263076|435693230971": {
+    "itemId": "v1|137603263076|435693230971",
+    "title": "AMD Ryzen 5500 Gaming PC Up to 32GB RAM nVidia RTX 5070 Computer Desktop System",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Memory (RAM)",
+        "value": "16GB"
+      },
+      {
+        "name": "Graphics",
+        "value": "GeForce RTX 4060"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5500"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB - 32GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "Up to nVidia RTX 5070"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.20 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Options available"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "2299.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/137603263076?var=435693230971",
+    "itemCreationDate": "2026-08-09T23:21:40.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Strathfield NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 550,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "model": "Asus Prime B550M-K ARGB Motherboard SATA3 6Gb/s",
+        "name": "Asus Prime B550M-K ARGB Motherboard SATA3 6Gb/s",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "warrantyMonths": {
+        "value": 36,
         "source": "specifics"
       }
     },

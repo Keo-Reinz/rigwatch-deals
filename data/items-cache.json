@@ -3396,12 +3396,10 @@
     "condition": "Opened – never used",
     "localizedAspects": [
       {
-        "type": "STRING",
         "name": "Brand",
         "value": "thegoodpc.com.au"
       },
       {
-        "type": "STRING",
         "name": "Type",
         "value": "Desktop"
       }
@@ -3416,6 +3414,93 @@
       "FIXED_PRICE",
       "BEST_OFFER"
     ],
+    "itemLocation": {
+      "city": "ELIZABETH PARK",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 7600",
+        "name": "Ryzen 5 7600",
+        "refName": "Ryzen 5 7600",
+        "brand": "AMD",
+        "perf": 71,
+        "cores": 6,
+        "socket": "AM5",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 7600",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 5200,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": "Bronze",
+        "brand": "MSI",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "Gigabyte B650M Gaming WiFi AM5 (New)",
+        "name": "Gigabyte B650M Gaming WiFi AM5 (New)",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": true,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 84,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Black Gaming Case with 6 ARGB Fans (New)",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
     "lastSeen": "2026-12-07"
   },
   "v1|307306802953|0": {
@@ -462970,6 +463055,5869 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-07"
   },
+  "v1|960283214568|0": {
+    "itemId": "v1|960283214568|0",
+    "title": "Ryzen 5 5500 Gaming PC GTX 1070 8GB 16GB DDR4 240GB SSD 1TB HDD Win11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 5500"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1070"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "950.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960283214568?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BpR0Zd%2BnoYOMNKCCmFgGa2qtq0TI1aE7fr%2F4rdqZYDt8hIpH1LrtuD452wMDi0yKwLFsY3BFbz2hE3LPDHzds4o8FGdqsHE--HyGq2ILoXGJ7GpihXq4fPjqXzQrnNesfF2OBCxuFDhUhLBJNrfMo00Mx6IySmHKYtWonstMvSFwxDHlRmZVNk0S%2B7movrJWE%3D",
+    "itemCreationDate": "2026-12-07T09:34:51.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1070",
+        "name": "GTX 1070",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 15,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 600,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|920151933775|0": {
+    "itemId": "v1|920151933775|0",
+    "title": "ACEMAGIC K1 Mini PC AMD Ryzen R2544 8GB DDR4 256GB SSD Win11 PRO",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      },
+      {
+        "name": "Brand",
+        "value": "ACEMAGIC"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen Embedded R2544"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon Graphics"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "8 GB"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Model",
+        "value": "K1"
+      },
+      {
+        "name": "Series",
+        "value": "K1"
+      },
+      {
+        "name": "MPN",
+        "value": "K1"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Industrial, Office, Workstation"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, VESA Mount, Slim"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, USB-C, USB 3.2, RJ-45, DisplayPort"
+      },
+      {
+        "name": "Colour",
+        "value": "Silver"
+      }
+    ],
+    "price": {
+      "value": "429.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/920151933775?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8epPYx90NHX%2BfzJH8XnbXuepk8m3C5E1V0iI4nKhKpkQvVNtFmQnrjvVbMrigfkTKogVb0heLndKNPgS%2BUSfe%2B2IOx3fWIA6Oy00xMizhqDtcBWUooygdzml4deeQwHKpU1NUuPbL8cqaWGB29m3wJoecoAFyvL2pdCsglfqUgSv6r16yVWMOlo%2B0qmfvDGUI%3D",
+    "itemCreationDate": "2026-11-17T09:20:26.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 7735HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 7735HS",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 8,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 256,
+          "kind": "nvme",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 4000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|237068539649|537470698530": {
+    "itemId": "v1|237068539649|537470698530",
+    "title": "AMD Ryzen 5 5500 GTX NVIDIA 16GB 256GB SSD + 1TB HDD  Gaming PC Desktop Computer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Case Options",
+        "value": "AZZA Spectra"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "HDD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Upto 4.20 GHz Boost"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Series",
+        "value": "AMD Ryzen"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "AMD B550"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "AMD Ryzen 5 5500 GTX 1060 16GB RAM 256GB SSD 1TB HDD Computer PC"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "899.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/237068539649?var=537470698530",
+    "itemCreationDate": "2026-09-15T02:26:36.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1060",
+        "name": "GTX 1060",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 10,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|178497409779|0": {
+    "itemId": "v1|178497409779|0",
+    "title": "HP VR Backpack G2 – i7, RTX 2080 High Performance VR System + Base & PSU",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Graphic Design"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA RTX 2080"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Series",
+        "value": "G2"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Small Form Factor (SFF)"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Unit Quantity",
+        "value": "1"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "999.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/178497409779",
+    "itemCreationDate": "2026-09-15T01:58:12.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "landsborough",
+      "stateOrProvince": "Queensland",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2080",
+        "name": "RTX 2080",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 29,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|298675081675|0": {
+    "itemId": "v1|298675081675|0",
+    "title": "Z590 Custom PC - just add graphics",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Socket Type",
+        "value": "LGA 1200"
+      },
+      {
+        "name": "Number of Memory Slots",
+        "value": "4"
+      },
+      {
+        "name": "Compatible CPU Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Input/Output Ports",
+        "value": "HDMI"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "TUF GAMING Z590-PLUS WIFI"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Memory Type",
+        "value": "DDR4 SDRAM"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom, Whitebox"
+      },
+      {
+        "name": "Form Factor",
+        "value": "ATX"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Expansion Slots",
+        "value": "M.2, PCI Express x16"
+      },
+      {
+        "name": "Model",
+        "value": "TUF GAMING Z590-PLUS WIFI"
+      },
+      {
+        "name": "Features",
+        "value": "On-Board Audio"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Not Included"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "738.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/298675081675",
+    "itemCreationDate": "2026-09-15T00:20:00.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sturt",
+      "stateOrProvince": "South Australia",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i5-11600K",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-11600K",
+        "unknown": true,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": null,
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": true,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      },
+      "case": {
+        "value": "NZXT H7 Flow RGB case as new still has",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|178491361609|0": {
+    "itemId": "v1|178491361609|0",
+    "title": "GMKtec Mini PC Ryzen 7 7730U MINI PC Windows 11 Pro DDR4 16GB 512GB SSD WIFI6",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office"
+      },
+      {
+        "name": "GPU",
+        "value": "Radeon Vega 8 integrated graphics solution"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.50 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "GMKtec"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "Model",
+        "value": "GMKtec Mini PC"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C, USB 3.2"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      }
+    ],
+    "price": {
+      "value": "729.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/178491361609",
+    "itemCreationDate": "2026-09-13T01:30:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 7730U",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 7730U",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|117405372544|0": {
+    "itemId": "v1|117405372544|0",
+    "title": "LENOVO P3 ULTRA U7-265 VPRO 1TB 32GB RTX A1000-8GB W11P 3YR PREM",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "MPN",
+        "value": "30J50056AU"
+      },
+      {
+        "name": "Type",
+        "value": "Not supplied"
+      }
+    ],
+    "price": {
+      "value": "6719.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117405372544",
+    "itemCreationDate": "2026-09-10T05:47:18.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i5-12500T",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-12500T",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|188907373054|0": {
+    "itemId": "v1|188907373054|0",
+    "title": "Gaming Desktop i5 12th Gen 16GB RAM 2x 500GB SSD 8GB Graphics Win 11 - Refurbish",
+    "condition": "Excellent - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "UPC",
+        "value": "734067471465"
+      }
+    ],
+    "price": {
+      "value": "1718.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/188907373054",
+    "itemCreationDate": "2026-09-09T09:09:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "North Rocks",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": "core i5 12600k",
+        "name": "Core i5-12600",
+        "refName": "Core i5-12600K",
+        "brand": "Intel",
+        "perf": 69,
+        "cores": 10,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i5-12600",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "motherboard": {
+        "chipset": "Z690",
+        "socket": "LGA1700",
+        "tier": 3,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "model": "ASUS ROG STRIX Z690-I Gaming SPARK Micro ATX Case Int",
+        "name": "ASUS ROG STRIX Z690-I Gaming SPARK Micro ATX Case Int",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|188907373038|0": {
+    "itemId": "v1|188907373038|0",
+    "title": "Complete Gaming Desktop Package i5 12th Gen 16GB RAM 2x 500GB SSD 8GB Graphics W",
+    "condition": "Excellent - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "UPC",
+        "value": "734067471465"
+      }
+    ],
+    "price": {
+      "value": "2017.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/188907373038",
+    "itemCreationDate": "2026-09-09T09:09:27.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "North Rocks",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": "core i5 12600k",
+        "name": "Core i5-12600",
+        "refName": "Core i5-12600K",
+        "brand": "Intel",
+        "perf": 69,
+        "cores": 10,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i5-12600",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "motherboard": {
+        "chipset": "Z690",
+        "socket": "LGA1700",
+        "tier": 3,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "model": "Asus ROG STRIX Z690-I Gaming SPARK Micro ATX Case Int",
+        "name": "Asus ROG STRIX Z690-I Gaming SPARK Micro ATX Case Int",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|287572568053|589468305076": {
+    "itemId": "v1|287572568053|589468305076",
+    "title": "HP Elite mini 800 G9 PC i7-12700T 16/32GB RAM 1TB NVMe Nvidia RTX 3050Ti 4GB W11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Options",
+        "value": "16GB RAM"
+      },
+      {
+        "name": "Processor",
+        "value": "i7-12700T"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "MPN",
+        "value": "Elite mini 800 G9"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Graphic Design, Industrial, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia RTX 3050 ti 4GB"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Release Year",
+        "value": "2022"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "6 Months"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "USb-C"
+      },
+      {
+        "name": "Screen Size",
+        "value": "NA"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 or 32GB DDR5 RAM"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "1.40 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Series",
+        "value": "HP Elite Mini"
+      },
+      {
+        "name": "Type",
+        "value": "Mini Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "HP"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Model",
+        "value": "Elite Mini 800 G9"
+      },
+      {
+        "name": "Connectivity",
+        "value": "Mini DisplayPort, RJ-45"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      }
+    ],
+    "price": {
+      "value": "1049.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/287572568053?var=589468305076",
+    "itemCreationDate": "2026-09-08T04:01:29.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Merrylands 96483222   2160",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-12700T",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-12700T",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 6,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|206529079069|0": {
+    "itemId": "v1|206529079069|0",
+    "title": "High End Gaming Pc: 7800x3d : 64gb 6000 : 2TB : 20gb 7900xt: Win11pro",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "WIN"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "Amd ryzen 7800x3d"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "GPU",
+        "value": "amd 7900xt 20gb"
+      }
+    ],
+    "price": {
+      "value": "3333.33",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/206529079069",
+    "itemCreationDate": "2026-09-01T14:14:03.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Hoppers Crossing",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "ryzen 7 7800x3d",
+        "name": "Ryzen 7 7800X3D",
+        "refName": "Ryzen 7 7800X3D",
+        "brand": "AMD",
+        "perf": 88,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 7800X3D",
+        "source": "title"
+      },
+      "psu": {
+        "watts": 800,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|257702158566|0": {
+    "itemId": "v1|257702158566|0",
+    "title": "GEEKOM A8 Mini PC AMD Ryzen 9 8945HS 5.2GHz Radeon 780M (Barebones)",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 9"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Ryzen"
+      },
+      {
+        "name": "Brand",
+        "value": "GEEKOM"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Series",
+        "value": "A8"
+      },
+      {
+        "name": "Type",
+        "value": "All-in-One"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "Model",
+        "value": "GEEKOM A8"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, RJ-45"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "UPC",
+        "value": "0810190723791"
+      }
+    ],
+    "price": {
+      "value": "650.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257702158566",
+    "itemCreationDate": "2026-08-25T17:27:21.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Helensvale",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 8945HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 8945HS",
+        "unknown": true,
+        "source": "title"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|206507776110|0": {
+    "itemId": "v1|206507776110|0",
+    "title": "Fractal Design Ridge i5-12600K, 16gb DDR5, RTX 3080, 2TB & 768GB SSD, 4TB HDD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i5-12600K"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Item Length",
+        "value": "374 mm"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3080"
+      },
+      {
+        "name": "Colour",
+        "value": "Multicoloured"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Tower"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Item Height",
+        "value": "395 mm"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "4 TB"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, Virtual Reality Ready"
+      },
+      {
+        "name": "Item Width",
+        "value": "110 mm"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom"
+      },
+      {
+        "name": "Series",
+        "value": "Custom"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Asus ROG STRIX B760-I GAMING WIFI"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "96 GB"
+      },
+      {
+        "name": "Model",
+        "value": "Custom"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, USB-C, DisplayPort, RJ-45"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "2610.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/206507776110",
+    "itemCreationDate": "2026-08-21T06:22:44.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "SYDNEY,NSW",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3080",
+        "name": "RTX 3080",
+        "brand": "NVIDIA",
+        "vram": 10,
+        "perf": 48,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i5 12600k",
+        "name": "Core i5-12600K",
+        "refName": "Core i5-12600K",
+        "brand": "Intel",
+        "perf": 69,
+        "cores": 10,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i5-12600K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Platinum",
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "sf",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B760",
+        "socket": "LGA1700",
+        "tier": 1,
+        "formFactor": null,
+        "wifi": true,
+        "model": "Asus ROG STRIX B760-I GAMING WIFI",
+        "name": "Asus ROG STRIX B760-I GAMING WIFI",
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 768,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 3,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      },
+      "case": {
+        "value": "Fractal Design Ridge PCIe 3.0 Mini ITX Tower Case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|318758589471|0": {
+    "itemId": "v1|318758589471|0",
+    "title": "Custom/Whitebox RGB Lighting Gaming Desktop PC Computer Tower, Black",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Custom/Whitebox"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/318758589471?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9pjGDmJAILSClZel3h7mapBocT0vn6DUtRuKcO%2F4E2gxlo8mWmO5bbWttEosRQoRWnPXk1kCFHbPmvOlQqts2GwcqQOAKFhEKmeIIuDvcQx9rdnXlsV5PRNs4XPmxupjblYr%2Bt7qkaImvjuL%2BFMaQP%2BHJMp%2Bspp54HQfArBzCUVyRfl96UipT9qHdOv76Mvyo%3D",
+    "itemCreationDate": "2026-08-20T10:53:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Lowood",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|407157668793|677330919699": {
+    "itemId": "v1|407157668793|677330919699",
+    "title": "Mini PC Computer Windows 11 Pro 32GB RAM 1TB SSD Gaming Computer WiFi 6 Portable",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Color",
+        "value": "16GB RAM 256GB SSD"
+      },
+      {
+        "name": "Bundle",
+        "value": "Intel N150"
+      },
+      {
+        "name": "Memory Capacity",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD",
+        "value": "M.2 NGFF SATA,256GB/512GB/1TB/2TB"
+      },
+      {
+        "name": "Use",
+        "value": "Multimedia"
+      },
+      {
+        "name": "CPU",
+        "value": "i9 10980HK"
+      },
+      {
+        "name": "Model Number",
+        "value": "Mini PC"
+      },
+      {
+        "name": "System",
+        "value": "Windows 11"
+      },
+      {
+        "name": "Brand",
+        "value": "branded"
+      },
+      {
+        "name": "Processor Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Graphics Card Type",
+        "value": "Integrated Card"
+      },
+      {
+        "name": "Type",
+        "value": "Mini Desktop"
+      },
+      {
+        "name": "CPU2",
+        "value": "Intel N150"
+      },
+      {
+        "name": "Processor Main Frequency",
+        "value": "5.3GHz"
+      },
+      {
+        "name": "Processor Model",
+        "value": "Intel 10980HK"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "WiFi",
+        "value": "WiFi 6"
+      },
+      {
+        "name": "RAM",
+        "value": "16/32GB"
+      }
+    ],
+    "price": {
+      "value": "560.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/407157668793?var=677330919699&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8Y2a%2FSQq27QrbLkpEEIAEOBwdabiJfYUshTkix6LJIvd1ew7r84%2Be4xaDP2O52%2FUjra5y3gpTnm00z9m%2BG2ipgaonXAses5PWOMfsFy%2F8FitvdPd8IhYPqU59qjmMu8IDdnTvROxdVzrb9Ojb6qXhGrYKKFho0pB4hF5qlEQhgGcCj0UQSmA4Vi7U6iAOhWLM%3D",
+    "itemCreationDate": "2026-08-20T05:04:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Merrylands",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i9-10980HK",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i9-10980HK",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|298597665009|0": {
+    "itemId": "v1|298597665009|0",
+    "title": "Intel Hex Core (Six Cores) i5 Gaming PC  Radeon RX 7600 16GB RAM 250GB SSD 500GB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i5 9th Gen"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Serious Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256GB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon RX 7600"
+      },
+      {
+        "name": "Brand",
+        "value": "Gaming Machine"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11"
+      },
+      {
+        "name": "Features",
+        "value": "Optical Drive"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "999.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/298597665009?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BMoLR%2Buu95fMryya2ogQsw5rBaYDJjzl8NDaVeVgMcwouc8heM0vngMjNpAM%2BiWwbSJj0HTWzr1fhHQgA3xyroi6zWcGPMICO8D1nxnDCuQUNCxQ3THEvttab6sXUyAXMiq12U7ofi15lY1IBwr8rcsMmOFbF1kiqRx0e4Y4%2BTl6F%2FsoT4EcOG63o77zhD1Vs%3D",
+    "itemCreationDate": "2026-08-18T07:32:29.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "SYDNEY,NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 7600",
+        "name": "RX 7600",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 30,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 250,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 500,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|407148044989|677316439743": {
+    "itemId": "v1|407148044989|677316439743",
+    "title": " MINI PC 16GB/32GB RAM Windows 11 1TB SSD Gaming Computer Wifi 6 UHD Graphics 10",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Color",
+        "value": "N150"
+      },
+      {
+        "name": "Size",
+        "value": "16GB RAM 256GB SSD"
+      },
+      {
+        "name": "Memory Capacity",
+        "value": "16GB/32GB"
+      },
+      {
+        "name": "SSD",
+        "value": "M.2 NGFF SATA"
+      },
+      {
+        "name": "Gender",
+        "value": "Unisex"
+      },
+      {
+        "name": "Model Number",
+        "value": "mini pc computer"
+      },
+      {
+        "name": "System",
+        "value": "Windows 11"
+      },
+      {
+        "name": "Brand",
+        "value": "branded"
+      },
+      {
+        "name": "Type",
+        "value": "Mini Desktop PC bag"
+      },
+      {
+        "name": "BT",
+        "value": "BT5.2"
+      },
+      {
+        "name": "CPU2",
+        "value": "Intel N150"
+      },
+      {
+        "name": "CPU1",
+        "value": "Intel i9 10980HK"
+      },
+      {
+        "name": "Ethernet",
+        "value": "10/100/1000Mbps"
+      },
+      {
+        "name": "Water Resistance Level",
+        "value": "Not water resistant"
+      },
+      {
+        "name": "Style",
+        "value": "Multi-use Design"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "256GB/512GB/1TB/2TB"
+      },
+      {
+        "name": "Package",
+        "value": "Yes"
+      },
+      {
+        "name": "WIFI",
+        "value": "WiFi6"
+      },
+      {
+        "name": "Finish Type",
+        "value": "Others"
+      }
+    ],
+    "price": {
+      "value": "650.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/407148044989?var=677316439743&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FfLpIE00of1Sj79NxLiUh8veT%2F8tQxM%2BXYKeOTJyx3rptPAjDFimSmNOu3u3ImYrK17GEzmb2rxUqg199PeAkFN7d6fwOnd0VD2JeHaqLrNTmXAbjnulciLo2l8gFxbWgLor7JByNhpDDYkzqsPfL7CIgGVqFbJL8ghwdZphE%2Fklgk%2Bsoz5rI0hgUVzE4Rbzw%3D",
+    "itemCreationDate": "2026-08-16T04:06:14.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "SYDNEY,NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i9-10980HK",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i9-10980HK",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|800507220045|0": {
+    "itemId": "v1|800507220045|0",
+    "title": "High-end PC, RTX 3080ti, Ryzen 7 7800x3d, 32 GB RAM, 2 TB storage",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "thegoodpc.com.au"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "2870.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/800507220045",
+    "itemCreationDate": "2026-08-14T13:04:43.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "ELIZABETH PARK",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3080 ti",
+        "name": "RTX 3080 Ti",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 53,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 7800x3d",
+        "name": "Ryzen 7 7800X3D",
+        "refName": "Ryzen 7 7800X3D",
+        "brand": "AMD",
+        "perf": 88,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 7800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "txm",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": true,
+        "model": "Gigabyte B650 Gaming Wifi (New)",
+        "name": "Gigabyte B650 Gaming Wifi (New)",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Premium White Mid Tower (New)",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|188784623990|0": {
+    "itemId": "v1|188784623990|0",
+    "title": "Matrix Gaming Neo4 - Gaming Computer in RED",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD RYZEN 9 9900X3D"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Gigabyte Radeon RX 9070 XT"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "4TB"
+      },
+      {
+        "name": "Item Length",
+        "value": "510mm"
+      },
+      {
+        "name": "GPU",
+        "value": "Gigabyte Radeon RX 9070 XT 16GB"
+      },
+      {
+        "name": "Colour",
+        "value": "Red"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Item Height",
+        "value": "485mm"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "8TB"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Dust Shield, RGB Lighting"
+      },
+      {
+        "name": "Item Width",
+        "value": "255mm"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.50 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI Gaming Hyte X50 Red with Black RGB"
+      },
+      {
+        "name": "Series",
+        "value": "MSI Gaming"
+      },
+      {
+        "name": "Type",
+        "value": "GAMING PC"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "MSI MAG TOMAHAWK WIFI X870"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS ROG"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 1.0/1.1, USB 2.0, USB 3.0, USB 3.1, USB-C, DisplayPort, RJ-45"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "7995.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/188784623990",
+    "itemCreationDate": "2026-08-13T03:13:45.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "North Richmond",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 9070 xt",
+        "name": "RX 9070 XT",
+        "brand": "AMD",
+        "vram": 16,
+        "perf": 71,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 9 9900x3d",
+        "name": "Ryzen 9 9900X3D",
+        "refName": "Ryzen 9 9900X3D",
+        "brand": "AMD",
+        "perf": 97,
+        "cores": 12,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 9 9900X3D",
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": "MSI",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "agl",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "X870",
+        "socket": "AM5",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": true,
+        "model": "MSI MAG TOMAHAWK WIFI X870",
+        "name": "MSI MAG TOMAHAWK WIFI X870",
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 4000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 5,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|800494642011|0": {
+    "itemId": "v1|800494642011|0",
+    "title": "New Gaming PC, Ryzen 7 7800x3D, RX 9060xt 16 GB, 1.5 TB Storage",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "thegoodpc.com.au"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "2714.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/800494642011",
+    "itemCreationDate": "2026-08-12T03:55:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "ELIZABETH PARK",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 9060 xt",
+        "name": "RX 9060 XT",
+        "brand": "AMD",
+        "vram": 16,
+        "perf": 42,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 7800x3d",
+        "name": "Ryzen 7 7800X3D",
+        "refName": "Ryzen 7 7800X3D",
+        "brand": "AMD",
+        "perf": 88,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 7800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "model": "MSI B650M-B Pro ( new)",
+        "name": "MSI B650M-B Pro ( new)",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "model": "Thermalright Frozen Warframe( new)",
+        "name": "Thermalright Frozen Warframe( new)",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "warrantyMonths": {
+        "value": 24,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|206467112222|0": {
+    "itemId": "v1|206467112222|0",
+    "title": "HP OMEN 45L Gaming Desktop ATX CASE with 1200w Power, LGA1851, Water Cooling New",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Wireless",
+        "value": "Intel Wi-Fi 6E AX211 (2x2) and Bluetooth 5.3 wirel"
+      },
+      {
+        "name": "Touchscreen",
+        "value": "No"
+      },
+      {
+        "name": "I/O Port location",
+        "value": "Top"
+      },
+      {
+        "name": "Memory slots",
+        "value": "4 DIMM"
+      },
+      {
+        "name": "Chipset",
+        "value": "Intel Z890"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Without Screen"
+      },
+      {
+        "name": "Product type",
+        "value": "Desktops"
+      },
+      {
+        "name": "Ports",
+        "value": "2 USB Type-A 5Gbps signaling rate (HP Sleep and Ch"
+      },
+      {
+        "name": "Product design",
+        "value": "Textured finish"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Memory, maximum",
+        "value": "Supports up to 128 GB max system memory"
+      },
+      {
+        "name": "Recommended Usage",
+        "value": "Creators, Gaming, Power Users, Premium"
+      },
+      {
+        "name": "System Coolers",
+        "value": "360 mm RGB liquid cooler"
+      },
+      {
+        "name": "System Fans",
+        "value": "3 x 120 mm aRGB front fans"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "OMEN"
+      },
+      {
+        "name": "HDMI -out",
+        "value": "1"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "OMEN"
+      },
+      {
+        "name": "Type",
+        "value": "microATX"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "HP Z890"
+      },
+      {
+        "name": "Expansion slots",
+        "value": "1 PCIe x16; 1 PCIe x4; 3 M.2 (2 PCIe x4 for SSD, 1"
+      },
+      {
+        "name": "Network interface",
+        "value": "Realtek RTL8125BGH-CG 10/100/1000/2500 GbE NIC"
+      }
+    ],
+    "price": {
+      "value": "559.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/206467112222",
+    "itemCreationDate": "2026-08-05T08:52:13.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Noble Park North Vic",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "psu": {
+        "watts": 1200,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "title"
+      },
+      "motherboard": {
+        "chipset": "Z890",
+        "socket": "LGA1851",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "title"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|377394083423|0": {
+    "itemId": "v1|377394083423|0",
+    "title": "Reatan A8 Mini PC, AMD Ryzen 7 8745HS, 16GB DDR5 1TB, Oculink, Radeon 780M | 8C/",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "see description"
+      },
+      {
+        "name": "Item Length",
+        "value": "see description"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "see description"
+      },
+      {
+        "name": "GPU",
+        "value": "see description"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "see description"
+      },
+      {
+        "name": "Colour",
+        "value": "Black16"
+      },
+      {
+        "name": "Brand",
+        "value": "Branded"
+      },
+      {
+        "name": "Series",
+        "value": "see description"
+      },
+      {
+        "name": "Type",
+        "value": "see description"
+      },
+      {
+        "name": "Release Year",
+        "value": "see description"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "see description"
+      },
+      {
+        "name": "Item Height",
+        "value": "see description"
+      },
+      {
+        "name": "Model",
+        "value": "N.A"
+      },
+      {
+        "name": "Operating System",
+        "value": "see description"
+      },
+      {
+        "name": "Connectivity Technology",
+        "value": "Bluetooth, HDMI, LAN"
+      }
+    ],
+    "price": {
+      "value": "1275.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/377394083423",
+    "itemCreationDate": "2026-08-04T14:25:14.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Schofields",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 8745HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 8745HS",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|128010221022|0": {
+    "itemId": "v1|128010221022|0",
+    "title": "Gigabyte Gaming PC AORUS PRIME 5 A7N7T-5102AU, AMD Ryzen 7 9800X3D, B850, GeF...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Gigabyte"
+      },
+      {
+        "name": "MPN",
+        "value": "PC-AP5A7N7T-5102-AU"
+      },
+      {
+        "name": "Type",
+        "value": "Not supplied"
+      }
+    ],
+    "price": {
+      "value": "6209.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128010221022",
+    "itemCreationDate": "2026-08-04T11:17:06.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": "ryzen 7 9800x3d",
+        "name": "Ryzen 7 9800X3D",
+        "refName": "Ryzen 7 9800X3D",
+        "brand": "AMD",
+        "perf": 100,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 9800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B850",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": false,
+        "model": "Gigabyte Gaming PC AORUS PRIME 5 A7N7T-5102AU",
+        "name": "Gigabyte Gaming PC AORUS PRIME 5 A7N7T-5102AU",
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|147463926406|0": {
+    "itemId": "v1|147463926406|0",
+    "title": "Intel 7.68TB SSD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "7.68 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Office, Workstation"
+      }
+    ],
+    "price": {
+      "value": "3000.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/147463926406",
+    "itemCreationDate": "2026-07-27T06:36:15.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "gold coast",
+      "stateOrProvince": "Queensland",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "storage": [
+        {
+          "gb": 7680,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|227443355793|0": {
+    "itemId": "v1|227443355793|0",
+    "title": "Blackview MP100 Pro Mini PC AMD Ryzen™ 5 7430U 16GB 512GB Win 11 Pro Desktop PC",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Blackview"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Series",
+        "value": "Blackview MP100 Pro"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Workstation, Industrial, Office, Graphic Design"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Model",
+        "value": "MP100 Pro"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen™ 5 7430U"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB SSD"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon™ Graphics"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Ultra-Slim, VESA Mount"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Up to 4.30 GHz"
+      },
+      {
+        "name": "Connectivity",
+        "value": "Bluetooth 5.2, USB 3.1, DisplayPort, HDMI, USB-C, RJ-45, 5.5/2.1mm DC Jack, 3.5mm Phone Jack, WiFi 2.4+5G, WIFI 6.0"
+      },
+      {
+        "name": "MPN",
+        "value": "MP100 PRO"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "AMD Ryzen™ 5 7430U"
+      },
+      {
+        "name": "Item Length",
+        "value": "5.81in"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "2 Years"
+      },
+      {
+        "name": "Item Height",
+        "value": "1.65in"
+      },
+      {
+        "name": "Item Width",
+        "value": "5.81in"
+      },
+      {
+        "name": "WIFI Protocol",
+        "value": "IEEE 802.11 a, b/g, n, ac,ax"
+      },
+      {
+        "name": "Bluetooth Protocol",
+        "value": "Support Bluetooth 5.2"
+      },
+      {
+        "name": "Ethernet",
+        "value": "10M/100M/1000M Self-adaption"
+      },
+      {
+        "name": "CPU Cores",
+        "value": "6 cores"
+      },
+      {
+        "name": "CPU Threads",
+        "value": "12 threads"
+      },
+      {
+        "name": "Cache",
+        "value": "L2 cache 3MB，L3 cache 16MB"
+      },
+      {
+        "name": "Power Consumption",
+        "value": "15W"
+      },
+      {
+        "name": "Memory Model",
+        "value": "LPDDR4"
+      },
+      {
+        "name": "TPM",
+        "value": "Support for TPM 2.0"
+      },
+      {
+        "name": "Theme",
+        "value": "Birthday gifts, Christmas gifts, Halloween gifts"
+      },
+      {
+        "name": "UPC",
+        "value": "6931548328018"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      }
+    ],
+    "price": {
+      "value": "699.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227443355793?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8tayIrQCUAISfA5Fos9wh9bFGXucj8txwRPkPurD89uAQOODpfPPe8Ew2ciRGooHEBKqGhjQ9nrhxjQHonKIXy2vL7gD5gXrucf3L1WgXS1v1JVMW1dpHTyr2YAMRlPYq4fEAndRi3StAv4uztPrqdYup5C%2BuPCH6%2FS7HAr4%2BE6hr2dJLbAavbA5NqDlwmz%2BA%3D",
+    "itemCreationDate": "2026-07-23T01:55:56.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "SOUTH GRANVILLE",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 5 7430U",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 5 7430U",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "specifics"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|127988160192|0": {
+    "itemId": "v1|127988160192|0",
+    "title": "6x86-P150  Windows 98 gaming computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "."
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "330.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/127988160192",
+    "itemCreationDate": "2026-07-22T07:55:10.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Frankston",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|267719575826|0": {
+    "itemId": "v1|267719575826|0",
+    "title": "MINISFORUM N5 Air 5-Bay Desktop NAS, AMD Ryzen 7 255, 8C/16T CPU, Radeon 780M, N",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MINISFORUM"
+      },
+      {
+        "name": "Operating System",
+        "value": "OS"
+      },
+      {
+        "name": "Personal Computer Design Type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "Hard Disk Description",
+        "value": "SSD"
+      },
+      {
+        "name": "Hardware Interface",
+        "value": "Ethernet, PCI Express x16"
+      },
+      {
+        "name": "Item Dimensions",
+        "value": "19.9 x 20.2 x 25.2 centimetres"
+      },
+      {
+        "name": "Hard Disk Interface",
+        "value": "Serial ATA-600"
+      },
+      {
+        "name": "Cache Memory Installed Size",
+        "value": "24 MB"
+      },
+      {
+        "name": "Memory Storage Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Graphics Description",
+        "value": "Dedicated"
+      },
+      {
+        "name": "Graphics Coprocessor",
+        "value": "Radeon 780M"
+      },
+      {
+        "name": "Graphics Card Interface",
+        "value": "PCI Express"
+      },
+      {
+        "name": "Processor Series",
+        "value": "Ryzen 7"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.9 GHz"
+      },
+      {
+        "name": "Processor Socket",
+        "value": "Socket F"
+      },
+      {
+        "name": "Processor Count",
+        "value": "8"
+      },
+      {
+        "name": "Model Number",
+        "value": "N5 Air"
+      },
+      {
+        "name": "Model Name",
+        "value": "N5 Air"
+      },
+      {
+        "name": "Built-In Media",
+        "value": "1x MINISFORUM N5 Air NAS, 1x Power Adapter, 1x HDD Screw Set, 1x"
+      },
+      {
+        "name": "Processor Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "CPU Model Number",
+        "value": "AMD Ryzen 7 255"
+      },
+      {
+        "name": "Unit Count",
+        "value": "1 Count"
+      },
+      {
+        "name": "Manufacturer",
+        "value": "Micro Computer (HK) Tech Limited"
+      },
+      {
+        "name": "Total Usb Ports",
+        "value": "2"
+      },
+      {
+        "name": "Connectivity Technology",
+        "value": "Ethernet, OCuLink, USB"
+      },
+      {
+        "name": "CPU model",
+        "value": "Ryzen 7"
+      },
+      {
+        "name": "CPU speed",
+        "value": "4.9 GHz"
+      },
+      {
+        "name": "Cache size",
+        "value": "24 MB"
+      },
+      {
+        "name": "Graphics card description",
+        "value": "Dedicated"
+      },
+      {
+        "name": "UPC",
+        "value": "313042990995"
+      }
+    ],
+    "price": {
+      "value": "4404.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/267719575826?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9s3k8NitSgNj3%2F8RCWv8vsbeTQga9yhPKyVPM3tmX9SejJ3LktFOWIaLIG1nZH%2Fkg3wByLpIKWL1ExEkMAQRHEThn4kpcktGjsN74tGN092Ph3WexJcPt41r12FtdezC8QUIuRMdQho%2F2ISQUaPlzU7ZJOMfMdC5JM1B01YHhIDX3pcqaOPhtyp73zt1tQO3w%3D",
+    "itemCreationDate": "2026-07-06T16:06:19.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Upper Kedron",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|366506624111|0": {
+    "itemId": "v1|366506624111|0",
+    "title": "desktop computer windows 11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Custom, Whitebox"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, DisplayPort, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "2090.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/366506624111?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BrdguomuRSypMKQs1ICV5A3UMnowcrQnxRFFTX5%2FikC8ktutwmVqBHEuXWLgFJCqAzDWts%2FYQ9CsCCqNfTi4D6XKjLrOdzIs%2BiFy42Ml9xvqFOlTgGsu5tMjHAzvU4D3IFaBiFJu5ev8ASwuW5TeTgJDK4lw3MKgQX2e4vFg49lYR1RuMQkqamrdk1%2FK59YKA%3D",
+    "itemCreationDate": "2026-06-27T07:58:36.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Alfred Cove",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "ryzen 5 7500f",
+        "name": "Ryzen 5 7500F",
+        "refName": "Ryzen 5 7500F",
+        "brand": "AMD",
+        "perf": 69,
+        "cores": 6,
+        "socket": "AM5",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 7500F",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|358722617369|626782109956": {
+    "itemId": "v1|358722617369|626782109956",
+    "title": "GMKtec Gaming Mini PC AMD Ryzen 5 6650H, 16G RAM, WiFi6/BT5.2, Triple 4K Display",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "CPU RAM and HDD",
+        "value": "AMD R5 6650H, 16G RAM, NO SSD"
+      },
+      {
+        "name": "Brand",
+        "value": "GMKtec"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Type",
+        "value": "All-in-One"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      }
+    ],
+    "price": {
+      "value": "539.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/358722617369?var=626782109956",
+    "itemCreationDate": "2026-06-26T01:00:38.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "CHATSWOOD",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 5 6650H",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 5 6650H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|178255894460|477690485112": {
+    "itemId": "v1|178255894460|477690485112",
+    "title": "GMKtec Gaming Mini PC AMD Ryzen 7 7730U CPU WiFi6/BT5.2 Triple 4K Display-NEW",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "CPU RAM and HDD",
+        "value": "AMD Ryzen 7 7730U CPU,16G RAM, 512G SSD"
+      },
+      {
+        "name": "Brand",
+        "value": "GMKtec"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Type",
+        "value": "All-in-One"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      }
+    ],
+    "price": {
+      "value": "699.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/178255894460?var=477690485112",
+    "itemCreationDate": "2026-06-26T00:36:42.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "SYDNEY,NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 7730U",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 7730U",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "specifics"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|358722346351|626781738670": {
+    "itemId": "v1|358722346351|626781738670",
+    "title": "GMKtec K12 Gaming Mini PC AMD Ryzen 7 H 255 CPU WiFi 6E/BT5.2-NEW",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "CPU RAM and HDD",
+        "value": "AMD R7 H255 No RAM No SSD"
+      },
+      {
+        "name": "Brand",
+        "value": "GMKtec"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Type",
+        "value": "All-in-One"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      }
+    ],
+    "price": {
+      "value": "559.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/358722346351?var=626781738670",
+    "itemCreationDate": "2026-06-25T23:33:26.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "CHATSWOOD",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 8745H",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 8745H",
+        "unknown": true,
+        "source": "description"
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|227398156575|0": {
+    "itemId": "v1|227398156575|0",
+    "title": "Acer Predator Orion 3000 PO3-640 i7-12700  16GB 512GB   WIN11 NO VIDEO CARD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Orion"
+      },
+      {
+        "name": "Series",
+        "value": "Acer Predator"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "INTEL CORE I7-12700"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Model",
+        "value": "Acer Predator Orion 3000"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "890.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227398156575",
+    "itemCreationDate": "2026-06-21T13:01:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Maddington",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "core i7 12700",
+        "name": "Core i7-12700",
+        "refName": "Core i7-12700",
+        "brand": "Intel",
+        "perf": 70,
+        "cores": 12,
+        "socket": "LGA1700",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Core i7-12700",
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|358704857299|0": {
+    "itemId": "v1|358704857299|0",
+    "title": "Acer Predator Orion 3000 PO3-640 i7-12700  16GB 512GB  RTX4060  WIN11 OFFICE",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Orion"
+      },
+      {
+        "name": "Series",
+        "value": "Acer Predator"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "INTEL CORE I7-12TH GEN"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Model",
+        "value": "Acer Predator Orion 3000"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "GPU",
+        "value": "RTX4060"
+      }
+    ],
+    "price": {
+      "value": "1360.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/358704857299",
+    "itemCreationDate": "2026-06-21T04:09:23.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Maddington",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i7 12700",
+        "name": "Core i7-12700",
+        "refName": "Core i7-12700",
+        "brand": "Intel",
+        "perf": 70,
+        "cores": 12,
+        "socket": "LGA1700",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Core i7-12700",
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": "sata",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|178238918963|0": {
+    "itemId": "v1|178238918963|0",
+    "title": "M6 Ultra Gaming Mini PC AMD Ryzen 5 7640HS (Upgraded 6600H/6800H) Desktop",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Memory Capacity",
+        "value": "≤ 128MB"
+      },
+      {
+        "name": "Processor",
+        "value": "See Description"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "See Description"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "See Description"
+      },
+      {
+        "name": "Item Length",
+        "value": "See Description"
+      },
+      {
+        "name": "GPU",
+        "value": "See Description"
+      },
+      {
+        "name": "Colour",
+        "value": "See Description"
+      },
+      {
+        "name": "Plugs Type",
+        "value": "EU"
+      },
+      {
+        "name": "Form Factor",
+        "value": "See Description"
+      },
+      {
+        "name": "Item Height",
+        "value": "See Description"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "≤ 40 GB"
+      },
+      {
+        "name": "Features",
+        "value": "See Description"
+      },
+      {
+        "name": "Item Width",
+        "value": "See Description"
+      },
+      {
+        "name": "Screen Size",
+        "value": "See Description"
+      },
+      {
+        "name": "Bundle",
+        "value": "No Ram No SSD No OS"
+      },
+      {
+        "name": "Color",
+        "value": "Ryzen 5 7640HS"
+      },
+      {
+        "name": "RAM Size",
+        "value": "See Description"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "See Description"
+      },
+      {
+        "name": "Brand",
+        "value": "Branded"
+      },
+      {
+        "name": "Graphics Card Type",
+        "value": "Integrated Card"
+      },
+      {
+        "name": "Series",
+        "value": "See Description"
+      },
+      {
+        "name": "Type",
+        "value": "Mini Desktop"
+      },
+      {
+        "name": "Processor Main Frequency",
+        "value": "5.0Ghz"
+      },
+      {
+        "name": "Connectivity",
+        "value": "See Description"
+      },
+      {
+        "name": "Storage Type",
+        "value": "See Description"
+      }
+    ],
+    "price": {
+      "value": "688.77",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/178238918963",
+    "itemCreationDate": "2026-06-20T10:50:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Schofields",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 5 7640HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 5 7640HS",
+        "unknown": true,
+        "source": "title"
+      },
+      "windows": {
+        "value": "none",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|137425516630|0": {
+    "itemId": "v1|137425516630|0",
+    "title": "NEW PC AMD Ryzen 5 5600 / B550M / 16 GB RAM / 500 GB SSD / RTX 3060 Ti / AX1600i",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5600"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Office, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "ASUS DUAL MINI V2 GeForce RTX 3060 Ti LHR 8 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.50 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Gigabyte B550M GAMING"
+      },
+      {
+        "name": "Release Year",
+        "value": "2024"
+      },
+      {
+        "name": "Operating System",
+        "value": "Not Included"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "1199.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/137425516630",
+    "itemCreationDate": "2026-06-17T11:59:26.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Sunshine",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060 ti",
+        "name": "RTX 3060 Ti",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 33,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600",
+        "name": "Ryzen 5 5600",
+        "refName": "Ryzen 5 5600",
+        "brand": "AMD",
+        "perf": 55,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 1600,
+        "rating": "Titanium",
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "axi",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "case": {
+        "value": "Deepcool CC360 ARGB MicroATX Mini-Tower - Black",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|407007583288|0": {
+    "itemId": "v1|407007583288|0",
+    "title": "Acer Predator Orion 7000 PO7-660 Intel ultra 9 285K 32Gb 1TB + 2TB 16GB RTX5080",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 9 285K"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "DG.E4DSA.003"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5080"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Tower"
+      },
+      {
+        "name": "Series",
+        "value": "Acer Predator Orion 7000"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Model",
+        "value": "PO7-660"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB-C, DisplayPort, USB 3.2"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter, Liquid Cooling, RGB Lighting"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "UPC",
+        "value": "4711474325983"
+      }
+    ],
+    "price": {
+      "value": "4999.10",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/407007583288?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FbBhPkPez%2F9HYUc6SxRtLapFxUI2UPaI3taEMHfxO51La%2F7SOmsaBrkq6XOuq38K61aUQ%2FYqd%2B12zLMbDig3yLAGeufG6n%2BOt8%2BaV%2BwF5cAhoCGdwERL%2FiJSMljv%2B6hZsadG8DHbYBbCdg0iW%2Fd5DLk9bYbXjYkIZdye6xgqxwuL9xFJy8uHj2OT8NTka%2F%2B0E%3D",
+    "itemCreationDate": "2026-06-17T11:04:12.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Dee Why",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 9 285k",
+        "name": "Core Ultra 9 285K",
+        "refName": "Core Ultra 9 285K",
+        "brand": "Intel",
+        "perf": 84,
+        "cores": 24,
+        "socket": "LGA1851",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core Ultra 9 285K",
+        "source": "title"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|236878119237|0": {
+    "itemId": "v1|236878119237|0",
+    "title": "GMKtec AI Mini PC Ryzen Al Max+ 395 (up to 5.1GHz) Mini Gaming Computers, 128GB",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "GMKtec"
+      }
+    ],
+    "price": {
+      "value": "7884.28",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/236878119237",
+    "itemCreationDate": "2026-06-15T07:15:49.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "KEMPS CREEK",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|227384785820|0": {
+    "itemId": "v1|227384785820|0",
+    "title": "E5 Mini PC with Windows 11 Pro, 4K Triple Display & AMD Ryzen 5300U | 8GB RAM",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Ram Memory Installed",
+        "value": "8 Gb"
+      },
+      {
+        "name": "Total Usb Ports",
+        "value": "4"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 3 5300U"
+      },
+      {
+        "name": "Specific Uses For Product",
+        "value": "Multimedia"
+      },
+      {
+        "name": "Cooling Method",
+        "value": "Air"
+      },
+      {
+        "name": "Personal Computer Design Type",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Office, Multimedia, Gaming, Graphic Design"
+      },
+      {
+        "name": "Hard Disk Description",
+        "value": "Ssd"
+      },
+      {
+        "name": "Memory Clock Speed",
+        "value": "2666 Mhz"
+      },
+      {
+        "name": "Video Output",
+        "value": "Hdmi | Usb-c"
+      },
+      {
+        "name": "GPU",
+        "value": "Integrated Graphics"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Processor Series",
+        "value": "Ryzen 3 5300u"
+      },
+      {
+        "name": "Total Number Of Hdmi Ports",
+        "value": "2"
+      },
+      {
+        "name": "Processor Socket",
+        "value": "Lga 1366"
+      },
+      {
+        "name": "Power Plug Type",
+        "value": "Type I - 3 Pin (australian)"
+      },
+      {
+        "name": "Features",
+        "value": "Touchscreen, HDMI, USB-C, Dual 2.5G LAN, 4K Triple Display, Wi-Fi 5, Wall-Mount Support, AV1 Decoding, Auto Power On, RTC Wake Settings, Wake On LAN"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Ram Memory Technology",
+        "value": "Ddr4"
+      },
+      {
+        "name": "Number Of Component Outputs",
+        "value": "3"
+      },
+      {
+        "name": "Screen Size",
+        "value": "75 in"
+      },
+      {
+        "name": "Video Output Interface",
+        "value": "Hdmi, Usb-c"
+      },
+      {
+        "name": "RAM Size",
+        "value": "8 GB"
+      },
+      {
+        "name": "Memory Slots Available",
+        "value": "1"
+      },
+      {
+        "name": "Keyboard Layout",
+        "value": "Qwerty"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.6 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Memory Storage Capacity",
+        "value": "8 Gb"
+      },
+      {
+        "name": "Series",
+        "value": "BOSGAME E5"
+      },
+      {
+        "name": "Type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "Ram Memory Maximum Size",
+        "value": "32 Gb"
+      },
+      {
+        "name": "Hard Disk Interface",
+        "value": "Solid State"
+      },
+      {
+        "name": "Ram Type",
+        "value": "Ddr4 Sdram"
+      },
+      {
+        "name": "Human-interface Input",
+        "value": "Keyboard"
+      },
+      {
+        "name": "Processor Count",
+        "value": "1"
+      },
+      {
+        "name": "Hardware Interface",
+        "value": "Hdmi, Usb Type C"
+      },
+      {
+        "name": "Style Name",
+        "value": "Mini"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 3.2 Gen2, HDMI, USB-C, LAN"
+      },
+      {
+        "name": "Memory Speed",
+        "value": "2666 Mhz"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "785.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227384785820?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BSw8JjsShc8JvWDzFfdwhqxZ6Ji%2BvmnuHW6fVnsHAD8A157MEixSF%2BopWky7Uo01jxYo%2BCuR8FyyBKN39nvXbLGzB5c7g0wW1rGWh29IP3iW1fztgPqa8DEmRKe2FhBdULmKojlUY%2FG1eC0qswFz338BDtR%2FMj6nkGiEEqdim7tnAkZyIzTtsBY1oHOxWdKP4%3D",
+    "itemCreationDate": "2026-06-12T06:39:40.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Multiple locations",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 5300U",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 5300U",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 8,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|206340799197|0": {
+    "itemId": "v1|206340799197|0",
+    "title": "Gaming PC - I9 14900KF, 64gb DDR5 6000, RTX 3080 TI, 6TB HDD, 3TB SSD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "I9 14900KF"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "3 TB"
+      },
+      {
+        "name": "Item Length",
+        "value": "230 mm"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3080 Ti"
+      },
+      {
+        "name": "Colour",
+        "value": "Multicoloured"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Item Height",
+        "value": "453 mm"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "6 TB"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter, RGB Lighting, Virtual Reality Ready"
+      },
+      {
+        "name": "Item Width",
+        "value": "466 mm"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Nill"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.20 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom"
+      },
+      {
+        "name": "Series",
+        "value": "Custom"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Gigabyte Z790 AORUS PRO X ATX LGA1700 Motherboard"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Model",
+        "value": "Custom"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB-C, DisplayPort, RJ-45"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "4170.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/206340799197",
+    "itemCreationDate": "2026-06-12T05:23:51.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Geelong",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3080 ti",
+        "name": "RTX 3080 Ti",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 53,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i9 14900k",
+        "name": "Core i9-14900KF",
+        "refName": "Core i9-14900K",
+        "brand": "Intel",
+        "perf": 86,
+        "cores": 24,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i9-14900KF",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": 6000,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 1000,
+        "rating": "Gold",
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "rmx",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "Z790",
+        "socket": "LGA1700",
+        "tier": 3,
+        "formFactor": "ATX",
+        "wifi": false,
+        "model": "Gigabyte Z790 AORUS PRO X ATX LGA1700 Motherboard",
+        "name": "Gigabyte Z790 AORUS PRO X ATX LGA1700 Motherboard",
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 6000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 4000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 3,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 3,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "hdd",
+          "interface": "sata",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      },
+      "case": {
+        "value": "Corsair iCUE 4000D RGB AIRFLOW ATX Mid Tower Case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|306986115693|0": {
+    "itemId": "v1|306986115693|0",
+    "title": "Mini PC HP EliteBoard G1a AI PC Ryzen AI 7 PRO 350 16GB 512GB W11P Radeon 860M",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Form Factor",
+        "value": "AI PC"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon 860M"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "D88BVPT"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16GB"
+      },
+      {
+        "name": "Model",
+        "value": "EliteBoard G1a"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD"
+      },
+      {
+        "name": "Processor Model",
+        "value": "Ryzen AI 7 PRO 350"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5 GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512GB"
+      },
+      {
+        "name": "Type",
+        "value": "Personal computer"
+      }
+    ],
+    "price": {
+      "value": "3380.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/306986115693?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FKrH2Yp7rJ4qMfoYpqM%2BK3mRv1H5Qv0mQg%2Fx%2BZKXZVAQ9OjnTvGyFdkhOpKO8%2FEud5BsqfRHdLAH7bsJlnzq3fj7U3Xn0usYJmp%2FJozFDvFf2JiOjGLtVAyqcTF1xWPllD%2Fyd7zql5R7wCsh98aK1CsgFMhimk7eiG5ytY5VSTT82vEEbJXGsv4OgTixW1Th0%3D",
+    "itemCreationDate": "2026-06-06T11:32:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|327198733157|0": {
+    "itemId": "v1|327198733157|0",
+    "title": "Computer DDR5 INTEL I5 12th GEN CPU GAMING NVIDIA 1070 8GB GPU 1TB HD GLASS CASE",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i5-12400"
+      },
+      {
+        "name": "Screen Size",
+        "value": "INTEL Core I5-12400 CPU & NVIDIA GeForce GTX 1070 GPU"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "8 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "INTEL Core I5-12400 CPU & NVIDIA GeForce GTX 1070 GPU"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "480GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1070"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Series",
+        "value": "Gamer Xtreme"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "INTEL B760M"
+      },
+      {
+        "name": "Model",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 2.0, HDMI, USB 3.1, USB 3.0, USB 1.0/1.1, RJ-45, USB-A, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1052.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/327198733157",
+    "itemCreationDate": "2026-06-06T09:30:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Watergardens Shopping CT",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1070",
+        "name": "GTX 1070",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 15,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "core i5 12400",
+        "name": "Core i5-12400",
+        "refName": "Core i5-12400",
+        "brand": "Intel",
+        "perf": 61,
+        "cores": 6,
+        "socket": "LGA1700",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Core i5-12400",
+        "source": "specifics"
+      },
+      "motherboard": {
+        "chipset": "B760",
+        "socket": "LGA1700",
+        "tier": 1,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 480,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|406967614522|0": {
+    "itemId": "v1|406967614522|0",
+    "title": "Cooler Master Sneaker X Custom Gaming PC i7-14700K RTX 4080 64GB DDR5 4TB NVMe",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "4 TB"
+      },
+      {
+        "name": "Brand",
+        "value": "Cooler Master"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "4399.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/406967614522",
+    "itemCreationDate": "2026-06-02T03:19:30.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Melbourne",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4080",
+        "name": "RTX 4080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 77,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i7 14700k",
+        "name": "Core i7-14700K",
+        "refName": "Core i7-14700K",
+        "brand": "Intel",
+        "perf": 84,
+        "cores": 20,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i7-14700K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "Z790",
+        "socket": "LGA1700",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": true,
+        "model": "ASUS ROG STRIX Z790-I Gaming WiFi Motherboard",
+        "name": "ASUS ROG STRIX Z790-I Gaming WiFi Motherboard",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "model": "Cooler Master 360mm AIO Liquid Cooler",
+        "name": "Cooler Master 360mm AIO Liquid Cooler",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 4000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "title"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": true,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|406963659346|0": {
+    "itemId": "v1|406963659346|0",
+    "title": "Gaming Pc, used, good condition",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "ryzen 5 4500"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon RX 5600 XT"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter, Built-in Bluetooth Adapter"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "842.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/406963659346",
+    "itemCreationDate": "2026-05-31T10:27:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Wollongong",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 5600 xt",
+        "name": "RX 5600 XT",
+        "brand": "AMD",
+        "vram": 6,
+        "perf": 19,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 4500",
+        "name": "Ryzen 5 4500",
+        "refName": "Ryzen 5 4500",
+        "brand": "AMD",
+        "perf": 40,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 4500",
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|178179464546|0": {
+    "itemId": "v1|178179464546|0",
+    "title": "Aftershock PC Strawberry Milk Ryzen 7 7700 RTX 4070TI 2TB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Brand",
+        "value": "aftershock"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "2000.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/178179464546",
+    "itemCreationDate": "2026-05-31T06:06:41.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Deanside",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4070 ti",
+        "name": "RTX 4070 Ti",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 63,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 7700",
+        "name": "Ryzen 7 7700",
+        "refName": "Ryzen 7 7700",
+        "brand": "AMD",
+        "perf": 75,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 7 7700",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": null,
+        "brand": "DeepCool",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "Gigabyte B650M Gaming X AX",
+        "name": "Gigabyte B650M Gaming X AX",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": true,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|227360509838|0": {
+    "itemId": "v1|227360509838|0",
+    "title": "Blackview MP100 Pro Mini PC AMD Ryzen™ 5 16GB 512GB SSD Win 11 Pro MINI Computer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen™ 5 7430U"
+      },
+      {
+        "name": "CPU Cores",
+        "value": "6 cores"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "MPN",
+        "value": "MP100 PRO"
+      },
+      {
+        "name": "Bluetooth Protocol",
+        "value": "Support Bluetooth 5.2"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Workstation, Industrial, Office, Graphic Design"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Item Length",
+        "value": "5.81in"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon™ Graphics"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "TPM",
+        "value": "Support for TPM 2.0"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "CPU Threads",
+        "value": "12 threads"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "2 Years"
+      },
+      {
+        "name": "Item Height",
+        "value": "1.65in"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB SSD"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Ultra-Slim, VESA Mount"
+      },
+      {
+        "name": "Item Width",
+        "value": "5.81in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Up to 4.30 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Blackview"
+      },
+      {
+        "name": "Series",
+        "value": "Blackview MP100 Pro"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "AMD Ryzen™ 5 7430U"
+      },
+      {
+        "name": "Memory Model",
+        "value": "LPDDR4"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "Ethernet",
+        "value": "10M/100M/1000M Self-adaption"
+      },
+      {
+        "name": "Model",
+        "value": "MP100 Pro"
+      },
+      {
+        "name": "Connectivity",
+        "value": "Bluetooth 5.2, USB 3.1, DisplayPort, HDMI, USB-C, RJ-45, 5.5/2.1mm DC Jack, 3.5mm Phone Jack, WiFi 2.4+5G, WIFI 6.0"
+      },
+      {
+        "name": "Theme",
+        "value": "Birthday gifts, Christmas gifts, Halloween gifts"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Power Consumption",
+        "value": "15W"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      },
+      {
+        "name": "WIFI Protocol",
+        "value": "IEEE 802.11 a, b/g, n, ac,ax"
+      },
+      {
+        "name": "Cache",
+        "value": "L2 cache 3MB，L3 cache 16MB"
+      }
+    ],
+    "price": {
+      "value": "669.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227360509838",
+    "itemCreationDate": "2026-05-27T08:56:37.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "SOUTH GRANVILLE",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 5 7430U",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 5 7430U",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|127883647388|0": {
+    "itemId": "v1|127883647388|0",
+    "title": "Z2 MINI G1I U7-265 32GB 1TB W11P RTX 2000 16GB WL BT 2XMDP TO DP ADAPTERS 3YR",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "MPN",
+        "value": "BV2R1PT"
+      },
+      {
+        "name": "Type",
+        "value": "Not supplied"
+      }
+    ],
+    "price": {
+      "value": "7349.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/127883647388",
+    "itemCreationDate": "2026-05-25T03:35:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i5-12500T",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-12500T",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
   "__groups": {
     "227598870364": {
       "items": [
@@ -636223,6 +642171,549 @@
         }
       ],
       "fetchedAt": "2026-12-07T08:14:19.667Z"
+    },
+    "287572568053": {
+      "items": [
+        {
+          "itemId": "v1|287572568053|589468305076",
+          "localizedAspects": [
+            {
+              "name": "Options",
+              "value": "16GB RAM"
+            },
+            {
+              "name": "Processor",
+              "value": "i7-12700T"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Dedicated Graphics"
+            },
+            {
+              "name": "MPN",
+              "value": "Elite mini 800 G9"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "1 TB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Graphic Design, Industrial, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Nvidia RTX 3050 ti 4GB"
+            },
+            {
+              "name": "Colour",
+              "value": "Black"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Mini Pc"
+            },
+            {
+              "name": "Release Year",
+              "value": "2022"
+            },
+            {
+              "name": "Manufacturer Warranty",
+              "value": "6 Months"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "1 TB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "USb-C"
+            },
+            {
+              "name": "Screen Size",
+              "value": "NA"
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 or 32GB DDR5 RAM"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "1.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "HP Elite Mini"
+            },
+            {
+              "name": "Type",
+              "value": "Mini Desktop"
+            },
+            {
+              "name": "Motherboard Model",
+              "value": "HP"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "Elite Mini 800 G9"
+            },
+            {
+              "name": "Connectivity",
+              "value": "Mini DisplayPort, RJ-45"
+            },
+            {
+              "name": "Storage Type",
+              "value": "NVMe (Non-Volatile Memory Express)"
+            },
+            {
+              "name": "Country of Origin",
+              "value": "China"
+            }
+          ],
+          "price": {
+            "value": "1049.99",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/287572568053?var=589468305076"
+        },
+        {
+          "itemId": "v1|287572568053|589468305077",
+          "localizedAspects": [
+            {
+              "name": "Options",
+              "value": "16GB RAM + VESA Bracket"
+            },
+            {
+              "name": "Processor",
+              "value": "i7-12700T"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Dedicated Graphics"
+            },
+            {
+              "name": "MPN",
+              "value": "Elite mini 800 G9"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "1 TB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Graphic Design, Industrial, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Nvidia RTX 3050 ti 4GB"
+            },
+            {
+              "name": "Colour",
+              "value": "Black"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Mini Pc"
+            },
+            {
+              "name": "Release Year",
+              "value": "2022"
+            },
+            {
+              "name": "Manufacturer Warranty",
+              "value": "6 Months"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "1 TB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "USb-C"
+            },
+            {
+              "name": "Screen Size",
+              "value": "NA"
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 or 32GB DDR5 RAM"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "1.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "HP Elite Mini"
+            },
+            {
+              "name": "Type",
+              "value": "Mini Desktop"
+            },
+            {
+              "name": "Motherboard Model",
+              "value": "HP"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "Elite Mini 800 G9"
+            },
+            {
+              "name": "Connectivity",
+              "value": "Mini DisplayPort, RJ-45"
+            },
+            {
+              "name": "Storage Type",
+              "value": "NVMe (Non-Volatile Memory Express)"
+            },
+            {
+              "name": "Country of Origin",
+              "value": "China"
+            }
+          ],
+          "price": {
+            "value": "1079.99",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/287572568053?var=589468305077"
+        },
+        {
+          "itemId": "v1|287572568053|589468305078",
+          "localizedAspects": [
+            {
+              "name": "Options",
+              "value": "32GB RAM"
+            },
+            {
+              "name": "Processor",
+              "value": "i7-12700T"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Dedicated Graphics"
+            },
+            {
+              "name": "MPN",
+              "value": "Elite mini 800 G9"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "1 TB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Graphic Design, Industrial, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Nvidia RTX 3050 ti 4GB"
+            },
+            {
+              "name": "Colour",
+              "value": "Black"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Mini Pc"
+            },
+            {
+              "name": "Release Year",
+              "value": "2022"
+            },
+            {
+              "name": "Manufacturer Warranty",
+              "value": "6 Months"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "1 TB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "USb-C"
+            },
+            {
+              "name": "Screen Size",
+              "value": "NA"
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 or 32GB DDR5 RAM"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "1.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "HP Elite Mini"
+            },
+            {
+              "name": "Type",
+              "value": "Mini Desktop"
+            },
+            {
+              "name": "Motherboard Model",
+              "value": "HP"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "Elite Mini 800 G9"
+            },
+            {
+              "name": "Connectivity",
+              "value": "Mini DisplayPort, RJ-45"
+            },
+            {
+              "name": "Storage Type",
+              "value": "NVMe (Non-Volatile Memory Express)"
+            },
+            {
+              "name": "Country of Origin",
+              "value": "China"
+            }
+          ],
+          "price": {
+            "value": "1249.99",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/287572568053?var=589468305078"
+        },
+        {
+          "itemId": "v1|287572568053|589468305079",
+          "localizedAspects": [
+            {
+              "name": "Options",
+              "value": "32GB RAM + VESA Bracket"
+            },
+            {
+              "name": "Processor",
+              "value": "i7-12700T"
+            },
+            {
+              "name": "Graphics Processing Type",
+              "value": "Dedicated Graphics"
+            },
+            {
+              "name": "MPN",
+              "value": "Elite mini 800 G9"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "1 TB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Graphic Design, Industrial, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "Nvidia RTX 3050 ti 4GB"
+            },
+            {
+              "name": "Colour",
+              "value": "Black"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Mini Pc"
+            },
+            {
+              "name": "Release Year",
+              "value": "2022"
+            },
+            {
+              "name": "Manufacturer Warranty",
+              "value": "6 Months"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "1 TB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "USb-C"
+            },
+            {
+              "name": "Screen Size",
+              "value": "NA"
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 or 32GB DDR5 RAM"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "1.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "HP"
+            },
+            {
+              "name": "Series",
+              "value": "HP Elite Mini"
+            },
+            {
+              "name": "Type",
+              "value": "Mini Desktop"
+            },
+            {
+              "name": "Motherboard Model",
+              "value": "HP"
+            },
+            {
+              "name": "Maximum RAM Capacity",
+              "value": "64 GB"
+            },
+            {
+              "name": "Model",
+              "value": "Elite Mini 800 G9"
+            },
+            {
+              "name": "Connectivity",
+              "value": "Mini DisplayPort, RJ-45"
+            },
+            {
+              "name": "Storage Type",
+              "value": "NVMe (Non-Volatile Memory Express)"
+            },
+            {
+              "name": "Country of Origin",
+              "value": "China"
+            }
+          ],
+          "price": {
+            "value": "1274.99",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/287572568053?var=589468305079"
+        }
+      ],
+      "fetchedAt": "2026-12-07T10:01:00.962Z"
+    },
+    "358722617369": {
+      "items": [
+        {
+          "itemId": "v1|358722617369|626782109956",
+          "localizedAspects": [
+            {
+              "name": "CPU RAM and HDD",
+              "value": "AMD R5 6650H, 16G RAM, NO SSD"
+            },
+            {
+              "name": "Brand",
+              "value": "GMKtec"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Mini Pc"
+            },
+            {
+              "name": "Type",
+              "value": "All-in-One"
+            },
+            {
+              "name": "Processor",
+              "value": "AMD Ryzen 5"
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "Country of Origin",
+              "value": "China"
+            }
+          ],
+          "price": {
+            "value": "539.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/358722617369?var=626782109956"
+        }
+      ],
+      "fetchedAt": "2026-12-07T10:01:01.233Z"
+    },
+    "358722346351": {
+      "items": [
+        {
+          "itemId": "v1|358722346351|626781738670",
+          "localizedAspects": [
+            {
+              "name": "CPU RAM and HDD",
+              "value": "AMD R7 H255 No RAM No SSD"
+            },
+            {
+              "name": "Brand",
+              "value": "GMKtec"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Mini Pc"
+            },
+            {
+              "name": "Type",
+              "value": "All-in-One"
+            },
+            {
+              "name": "Processor",
+              "value": "AMD Ryzen 7"
+            },
+            {
+              "name": "Country of Origin",
+              "value": "China"
+            }
+          ],
+          "price": {
+            "value": "559.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/358722346351?var=626781738670"
+        }
+      ],
+      "fetchedAt": "2026-12-07T10:01:01.542Z"
     }
   }
 }

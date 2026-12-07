@@ -284,6 +284,19 @@ function initScoreStory() {
     $$('.step').forEach((step, k) => step.classList.toggle('on', k === active));
   };
   apply(0);
+  // Only one step's details are open at a time, and step 4's are the tallest. Reserve room for the tallest
+  // so the column (and the footer below it) keeps one height whichever step is open.
+  const box = $('#steps');
+  const reserve = () => {
+    if (!box) return;
+    box.style.minHeight = '';
+    const vizs = $$('.step-viz', box);
+    const collapsed = box.offsetHeight - vizs.reduce((t, v) => t + v.offsetHeight, 0);
+    box.style.minHeight = `${Math.ceil(collapsed + Math.max(0, ...vizs.map(v => Math.min(160, v.scrollHeight))))}px`;
+  };
+  reserve();
+  let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(reserve, 150); });
+  document.fonts?.ready.then(reserve);
   return { deal: d, apply };
 }
 
@@ -405,7 +418,6 @@ function initMotion(story) {
     // No pin: the catalogue above changes height as people filter, which left a pinned stage floating over the cards.
     // The score builds up as the stage scrolls through the view instead.
     ScrollTrigger.create({ trigger: '#scoreStage', start: 'top 85%', end: 'bottom 55%', scrub: true, onUpdate: self => story.apply(self.progress) });
-    $$('.step').forEach(step => ScrollTrigger.create({ trigger: step, start: 'top 85%', once: true, onEnter: () => step.classList.add('on') }));
   } else if (story) {
     $$('.step').forEach(step => ScrollTrigger.create({ trigger: step, start: 'top 75%', once: true, onEnter: () => step.classList.add('on') }));
     ScrollTrigger.create({ trigger: '#bigDial', start: 'top 70%', once: true, onEnter: () => { const value = { p: 0 }; gsap.to(value, { p: 1, duration: 2.2, ease: 'power2.inOut', onUpdate: () => story.apply(value.p) }); } });

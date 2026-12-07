@@ -3,8 +3,8 @@ import { esc, icon, sprite } from '../web/desk-render.js';
 
 const BUILD = Date.now().toString(36);
 const nextCheck = refreshedAt => refreshedAt
-  ? { text: 'Checked recently', sub: 'checked every 6 hours' }
-  : { text: 'Deals are checked every 6 hours', sub: '' };
+  ? { text: 'Checked recently', sub: 'checked every 30 minutes' }
+  : { text: 'Deals are checked every 30 minutes', sub: '' };
 
 function standardHeader({ title, ticker = '', fresh }) {
   return `<div class="wallpaper" aria-hidden="true"><div class="wallpaper-fallback"></div><canvas></canvas></div><div class="atmos" aria-hidden="true"></div>

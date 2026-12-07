@@ -46,10 +46,12 @@ export async function fetchEbayItems({ fixture = !process.env.EBAY_CLIENT_ID || 
       const result = await request(`${API}/buy/browse/v1/item_summary/search?${params}`, headers, 0, { budget });
       const page = result.itemSummaries || [];
       totals[query] = result.total ?? page.length;
-      items.push(...page);
+      items.push(...page.map(item => ({ ...item, itemLocation: cleanItemLocation(item.itemLocation) })));
       if (page.length < 200 || offset + 200 >= (result.total || 0)) break;
     }
   }
   console.log(`eBay search totals: ${JSON.stringify(totals)}; calls used ${budget.used}`);
   return [...new Map(items.map(item => [item.itemId, item])).values()];
 }
+
+const cleanItemLocation = value => value && ({ city: String(value.city || ''), stateOrProvince: String(value.stateOrProvince || ''), postalCode: String(value.postalCode || ''), country: String(value.country || '') });

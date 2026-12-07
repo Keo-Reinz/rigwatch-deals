@@ -5,6 +5,7 @@ import { AI_REQS, aiCheck, aiPcFromDeal } from './ai-reqs.js';
 export const esc = x => String(x ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 export const money = n => '$' + Math.round(Number(n) || 0).toLocaleString('en-AU');
 const REL = 'sponsored nofollow noopener';
+const storageName = d => d.storage ?? (['NSW','VIC','QLD','WA','SA','TAS','ACT','NT'].includes(d.st) ? '' : d.st || '');
 
 const GPU_COLOURS = { 'RTX 5050': '#4cc9ff', 'RTX 5060': '#3df5a7', 'RTX 5060 Ti': '#2dd4bf', 'RTX 5070': '#a58bff', 'RTX 5070 Ti': '#ffb547', 'RTX 5080': '#ff5d73', 'RTX 5090': '#ff4fd8' };
 const SPARE = ['#7dd3fc', '#c4b5fd', '#fda4af', '#fcd34d', '#86efac', '#f0abfc'];
@@ -68,15 +69,15 @@ export function card(d) {
   const score = d.rs?.[0] ?? d.sc, band = d.rs?.[1] || 'Unrated';
   const badges = [d.top <= 5 ? `<span class="badge b-top">TOP ${d.top}%</span>` : '', d.known ? '<span class="badge b-store">KNOWN STORE</span>' : '', d.drop > 0 ? `<span class="badge b-drop">DOWN ${money(d.drop)}</span>` : ''].join('');
   const weak = d.q.filter(q => q[1] === 'weak').length;
-  return `<article class="deal-card" data-deal data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-price="${d.p}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb}" data-storage="${d.stGb}" data-score="${score}" data-band="${esc(band)}" data-perf="${d.gp}" data-vpk="${d.vpk}" data-cpu="${esc(d.c)}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" style="--gpu:${colour}">
+  return `<article class="deal-card" data-deal data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-price="${d.p}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb}" data-storage="${d.stGb}" data-score="${score}" data-band="${esc(band)}" data-perf="${d.gp}" data-vpk="${d.vpk}" data-cpu="${esc(d.c)}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}" style="--gpu:${colour}">
 <div class="card-media">${photo(d)}
-<span class="seller-tag${d.known ? ' is-store' : ''}">${icon(d.known ? 'store' : 'tag', 12)}${esc(d.seller)}</span>
+<span class="seller-tag${d.known ? ' is-store' : ''}">${icon(d.known ? 'store' : 'tag', 12)}${esc(d.seller)}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : ''}
 ${ring(score)}<span class="band-badge band-${esc(band.toLowerCase())}">${esc(band)}</span>
 <div class="card-badges">${badges}</div>
 <button class="icon-btn watch-btn" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this PC">${icon('star', 16)}</button>
 </div>
 <div class="card-body">
-<h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3>
+<h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small>
 <div class="price-row"><b class="price">${money(d.p)}</b>${under(d) ? `<span class="under">${under(d)} vs typical</span>` : '<span class="under is-flat">typical price</span>'}<span class="top-percent">TOP ${d.top}%</span></div>
 ${d.options ? `<p class="muted small option-line">Seller offers ${d.options.count} configurations. Scored as: ${esc(d.options.chosen)}</p>` : ''}
 <span class="q-chip${weak ? ' is-weak' : ''}">${icon('shield', 12)}${d.statedParts ?? 0} of 8 parts stated${d.qs ? ` · ${esc(d.qs)}` : ''}</span>
@@ -84,7 +85,7 @@ ${d.options ? `<p class="muted small option-line">Seller offers ${d.options.coun
 <div class="spec-line">${icon('gpu', 15, ` style="color:${colour}"`)}<span>${esc(d.g)}${d.vr ? ` <small>${d.vr} GB</small>` : ''}</span>${meter(d.gp, colour)}</div>
 <div class="spec-line">${icon('cpu', 15)}<span>${esc(d.c)}</span>${meter(d.cp, '#3df5a7')}</div>
 </div>
-<div class="chips"><span class="chip${d.ram ? '' : ' is-missing'}">${icon('ram', 12)}${esc(d.ram || 'Memory not stated')}</span><span class="chip${d.st ? '' : ' is-missing'}">${icon('disk', 12)}${esc(d.st || 'Storage not stated')}</span>${d.diy ? `<span class="chip">≈ ${money(d.diy)} in parts</span>` : ''}</div>
+<div class="chips"><span class="chip${d.ram ? '' : ' is-missing'}">${icon('ram', 12)}${esc(d.ram || 'Memory not stated')}</span><span class="chip${storageName(d) ? '' : ' is-missing'}">${icon('disk', 12)}${esc(storageName(d) || 'Storage not stated')}</span>${d.diy ? `<span class="chip">≈ ${money(d.diy)} in parts</span>` : ''}</div>
 <div class="vpk"><div class="bar"><i style="width:${Math.min(100, Math.round(d.vpk / 20 * 100))}%"></i></div><span><b>${d.vpk.toFixed(1)}</b> perf / $1k</span></div>
 <div class="card-foot"><span class="signs">${goodCount(d) ? `✓ ${goodCount(d)} good sign${goodCount(d) === 1 ? '' : 's'}` : ''}</span>
 <a class="btn btn-ghost" href="${dealHref(d)}" data-open="${esc(d.slug)}">Full breakdown</a>
@@ -155,7 +156,7 @@ function overview(d, ctx) {
 }
 
 function partsTab(d) {
-  const listed = [['Graphics', d.g + (d.vr ? ` ${d.vr} GB` : '')], ['Processor', d.c], ['Memory', d.ram], ['Storage', d.st], ['Power supply', d.psu], ['Motherboard', d.board], ['Windows', d.win ? 'Windows included' : ''], ['Warranty', d.warranty ? `${d.warranty} years` : '']];
+  const listed = [['Graphics', d.g + (d.vr ? ` ${d.vr} GB` : '')], ['Processor', d.c], ['Memory', d.ram], ['Storage', storageName(d)], ['Power supply', d.psu], ['Motherboard', d.board], ['Windows', d.win ? 'Windows included' : ''], ['Warranty', d.warranty ? `${d.warranty} years` : '']];
   const rows = listed.map(([k, v]) => `<div class="part-row"><span class="muted">${k}</span><span class="${v ? '' : 'is-missing'}">${esc(v || 'Not stated')}<span class="pill ${v ? 'p-good' : 'p-unknown'}">${v ? 'Listed' : 'Unknown'}</span></span></div>`).join('');
   const price = d.parts.length ? `<p class="small muted">Stated by the seller · Not stated: typical price used</p>${d.parts.map(r => `<div class="price-row2${r[3] ? '' : ' is-unstated'}"><div><small class="muted">${esc(r[0])}</small><p>${r[3] ? esc(r[1].replace(/\s*\(assumed\)/, '')) : `Not stated <span class="muted">— we used a typical ${money(r[2])} part</span>`}</p></div><b class="mono">${money(r[2])}</b></div>`).join('')}<div class="totals"><span>Parts total</span><b class="mono">${money(d.diy)}</b><span class="muted">This PC</span><span class="mono muted">${money(d.paid)}</span></div><p class="small">${d.paid >= d.diy ? `This PC costs <b class="t-amber">${money(d.paid - d.diy)}</b> more than its parts. That pays for assembly, testing, Windows and the seller’s warranty.` : `This PC costs <b class="t-good">${money(d.diy - d.paid)}</b> less than buying its parts.`}</p>` : '<p class="muted">Not enough detail to price the parts.</p>';
   const fixes = d.q.filter(q => q[1] === 'weak' && q[4]);
@@ -187,7 +188,7 @@ export function breakdown(d, ctx, { mode = 'panel', tab = 'overview', listingChe
   const colour = gpuColour(d.g), over = d.diy != null ? d.paid - d.diy : null, score = d.rs?.[0] ?? d.sc;
   const partScores = [['Market',d.rs?.[2]],['Speed',d.rs?.[3]],['Parts',d.rs?.[4]],['Build',d.rs?.[5]]];
   const hero = `<div class="bd-hero" style="--gpu:${colour}"><div class="bd-photo">${photo(d)}</div><div class="bd-main">
-<b class="bd-price mono">${money(d.p)}</b>${d.med && d.paid < d.med ? `<span class="under">${money(d.med - d.paid)} under the typical ${esc(d.g)} PC</span>` : ''}
+<b class="bd-price mono">${money(d.p)}</b>${d.sellerCount ? `<span class="seller-rating-breakdown">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</span>` : ''}${d.med && d.paid < d.med ? `<span class="under">${money(d.med - d.paid)} under the typical ${esc(d.g)} PC</span>` : ''}
 <div class="bd-scoreline"><span class="score-dial" style="--score:${score}"><b>${score}</b><small>${esc(d.rs?.[1]||'Score')}</small></span><div class="bd-scoreparts">${partScores.map(([name,value])=>`<div><span>${name}</span><b>${value==null?'—':value}</b><i><em style="width:${value??0}%"></em></i></div>`).join('')}</div></div>
 <div class="kpis"><div><b class="mono t-good">${score}</b><small>Rigwatch score</small></div><div><b class="mono">${d.vpk.toFixed(1)}</b><small>Perf per $1k</small></div><div><b class="mono t-amber">${over == null ? '—' : (over >= 0 ? '+' : '−') + money(Math.abs(over))}</b><small>vs buying parts</small></div></div>
 <div class="bd-actions">${d.url ? `<a class="btn btn-primary" href="${esc(d.url)}" target="_blank" rel="${REL}">View on eBay ${icon('out', 14)}</a>` : ''}${listingCheck ? '' : `<button class="btn" type="button" data-watch="${esc(d.id)}" aria-pressed="false">${icon('star', 14)}<span data-watch-label>Watch</span></button><button class="btn" type="button" data-compare="${esc(d.id)}" aria-pressed="false">${icon('compare', 14)}<span data-compare-label>Compare</span></button>`}${listingCheck ? `<button class="btn btn-discord" type="button" data-check-discord>${icon('chat', 14)}Copy for Discord</button><button class="btn" type="button" data-check-share>${icon('share', 14)}Share</button>` : `<button class="btn btn-discord" type="button" data-discord="${esc(d.slug)}">${icon('chat', 14)}Copy for Discord</button><button class="btn" type="button" data-share="${esc(d.slug)}">${icon('share', 14)}Share</button>`}</div>

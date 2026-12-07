@@ -4,6 +4,8 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = x => String(x ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const money = n => '$' + Math.round(+n || 0).toLocaleString('en-AU');
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const kmBetweenRadar = (a,b) => { const rad=n=>n*Math.PI/180,dlat=rad(b[0]-a[0]),dlon=rad(b[1]-a[1]),h=Math.sin(dlat/2)**2+Math.cos(rad(a[0]))*Math.cos(rad(b[0]))*Math.sin(dlon/2)**2; return 6371.0088*2*Math.atan2(Math.sqrt(h),Math.sqrt(1-h)); };
+const bearingRadar = (a,b) => { const rad=n=>n*Math.PI/180, y=Math.sin(rad(b[1]-a[1]))*Math.cos(rad(b[0])), x=Math.cos(rad(a[0]))*Math.sin(rad(b[0]))-Math.sin(rad(a[0]))*Math.cos(rad(b[0]))*Math.cos(rad(b[1]-a[1])); return Math.atan2(y,x); };
 const GPU_COLOURS = { 'RTX 5050': '#4cc9ff', 'RTX 5060': '#3df5a7', 'RTX 5060 Ti': '#2dd4bf', 'RTX 5070': '#a58bff', 'RTX 5070 Ti': '#ffb547', 'RTX 5080': '#ff5d73', 'RTX 5090': '#ff4fd8' };
 const SPARE = ['#7dd3fc', '#c4b5fd', '#fda4af', '#fcd34d', '#86efac', '#f0abfc'];
 const BAND = { Excellent: '#3df5a7', Good: '#4cc9ff', Fair: '#ffb547', Skip: '#6d7d90' };
@@ -51,7 +53,7 @@ function initRadar() {
   if (!cv || !stage || !lock) return;
   const ctx = cv.getContext('2d');
   if (!ctx) { cv.style.background = 'radial-gradient(circle,rgba(61,245,167,.1),transparent 65%)'; return; }
-  let W = 0, H = 0, R = 0, cx = 0, cy = 0, dpr = 1, visible = true, hover = null, focusFam = null;
+  let W = 0, H = 0, R = 0, cx = 0, cy = 0, dpr = 1, visible = true, hover = null, focusFam = null, nearbyMode = !!window.rwNearbyState?.location;
   const TAU = Math.PI * 2;
   const radial = s => .06 + .9 * Math.min(1, Math.pow(Math.max(0, 100 - s) / 72, .85));
   const minSpan = .16;
@@ -81,6 +83,20 @@ function initRadar() {
   if ('ResizeObserver' in window) new ResizeObserver(resize).observe(stage);
   resize();
   if ('IntersectionObserver' in window) new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(stage);
+  function setRadius(value) { const radius = Math.max(0, Math.min(6, [25,50,100,250,500,1000,4000].indexOf(+value))); if (radius < 0) return; const sel = $('#radius'); if (sel) { sel.value = String(value); sel.dispatchEvent(new Event('change', { bubbles: true })); } }
+  const ZOOM_STEPS = [25, 50, 100, 250, 500, 1000, 4000];
+  const zoomBy = dir => { const i = Math.max(0, ZOOM_STEPS.indexOf(+(window.rwNearbyState?.radius || 50))); setRadius(ZOOM_STEPS[Math.max(0, Math.min(6, i + dir))]); }; // dir -1 zooms in (smaller radius), +1 zooms out
+  $('#radarZoomIn')?.addEventListener('click', () => zoomBy(-1));
+  $('#radarZoomOut')?.addEventListener('click', () => zoomBy(1));
+  $('#radarMode')?.addEventListener('click', () => { nearbyMode = !nearbyMode; drawOnce(); });
+  window.addEventListener('rw-location-change', () => { nearbyMode = !!window.rwNearbyState?.location; drawOnce(); });
+  window.addEventListener('rw-radius-change', drawOnce);
+  function drawOnce() { if (!reduced) return; frame(performance.now()); }
+  let pinchStart = null;
+  cv.addEventListener('touchstart', e => { if (e.touches.length === 2) pinchStart = Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY); }, { passive:true });
+  cv.addEventListener('touchmove', e => { if (pinchStart == null || e.touches.length !== 2) return; const next=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY); if (Math.abs(next-pinchStart)>32) { const steps=[25,50,100,250,500,1000,4000],i=steps.indexOf(+(window.rwNearbyState?.radius || 50)); setRadius(steps[Math.max(0,Math.min(6,i+(next>pinchStart?-1:1)))]); pinchStart=next; } }, { passive:true });
+  cv.addEventListener('touchend', () => { pinchStart=null; }, { passive:true });
+  stage.addEventListener('wheel', e => { if (e.ctrlKey || e.target === cv) { e.preventDefault(); const steps=[25,50,100,250,500,1000,4000],i=steps.indexOf(+(window.rwNearbyState?.radius || 50)); setRadius(steps[Math.max(0,Math.min(6,i+(e.deltaY<0?-1:1)))]); } }, { passive:false });
 
   const lockList = D.slice(0, 6);
   let lockDeal = lockList[0] || null, lockIdx = 0, pinned = false, lockHover = false, lockTimer = performance.now();
@@ -116,6 +132,8 @@ function initRadar() {
   function frame(now) {
     if (!visible || !W || !H) { if (!reduced) requestAnimationFrame(frame); return; }
     const t = (now - start) / 1000;
+    const near = nearbyMode && window.rwNearbyState?.location ? window.rwNearbyState : null;
+    const nearRadius = near?.radius || 50;
     const sweep = (-Math.PI / 2 + (reduced ? .6 : t / PERIOD * TAU)) % TAU;
     revision = Math.floor((reduced ? 0 : t) / PERIOD);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -124,11 +142,11 @@ function initRadar() {
     glowBase.addColorStop(0, 'rgba(61,245,167,.09)'); glowBase.addColorStop(.6, 'rgba(61,245,167,.02)'); glowBase.addColorStop(1, 'rgba(0,0,0,0)');
     ctx.fillStyle = glowBase; ctx.beginPath(); ctx.arc(cx, cy, R * 1.05, 0, TAU); ctx.fill();
     ctx.lineWidth = 1;
-    [[90, 'EXCELLENT'], [75, 'GOOD'], [60, 'FAIR'], [0, '']].forEach(([s, label]) => {
+    if (near) {
+      [0.25,0.5,0.75,1].forEach((part,k) => { const r=R*part; ctx.strokeStyle=k===3?'rgba(148,178,210,.3)':'rgba(148,178,210,.16)';ctx.setLineDash(k===3?[]:[2,5]);ctx.beginPath();ctx.arc(cx,cy,r,0,TAU);ctx.stroke();ctx.setLineDash([]);ctx.fillStyle='rgba(167,180,194,.7)';ctx.font='600 9px Cascadia Code, Consolas, monospace';const km=nearRadius*part, nice=km>=100?Math.round(km/10)*10:Math.round(km); ctx.fillText(nearRadius===4000&&k===3?'Australia':`${nice.toLocaleString('en-AU')} km`,cx+5,cy-r+11); });
+    } else [[90, 'EXCELLENT'], [75, 'GOOD'], [60, 'FAIR'], [0, '']].forEach(([s, label]) => {
       const r = (s ? radial(s) : 1) * R;
-      ctx.strokeStyle = s ? 'rgba(148,178,210,.16)' : 'rgba(148,178,210,.28)';
-      ctx.setLineDash(s ? [2, 5] : []);
-      ctx.beginPath(); ctx.arc(cx, cy, r, 0, TAU); ctx.stroke();
+      ctx.strokeStyle = s ? 'rgba(148,178,210,.16)' : 'rgba(148,178,210,.28)'; ctx.setLineDash(s ? [2, 5] : []); ctx.beginPath(); ctx.arc(cx, cy, r, 0, TAU); ctx.stroke();
       if (label) { ctx.setLineDash([]); ctx.fillStyle = 'rgba(167,180,194,.65)'; ctx.font = '600 9px Cascadia Code, Consolas, monospace'; ctx.fillText(s + ' ' + label, cx + 6, cy - r + 12); }
     });
     ctx.setLineDash([]);
@@ -139,7 +157,7 @@ function initRadar() {
     }
     ctx.strokeStyle = 'rgba(148,178,210,.08)';
     ctx.beginPath(); ctx.moveTo(cx - R, cy); ctx.lineTo(cx + R, cy); ctx.moveTo(cx, cy - R); ctx.lineTo(cx, cy + R); ctx.stroke();
-    fams.forEach(f => {
+    if (!near) fams.forEach(f => {
       const dim = focusFam && focusFam !== f.g;
       ctx.strokeStyle = 'rgba(148,178,210,.07)';
       ctx.beginPath(); ctx.moveTo(cx + Math.cos(f.a0) * R * .08, cy + Math.sin(f.a0) * R * .08); ctx.lineTo(cx + Math.cos(f.a0) * R, cy + Math.sin(f.a0) * R); ctx.stroke();
@@ -152,21 +170,32 @@ function initRadar() {
         ctx.fillText(f.g.replace('RTX ', '').replace('RX ', 'RX '), 0, 0); ctx.restore(); ctx.globalAlpha = 1;
       }
     });
-    if (!reduced && ctx.createConicGradient) {
+    if (!near && !reduced && ctx.createConicGradient) {
       const wedge = 1.1, conic = ctx.createConicGradient(sweep - wedge, cx, cy), edge = wedge / TAU;
       conic.addColorStop(0, 'rgba(61,245,167,0)'); conic.addColorStop(edge * .7, 'rgba(61,245,167,.06)'); conic.addColorStop(edge, 'rgba(61,245,167,.26)'); conic.addColorStop(Math.min(1, edge + .0005), 'rgba(61,245,167,0)'); conic.addColorStop(1, 'rgba(61,245,167,0)');
       ctx.fillStyle = conic; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, R, 0, TAU); ctx.fill();
     }
-    if (!reduced) {
+    if (!near && !reduced) {
       ctx.strokeStyle = 'rgba(61,245,167,.85)'; ctx.lineWidth = 1.5; ctx.shadowColor = '#3df5a7'; ctx.shadowBlur = 10;
       ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(sweep) * R, cy + Math.sin(sweep) * R); ctx.stroke(); ctx.shadowBlur = 0;
     }
     ctx.lineWidth = 1;
+    let visibleCount=0, beyondCount=0;
     for (const b of blips) {
-      const x = cx + Math.cos(b.ang) * b.rr * R, y = cy + Math.sin(b.ang) * b.rr * R;
+      const card = document.querySelector(`[data-deal][data-id="${CSS.escape(b.d.id)}"]`);
+      let x, y, pointDistance=null;
+      if (near) {
+        if (!b.d.ll || !card) { b.visible=false; continue; }
+        pointDistance = kmBetweenRadar([near.location.lat,near.location.lon], b.d.ll);
+        // Count PCs past the radius before the list filter hides them (the list hides them because of the radius itself).
+        if (pointDistance > nearRadius) { b.visible=false; beyondCount++; continue; }
+        if (card.dataset.matches === 'false') { b.visible=false; continue; }
+        const bearing = bearingRadar([near.location.lat,near.location.lon],b.d.ll), rr=Math.min(1,pointDistance/nearRadius)*R;
+        x=cx+Math.sin(bearing)*rr; y=cy-Math.cos(bearing)*rr; b.visible=true; visibleCount++;
+      } else { x=cx+Math.cos(b.ang)*b.rr*R; y=cy+Math.sin(b.ang)*b.rr*R; b.visible=true; }
       b.x = x; b.y = y;
       let since = (sweep - b.ang) % TAU; if (since < 0) since += TAU;
-      const glow = reduced ? .6 : Math.exp(-since * 1.5), dim = focusFam && focusFam !== b.f.g, s = score(b.d);
+      const glow = near || reduced ? .6 : Math.exp(-since * 1.5), dim = focusFam && focusFam !== b.f.g, s = score(b.d);
       if (!reduced && since < .06 && b.lastRev !== revision) { b.lastRev = revision; if (s >= 90) b.ping = t; }
       const base = s >= 90 ? 4.6 : s >= 75 ? 3.8 : s >= 60 ? 3 : 2.2, alpha = dim ? .08 : (.42 + .58 * glow) * (s >= 60 ? 1 : .55);
       ctx.globalAlpha = alpha;
@@ -179,7 +208,7 @@ function initRadar() {
       ctx.globalAlpha = 1; ctx.lineWidth = 1;
     }
     if (!reduced && !pinned && !lockHover && !hover && now - lockTimer > 4500) showTop(lockIdx + 1);
-    const locked = lockDeal && blips.find(b => b.d === lockDeal);
+    const locked = lockDeal && blips.find(b => b.d === lockDeal && b.visible);
     if (locked) {
       const rot = reduced ? 0 : t * 1.2, rr = 13 + (reduced ? 0 : Math.sin(t * 3) * 1.5);
       ctx.strokeStyle = '#3df5a7'; ctx.lineWidth = 2; ctx.shadowColor = '#3df5a7'; ctx.shadowBlur = 8;
@@ -190,7 +219,8 @@ function initRadar() {
     if (hover) { ctx.strokeStyle = '#edf3f8'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(hover.x, hover.y, 9, 0, TAU); ctx.stroke(); ctx.setLineDash([3, 4]); ctx.strokeStyle = 'rgba(237,243,248,.35)'; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(hover.x, hover.y); ctx.stroke(); ctx.setLineDash([]); }
     ctx.fillStyle = '#3df5a7'; ctx.shadowColor = '#3df5a7'; ctx.shadowBlur = 14; ctx.beginPath(); ctx.arc(cx, cy, 3.5, 0, TAU); ctx.fill(); ctx.shadowBlur = 0;
     const deg = Math.round(((sweep + Math.PI / 2) % TAU + TAU) % TAU / TAU * 360);
-    if (frameNo++ % 6 === 0) $('#sweepRead').textContent = `SWEEP ${String(deg).padStart(3, '0')}° · ${D.length} PCs`;
+    if (near) { $('#radarTitle').textContent=`Nearby radar · ${nearRadius===4000?'Australia':nearRadius.toLocaleString('en-AU')+' km'} · ${visibleCount} PCs`; $('#radarSub').textContent=''; $('#radarNote').hidden=false; $('#radarNote').textContent=beyondCount?`${beyondCount} more PCs are beyond this radius. Zoom out to see them.`:'Showing all PCs with a clear location in range.'; $('#radarMode').hidden=false; $('#radarMode').textContent='Deal radar'; $('#radarZoomIn').hidden=false; $('#radarZoomOut').hidden=false; $('#radarZoomIn').disabled=nearRadius===25; $('#radarZoomOut').disabled=nearRadius===4000; $('#sweepRead').textContent=`${visibleCount} PCs nearby`; }
+    else { $('#radarTitle').textContent='Deal radar'; $('#radarSub').textContent='closer to the centre = better deal'; $('#radarNote').hidden=true; $('#radarMode').hidden=!window.rwNearbyState?.location; $('#radarMode').textContent='Nearby radar'; $('#radarZoomIn').hidden=true; $('#radarZoomOut').hidden=true; if (frameNo++ % 6 === 0) $('#sweepRead').textContent = `SWEEP ${String(deg).padStart(3, '0')}° · ${D.length} PCs`; }
     if (!reduced) requestAnimationFrame(frame);
   }
   frame(start);
@@ -198,7 +228,7 @@ function initRadar() {
   function pick(e) {
     const box = cv.getBoundingClientRect(), mx = e.clientX - box.left, my = e.clientY - box.top;
     let best = null, distance = 196;
-    for (const b of blips) { if (focusFam && focusFam !== b.f.g) continue; const d2 = (b.x - mx) ** 2 + (b.y - my) ** 2; if (d2 < distance) { distance = d2; best = b; } }
+    for (const b of blips) { if (!b.visible || (focusFam && focusFam !== b.f.g)) continue; const d2 = (b.x - mx) ** 2 + (b.y - my) ** 2; if (d2 < distance) { distance = d2; best = b; } }
     return { best, mx, my };
   }
   cv.addEventListener('pointermove', e => {

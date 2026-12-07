@@ -18,13 +18,13 @@ export const hiddenLowRam = items => items.filter(i => !i.excluded && lowRam(i))
 
 export { compactDeal };
 
-export function compactDeals(items) {
+export function compactDeals(items, places = []) {
   // Integrated graphics only (no graphics card) is not a gaming PC, so it never reaches the desk.
   const integrated = i => i.specs?.noGpu || /UHD|Iris|Vega|integrated|Radeon\s+Graphics/i.test(i.gpu || '');
   const live = items.filter(i => !i.excluded && i.gpu && !integrated(i) && !lowRam(i));
   const byVpk = [...live].sort((a, b) => (b.valuePer1k || 0) - (a.valuePer1k || 0));
   const rankOf = new Map(byVpk.map((x, n) => [x.id, n]));
-  return live.map(i => compactDeal(i, live, rankOf.get(i.id) ?? 0));
+  return live.map(i => compactDeal(i, live, rankOf.get(i.id) ?? 0, places));
 }
 
 export function deskSummary(deals, refreshedAt) {

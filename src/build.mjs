@@ -32,14 +32,15 @@ const bands = [
 ];
 const write = async (file, content) => { const full = path.join(output, file); await fs.mkdir(path.dirname(full), { recursive: true }); await fs.writeFile(full, content); };
 const css = await fs.readFile(path.join(root, 'templates/desk.css'), 'utf8');
-const deals = compactDeals(data.items), summary = deskSummary(deals, data.refreshedAt);
+const places = await readJson('web/au-places.json').catch(() => []);
+const deals = compactDeals(data.items, places), summary = deskSummary(deals, data.refreshedAt);
 summary.hidden = hiddenLowRam(data.items);
 const month = new Date(data.refreshedAt || Date.now()).toLocaleDateString('en-AU', { month: 'long', year: 'numeric', timeZone: 'Australia/Sydney' });
 tiers = Object.keys(summary.tiers);
 await write('site.css', css);
 for (const asset of ['favicon.png','apple-touch-icon.png']) await fs.copyFile(path.join(root,'web/assets',asset),path.join(output,asset));
 await fs.mkdir(path.join(output,'assets'),{recursive:true}); await fs.copyFile(path.join(root,'web/assets/logo.svg'),path.join(output,'assets/logo.svg'));
-for (const asset of ['site.js','desk.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
+for (const asset of ['site.js','desk.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
 await fs.cp(path.join(root, 'web/vendor'), path.join(output, 'vendor'), { recursive: true });
 await fs.cp(path.join(root, 'src/analysis'), path.join(output, 'analysis'), { recursive: true, filter: async source => (await fs.stat(source)).isDirectory() || source.endsWith('.mjs') });
 await write('deals.json', JSON.stringify(data.items.map(item => ({
@@ -58,12 +59,12 @@ await write('desk.json', JSON.stringify(deals));
 await write('index.html', comingSoon
   ? page('Australian gaming PC deals', '<h1>Australian gaming PC deals</h1><p>Live deals from Australian stores on eBay are being switched on. Check back soon.</p><p>In the meantime, try the <a href="/calculators/psu/">PSU wattage estimator</a> or the <a href="/calculators/monitor/">monitor pixel density calculator</a>.</p>', siteConfig.siteUrl, '/')
   : homeDesk(deals, summary, siteConfig.siteUrl));
-for (const gpu of tiers) { const slug = encodeURIComponent(gpu.toLowerCase().replaceAll(' ', '-')); await write(`gpu/${slug}/index.html`, listDesk({ title: `Best ${gpu} gaming PC deals in Australia (${month})`, heading: `Best ${gpu} gaming PCs in Australia`, label: `${gpu} gaming PC`, intro: `Every new ${gpu} prebuilt from Australian stores on eBay, scored on gaming performance per dollar and checked every 6 hours.`, list: deals.filter(d => d.g === gpu), deals, summary, base: siteConfig.siteUrl, path: `/gpu/${slug}/` })); }
+for (const gpu of tiers) { const slug = encodeURIComponent(gpu.toLowerCase().replaceAll(' ', '-')); await write(`gpu/${slug}/index.html`, listDesk({ title: `Best ${gpu} gaming PC deals in Australia (${month})`, heading: `Best ${gpu} gaming PCs in Australia`, label: `${gpu} gaming PC`, intro: `Every new ${gpu} prebuilt from Australian stores on eBay, scored on gaming performance per dollar and checked every 30 minutes.`, list: deals.filter(d => d.g === gpu), deals, summary, base: siteConfig.siteUrl, path: `/gpu/${slug}/` })); }
 const gamePages = buildGamePages({ deals, summary, base: siteConfig.siteUrl });
 await write('games/index.html', gamesHub({ deals, summary, base: siteConfig.siteUrl }));
 for (const gamePage of gamePages) await write(gamePage.file, gamePage.html);
 await write('pcs-for-ai-models/index.html', aiModelsPage({ deals, summary, base: siteConfig.siteUrl }));
-if (!comingSoon) for (const [slug, label, low, high] of bands) { const phrase = label.startsWith('Under') ? label.toLowerCase().replace('under', 'under') : label.endsWith('+') ? `over ${label.slice(0, -1)}` : `from ${label.replace('–', ' to ')}`; await write(`budget/${slug}/index.html`, listDesk({ title: `Best gaming PC ${phrase} in Australia (${month})`, heading: `Best gaming PCs ${phrase}`, label: `gaming PC ${phrase}`, intro: `New prebuilt gaming PCs ${phrase} from Australian stores on eBay, best value first, checked every 6 hours.`, list: deals.filter(d => d.p >= low && d.p < high), deals, summary, base: siteConfig.siteUrl, path: `/budget/${slug}/` })); }
+if (!comingSoon) for (const [slug, label, low, high] of bands) { const phrase = label.startsWith('Under') ? label.toLowerCase().replace('under', 'under') : label.endsWith('+') ? `over ${label.slice(0, -1)}` : `from ${label.replace('–', ' to ')}`; await write(`budget/${slug}/index.html`, listDesk({ title: `Best gaming PC ${phrase} in Australia (${month})`, heading: `Best gaming PCs ${phrase}`, label: `gaming PC ${phrase}`, intro: `New prebuilt gaming PCs ${phrase} from Australian stores on eBay, best value first, checked every 30 minutes.`, list: deals.filter(d => d.p >= low && d.p < high), deals, summary, base: siteConfig.siteUrl, path: `/budget/${slug}/` })); }
 if (!comingSoon) await write('boxing-day/index.html', boxingDayDesk({ deals, summary, base: siteConfig.siteUrl, bands }));
 await write('calculators/index.html', page('Calculators', '<h1>PC calculators</h1><p>Simple tools to help plan a gaming PC setup.</p><ul><li><a href="/calculators/psu/">PSU wattage estimator</a></li><li><a href="/calculators/monitor/">Monitor pixel density calculator</a></li></ul>', siteConfig.siteUrl, '/calculators/'));
 await write('calculators/psu/index.html', page('PSU calculator', calculators.psu, siteConfig.siteUrl, '/calculators/psu/'));

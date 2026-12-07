@@ -73,7 +73,7 @@ function pageFor({ game, deals, summary, base, month, commonGpu, budget = 1500, 
     : `See Australian gaming PCs checked against the official ${game.name} requirements.`;
   const lead = cheapest
     ? `Right now ${count} PCs on eBay Australia meet ${game.name}’s ${game.rec ? 'recommended specs' : 'listed requirements'}. The cheapest is ${money(cheapest.p)} (${cheapest.g}, ${cheapest.c}).`
-    : `No current PCs on eBay Australia meet ${game.name}’s ${game.rec ? 'recommended specs' : 'listed requirements'}. Listings update every 6 hours.`;
+    : `No current PCs on eBay Australia meet ${game.name}’s ${game.rec ? 'recommended specs' : 'listed requirements'}. Listings update every 30 minutes.`;
   const faq = faqFor(game, recommended, minimum, commonGpu, budget);
   const official = `<section class="panel game-official"><h2>Official requirements</h2><p>These specifications come from the publisher’s official page. We compare the listed graphics card, processor and memory against these requirements.</p>${reqs(game)}<a href="${esc(game.src)}" target="_blank" rel="noopener">View publisher requirements</a></section>`;
   const breadcrumbs = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> › <a href="/games/">Games</a> › ${esc(game.name)}</nav>`;
@@ -107,8 +107,8 @@ export function gamesHub({ deals, summary, base }) {
     const cheapest = [...recommended].sort(byPrice)[0];
     return `<a class="game-tile" href="/games/${gameSlug(game.name)}/"><b>${esc(game.name)}</b><span>${recommended.length} PCs meet ${game.rec ? 'recommended specs' : 'the listed requirements'}</span><strong>${cheapest ? `From ${money(cheapest.p)}` : 'No current matches'}</strong></a>`;
   }).join('');
-  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> › Games</nav><section class="title-row"><div><p class="eyebrow live"><i></i>${GAME_REQS.length} games · checked every 6 hours</p><h1>Will it run? Gaming PCs by game</h1></div><p class="muted">${month} listings checked against each publisher’s official PC requirements.</p></section><div class="game-grid">${rows}</div>`;
-  return shell({ title: 'Will it run? Gaming PCs by game', body, base, path: '/games/', description: 'Find Australian gaming PCs that meet official game requirements. Updated every 6 hours.', refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> › Games</nav><section class="title-row"><div><p class="eyebrow live"><i></i>${GAME_REQS.length} games · checked every 30 minutes</p><h1>Will it run? Gaming PCs by game</h1></div><p class="muted">${month} listings checked against each publisher’s official PC requirements.</p></section><div class="game-grid">${rows}</div>`;
+  return shell({ title: 'Will it run? Gaming PCs by game', body, base, path: '/games/', description: 'Find Australian gaming PCs that meet official game requirements. Updated every 30 minutes.', refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
 }
 
 export function gamePageUrls(pages) { return ['/games/', ...pages.map(p => p.url)]; }

@@ -1,3 +1,5 @@
+import { normaliseState } from './locate.mjs';
+
 const GPU_PATTERNS = [
   ['RTX 5090', /RTX\s*5090/i], ['RTX 5080', /RTX\s*5080/i], ['RTX 5070 Ti', /RTX\s*5070\s*TI/i], ['RTX 5070', /RTX\s*5070(?!\s*TI)/i], ['RTX 5060 Ti', /RTX\s*5060\s*TI/i], ['RTX 5060', /RTX\s*5060(?!\s*TI)/i], ['RTX 5050', /RTX\s*5050/i],
   ['RX 9070 XT', /RX\s*9070\s*XT/i], ['RX 9070', /RX\s*9070(?!\s*XT)/i], ['RX 9060 XT', /RX\s*9060\s*XT/i],
@@ -47,11 +49,14 @@ export function normaliseItem(item, now = new Date()) {
   if (!gpu) reasons.push('unknown GPU');
   if (oldCpu) reasons.push('old CPU');
   else if (!modernCpu && !knownBuilder && !item._fakeStore) reasons.push('CPU not stated');
-  if (!store && !(percentage >= 98 && feedbackCount >= 500)) reasons.push('seller below threshold');
+  if (!store && !(percentage >= 98 && feedbackCount >= 100)) reasons.push('seller below threshold');
+  const itemLocation = item.itemLocation || {};
+  const location = { city: String(itemLocation.city || '').trim(), state: normaliseState(itemLocation.stateOrProvince), postcode: String(itemLocation.postalCode || '').trim() };
   return {
     id: item.itemId || item.id || '', title, price: amount(item), currency: item.price?.currency || 'AUD', seller,
     image, shipping: Number.isFinite(shippingValue) ? shippingValue : null,
-    ...(percentage >= 98 && feedbackCount >= 500 ? { sellerLabel: 'Established seller' } : {}), store, gpu, ram: ram || parsed.ram?.gb || 0,
+    ...(percentage >= 98 && feedbackCount >= 100 ? { sellerLabel: 'Established seller' } : {}), sellerFeedbackPercentage: Number.isFinite(percentage) ? percentage : 0, sellerFeedbackCount: Number.isFinite(feedbackCount) ? feedbackCount : 0,
+    location, store, gpu, ram: ram || parsed.ram?.gb || 0,
     storageTb: storageTb || storageGb / 1000 || (parsed.storageTotalGB || 0) / 1000, cpu: cpu || parsed.cpu?.name || '',
     ...(item.options ? { options: item.options } : {}),
     specs: parsed,

@@ -6,6 +6,7 @@ import { readJson, writeJson, siteConfig } from './util.mjs';
 import { fetchItemDetails } from './sources/item-details.mjs';
 import { selectDetailCandidates, pruneItemCache } from './refresh-selection.mjs';
 import { applyVariation, listingId } from './options.mjs';
+import { resolveLocation } from './locate.mjs';
 
 const now = new Date();
 const previous = await readJson('data/deals.json').catch(() => ({ items: [], refreshedAt: null, failures: [] }));
@@ -33,6 +34,14 @@ try {
     return { ...enriched, facts: chosen.facts || detail.facts, condition: detail.condition || item.condition };
   });
   const decorated = raw.map(item => ({ ...item, _fakeStore: item._fakeStore || known.get(String(item.seller?.username || '').toLowerCase()) || '' }));
+  const placeRows = await readJson('web/au-places.json').catch(() => []);
+  const locationCounts = decorated.reduce((counts, item) => {
+    const loc = item.itemLocation || {};
+    counts.postcode += Number(!!loc.postalCode); counts.townAndState += Number(!!loc.city && !!loc.stateOrProvince);
+    counts.resolved += Number(!!resolveLocation({ city: loc.city, stateOrProvince: loc.stateOrProvince, postalCode: loc.postalCode }, placeRows).ll);
+    return counts;
+  }, { postcode: 0, townAndState: 0, resolved: 0 });
+  console.log(`Listing location counts: ${JSON.stringify(locationCounts)}`);
   const normal = normaliseItems(decorated, now);
   const fetchedKept = detailResult.fetchedIds.filter(id => candidates.items.slice(0, candidates.kept).some(x => x.itemId === id)).length;
   console.log(`Details: fetched ${detailResult.fetched} and ${detailResult.fetchedGroups} option groups in ${detailResult.calls} calls (kept ${fetchedKept}, second chance ${detailResult.fetched - fetchedKept}); cache size ${Object.keys(prunedCache).length - 1}`);

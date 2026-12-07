@@ -3,11 +3,12 @@ import { extractListingFacts, FACTS_VERSION } from '../analysis/listing-facts.mj
 
 // Option groups are re-read after a day so other configurations' prices stay current.
 const GROUP_MAX_AGE_MS = 24 * 3600 * 1000;
-const ITEM_FIELDS = ['itemId','title','condition','localizedAspects','price','itemWebUrl','itemAffiliateWebUrl','itemCreationDate','buyingOptions','facts','factsVersion','lastSeen'];
+const ITEM_FIELDS = ['itemId','title','condition','localizedAspects','price','itemWebUrl','itemAffiliateWebUrl','itemCreationDate','buyingOptions','itemLocation','facts','factsVersion','lastSeen'];
 const variationId = id => String(id || '').match(/^v1\|[^|]+\|([^|]+)$/)?.[1] || '0';
 const listingId = id => String(id || '').match(/^v1\|([^|]+)\|/)?.[1] || '';
 const cleanAspects = aspects => (Array.isArray(aspects) ? aspects : []).filter(x => x?.name && x.value != null).map(x => ({ name: String(x.name), value: String(x.value) }));
 const cleanPrice = price => price && { value: String(price.value ?? ''), currency: String(price.currency ?? 'AUD') };
+const cleanItemLocation = value => value && Object.fromEntries(['city','stateOrProvince','postalCode','country'].filter(key => value[key] != null).map(key => [key, String(value[key])]));
 const factsFor = (title, aspects, description = '') => extractListingFacts({ title, localizedAspects: aspects, description });
 
 export async function fetchItemDetails(ids, { cache = {}, env = process.env, fetchImpl = fetch, maxCalls = Infinity } = {}) {
@@ -15,7 +16,7 @@ export async function fetchItemDetails(ids, { cache = {}, env = process.env, fet
   cache = { ...cache };
   cache.__groups = groups;
   for (const [id, item] of Object.entries(cache)) if (id !== '__groups') {
-    cache[id] = Object.fromEntries(ITEM_FIELDS.filter(key => item?.[key] !== undefined).map(key => [key, item[key]]));
+    cache[id] = Object.fromEntries(ITEM_FIELDS.filter(key => item?.[key] !== undefined).map(key => [key, key === 'itemLocation' ? cleanItemLocation(item[key]) : item[key]]));
   }
   const uniqueIds = [...new Set(ids)];
   const missing = uniqueIds.filter(id => !cache[id] || cache[id].factsVersion !== FACTS_VERSION);
@@ -39,7 +40,7 @@ export async function fetchItemDetails(ids, { cache = {}, env = process.env, fet
     const item=await get(`https://api.ebay.com/buy/browse/v1/item/${encodeURIComponent(id)}`);
     if (!item) continue;
     const aspects=cleanAspects(item.localizedAspects);
-    cache[id]=Object.fromEntries(ITEM_FIELDS.filter(key=>item[key]!==undefined && !['facts','factsVersion','lastSeen'].includes(key)).map(key=>[key,item[key]]));
+    cache[id]=Object.fromEntries(ITEM_FIELDS.filter(key=>item[key]!==undefined && !['facts','factsVersion','lastSeen'].includes(key)).map(key=>[key,key==='itemLocation'?cleanItemLocation(item[key]):item[key]]));
     cache[id].localizedAspects=aspects;
     cache[id].facts=factsFor(item.title || '',aspects,item.description || ''); cache[id].factsVersion=FACTS_VERSION;
     fetched++; fetchedIds.push(id);

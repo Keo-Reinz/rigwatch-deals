@@ -402,11 +402,16 @@ function initMotion(story) {
   $$('.pick').forEach((el, k) => gsap.fromTo(el, { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 1.1, delay: k * .1, ease: 'expo.out', scrollTrigger: { trigger: '#picksGrid', start: 'top 82%', once: true } }));
   $$('.kicker').forEach(kicker => ScrollTrigger.create({ trigger: kicker, start: 'top 90%', once: true, onEnter: () => decode(kicker.querySelector('em')) }));
   if (matchMedia('(min-width: 981px)').matches && story) {
-    ScrollTrigger.create({ trigger: '#scoreStage', start: 'top top+=108', end: '+=1100', pin: true, scrub: true, anticipatePin: 1, onUpdate: self => story.apply(self.progress) });
+    // No pin: the catalogue above changes height as people filter, which left a pinned stage floating over the cards.
+    // The score builds up as the stage scrolls through the view instead.
+    ScrollTrigger.create({ trigger: '#scoreStage', start: 'top 85%', end: 'bottom 55%', scrub: true, onUpdate: self => story.apply(self.progress) });
+    $$('.step').forEach(step => ScrollTrigger.create({ trigger: step, start: 'top 85%', once: true, onEnter: () => step.classList.add('on') }));
   } else if (story) {
     $$('.step').forEach(step => ScrollTrigger.create({ trigger: step, start: 'top 75%', once: true, onEnter: () => step.classList.add('on') }));
     ScrollTrigger.create({ trigger: '#bigDial', start: 'top 70%', once: true, onEnter: () => { const value = { p: 0 }; gsap.to(value, { p: 1, duration: 2.2, ease: 'power2.inOut', onUpdate: () => story.apply(value.p) }); } });
   }
+  // Filtering, tabs and "Show more" change the page height: re-measure every scroll trigger when they do.
+  { let t; new ResizeObserver(() => { clearTimeout(t); t = setTimeout(() => ScrollTrigger.refresh(), 150); }).observe(document.querySelector('#main') || document.body); }
   gsap.to('#bigWord', { '--fill': '100%', duration: 1.6, ease: 'power2.inOut', scrollTrigger: { trigger: '.big-word', start: 'top 98%', once: true } });
   if (matchMedia('(pointer:fine)').matches) $$('.magnet').forEach(button => {
     button.addEventListener('pointermove', e => { const r = button.getBoundingClientRect(); gsap.to(button, { x: (e.clientX - r.left - r.width / 2) * .25, y: (e.clientY - r.top - r.height / 2) * .35, duration: .4, ease: 'power3.out' }); });

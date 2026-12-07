@@ -981,7 +981,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:760px}
 .tbl td a:hover{color:var(--accent)}
 .tbl tbody tr:hover{background:rgba(61,245,167,.04)}
 #score{scroll-margin-top:110px}
-#scoreStage{min-height:calc(100vh - 108px)}
+#scoreStage{min-height:0}
 #scoreStage .step-viz{max-height:0}
 #scoreStage .step.on .step-viz{max-height:160px}
 #scoreStage .step p{line-height:1.5}

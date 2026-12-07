@@ -3493,7 +3493,7 @@
     "buyingOptions": [
       "FIXED_PRICE"
     ],
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-07"
   },
   "v1|800463926323|0": {
     "itemId": "v1|800463926323|0",
@@ -11208,7 +11208,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-07"
   },
   "v1|335584848116|0": {
     "itemId": "v1|335584848116|0",
@@ -37456,7 +37456,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-07"
   },
   "v1|237011581828|537420434410": {
     "itemId": "v1|237011581828|537420434410",
@@ -38636,7 +38636,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-07"
   },
   "v1|128010220912|0": {
     "itemId": "v1|128010220912|0",
@@ -75331,7 +75331,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-07"
   },
   "v1|235611599717|535863111191": {
     "itemId": "v1|235611599717|535863111191",
@@ -153048,7 +153048,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-07"
   },
   "v1|336833761858|546151423682": {
     "itemId": "v1|336833761858|546151423682",
@@ -205010,7 +205010,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-07"
   },
   "v1|336118865345|545665640708": {
     "itemId": "v1|336118865345|545665640708",
@@ -246027,7 +246027,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-07"
   },
   "v1|336824981788|546145175745": {
     "itemId": "v1|336824981788|546145175745",
@@ -305988,7 +305988,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-07"
   },
   "v1|237011581828|537420434395": {
     "itemId": "v1|237011581828|537420434395",
@@ -377178,7 +377178,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-07"
   },
   "v1|205549517524|0": {
     "itemId": "v1|205549517524|0",
@@ -395108,7 +395108,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-07"
   },
   "v1|235023522041|536191898956": {
     "itemId": "v1|235023522041|536191898956",
@@ -419958,6 +419958,1731 @@
       },
       "warrantyMonths": {
         "value": 24,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|336824988293|546145617916": {
+    "itemId": "v1|336824988293|546145617916",
+    "title": "AMD Ryzen 7 5700X RTX 5060 16GB 512GB SSD Windows 11 Gaming PC Computer Desktop",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Case Options",
+        "value": "Deepcool CF550 4F"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation, Music Production, Video Editing, 3D CAD, Flight Simulator, Race Sim, Photography"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Upto 4.60 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "AMD B550"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "AMD Ryzen 7 5700X RTX 5060 16GB 512GB SSD Windows 11"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, VGA, DisplayPort, DVI, RJ-45, USB-A"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, High Performance, Home PC, Music Production, Office PC, Professtionally Cutom Built,, Windows 11 Pro, 3 Year Warranty"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2399.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/336824988293?var=546145617916",
+    "itemCreationDate": "2026-10-03T08:27:47.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 5700x",
+        "name": "Ryzen 7 5700X",
+        "refName": "Ryzen 7 5700X",
+        "brand": "AMD",
+        "perf": 58,
+        "cores": 8,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 7 5700X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "case": {
+        "value": "Deepcool CF550 4F",
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|336824981788|546145175749": {
+    "itemId": "v1|336824981788|546145175749",
+    "title": "AMD Ryzen 7 5700X3D RTX 5060 16GB 512GB SSD Win 11 Gaming PC Desktop Computer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Case Options",
+        "value": "Okinos AQUA Black"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 5700X3D"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation, Music Production, Video Editing, 3D CAD, Flight Simulator, Race Sim, Photography"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.10 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "AMD Ryzen 7 X3D"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "AMD B550"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "AMD Ryzen 7 5700X3D RTX 5060 16GB 512GB SSD"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, VGA, DisplayPort, DVI, RJ-45, USB-A"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, High Performance, Home PC, Music Production, Office PC, Professtionally Cutom Built,, Windows 11 Pro, 3 Year Warranty, AMD X3D"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2199.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/336824981788?var=546145175749",
+    "itemCreationDate": "2026-10-03T08:16:15.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 5700x3d",
+        "name": "Ryzen 7 5700X3D",
+        "refName": "Ryzen 7 5700X3D",
+        "brand": "AMD",
+        "perf": 65,
+        "cores": 8,
+        "socket": "AM4",
+        "tdp": 105,
+        "approximate": false,
+        "label": "Ryzen 7 5700X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|237011627614|537420536008": {
+    "itemId": "v1|237011627614|537420536008",
+    "title": "AMD Ryzen 7 9800X3D RTX 5070 16GB 512G SSD Windows 11 Gaming PC Desktop Computer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Case Options",
+        "value": "AZZA Spectra White"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD RYZEN 7 9800X3D"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5070 12GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Upto 5.20 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Series",
+        "value": "AMD Ryzen"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "AMD B650"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "AMD Ryzen 7 9800X3D RTX 5070 16GB 512G SSD Windows 11 Gaming PC"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "3299.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/237011627614?var=537420536008",
+    "itemCreationDate": "2026-08-17T11:38:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 9800x3d",
+        "name": "Ryzen 7 9800X3D",
+        "refName": "Ryzen 7 9800X3D",
+        "brand": "AMD",
+        "perf": 100,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 9800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 6000,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|235222811681|536192310180": {
+    "itemId": "v1|235222811681|536192310180",
+    "title": "AMD Ryzen 5 5500 6 Core 16GB RAM 512GB SSD GTX 1650 GAMING Desktop PC Computer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Case Options",
+        "value": "H2 Black"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1650"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.20 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Series",
+        "value": "Ryzen 5"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2023"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "Ryzen 5"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, Ethernet LAN Gigbit, Front and Rear Audio Ports"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Gaming PC, Office PC, Home PC, Graphic Design, Music Production, Professtionally Cutom Built, High Performance, 3 Year Warranty"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country/Region of Manufacture",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "1299.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/235222811681?var=536192310180",
+    "itemCreationDate": "2023-09-24T11:13:50.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "facts": {
+      "gpu": {
+        "key": "gtx 1650",
+        "name": "GTX 1650",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 10,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|336825279374|546145899867": {
+    "itemId": "v1|336825279374|546145899867",
+    "title": "Intel i7 6 Core 64GB RAM 4TB SSD Home Office Work Gaming Computer Desktop PC",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Case Options",
+        "value": "Okinos AQUA Black/Orange"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 8th Gen."
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "4TB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Upto 4.60 GHz Boost"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "Intel 8th Gen"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "Intel i7 6 Core 64GB RAM 4TB SSD"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, VGA, DisplayPort, DVI, RJ-45, USB-A"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, 2 Year Warranty, Gaming PC, Graphic Design, High Performance, Home PC, Music Production, Office PC, Professtionally Cutom Built,, Windows 11 Pro"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1550.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/336825279374?var=546145899867",
+    "itemCreationDate": "2026-10-03T12:57:49.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-8700",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-8700",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 4000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|336824968930|546145173984": {
+    "itemId": "v1|336824968930|546145173984",
+    "title": "AMD Ryzen 5 5500 GTX NVIDIA 16GB 256GB SSD + 1TB HDD  Gaming PC Computer Desktop",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Case Options",
+        "value": "Deepcool Matrexx 40"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Upto 4.20 GHz Boost"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "AMD Ryzen"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "AMD B550"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "AMD Ryzen 5 5500 GTX 1060 16GB RAM 256GB SSD 1TB HDD Computer PC"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, VGA, DisplayPort, DVI, RJ-45, USB-A"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, High Performance, Home PC, Music Production, Office PC, Professtionally Cutom Built,, Windows 11 Pro, 3 Year Warranty"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "949.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/336824968930?var=546145173984",
+    "itemCreationDate": "2026-10-03T08:04:05.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "facts": {
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "case": {
+        "value": "Deepcool Matrexx 40",
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|237091358231|537489367864": {
+    "itemId": "v1|237091358231|537489367864",
+    "title": "Intel Core i9 32GB RAM 256GB SSD + 2TB HDD Gaming PC Desktop Computer Win 11 PRO",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Case Options",
+        "value": "Okinos Cypress"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i9 9th Gen."
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.40 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Series",
+        "value": "Core i9"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Intel 400 Series"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "Intel Core i9"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Windows 11, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1399.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/237091358231?var=537489367864",
+    "itemCreationDate": "2026-09-26T05:51:10.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i9-9900T",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i9-9900T",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 2000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|236263964276|536827764043": {
+    "itemId": "v1|236263964276|536827764043",
+    "title": "Intel i7 12 Core 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD Gaming PC Desktop Computer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Case Options",
+        "value": "Gamemax Diamond White"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 12th Gen."
+      },
+      {
+        "name": "CPU Cores",
+        "value": "12"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Upto 4.90 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "Intel Core 12700F"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "B760M"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "CPU Threads",
+        "value": "20"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "Intel i7 12 Core 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD Gaming PC"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, Virtual Reality Ready, Computer Programming, Graphic Design, Gaming PC, Home PC, Office PC, Windows 11 Pro, Professionally Built, Music Production, 3D CAD, RTX 5060"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country/Region of Manufacture",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "2899.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/236263964276?var=536827764043",
+    "itemCreationDate": "2025-08-13T08:20:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i7 12700",
+        "name": "Core i7-12700F",
+        "refName": "Core i7-12700",
+        "brand": "Intel",
+        "perf": 70,
+        "cores": 12,
+        "socket": "LGA1700",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Core i7-12700F",
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 600,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B760",
+        "socket": "LGA1700",
+        "tier": 1,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|236263964276|536827764029": {
+    "itemId": "v1|236263964276|536827764029",
+    "title": "Intel i7 12 Core 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD Gaming PC Desktop Computer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Case Options",
+        "value": "Antec VSK-4000B-U3"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 12th Gen."
+      },
+      {
+        "name": "CPU Cores",
+        "value": "12"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Upto 4.90 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "Intel Core 12700F"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "B760M"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "CPU Threads",
+        "value": "20"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "Intel i7 12 Core 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD Gaming PC"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, Virtual Reality Ready, Computer Programming, Graphic Design, Gaming PC, Home PC, Office PC, Windows 11 Pro, Professionally Built, Music Production, 3D CAD, RTX 5060"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country/Region of Manufacture",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "2899.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/236263964276?var=536827764029",
+    "itemCreationDate": "2025-08-13T08:20:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i7 12700",
+        "name": "Core i7-12700F",
+        "refName": "Core i7-12700",
+        "brand": "Intel",
+        "perf": 70,
+        "cores": 12,
+        "socket": "LGA1700",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Core i7-12700F",
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 600,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B760",
+        "socket": "LGA1700",
+        "tier": 1,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Antec VSK-4000B-U3",
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-07"
+  },
+  "v1|235222496169|535935803032": {
+    "itemId": "v1|235222496169|535935803032",
+    "title": "Intel i5 6 Core 12400F 16GB RAM 512GB SSD RTX 4060 GAMING Desktop PC Computer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Case Options",
+        "value": "Cooler Master CMP320"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i5 12th Gen."
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.40 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Series",
+        "value": "Intel Core i5"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2023"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Model",
+        "value": "Intel Core i5"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, Ethernet LAN Gigbit, Front and Rear Audio Ports"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Gaming PC, Office PC, Home PC, Graphic Design, Music Production, Professtionally Cutom Built, High Performance, 3 Year Warranty"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country/Region of Manufacture",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "1699.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/235222496169?var=535935803032",
+    "itemCreationDate": "2023-09-24T07:13:53.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i5 12400",
+        "name": "Core i5-12400F",
+        "refName": "Core i5-12400",
+        "brand": "Intel",
+        "perf": 61,
+        "cores": 6,
+        "socket": "LGA1700",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Core i5-12400F",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
         "source": "specifics"
       },
       "wifi": {

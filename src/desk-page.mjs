@@ -19,9 +19,9 @@ export function homeDesk(deals, summary, base, extras = []) {
 
 export function dealDesk(d, deals, summary, base) {
   const byId = Object.fromEntries(deals.map(x => [x.id, x]));
-  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> / ${d.sec ? `<a href="/?sec=${d.sec}#all">${d.sec === 'nogpu' ? 'PCs without a graphics card' : 'PCs with vague specs'}</a>` : `<a href="/gpu/${gpuSlug(d.g)}/">${esc(d.g)} PCs</a>`}</nav>
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> / ${d.sec ? `<a href="/?sec=${d.sec}#all">${d.sec === 'nogpu' ? 'PCs without a graphics card' : d.sec === 'used' ? 'Used and refurbished PCs' : 'PCs with vague specs'}</a>` : `<a href="/gpu/${gpuSlug(d.g)}/">${esc(d.g)} PCs</a>`}</nav>
 <article class="deal-file panel" style="--acc:${gpuColour(d.g)}"><p class="eyebrow">${icon(d.known ? 'store' : 'tag', 13)} ${esc(d.seller)} · eBay Australia</p><h1>${esc(d.t)}</h1>${breakdown(d, { byId }, { mode: 'static' })}</article>${panelShell}`;
-  return shell({ title: d.t, body, base, path: dealHref(d), description: d.sec ? `${d.t}: ${money(d.p)} from a reliable Australian eBay seller. ${d.sec === 'nogpu' ? 'No graphics card included.' : 'The listing doesn’t name every main part.'}` : `${d.t}: ${money(d.p)}, deal score ${d.sc}/100. What you get, what the parts would cost and how it compares with other ${d.g} PCs in Australia.`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-deal' });
+  return shell({ title: d.t, body, base, path: dealHref(d), description: d.sec && d.sec !== 'used' ? `${d.t}: ${money(d.p)} from a reliable Australian eBay seller. ${d.sec === 'nogpu' ? 'No graphics card included.' : 'The listing doesn’t name every main part.'}` : `${d.t}: ${money(d.p)}, deal score ${d.sc}/100. What you get, what the parts would cost and how it compares with other ${d.g} PCs in Australia.`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-deal' });
 }
 
 const monthOf = iso => new Date(iso || Date.now()).toLocaleDateString('en-AU', { month: 'long', year: 'numeric', timeZone: 'Australia/Sydney' });

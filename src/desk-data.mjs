@@ -18,13 +18,14 @@ export const hiddenLowRam = items => items.filter(i => !i.excluded && lowRam(i))
 
 export { compactDeal };
 
-export function compactDeals(items, places = []) {
+// section 'full' (new and open box) or 'used' (used and refurbished, scored only against each other).
+export function compactDeals(items, places = [], section = 'full') {
   // Integrated graphics only (no graphics card) is not a gaming PC, so it never reaches the desk.
   const integrated = i => i.specs?.noGpu || /UHD|Iris|Vega|integrated|Radeon\s+Graphics|Radeon\s*\d{3}M\b|Radeon\s*8\d{3}S\b/i.test(i.gpu || '');
-  const live = items.filter(i => !i.excluded && (i.section || 'full') === 'full' && i.gpu && !integrated(i) && !lowRam(i));
+  const live = items.filter(i => !i.excluded && (i.section || 'full') === section && i.gpu && !integrated(i) && !lowRam(i));
   const byVpk = [...live].sort((a, b) => (b.valuePer1k || 0) - (a.valuePer1k || 0));
   const rankOf = new Map(byVpk.map((x, n) => [x.id, n]));
-  return live.map(i => compactDeal(i, live, rankOf.get(i.id) ?? 0, places));
+  return live.map(i => ({ ...compactDeal(i, live, rankOf.get(i.id) ?? 0, places), ...(section === 'used' ? { sec: 'used' } : {}) }));
 }
 
 // The two other catalogue tabs: PCs with no graphics card and PCs whose listing doesn't name the main parts.
@@ -32,7 +33,7 @@ export function compactDeals(items, places = []) {
 const BUILT_IN_TIER = ig => /8\d{3}S/i.test(ig) ? 'strong' : /(?:7[68]0|8[89]0|680)M/i.test(ig) ? 'light' : 'basic';
 export function compactExtras(items, places = []) {
   const integrated = i => i.specs?.noGpu || /UHD|Iris|Vega|integrated|Radeon\s+Graphics|Radeon\s*\d{3}M\b|Radeon\s*8\d{3}S\b/i.test(i.gpu || '');
-  const extra = items.filter(i => !i.excluded && !lowRam(i) && (['nogpu', 'vague'].includes(i.section) || ((i.section || 'full') === 'full' && i.gpu && integrated(i))));
+  const extra = items.filter(i => !i.excluded && !lowRam(i) && (['nogpu', 'vague'].includes(i.section) || (['full', 'used'].includes(i.section || 'full') && i.gpu && integrated(i))));
   return extra.map(i => {
     const sec = i.section === 'vague' ? 'vague' : 'nogpu';
     const d = compactDeal({ ...i, score: 0 }, [i], 0, places);

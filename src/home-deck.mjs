@@ -1,4 +1,4 @@
-import { esc, money, icon, gpuColour, dealHref, photo } from '../web/desk-render.js';
+import { esc, money, icon, gpuColour, dealHref, photo, condBadge } from '../web/desk-render.js';
 import { GPUS } from './analysis/parts-data.mjs';
 
 const REL = 'sponsored nofollow noopener';
@@ -69,7 +69,7 @@ function card(d, index, maxVpk) {
   const goods = (d.q || []).filter(x => x[1] === 'good').length + Number(d.known) + Number(d.win);
   const signs = `${goods ? `<span class="g">✓ ${goods} good sign${goods === 1 ? '' : 's'}</span>` : ''}${warns ? `<span class="w">! ${warns} warning${warns === 1 ? '' : 's'}</span>` : ''}${!goods && !warns ? 'No warnings' : ''}`;
   const hidden = index >= 24 ? ' hidden' : '';
-  return `<article class="card deal-card" data-deal data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="${s}" data-band="${esc(band(d))}" data-perf="${d.gp || 0}" data-vpk="${d.vpk || 0}" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}" style="--gpu:${gc};--bc:${bc};--s:${s};--d:${(index % 24 * .035).toFixed(3)}s"${hidden}>
+  return `<article class="card deal-card" data-deal${d.sec ? ` data-sec="${d.sec}"` : ''} data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="${s}" data-band="${esc(band(d))}" data-perf="${d.gp || 0}" data-vpk="${d.vpk || 0}" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}" style="--gpu:${gc};--bc:${bc};--s:${s};--d:${(index % 24 * .035).toFixed(3)}s"${hidden}>
     <div class="card-media">${safePhoto(d)}<span class="scan"></span>
       <span class="seller-tag ${d.known ? 'known' : ''}">${icon('tag', 11)}${esc(d.seller || 'eBay seller')}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : ''}
       <span class="ring" aria-label="Rigwatch Score ${s} out of 100"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="bg" cx="28" cy="28" r="23"/><circle class="fg" cx="28" cy="28" r="23" pathLength="100"/></svg><b>${s}</b></span>
@@ -78,7 +78,7 @@ function card(d, index, maxVpk) {
     </div>
     <div class="card-body">
       <h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small>
-      <div class="price-row"><b class="price">${money(d.p)}</b>${underTag(d)}</div>
+      <div class="price-row"><b class="price">${money(d.p)}</b>${condBadge(d)}${underTag(d)}</div>
       ${d.rs?.[6] ? `<p class="reason">${esc(d.rs[6])}</p>` : ''}
       <span class="q-chip ${qualityClass}">${icon('shield', 12)}${esc(`${d.statedParts ?? 0} of 8 parts stated`)}${d.qs ? ` · ${esc(d.qs)}` : ''}</span>
       <div class="spec-lines">
@@ -229,9 +229,9 @@ export function gpuCatalog(deals) {
   return ['NVIDIA', 'AMD', 'Intel', 'Other'].filter(b => brands[b]).map(b => ({ brand: b, n: Object.values(brands[b]).flat().reduce((t, x) => t + x[1], 0),
     series: Object.entries(brands[b]).sort((x, y) => SERIES_ORDER.indexOf(x[0]) - SERIES_ORDER.indexOf(y[0])).map(([s, models]) => ({ name: s, n: models.reduce((t, x) => t + x[1], 0), models: models.sort((x, y) => (perf[x[0]] || 0) - (perf[y[0]] || 0)) })) }));
 }
-function gpuPicker(deals) {
+function gpuPicker(deals, used = []) {
   const catalog = gpuCatalog(deals);
-  return `<div class="gpu-pick" id="gpuPick" data-catalog="${esc(JSON.stringify(catalog))}"><span class="gpu-pick-label">${icon('gpu', 14)}Graphics card</span>
+  return `<div class="gpu-pick" id="gpuPick" data-catalog="${esc(JSON.stringify(catalog))}" data-catalog-used="${esc(JSON.stringify(gpuCatalog(used)))}"><span class="gpu-pick-label">${icon('gpu', 14)}Graphics card</span>
 <select id="gpuBrand" aria-label="Graphics card brand"><option value="">Any brand</option>${catalog.map(b => `<option value="${esc(b.brand)}">${esc(b.brand)} (${b.n})</option>`).join('')}</select>
 <select id="gpuSeries" aria-label="Graphics card series" disabled><option value="">Any series</option></select>
 <select id="gpuModel" aria-label="Graphics card model" disabled><option value="">Any model</option></select>
@@ -257,7 +257,7 @@ function extraCard(d) {
     </div>
     <div class="card-body">
       <h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small>
-      <div class="price-row"><b class="price">${money(d.p)}</b><span class="under flat">${postage}</span></div>
+      <div class="price-row"><b class="price">${money(d.p)}</b>${condBadge(d)}<span class="under flat">${postage}</span></div>
       <p class="reason extra-tip">${esc(tip)}</p>
       <div class="spec-lines">
         <div class="spec-line">${icon('gpu', 15, ` style="color:${colour}"`)}<span class="${/not named|not stated/i.test(d.g) ? 'miss' : ''}">${esc(d.g)}${d.vr ? `<small>${d.vr} GB</small>` : ''}</span></div>
@@ -291,7 +291,7 @@ export function homeDeck(deals, summary, base, extras = [], tickerMarkup) {
   ordered.forEach(d => { radarFamilies.set(d.g, (radarFamilies.get(d.g) || 0) + 1); });
   const legends = [...radarFamilies].filter(([, n]) => n >= 5).map(([g]) => `<button type="button" style="--c:${gpuColour(g)}" data-g="${esc(g)}"><i></i>${esc(g.replace(/^RTX /, ''))}</button>`).join('');
   const category = [
-    [ordered.length, 'gaming PCs tracked right now', '#edf3f8', ''],
+    [ordered.length + extras.length, 'gaming PCs tracked right now', '#edf3f8', ''],
     [counts.Excellent, 'rated Excellent today', '#3df5a7', ''],
     [Math.round(middleMarkup * 100), 'typical markup over the parts', '#ffb547', '%'],
     [bestScore, 'best score today', '#4cc9ff', ''],
@@ -300,16 +300,18 @@ export function homeDeck(deals, summary, base, extras = [], tickerMarkup) {
   const lock = targetLock(leader, 0, Math.min(6, ordered.length));
   const lead = leaderboard(ordered);
   const pulse = marketPulse(ordered);
-  const extraList = [...extras].sort((a, b) => a.p - b.p);
-  const cards = ordered.map((d, i) => card(d, i, maxVpk)).join('') + extraList.map(extraCard).join('');
+  const usedList = extras.filter(d => d.sec === 'used').sort((a, b) => score(b) - score(a) || a.p - b.p);
+  const extraList = extras.filter(d => d.sec !== 'used').sort((a, b) => a.p - b.p);
+  const maxUsedVpk = Math.max(1, ...usedList.map(d => +d.vpk || 0));
+  const cards = ordered.map((d, i) => card(d, i, maxVpk)).join('') + usedList.map(d => card(d, 24, maxUsedVpk)).join('') + extraList.map(extraCard).join('');
   const nNoGpu = extras.filter(d => d.sec === 'nogpu').length, nVague = extras.filter(d => d.sec === 'vague').length;
-  const secTabs = `<div class="sec-tabs" id="secTabs" role="group" aria-label="Which PCs to show"><button type="button" data-sec-tab="full" aria-pressed="true"><b>Full specs</b><small>${ordered.length}</small><em>Every part named and scored</em></button><button type="button" data-sec-tab="nogpu" aria-pressed="false"><b>No graphics card</b><small>${nNoGpu}</small><em>Built-in graphics or bring your own card</em></button><button type="button" data-sec-tab="vague" aria-pressed="false"><b>Vague specs</b><small>${nVague}</small><em>Graphics card or processor model not named</em></button></div>
+  const secTabs = `<div class="sec-tabs" id="secTabs" role="group" aria-label="Which PCs to show"><button type="button" data-sec-tab="full" aria-pressed="true"><b>Full specs</b><small>${ordered.length}</small><em>Every part named and scored</em></button><button type="button" data-sec-tab="used" aria-pressed="false"><b>Used &amp; refurbished</b><small>${usedList.length}</small><em>Scored against other used PCs</em></button><button type="button" data-sec-tab="nogpu" aria-pressed="false"><b>No graphics card</b><small>${nNoGpu}</small><em>Built-in graphics or bring your own card</em></button><button type="button" data-sec-tab="vague" aria-pressed="false"><b>Vague specs</b><small>${nVague}</small><em>Graphics card or processor model not named</em></button></div>
   <p class="sec-note small muted" id="secNote" hidden></p>`;
   const picks = pickCards(ordered);
   const story = scoreStory(leader, ordered);
   const checked = esc(checking);
-  const gpuList = gpuPicker(ordered);
-  const tableRows = [...ordered, ...extraList].map(d => `<tr data-table-row data-id="${esc(d.id)}" hidden><td><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></td><td>${d.sec ? 'Not scored' : `${score(d)} · ${esc(band(d))}`}</td><td>${esc(d.g)}</td><td>${esc(d.c || 'Not stated')}</td><td>${esc(d.ram || 'Not stated')}</td><td>${esc(storageName(d) || 'Not stated')}</td><td>${money(d.p)}</td></tr>`).join('');
+  const gpuList = gpuPicker(ordered, usedList);
+  const tableRows = [...ordered, ...usedList, ...extraList].map(d => `<tr data-table-row data-id="${esc(d.id)}" hidden><td><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></td><td>${d.sec && d.sec !== 'used' ? 'Not scored' : `${score(d)} · ${esc(band(d))}`}</td><td>${esc(d.g)}</td><td>${esc(d.c || 'Not stated')}</td><td>${esc(d.ram || 'Not stated')}</td><td>${esc(storageName(d) || 'Not stated')}</td><td>${money(d.p)}</td></tr>`).join('');
   const ticker = tickerMarkup || '';
   return `<canvas id="bg" aria-hidden="true"></canvas><div class="bg-grid" aria-hidden="true"></div><div class="bg-grain" aria-hidden="true"></div><div class="progress" aria-hidden="true"></div>
 <header class="top" id="top"><div class="hdr">
@@ -325,7 +327,7 @@ export function homeDeck(deals, summary, base, extras = [], tickerMarkup) {
 <nav class="rail" aria-label="Sections"><a href="#hero" data-sec="hero" class="on"><span>RADAR</span><i></i></a><a href="#picks" data-sec="picks"><span>01 PICKS</span><i></i></a><a href="#all" data-sec="all"><span>02 EVERY PC</span><i></i></a><a href="#board" data-sec="board"><span>03 SPEED</span><i></i></a><a href="#score" data-sec="score"><span>04 SCORE</span><i></i></a></nav>
 <main id="main" class="home-main">
 <section id="hero" class="wrap hero"><div>
-  <span class="eyebrow"><span class="pulse"></span> Live <span class="sep">/</span> eBay Australia <span class="sep">/</span> <span id="eyeCount">${ordered.length}</span> PCs</span>
+  <span class="eyebrow"><span class="pulse"></span> Live <span class="sep">/</span> eBay Australia <span class="sep">/</span> <span id="eyeCount">${ordered.length + extras.length}</span> PCs</span>
   <h1 class="h1"><span class="ln"><span>Every gaming PC</span></span><span class="ln"><span>on eBay Australia,</span></span><span class="ln"><span class="hl" id="hl">scored.</span></span></h1>
   <p class="lede">We check <b>every reliable Australian seller every 30 minutes</b>, price every part, and score each PC out of 100 against everything else for sale. The good ones sit near the centre of the radar.</p>
   <div class="ctas"><a class="btn btn-accent magnet" href="#picks">See today's best deals ${icon('out', 15)}</a><a class="btn magnet" href="#score">How the score works</a></div>

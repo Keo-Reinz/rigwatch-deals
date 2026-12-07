@@ -3,23 +3,9 @@
   "title": "Rigwatch Deals",
   "ebayMarketplace": "EBAY_AU",
   "categoryId": "179",
-  "maxCallsPerRun": 150,
-  "maxDetailCallsPerRun": 60,
+  "maxCallsPerRun": 90,
+  "maxDetailCallsPerRun": 50,
   "queries": [
-    "gaming pc",
-    "gaming desktop",
-    "gaming computer",
-    "RTX 5060",
-    "RTX 5070",
-    "RTX 5080",
-    "RTX 5090",
-    "RTX 5050",
-    "RTX 4060",
-    "RTX 4070",
-    "RTX 3060",
-    "RX 9070",
-    "RX 9060",
-    "RX 7600",
-    "RX 7800"
+    "(gaming, rtx, gtx, geforce, radeon, rx)"
   ]
 }

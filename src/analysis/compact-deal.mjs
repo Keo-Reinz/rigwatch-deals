@@ -34,12 +34,12 @@ export function compactDeal(i, live = [i], rank = 0, places = []) {
   const coreStated = !!(specs.gpu?.key && specs.cpu && specs.ram && specs.storage?.length);
   const partsStatedCount = Number(!!specs.gpu) + Number(!!specs.cpu) + Number(!!specs.ram) + Number(!!specs.storage?.length) + Number(!!specs.psu) + Number(!!specs.motherboard) + Number(!!specs.caseName) + Number(!!specs.cooler);
   const rs = rigScore({ price: paid, typical: i.medianPrice || 0, peers: peers.length, valuePer1k: i.valuePer1k || 0,
-    partsTotal: diy?.total ?? null, partsShare, coreStated, weakSpots: quality.weakCount ? quality.weakCount : known >= 3 ? 0 : null, gpu: i.gpu || '' });
+    partsTotal: diy?.total ?? null, partsShare, coreStated, weakSpots: quality.weakCount ? quality.weakCount : known >= 3 ? 0 : null, gpu: (i.section === 'used' ? 'used ' : '') + (i.gpu || '') });
   return {
     id: i.id, slug: slug(i.id), t: i.title, p: i.price, paid, ship: i.shipping ?? null, img: i.image || null, url: i.url ?? null,
     st: location.state, loc: location.city ? `${location.city}${location.state ? ', ' + location.state : ''}` : location.state, ll: location.ll ? location.ll.map(n => Math.round(n * 100) / 100) : null, llq: location.llq,
     sellerPct: Number(i.sellerFeedbackPercentage) || 0, sellerCount: Number(i.sellerRatings) || 0,
-    seller: i.store || i.sellerLabel || 'eBay seller', known: !!i.store,
+    seller: i.store || i.sellerLabel || 'eBay seller', known: !!i.store, ...(i.cond && i.cond !== 'New' ? { cond: i.cond } : {}),
     g: i.gpu || 'Graphics not stated', vr: specs.gpu?.vram || null, gp: specs.gpu?.perf || 0,
     c: specs.cpu?.name || i.cpu || (fam ? `${fam} (model not listed)` : 'Processor not stated'), cp: specs.cpu?.perf || (fam ? FAMILY_PERF[fam.replace(/ \d+th gen$/, '')] || 0 : 0), socket: specs.cpu?.socket || null,
     ram: ramGb ? `${ramGb} GB${specs.ram?.type ? ' ' + specs.ram.type : ''}` : '', ramGb,

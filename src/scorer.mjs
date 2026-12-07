@@ -28,6 +28,9 @@ export function productLine(title = '') {
   return m ? m[1].replace(/pc$/, '') : null;
 }
 
+// Used and refurbished PCs are priced against each other, never against new ones.
+const priceGroup = row => row.section === 'used' ? `${row.gpu}|used` : row.gpu;
+
 export function scoreDeals(items, history = [], now = new Date()) {
   const since30 = now.getTime() - 30 * 86400000;
   // "Typical price" per graphics card: PCs listed right now, each model counted once at its cheapest price
@@ -38,9 +41,9 @@ export function scoreDeals(items, history = [], now = new Date()) {
   for (const row of items) {
     const paid = Number(row.price) + (Number.isFinite(Number(row.shipping)) ? Number(row.shipping) : 0);
     if (!row.gpu || !(paid > 0)) continue;
-    const key = `${row.gpu}|${modelKey(row.title)}`;
+    const key = `${priceGroup(row)}|${modelKey(row.title)}`;
     const seen = cheapestByModel.get(key);
-    if (!seen || paid < seen.price) cheapestByModel.set(key, { gpu: row.gpu, price: paid, line: productLine(row.title) });
+    if (!seen || paid < seen.price) cheapestByModel.set(key, { gpu: priceGroup(row), price: paid, line: productLine(row.title) });
   }
   const byLine = new Map();
   for (const [key, { gpu, price, line }] of cheapestByModel) {
@@ -74,11 +77,11 @@ export function scoreDeals(items, history = [], now = new Date()) {
     specs.gpu ||= parseSpecs({ title: item.gpu || item.title }).gpu;
     const detail = { ...item, specs, gpu: specs.gpu?.name || item.gpu, ram: specs.ram?.gb || item.ram || 0,
       storageTb: (specs.storageTotalGB || item.storageTb * 1000 || 0) / 1000, cpu: specs.cpu?.name || item.cpu || '' };
-    const tierMedian = median(tierPrices.get(detail.gpu) || []);
+    const tierMedian = median(tierPrices.get(priceGroup(detail)) || []);
     const analysis = analyseDeal({ ...detail, price: totalPrice }, tierMedian);
     return { ...detail, totalPrice, analysis, medianPrice: Math.round(tierMedian), _value: analysis.valuePer1k ?? 0 };
   });
-  const best = Math.max(1, ...prepared.map(x => x._value));
+  const best = Math.max(1, ...prepared.filter(x => x.section !== 'used').map(x => x._value)); // new PCs set the 100 mark
   return prepared.map(item => {
     const prior = recent.get(item.id) || [];
     const lowest = prior.length ? Math.min(...prior) : Infinity;

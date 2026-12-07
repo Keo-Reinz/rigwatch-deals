@@ -40,8 +40,9 @@ export async function fetchEbayItems({ fixture = !process.env.EBAY_CLIENT_ID || 
   // Page through each search until eBay has no more results or the call budget runs out.
   const totals = {};
   for (const query of siteConfig.queries) {
-    for (let offset = 0; offset < 3000 && budget.used < budget.max; offset += 200) {
-      const params = new URLSearchParams({ q: query, limit: '200', offset: String(offset), filter: 'price:[800..6000],priceCurrency:AUD,conditions:{NEW},buyingOptions:{FIXED_PRICE},itemLocationCountry:AU' });
+    // eBay serves at most 10,000 results per search. Conditions: new, open box, refurbished and used ("for parts" is left out).
+    for (let offset = 0; offset < 9800 && budget.used < budget.max; offset += 200) {
+      const params = new URLSearchParams({ q: query, limit: '200', offset: String(offset), filter: 'price:[300..8000],priceCurrency:AUD,conditionIds:{1000|1500|1750|2000|2010|2020|2030|2500|3000},buyingOptions:{FIXED_PRICE},itemLocationCountry:AU' });
       if (!siteConfig.categoryId.startsWith('TODO_')) params.set('category_ids', siteConfig.categoryId);
       const result = await request(`${API}/buy/browse/v1/item_summary/search?${params}`, headers, 0, { budget });
       const page = result.itemSummaries || [];

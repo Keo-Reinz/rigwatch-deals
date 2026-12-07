@@ -48,7 +48,13 @@ export function normaliseItem(item, now = new Date()) {
   const reasons = [];
   if (item.itemLocation?.country && String(item.itemLocation.country).toUpperCase() !== 'AU') reasons.push('Ships from overseas');
   if (/laptop|notebook|parts\s*only|for parts|monitor|bundle|pre.?order/i.test(title)) reasons.push('excluded title');
-  if (/used|refurbished|open box/i.test(condition)) reasons.push('not new');
+  // Condition: new and open box sit with the new PCs; refurbished and used PCs get their own scored tab.
+  const conditionId = Number(item.conditionId || 0);
+  const cond = conditionId >= 7000 || /for parts|not working/i.test(condition) ? 'For parts'
+    : (conditionId >= 2000 && conditionId < 3000) || /refurb/i.test(condition) ? 'Refurbished'
+    : conditionId >= 3000 || /\bused\b|pre-?owned/i.test(condition) ? 'Used'
+    : conditionId === 1500 || conditionId === 1750 || /open\s*box|new\s*(?:-|:)?\s*other/i.test(condition) ? 'Open box' : 'New';
+  if (cond === 'For parts') reasons.push('for parts');
   // Mini PCs built on laptop chips (HX processors, NUC, ZBOX) have laptop graphics, which are far slower than the desktop card of the same name.
   if (/\b\d{3,4}HX(?:3D)?\b|\bNUC\b|\bRNUC|\bZBOX\b/i.test(title)) reasons.push('laptop parts');
   // Business workstations (HP Z, Pro Tower, Altos and similar) aren't gaming PCs and skew the "similar PCs" prices.
@@ -62,14 +68,15 @@ export function normaliseItem(item, now = new Date()) {
   const byoGpu = /\bBYO\b|\bno\s+(?:gpu|graphics\s+card)\b|without\s+(?:a\s+)?(?:gpu|graphics)|add\s+your\s+own\s+(?:gpu|graphics)/i.test(`${title} ${gpuAspect}`);
   const noCard = !gpu && !!(igpuMatch || byoGpu || /integrated|on-?board/i.test(gpuAspect) || /\bmini\s*pc\b/i.test(title));
   const cpuMissing = !modernCpu && !familyOnly && !knownBuilder && !item._fakeStore;
-  const section = noCard ? 'nogpu' : (!gpu || cpuMissing) ? 'vague' : 'full';
+  const preOwned = cond === 'Used' || cond === 'Refurbished';
+  const section = noCard ? 'nogpu' : (!gpu || cpuMissing) ? 'vague' : preOwned ? 'used' : 'full';
   const igpu = igpuMatch ? igpuMatch[0].replace(/\s+/g, ' ').replace(/^(?:Intel\s*)?(?:Arc\s*)?Graphics$/i, 'Intel Graphics').trim() : null;
   if (/panel\s*pc|all.?in.?one|\bAIO\b|ProOne|industrial|embedded/i.test(title)) reasons.push('excluded title');
   // Graphics card upgrade add-ons sold against a store's own builds aren't PCs.
   if (/graphics?\s+card\s+upgrade|\bupgrade\s+for\s+(?:our|your)\b|\bsystem\s+add\s/i.test(title)) reasons.push('excluded title');
   // Low-power chips (Intel N-series, Celeron, Pentium, Athlon) are office machines however they're titled.
   if (/\b(?:N(?:95|97|100|150|200|250|300|305|355)|Celeron|Pentium|Athlon)\b/i.test(details)) reasons.push('low-power CPU');
-  if (amount(item) < (section === 'nogpu' ? 400 : 800) || amount(item) > 6000) reasons.push('outside price range');
+  if (amount(item) < (preOwned ? 300 : 400) || amount(item) > 8000) reasons.push('outside price range');
   if (oldCpu) reasons.push('old CPU');
   if (!store && !(percentage >= 98 && feedbackCount >= 100)) reasons.push('seller below threshold');
   const itemLocation = item.itemLocation || {};
@@ -78,7 +85,7 @@ export function normaliseItem(item, now = new Date()) {
     id: item.itemId || item.id || '', title, price: amount(item), currency: item.price?.currency || 'AUD', seller,
     image, shipping: Number.isFinite(shippingValue) ? shippingValue : null,
     ...(percentage >= 98 && feedbackCount >= 100 ? { sellerLabel: 'Established seller' } : {}), sellerFeedbackPercentage: Number.isFinite(percentage) ? percentage : 0, sellerRatings: Number.isFinite(feedbackCount) ? feedbackCount : 0,
-    location, store, gpu, section, ...(section === 'nogpu' ? { igpu, byoGpu } : {}), ram: ram || parsed.ram?.gb || 0,
+    location, store, gpu, section, cond, ...(section === 'nogpu' ? { igpu, byoGpu } : {}), ram: ram || parsed.ram?.gb || 0,
     storageTb: storageTb || storageGb / 1000 || (parsed.storageTotalGB || 0) / 1000, cpu: cpu || parsed.cpu?.name || '',
     ...(item.options ? { options: item.options } : {}),
     specs: parsed,

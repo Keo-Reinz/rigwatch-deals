@@ -14,7 +14,8 @@ test('normaliser keeps eligible new gaming desktops and excludes unsuitable list
   const included = kept.filter(item => item.section === 'full');
   assert.equal(included.length, 48);
   assert.ok(included.every(item => item.gpu && item.price >= 800 && item.price <= 6000));
-  assert.ok(kept.every(item => ['full', 'nogpu', 'vague'].includes(item.section)));
+  assert.ok(kept.every(item => ['full', 'used', 'nogpu', 'vague'].includes(item.section)));
+  assert.deepEqual(kept.filter(item => item.section === 'used').map(item => item.cond).sort(), ['Refurbished', 'Used']);
   assert.ok(!included.some(item => item.title.includes('laptop') || item.title.includes('parts only')));
 });
 test('normaliser finds specs and all listed GPU families', () => {

@@ -55,3 +55,16 @@ test('graphics card upgrade add-ons are not PCs', () => {
   assert.ok(item('RTX Graphic Card Upgrade for our Custom Build Systems').excludeReasons.includes('excluded title'));
   assert.equal(item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB DDR5 1TB').excluded, false);
 });
+
+test('used and refurbished PCs get their own scored tab, priced only against each other', () => {
+  const now = new Date('2026-12-07T00:00:00Z');
+  const used = item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB DDR5 1TB SSD used', { condition: 'Used', conditionId: '3000', price: { value: 1200 } });
+  assert.equal(used.section, 'used'); assert.equal(used.cond, 'Used');
+  assert.equal(item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB', { condition: 'Seller refurbished', conditionId: '2500' }).cond, 'Refurbished');
+  assert.equal(item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB', { condition: 'Open box', conditionId: '1500' }).section, 'full');
+  assert.ok(item('Gaming PC Ryzen 7 RTX 5070', { condition: 'For parts or not working', conditionId: '7000' }).excludeReasons.includes('for parts'));
+  const scored = scoreDeals([item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB DDR5 1TB SSD', { price: { value: 2400 } }), used], [], now);
+  assert.equal(scored.find(i => i.section === 'used').medianPrice, 1200); // not dragged up by the new PC's price
+  const full = compactDeals(scored), usedTab = compactDeals(scored, [], 'used');
+  assert.equal(full.length, 1); assert.equal(usedTab.length, 1); assert.equal(usedTab[0].sec, 'used'); assert.equal(usedTab[0].cond, 'Used');
+});

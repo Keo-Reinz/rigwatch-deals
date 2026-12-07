@@ -1179,3 +1179,10 @@ html[data-theme="light"] .gpu-pick select option{background:#fff}
 .extra-why{margin:6px 0 10px;font-size:13.5px;line-height:1.5;color:var(--text-2)}
 .extra-why .badge{margin-right:6px;vertical-align:1px}
 [data-empty-hint]:empty{display:none}
+
+/* Condition label for used, refurbished and open box PCs */
+.cond-badge{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;font:700 10.5px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:#ffb547;background:rgba(255,181,71,.1);border:1px solid rgba(255,181,71,.35);white-space:nowrap}
+.cond-badge.cond-refurbished{color:#4cc9ff;background:rgba(76,201,255,.1);border-color:rgba(76,201,255,.35)}
+.cond-badge.cond-open-box{color:#a58bff;background:rgba(165,139,255,.1);border-color:rgba(165,139,255,.35)}
+.bd-main .cond-badge{align-self:flex-start}
+@media (min-width:721px){.sec-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}

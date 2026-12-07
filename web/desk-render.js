@@ -61,6 +61,8 @@ const meter = (perf, colour) => {
 const ring = (sc, size = 56) => `<span class="ring" style="--s:${Math.max(0, Math.min(100, sc))};width:${size}px;height:${size}px" aria-label="Deal score ${sc} out of 100"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="23" class="ring-bg"/><circle cx="28" cy="28" r="23" class="ring-fg" pathLength="100"/></svg><b>${sc}</b></span>`;
 const goodCount = d => d.flags.filter(f => f[0] === 'good').length + (d.paid < d.med ? 1 : 0);
 const under = d => (d.med && d.paid < d.med ? `−${money(d.med - d.paid)}` : '');
+// Used, refurbished and open box PCs say so wherever the price shows.
+export const condBadge = d => d.cond ? `<span class="cond-badge cond-${String(d.cond).toLowerCase().replace(/\s+/g, '-')}">${esc(d.cond)}</span>` : '';
 export const dealHref = d => `/deal/${d.slug}/`;
 const qPill = { good: ['Good', 'good'], ok: ['Okay', 'ok'], weak: ['Weak', 'weak'], unknown: ['Unknown', 'unknown'] };
 
@@ -190,7 +192,7 @@ function extraBreakdown(d, mode) {
   const why = nog ? (d.igTier === 'none' ? 'Sold without a graphics card. You add your own before gaming, so it isn’t scored against the gaming PCs.' : 'Graphics are built into the processor, so it isn’t scored against PCs with a graphics card. Fine for office work, video and lighter games.')
     : `The listing doesn’t name ${d.miss?.length ? 'the ' + d.miss.join(', the ') : 'every main part'}, so we can’t score it. Ask the seller for the exact parts before you buy.`;
   const hero = `<div class="bd-hero" style="--gpu:${colour}"><div class="bd-photo">${photo(d)}</div><div class="bd-main">
-<b class="bd-price mono">${money(d.p)}</b>${d.sellerCount ? `<span class="seller-rating-breakdown">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</span>` : ''}
+<b class="bd-price mono">${money(d.p)}</b>${condBadge(d)}${d.sellerCount ? `<span class="seller-rating-breakdown">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</span>` : ''}
 <p class="extra-why"><span class="badge" style="--bc:${colour}">${nog ? 'No graphics card' : 'Vague specs'}</span> ${esc(why)}</p>
 <div class="bd-actions">${d.url ? `<a class="btn btn-primary" href="${esc(d.url)}" target="_blank" rel="${REL}">View on eBay ${icon('out', 14)}</a>` : ''}<button class="btn" type="button" data-watch="${esc(d.id)}" aria-pressed="false">${icon('star', 14)}<span data-watch-label>Watch</span></button><button class="btn" type="button" data-share="${esc(d.slug)}">${icon('share', 14)}Share</button></div>
 </div></div>`;
@@ -199,11 +201,11 @@ function extraBreakdown(d, mode) {
 }
 
 export function breakdown(d, ctx, { mode = 'panel', tab = 'overview', listingCheck = false } = {}) {
-  if (d.sec) return extraBreakdown(d, mode);
+  if (d.sec === 'nogpu' || d.sec === 'vague') return extraBreakdown(d, mode);
   const colour = gpuColour(d.g), over = d.diy != null ? d.paid - d.diy : null, score = d.rs?.[0] ?? d.sc;
   const partScores = [['Market',d.rs?.[2]],['Speed',d.rs?.[3]],['Parts',d.rs?.[4]],['Build',d.rs?.[5]]];
   const hero = `<div class="bd-hero" style="--gpu:${colour}"><div class="bd-photo">${photo(d)}</div><div class="bd-main">
-<b class="bd-price mono">${money(d.p)}</b>${d.sellerCount ? `<span class="seller-rating-breakdown">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</span>` : ''}${d.med && d.paid < d.med ? `<span class="under">${money(d.med - d.paid)} under the typical ${esc(d.g)} PC</span>` : ''}
+<b class="bd-price mono">${money(d.p)}</b>${condBadge(d)}${d.sellerCount ? `<span class="seller-rating-breakdown">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</span>` : ''}${d.med && d.paid < d.med ? `<span class="under">${money(d.med - d.paid)} under the typical ${esc(d.g)} PC</span>` : ''}
 <div class="bd-scoreline"><span class="score-dial" style="--score:${score}"><b>${score}</b><small>${esc(d.rs?.[1]||'Score')}</small></span><div class="bd-scoreparts">${partScores.map(([name,value])=>`<div><span>${name}</span><b>${value==null?'—':value}</b><i><em style="width:${value??0}%"></em></i></div>`).join('')}</div></div>
 <div class="kpis"><div><b class="mono t-good">${score}</b><small>Rigwatch score</small></div><div><b class="mono">${d.vpk.toFixed(1)}</b><small>Perf per $1k</small></div><div><b class="mono t-amber">${over == null ? '—' : (over >= 0 ? '+' : '−') + money(Math.abs(over))}</b><small>vs buying parts</small></div></div>
 <div class="bd-actions">${d.url ? `<a class="btn btn-primary" href="${esc(d.url)}" target="_blank" rel="${REL}">View on eBay ${icon('out', 14)}</a>` : ''}${listingCheck ? '' : `<button class="btn" type="button" data-watch="${esc(d.id)}" aria-pressed="false">${icon('star', 14)}<span data-watch-label>Watch</span></button><button class="btn" type="button" data-compare="${esc(d.id)}" aria-pressed="false">${icon('compare', 14)}<span data-compare-label>Compare</span></button>`}${listingCheck ? `<button class="btn btn-discord" type="button" data-check-discord>${icon('chat', 14)}Copy for Discord</button><button class="btn" type="button" data-check-share>${icon('share', 14)}Share</button>` : `<button class="btn btn-discord" type="button" data-discord="${esc(d.slug)}">${icon('chat', 14)}Copy for Discord</button><button class="btn" type="button" data-share="${esc(d.slug)}">${icon('share', 14)}Share</button>`}</div>

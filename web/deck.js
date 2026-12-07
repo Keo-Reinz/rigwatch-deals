@@ -33,7 +33,7 @@ let D = [];
 try {
   const response = await fetch('/desk.json');
   if (!response.ok) throw new Error('Could not load current deal data');
-  D = await response.json();
+  D = (await response.json()).filter(d => !d.sec); // the radar only shows full-spec, scored PCs
 } catch (error) {
   console.error('Rigwatch home interactions could not load deal data.', error);
 }

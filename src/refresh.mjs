@@ -48,7 +48,8 @@ try {
   // Counts only (no listing or member data): why listings were left out.
   const why = {};
   for (const item of decorated) for (const r of normaliseItem(item, now).excludeReasons) why[r] = (why[r] || 0) + 1;
-  console.log(`Fetched ${raw.length} listings; kept ${normal.length}. Left out: ${JSON.stringify(why)}`);
+  const sections = {}; for (const item of normal) sections[item.section] = (sections[item.section] || 0) + 1;
+  console.log(`Fetched ${raw.length} listings; kept ${normal.length} ${JSON.stringify(sections)}. Left out: ${JSON.stringify(why)}`);
   const history = await readJson('data/history.json').catch(() => []);
   const deals = scoreDeals(normal, history, now);
   await writeJson('data/history.json', updateHistory(history, deals, now));

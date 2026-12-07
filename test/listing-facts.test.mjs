@@ -53,7 +53,7 @@ test('detail selection prioritises passing listings, then eligible second chance
   } });
   assert.equal(calls.length, 1); assert.match(calls[0], /\/item\/kept$/);
   const rescueOnly = selectDetailCandidates([rescue], {}, 2, now);
-  assert.deepEqual(rescueOnly.items.map(x => x.itemId), ['rescue']); assert.equal(rescueOnly.secondChance, 1);
+  assert.deepEqual(rescueOnly.items.map(x => x.itemId), ['rescue']); assert.equal(rescueOnly.kept, 1); // a vague listing is kept for the vague-specs tab
   assert.deepEqual(Object.keys(pruneItemCache({ keep: { lastSeen: '2026-12-01' }, old: { lastSeen: '2026-11-20' } }, new Set(), now)), ['keep']);
 });
 

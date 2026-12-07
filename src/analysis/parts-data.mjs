@@ -51,6 +51,7 @@ export const GPUS = {
   'gtx 1070 ti': { brand: 'NVIDIA', name: 'GTX 1070 Ti', perf: 17, vram: 8, price: 200, psu: 500, year: 2017 },
   'gtx 1070': { brand: 'NVIDIA', name: 'GTX 1070', perf: 15, vram: 8, price: 170, psu: 450, year: 2016 },
   'gtx 1060': { brand: 'NVIDIA', name: 'GTX 1060', perf: 10, vram: 6, price: 120, psu: 400, year: 2016 },
+  'gtx 1050 ti': { brand: 'NVIDIA', name: 'GTX 1050 Ti', perf: 6.5, vram: 4, price: 90, psu: 300, year: 2016 },
   // AMD RX 9000
   'rx 9070 xt': { brand: 'AMD', name: 'RX 9070 XT', perf: 71, vram: 16, price: 1150, psu: 750, year: 2025 },
   'rx 9070 gre': { brand: 'AMD', name: 'RX 9070 GRE', perf: 56, vram: 12, price: 850, psu: 650, year: 2025 },

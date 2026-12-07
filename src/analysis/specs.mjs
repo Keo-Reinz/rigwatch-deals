@@ -89,8 +89,9 @@ export function findCpu(text) {
     const keys = [`${base}${suffix.startsWith('K') ? 'k' : ''}${plus ? ' plus' : ''}`, `${base}k${plus ? ' plus' : ''}`, base, `${base}k`, `${base}k plus`];
     return resolveCpu(keys, `Core Ultra ${tier} ${m[3]}${suffix}${plus ? ' Plus' : ''}`);
   }
-  m = t.match(/\b(?:Intel\s+)?(?:Core\s+)?i([3579])[\s-]?(\d{4,5})(HX|HK|HQ|H|U|P|KS|KF|K|F|T)?\b/i)
-    || t.match(/\bIntel\s+(?:Core\s+)?()(1[234]\d00)(HX|HK|HQ|H|U|P|KS|KF|K|F|T)?\b/i);
+  m = t.match(/\b(?:Intel\s+)?(?:Core\s+)?i([3579])[\s-]{0,3}(\d{4,5})(HX|HK|HQ|H|U|P|KS|KF|K|F|T)?\b/i)
+    || t.match(/\bIntel\s+(?:Core\s+)?()(1[234]\d00)(HX|HK|HQ|H|U|P|KS|KF|K|F|T)?\b/i)
+    || t.match(/(?<![\w$.])()(1[234]\d00)(KS|KF|K|F)\b/i); // a bare "14700KF" is an Intel Core
   if (m) {
     const suffix = (m[3] || '').toUpperCase();
     const d = m[2].slice(-3, -2);
@@ -100,7 +101,9 @@ export function findCpu(text) {
       : [base + (suffix.startsWith('K') ? 'k' : suffix === 'F' ? 'f' : ''), base + (suffix.startsWith('K') ? 'k' : ''), base, base + 'k'];
     return resolveCpu(keys, `Core i${tier}-${m[2]}${suffix}`);
   }
-  m = t.match(/\b(?:AMD\s+)?(?:Ryzen|R)\s?([3579])?\s?-?([4-9]\d{3})(HX3D|X3D2|X3D|HX|HS|H|U|XT|X|GT|G|F)?\b/i) || t.match(/(?<!\b(?:RX|RTX|GTX)\s?-?)\b()([5-9]\d{3})(X3D2?|X)\b/i); // a bare "7600X" or "9800X3D" is a Ryzen
+  m = t.match(/\b(?:AMD\s+)?(?:Ryzen|R)\s?([3579])?\s?-?([4-9]\d{3})(HX3D|X3D2|X3D|HX|HS|H|U|XT|X|GT|G|F)?\b/i) || t.match(/(?<!\b(?:RX|RTX|GTX)\s?-?)\b()([5-9]\d{3})(X3D2?|X)\b/i) // a bare "7600X" or "9800X3D" is a Ryzen
+    || t.match(/\bAMD\s+()([5-9]\d{3})(X3D|X|F|G)\b(?!\s*(?:XT|GRE))/i) // "AMD 7500F"
+    || (/\b(?:RTX|GTX)\s?\d{4}/i.test(t) ? t.match(/\bAMD\s+()([5-9]\d00)()\b(?!\s*(?:XT|GRE))/i) : null); // "AMD 5600 / RTX 5060": the card is NVIDIA, so the number is the processor
   if (m) {
     const suffix = (m[3] || '').toUpperCase();
     const tier = m[1] || guessRyzenTier(m[2]);

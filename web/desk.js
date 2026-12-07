@@ -51,7 +51,7 @@ syncWatch();
 // Since you last looked (home only)
 (function since() {
   const box = $('[data-since]'); if (!box || !isHome) return;
-  const now = Object.fromEntries($$('[data-deal]').map(c => [c.dataset.id, +c.dataset.price]));
+  const now = Object.fromEntries($$('[data-deal]:not([data-sec])').map(c => [c.dataset.id, +c.dataset.price]));
   const last = get('rw-last', null);
   if (!last || Date.now() - new Date(last.at).getTime() > 3600000) set('rw-last', { at: new Date().toISOString(), prices: now });
   if (!last?.prices) return;
@@ -70,9 +70,42 @@ syncWatch();
 // Filters, sort, search
 const PAGE = 24;
 const params = new URLSearchParams(location.search);
-var state = { budget: params.get('budget') || 'any', gpus: (params.get('gpu') || '').split(',').filter(Boolean), toggles: new Set((params.get('only') || '').split(',').filter(Boolean)), sort: params.get('sort') === 'nearest' && !get('rw-loc', null) ? 'score' : params.get('sort') || (get('rw-loc', null) ? 'nearest' : 'score'), vram: +params.get('vram') || 0, band: params.get('band') || 'any', view: 'cards', q: params.get('q') || '', limit: PAGE, only: null, onlySet: null };
+var state = { budget: params.get('budget') || 'any', gpus: (params.get('gpu') || '').split(',').filter(Boolean), toggles: new Set((params.get('only') || '').split(',').filter(Boolean)), sort: params.get('sort') === 'nearest' && !get('rw-loc', null) ? 'score' : params.get('sort') || (get('rw-loc', null) ? 'nearest' : 'score'), vram: +params.get('vram') || 0, sec: ['nogpu', 'vague'].includes(params.get('sec')) ? params.get('sec') : 'full', band: params.get('band') || 'any', view: 'cards', q: params.get('q') || '', limit: PAGE, only: null, onlySet: null };
 const query = $('#query'), query2 = $('#q2'); if (query) query.value = state.q; if (query2) query2.value = state.q; if ($('#price')) $('#price').value = state.budget; if ($('#sort')) $('#sort').value = state.sort; if ($('#vram')) $('#vram').value = String(state.vram);
 const cards = $$('#deal-grid [data-deal]');
+const secOf = c => c.dataset.sec || 'full';
+// Graphics picker: brand, then series, then model. Each step narrows the filter; models with no PCs stay listed.
+const gpuPick = $('#gpuPick'), catalog = (() => { try { return JSON.parse(gpuPick?.dataset.catalog || '[]'); } catch { return []; } })();
+const gpuSel = { brand: '', series: '', model: '' };
+(function selFromParam() {
+  const raw = params.get('gpu') || ''; if (!raw) return;
+  const [a, b, c] = raw.split('|');
+  if (catalog.some(x => x.brand === a)) { Object.assign(gpuSel, { brand: a, series: b || '', model: c || '' }); return; }
+  for (const br of catalog) for (const s of br.series) if (s.models.some(m => m[0] === a)) { Object.assign(gpuSel, { brand: br.brand, series: s.name, model: a }); return; }
+})();
+function gpuNames() {
+  const b = catalog.find(x => x.brand === gpuSel.brand); if (!b) return [];
+  if (gpuSel.model) return [gpuSel.model];
+  return (gpuSel.series ? b.series.filter(s => s.name === gpuSel.series) : b.series).flatMap(s => s.models.map(m => m[0]));
+}
+function renderPicker() {
+  if (!gpuPick) return;
+  const b = catalog.find(x => x.brand === gpuSel.brand), s = b?.series.find(x => x.name === gpuSel.series);
+  $('#gpuBrand').value = gpuSel.brand;
+  const series = $('#gpuSeries'), model = $('#gpuModel');
+  series.innerHTML = `<option value="">${b ? 'Any ' + esc(b.brand) + ' series' : 'Any series'}</option>${(b?.series || []).map(x => `<option value="${esc(x.name)}">${esc(x.name)} (${x.n})</option>`).join('')}`;
+  series.value = gpuSel.series; series.disabled = !b;
+  model.innerHTML = `<option value="">${s ? 'Any ' + esc(s.name.replace(/ series$/, '')) : 'Any model'}</option>${(s?.models || []).map(m => `<option value="${esc(m[0])}">${esc(m[0])} (${m[1] || 'none right now'})</option>`).join('')}`;
+  model.value = gpuSel.model; model.disabled = !s;
+  $('#gpuClear').hidden = !gpuSel.brand;
+}
+function setGpu(next) { Object.assign(gpuSel, next); state.gpus = gpuNames(); state.limit = PAGE; renderPicker(); apply(); }
+state.gpus = gpuSel.brand ? gpuNames() : state.gpus;
+const SEC_TEXT = {
+  full: { head: n => `All <span id="allCount">${n}</span> PCs, <span class="dim">best first.</span>`, note: '' },
+  nogpu: { head: n => `<span id="allCount">${n}</span> PCs <span class="dim">without a graphics card.</span>`, note: 'From the same reliable sellers. These have graphics built into the processor, or come without a graphics card, so they aren’t scored or compared with the gaming PCs. Cheapest first.' },
+  vague: { head: n => `<span id="allCount">${n}</span> PCs <span class="dim">with vague specs.</span>`, note: 'From the same reliable sellers, but the listing doesn’t name the graphics card or processor model, so we can’t score them. Ask the seller for the exact parts before you buy. Cheapest first.' }
+};
 const RADII = [25, 50, 100, 250, 500, 1000, 4000];
 let places = null, placesLoading = null;
 const loadPlaces = () => placesLoading ||= fetch('/au-places.json').then(r => { if (!r.ok) throw new Error('Place data unavailable'); return r.json(); }).then(rows => places = rows);
@@ -111,12 +144,13 @@ function apply(push = true) {
     c.dataset.distance = distance == null ? '' : String(distance);
     const distanceLabel = c.querySelector('.near-distance');
     if (distanceLabel) { distanceLabel.hidden = !nearby.location; distanceLabel.textContent = !nearby.location ? '' : distance == null ? (c.dataset.st || '') : `${c.dataset.llq === 'area' ? 'About ' : ''}${Math.round(distance)} km away${c.dataset.loc ? ' · ' + c.dataset.loc : ''}`; }
+    if (secOf(c) !== state.sec) return false;
     if (nearby.state !== 'all' && c.dataset.st !== nearby.state) return false;
     if (nearby.location && (distance == null || (nearby.radius < 4000 && distance > nearby.radius))) return false;
     if (p < lo || p >= hi) return false;
-    if (state.band !== 'any' && c.dataset.band !== state.band) return false;
-    if (state.gpus.length && !state.gpus.includes(c.dataset.gpu)) return false;
-    if (state.vram && +c.dataset.vram < state.vram) return false;
+    if (state.sec === 'full' && state.band !== 'any' && c.dataset.band !== state.band) return false;
+    if (state.sec === 'full' && state.gpus.length && !state.gpus.includes(c.dataset.gpu)) return false;
+    if (state.sec === 'full' && state.vram && +c.dataset.vram < state.vram) return false;
     if ((t.has('x3d') || f.x3dOnly) && !/x3d/i.test(c.dataset.cpu)) return false;
     if (t.has('ram32') && ram < 32) return false;
     if (t.has('tb1') && +c.dataset.storage < 1000) return false;
@@ -140,8 +174,9 @@ function apply(push = true) {
   const missingCoords = cards.filter(c => !c.dataset.lat || !c.dataset.lon).length;
   const unknownNote = $('#unknownLocationNote'); if (unknownNote) { unknownNote.hidden = !nearby.location || nearby.radius >= 4000 || !missingCoords; unknownNote.textContent = `${missingCoords} PCs with no clear location aren't shown in radius searches.`; }
   const emptyNear = $('#nearEmpty'); if (emptyNear) { emptyNear.hidden = matched > 0 || !nearby.location || nearby.radius >= 4000; if (!emptyNear.hidden) { const savedRadius = nearby.radius, savedState = nearby.state; nearby.radius = 4000; nearby.state = 'all'; const candidates = cards.filter(c => c.dataset.distance && pass(c)); nearby.radius = savedRadius; nearby.state = savedState; const nearest = [...candidates].sort((a,b) => +a.dataset.distance - +b.dataset.distance)[0]; const next = RADII.find(r => r > nearby.radius && r < 4000); emptyNear.innerHTML = `No PCs within ${nearby.radius.toLocaleString('en-AU')} km match.${nearest ? ` Nearest match: ${Math.round(+nearest.dataset.distance)} km away in ${esc(nearest.dataset.loc || nearest.dataset.st)}.` : ''} ${next ? `<button type="button" data-widen="${next}">Widen to ${next.toLocaleString('en-AU')} km</button>` : ''}<button type="button" data-australia>All of Australia</button><button type="button" data-nearest-state>Try the nearest state</button>`; } }
-  const stateCounts = Object.fromEntries(['NSW','VIC','QLD','WA','SA','TAS','ACT','NT'].map(st => [st, cards.filter(c => c.dataset.st === st).length]));
-  const chips = $('#stateChips'); if (chips && !chips.childElementCount) chips.innerHTML = `<button type="button" data-state="all">All states <small>${cards.length}</small></button>${Object.entries(stateCounts).map(([st,n]) => `<button type="button" data-state="${st}">${st} <small>${n}</small></button>`).join('')}`;
+  const secCards = cards.filter(c => secOf(c) === state.sec);
+  const stateCounts = Object.fromEntries(['NSW','VIC','QLD','WA','SA','TAS','ACT','NT'].map(st => [st, secCards.filter(c => c.dataset.st === st).length]));
+  const chips = $('#stateChips'); if (chips && chips.dataset.sec !== state.sec) chips.dataset.sec = state.sec, chips.innerHTML = `<button type="button" data-state="all">All states <small>${secCards.length}</small></button>${Object.entries(stateCounts).map(([st,n]) => `<button type="button" data-state="${st}">${st} <small>${n}</small></button>`).join('')}`;
   $$('[data-state]').forEach(b => { b.classList.toggle('on', b.dataset.state === nearby.state); b.setAttribute('aria-pressed', String(b.dataset.state === nearby.state)); });
   const moreLabel = $('.more-row small'); if (moreLabel) moreLabel.textContent = `${Math.min(state.limit, matched)} of ${matched} shown`;
   const moreBar = $('.more-bar i'); if (moreBar) moreBar.style.width = `${matched ? Math.min(state.limit, matched) / matched * 100 : 0}%`;
@@ -149,10 +184,16 @@ function apply(push = true) {
   $$('[data-toggle]').forEach(b => b.setAttribute('aria-pressed', String(t.has(b.dataset.toggle))));
   $$('[data-sort]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.sort === state.sort)));
   $$('[data-gpu-filter]').forEach(i => { i.checked = state.gpus.includes(i.value); });
-  $$('[data-gpu]').forEach(b => { b.classList.toggle('on', state.gpus.length ? state.gpus.includes(b.dataset.gpu) : b.dataset.gpu === 'all'); b.setAttribute('aria-pressed', String(state.gpus.length ? state.gpus.includes(b.dataset.gpu) : b.dataset.gpu === 'all')); });
+  // Section tabs: full specs (scored), no graphics card, vague specs. Score, graphics and memory filters only apply to full specs.
+  $$('[data-sec-tab]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.secTab === state.sec)));
+  const heading = $('#allHeading'); if (heading) heading.innerHTML = SEC_TEXT[state.sec].head(secCards.length);
+  const note = $('#secNote'); if (note) { note.textContent = SEC_TEXT[state.sec].note; note.hidden = !note.textContent; }
+  const total = $('[data-total]'); if (total) total.textContent = matched;
+  for (const el of [$('#bandSeg'), gpuPick, $('#vram')]) if (el) el.hidden = state.sec !== 'full';
+  const hint = $('[data-empty-hint]'); if (hint) { let text = ''; if (!matched && state.sec === 'full' && gpuSel.model) { const s = catalog.find(x => x.brand === gpuSel.brand)?.series.find(x => x.name === gpuSel.series); const live = s?.models.filter(m => m[1] > 0).map(m => m[0]) || []; text = `No ${gpuSel.model} PCs are listed right now.${live.length ? ` In the same series: ${live.join(', ')}.` : ''}`; } hint.textContent = text; }
   $$('.r-dot').forEach(d => d.classList.toggle('is-dim', state.gpus.length > 0 && !state.gpus.includes(d.dataset.gpu)));
   $$('#bandSeg [data-band]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.band === state.band)));
-  if (push) { const u = new URL(location.href); for (const [k, v] of [['q', state.q], ['budget', state.budget === 'any' ? '' : state.budget], ['gpu', state.gpus.join(',')], ['only', [...t].join(',')], ['band', state.band === 'any' ? '' : state.band], ['sort', state.sort === 'score' || state.sort === 'nearest' ? '' : state.sort], ['vram', state.vram ? String(state.vram) : ''], ['radius', nearby.radius === 50 ? '' : String(nearby.radius)], ['state', nearby.state === 'all' ? '' : nearby.state]]) v ? u.searchParams.set(k, v) : u.searchParams.delete(k); u.searchParams.delete('location'); u.searchParams.delete('postcode'); history.replaceState(history.state, '', u); }
+  if (push) { const u = new URL(location.href); for (const [k, v] of [['q', state.q], ['budget', state.budget === 'any' ? '' : state.budget], ['gpu', gpuSel.brand ? [gpuSel.brand, gpuSel.series, gpuSel.model].join('|').replace(/\|+$/, '') : ''], ['sec', state.sec === 'full' ? '' : state.sec], ['only', [...t].join(',')], ['band', state.band === 'any' ? '' : state.band], ['sort', state.sort === 'score' || state.sort === 'nearest' ? '' : state.sort], ['vram', state.vram ? String(state.vram) : ''], ['radius', nearby.radius === 50 ? '' : String(nearby.radius)], ['state', nearby.state === 'all' ? '' : nearby.state]]) v ? u.searchParams.set(k, v) : u.searchParams.delete(k); u.searchParams.delete('location'); u.searchParams.delete('postcode'); history.replaceState(history.state, '', u); }
   reveal();
 }
 if (isHome) {
@@ -164,13 +205,18 @@ if (isHome) {
   $$('#bandSeg [data-band]').forEach(b => b.addEventListener('click', () => { state.band = b.dataset.band; state.limit = PAGE; apply(); }));
   $$('[data-view]').forEach(b => b.addEventListener('click', () => { state.view = b.dataset.view; $$('[data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); apply(false); }));
   $$('[data-gpu-filter]').forEach(i => i.addEventListener('change', () => { state.gpus = $$('[data-gpu-filter]:checked').map(x => x.value); state.limit = PAGE; apply(); }));
-  const reset = () => { Object.assign(state, { budget: 'any', gpus: [], toggles: new Set(), band: 'any', q: '', sort: 'score', vram: 0, limit: PAGE, only: null, onlySet: null }); if ($('#vram')) $('#vram').value = '0'; if (query) query.value = ''; if (query2) query2.value = ''; if ($('#price')) $('#price').value = 'any'; if ($('#sort')) $('#sort').value = 'score'; $$('[data-since-filter]').forEach(x => x.classList.remove('is-on')); apply(); };
+  const reset = () => { Object.assign(gpuSel, { brand: '', series: '', model: '' }); renderPicker(); Object.assign(state, { budget: 'any', gpus: [], toggles: new Set(), band: 'any', q: '', sort: state.sec === 'full' ? 'score' : 'price', vram: 0, limit: PAGE, only: null, onlySet: null }); if ($('#vram')) $('#vram').value = '0'; if (query) query.value = ''; if (query2) query2.value = ''; if ($('#price')) $('#price').value = 'any'; if ($('#sort')) $('#sort').value = state.sort; $$('[data-since-filter]').forEach(x => x.classList.remove('is-on')); apply(); };
   $('#filter-reset')?.addEventListener('click', reset); $('[data-reset-inline]')?.addEventListener('click', reset);
   $('[data-more]')?.addEventListener('click', () => { state.limit += PAGE; apply(false); });
   $('#price')?.addEventListener('change', e => { state.budget = e.target.value; state.limit = PAGE; apply(); });
   $('#vram')?.addEventListener('change', e => { state.vram = +e.target.value || 0; state.limit = PAGE; apply(); });
   $('#sort')?.addEventListener('change', e => { state.sort = e.target.value; state.limit = PAGE; apply(); });
-  $('#gpus')?.addEventListener('click', e => { const b = e.target.closest('[data-gpu]'); if (!b) return; state.gpus = b.dataset.gpu === 'all' ? [] : [b.dataset.gpu]; state.limit = PAGE; apply(); });
+  $('#gpuBrand')?.addEventListener('change', e => setGpu({ brand: e.target.value, series: '', model: '' }));
+  $('#gpuSeries')?.addEventListener('change', e => setGpu({ series: e.target.value, model: '' }));
+  $('#gpuModel')?.addEventListener('change', e => setGpu({ model: e.target.value }));
+  $('#gpuClear')?.addEventListener('click', () => setGpu({ brand: '', series: '', model: '' }));
+  renderPicker();
+  $('#secTabs')?.addEventListener('click', e => { const b = e.target.closest('[data-sec-tab]'); if (!b || b.dataset.secTab === state.sec) return; state.sec = b.dataset.secTab; state.limit = PAGE; if (state.sort !== 'nearest') state.sort = state.sec === 'full' ? 'score' : 'price'; if ($('#sort')) $('#sort').value = state.sort; nearby.state = 'all'; apply(); });
   query?.addEventListener('input', () => { state.q = query.value; if (query2) query2.value = query.value; state.limit = PAGE; apply(); });
   query2?.addEventListener('input', () => { state.q = query2.value; if (query) query.value = query2.value; state.limit = PAGE; apply(); });
   $('#search')?.addEventListener('submit', e => { e.preventDefault(); $('#all')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' }); });
@@ -209,7 +255,7 @@ document.addEventListener('click', async e => {
   const dc = e.target.closest('[data-discord]');
   if (dc) {
     await loadDeals(); const d = dealsBySlug[dc.dataset.discord]; if (!d) return;
-    const lines = [`**${d.t}**`, `${money(d.p)} · deal score ${d.sc}/100 · ${d.vpk.toFixed(1)} perf per $1k`, `${d.g}${d.vr ? ' ' + d.vr + ' GB' : ''} · ${d.c}${d.ram ? ' · ' + d.ram : ''}${d.storage ? ' · ' + d.storage : ''}`];
+    const lines = [`**${d.t}**`, d.sec ? `${money(d.p)} · ${d.sec === 'nogpu' ? 'no graphics card' : 'vague specs, ask the seller for the exact parts'}` : `${money(d.p)} · deal score ${d.sc}/100 · ${d.vpk.toFixed(1)} perf per $1k`, `${d.g}${d.vr ? ' ' + d.vr + ' GB' : ''} · ${d.c}${d.ram ? ' · ' + d.ram : ''}${d.storage ? ' · ' + d.storage : ''}`];
     if (d.med && d.p < d.med) lines.push(`${money(d.med - d.p)} under the typical ${d.g} PC`);
     if (d.diy) lines.push(`Parts would cost about ${money(d.diy)}`);
     lines.push(`Breakdown: ${dealUrl(d.slug)}`);

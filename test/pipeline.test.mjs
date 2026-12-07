@@ -10,9 +10,11 @@ import { dealCard, aboutPage, privacyPage, calculators } from '../src/render.mjs
 const fixture = JSON.parse(await fs.readFile('fixtures/ebay-search.json', 'utf8'));
 test('normaliser keeps eligible new gaming desktops and excludes unsuitable listings', () => {
   const all = fixture.itemSummaries.map(item => ({ ...item, _fakeStore: item._fakeStore || '' }));
-  const included = normaliseItems(all, new Date(fixture.checkedAt));
+  const kept = normaliseItems(all, new Date(fixture.checkedAt));
+  const included = kept.filter(item => item.section === 'full');
   assert.equal(included.length, 48);
   assert.ok(included.every(item => item.gpu && item.price >= 800 && item.price <= 6000));
+  assert.ok(kept.every(item => ['full', 'nogpu', 'vague'].includes(item.section)));
   assert.ok(!included.some(item => item.title.includes('laptop') || item.title.includes('parts only')));
 });
 test('normaliser finds specs and all listed GPU families', () => {

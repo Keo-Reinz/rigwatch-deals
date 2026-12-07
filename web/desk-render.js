@@ -184,7 +184,22 @@ function historyTab(d) {
     + `<section class="bd-cta"><p>Watch this PC and you’ll see how much it has dropped since you saved it on your next visit. Saved only in your browser.</p><button class="btn btn-amber" type="button" data-watch="${esc(d.id)}" aria-pressed="false">${icon('star', 15)}<span data-watch-label>Watch</span></button></section>`;
 }
 
+// PCs from the other two tabs (no graphics card, vague specs): no score, just what you'd pay, what's listed and price history.
+function extraBreakdown(d, mode) {
+  const nog = d.sec === 'nogpu', colour = nog ? '#94a3b8' : '#ffb547';
+  const why = nog ? (d.igTier === 'none' ? 'Sold without a graphics card. You add your own before gaming, so it isn’t scored against the gaming PCs.' : 'Graphics are built into the processor, so it isn’t scored against PCs with a graphics card. Fine for office work, video and lighter games.')
+    : `The listing doesn’t name ${d.miss?.length ? 'the ' + d.miss.join(', the ') : 'every main part'}, so we can’t score it. Ask the seller for the exact parts before you buy.`;
+  const hero = `<div class="bd-hero" style="--gpu:${colour}"><div class="bd-photo">${photo(d)}</div><div class="bd-main">
+<b class="bd-price mono">${money(d.p)}</b>${d.sellerCount ? `<span class="seller-rating-breakdown">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</span>` : ''}
+<p class="extra-why"><span class="badge" style="--bc:${colour}">${nog ? 'No graphics card' : 'Vague specs'}</span> ${esc(why)}</p>
+<div class="bd-actions">${d.url ? `<a class="btn btn-primary" href="${esc(d.url)}" target="_blank" rel="${REL}">View on eBay ${icon('out', 14)}</a>` : ''}<button class="btn" type="button" data-watch="${esc(d.id)}" aria-pressed="false">${icon('star', 14)}<span data-watch-label>Watch</span></button><button class="btn" type="button" data-share="${esc(d.slug)}">${icon('share', 14)}Share</button></div>
+</div></div>`;
+  const pay = `<div class="kv4"><div><small>PRICE</small><b class="mono">${money(d.p)}</b></div><div><small>POSTAGE</small>${d.ship == null ? '<i>Shown on eBay</i>' : d.ship === 0 ? '<b>Free</b>' : `<b class="mono">${money(d.ship)}</b>`}</div><div><small>TOTAL</small><b class="mono">${money(d.p + (d.ship || 0))}${d.ship == null ? '+' : ''}</b></div><div><small>WARRANTY</small>${d.warranty ? `<b>${d.warranty} year${d.warranty === 1 ? '' : 's'}</b>` : '<i>Not stated</i>'}</div></div><p class="note">${icon('shield', 13)} Bought through eBay, so eBay’s Money Back Guarantee applies.</p>`;
+  return `${hero}${mode === 'static' ? '' : '<div class="bd-pane" id="bd-pane">'}${section('receipt', '#4cc9ff', 'What you’d pay', pay)}${partsTab(d)}${historyTab(d)}${mode === 'static' ? '' : '</div>'}`;
+}
+
 export function breakdown(d, ctx, { mode = 'panel', tab = 'overview', listingCheck = false } = {}) {
+  if (d.sec) return extraBreakdown(d, mode);
   const colour = gpuColour(d.g), over = d.diy != null ? d.paid - d.diy : null, score = d.rs?.[0] ?? d.sc;
   const partScores = [['Market',d.rs?.[2]],['Speed',d.rs?.[3]],['Parts',d.rs?.[4]],['Build',d.rs?.[5]]];
   const hero = `<div class="bd-hero" style="--gpu:${colour}"><div class="bd-photo">${photo(d)}</div><div class="bd-main">

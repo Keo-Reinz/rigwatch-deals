@@ -4,7 +4,7 @@ import { normaliseItems } from './normalise.mjs';
 import { scoreDeals } from './scorer.mjs';
 import { performanceBands } from './analysis/performance.mjs';
 import { readJson, root, siteConfig } from './util.mjs';
-import { compactDeals, deskSummary, hiddenLowRam } from './desk-data.mjs';
+import { compactDeals, compactExtras, deskSummary, hiddenLowRam } from './desk-data.mjs';
 import { homeDesk, dealDesk, listDesk, boxingDayDesk, checkPage } from './desk-page.mjs';
 import { page, homePage, gpuPage, budgetPage, calculators, aboutPage, privacyPage, notFoundPage, dealCard, dealSlug, esc } from './render.mjs';
 import { buildGamePages, gamePageUrls, gamesHub } from './game-pages.mjs';
@@ -35,6 +35,8 @@ const css = await fs.readFile(path.join(root, 'templates/desk.css'), 'utf8');
 const places = await readJson('web/au-places.json').catch(() => []);
 const deals = compactDeals(data.items, places), summary = deskSummary(deals, data.refreshedAt);
 summary.hidden = hiddenLowRam(data.items);
+const extras = comingSoon ? [] : compactExtras(data.items, places);
+summary.extras = { nogpu: extras.filter(d => d.sec === 'nogpu').length, vague: extras.filter(d => d.sec === 'vague').length };
 const month = new Date(data.refreshedAt || Date.now()).toLocaleDateString('en-AU', { month: 'long', year: 'numeric', timeZone: 'Australia/Sydney' });
 tiers = Object.keys(summary.tiers);
 await write('site.css', css);
@@ -55,10 +57,10 @@ await write('deals.json', JSON.stringify(data.items.map(item => ({
   priceHistory:item.priceHistory,lowestSeen:item.lowestSeen,drops:item.drops,dropAmount:item.dropAmount,
   createdAt:item.createdAt,checkedAt:item.checkedAt
 }))));
-await write('desk.json', JSON.stringify(deals));
+await write('desk.json', JSON.stringify([...deals, ...extras]));
 await write('index.html', comingSoon
   ? page('Australian gaming PC deals', '<h1>Australian gaming PC deals</h1><p>Live deals from Australian stores on eBay are being switched on. Check back soon.</p><p>In the meantime, try the <a href="/calculators/psu/">PSU wattage estimator</a> or the <a href="/calculators/monitor/">monitor pixel density calculator</a>.</p>', siteConfig.siteUrl, '/')
-  : homeDesk(deals, summary, siteConfig.siteUrl));
+  : homeDesk(deals, summary, siteConfig.siteUrl, extras));
 for (const gpu of tiers) { const slug = encodeURIComponent(gpu.toLowerCase().replaceAll(' ', '-')); await write(`gpu/${slug}/index.html`, listDesk({ title: `Best ${gpu} gaming PC deals in Australia (${month})`, heading: `Best ${gpu} gaming PCs in Australia`, label: `${gpu} gaming PC`, intro: `Every new ${gpu} prebuilt from Australian stores on eBay, scored on gaming performance per dollar and checked every 30 minutes.`, list: deals.filter(d => d.g === gpu), deals, summary, base: siteConfig.siteUrl, path: `/gpu/${slug}/` })); }
 const gamePages = buildGamePages({ deals, summary, base: siteConfig.siteUrl });
 await write('games/index.html', gamesHub({ deals, summary, base: siteConfig.siteUrl }));
@@ -72,6 +74,8 @@ await write('calculators/monitor/index.html', page('Monitor calculator', calcula
 await write('about/index.html', page('About Rigwatch Deals', aboutPage, siteConfig.siteUrl, '/about/'));
 await write('privacy/index.html', page('Privacy', privacyPage, siteConfig.siteUrl, '/privacy/'));
 for (const d of deals) await write(`deal/${d.slug}/index.html`, dealDesk(d, deals, summary, siteConfig.siteUrl));
+// Pages for the other two tabs exist so links and shares work, but stay out of the sitemap.
+for (const d of extras) await write(`deal/${d.slug}/index.html`, dealDesk(d, deals, summary, siteConfig.siteUrl));
 const guideBody='<h1>Find me a PC</h1><p>Choose a budget, games or genres, and screen target. Get three picks with downsides.</p><label>Budget <input id="guide-budget" type="number" value="2500"></label><label>Resolution <select id="guide-resolution"><option>1080p</option><option selected>1440p</option><option>4K</option></select></label><label>Refresh rate <select id="guide-refresh"><option value="60">60</option><option value="144" selected>144</option><option value="240">240</option></select></label><label>Genre <select id="guide-genre"><option>Any</option><option>Action and adventure</option><option>Competitive shooters</option><option>Simulation and strategy</option><option>Role-playing games</option></select></label><button id="guide-submit">Show picks</button><div id="guide-picks"></div>';
 await fs.copyFile(path.join(root,'src/analysis/pc-guide.mjs'),path.join(output,'guide.js'));
 await write('guide/index.html',page('Find me a PC',guideBody,siteConfig.siteUrl,'/guide/'));
@@ -86,4 +90,4 @@ await write('google3d719f88d22f606e.html', 'google-site-verification: google3d71
 // IndexNow ownership key (see scripts/indexnow.mjs).
 await write('3004f542c5c98759bed8e4eb653cf207.txt', '3004f542c5c98759bed8e4eb653cf207');
 await write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${siteConfig.siteUrl}/sitemap.xml\n`);
-console.log(`Built ${urls.length + 1} pages to dist/ from ${data.items.length} deals.`);
+console.log(`Built ${urls.length + 1} pages to dist/ from ${data.items.length} deals (${deals.length} full specs, ${summary.extras.nogpu} without a graphics card, ${summary.extras.vague} with vague specs).`);

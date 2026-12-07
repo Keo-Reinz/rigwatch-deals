@@ -12,7 +12,9 @@ export function selectDetailCandidates(items, cache = {}, limit = 300, now = new
   const needsGroup = item => variationId(item.itemId) !== '0' && !cache.__groups?.[listingId(item.itemId)];
   const decorated = unique.map(item => ({ item, result: normaliseItem({ ...item, itemSpecifics: cache[item.itemId]?.localizedAspects?.map(x => ({ name:x.name, value:x.value })) || item.itemSpecifics || [], facts: cache[item.itemId]?.facts }, now) }));
   const eligible = decorated.filter(x => needsDetails(x.item) || needsGroup(x.item));
-  const kept = eligible.filter(x => !x.result.excluded).map(x => x.item).sort(newestFirst);
+  // Full-spec listings get details first; vague and no-graphics-card listings (their own tabs) come after.
+  const fullFirst = (a, b) => Number(a.result.section !== 'full') - Number(b.result.section !== 'full') || newestFirst(a.item, b.item);
+  const kept = eligible.filter(x => !x.result.excluded).sort(fullFirst).map(x => x.item);
   const rescue = eligible.filter(x => x.result.excludeReasons.length > 0 && x.result.excludeReasons.every(r => r === 'CPU not stated' || r === 'unknown GPU') && desktopGaming(x.item))
     .map(x => x.item).sort(newestFirst);
   const secondChance = rescue.filter(x => !kept.some(k => k.itemId === x.itemId));

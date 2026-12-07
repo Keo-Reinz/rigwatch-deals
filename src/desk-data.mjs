@@ -20,11 +20,37 @@ export { compactDeal };
 
 export function compactDeals(items, places = []) {
   // Integrated graphics only (no graphics card) is not a gaming PC, so it never reaches the desk.
-  const integrated = i => i.specs?.noGpu || /UHD|Iris|Vega|integrated|Radeon\s+Graphics/i.test(i.gpu || '');
-  const live = items.filter(i => !i.excluded && i.gpu && !integrated(i) && !lowRam(i));
+  const integrated = i => i.specs?.noGpu || /UHD|Iris|Vega|integrated|Radeon\s+Graphics|Radeon\s*\d{3}M\b|Radeon\s*8\d{3}S\b/i.test(i.gpu || '');
+  const live = items.filter(i => !i.excluded && (i.section || 'full') === 'full' && i.gpu && !integrated(i) && !lowRam(i));
   const byVpk = [...live].sort((a, b) => (b.valuePer1k || 0) - (a.valuePer1k || 0));
   const rankOf = new Map(byVpk.map((x, n) => [x.id, n]));
   return live.map(i => compactDeal(i, live, rankOf.get(i.id) ?? 0, places));
+}
+
+// The two other catalogue tabs: PCs with no graphics card and PCs whose listing doesn't name the main parts.
+// They come from the same reliable sellers but are never scored, picked or shown on the radar or guide pages.
+const BUILT_IN_TIER = ig => /8\d{3}S/i.test(ig) ? 'strong' : /(?:7[68]0|8[89]0|680)M/i.test(ig) ? 'light' : 'basic';
+export function compactExtras(items, places = []) {
+  const integrated = i => i.specs?.noGpu || /UHD|Iris|Vega|integrated|Radeon\s+Graphics|Radeon\s*\d{3}M\b|Radeon\s*8\d{3}S\b/i.test(i.gpu || '');
+  const extra = items.filter(i => !i.excluded && !lowRam(i) && (['nogpu', 'vague'].includes(i.section) || ((i.section || 'full') === 'full' && i.gpu && integrated(i))));
+  return extra.map(i => {
+    const sec = i.section === 'vague' ? 'vague' : 'nogpu';
+    const d = compactDeal({ ...i, score: 0 }, [i], 0, places);
+    const title = i.title || '';
+    const missing = [];
+    if (sec === 'vague') {
+      if (!i.gpu) missing.push('graphics card model');
+      if (!(i.specs?.cpu || i.cpu)) missing.push('processor model');
+      else if (!i.specs?.cpu && /model not listed/.test(d.c)) missing.push('processor model');
+      if (!d.ramGb) missing.push('memory');
+      if (!d.stGb) missing.push('storage');
+    }
+    const hint = /nvidia|geforce/i.test(title) ? 'NVIDIA graphics, model not named' : /\bradeon\b|\bamd\s+rx\b/i.test(title) ? 'AMD Radeon graphics, model not named' : 'Graphics card not named';
+    const ig = i.igpu || (sec === 'nogpu' && /integrated|UHD|Iris|Vega|Radeon/i.test(i.gpu || '') ? i.gpu : null);
+    return { ...d, sec, rs: null, sc: 0, top: 100, vpk: 0, same: [], peers: 0, med: 0,
+      g: sec === 'nogpu' ? (i.byoGpu ? 'No graphics card (add your own)' : ig && !/integrated|on-?board/i.test(ig) ? 'Built-in ' + ig.replace(/^AMD\s+/i, '').replace(/\s+Graphics$/i, ' graphics') : 'Built-in graphics') : (i.gpu || hint),
+      ...(sec === 'nogpu' ? { igTier: i.byoGpu ? 'none' : BUILT_IN_TIER(ig || '') } : {}), miss: missing };
+  });
 }
 
 export function deskSummary(deals, refreshedAt) {

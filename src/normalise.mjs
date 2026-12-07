@@ -14,14 +14,19 @@ export function normaliseItem(item, now = new Date()) {
   const parsed = parseSpecs({ ...item, facts });
   const title = item.title || '';
   const details = `${title} ${(item.itemSpecifics || []).map(s => `${s.name} ${s.value}`).join(' ')}`;
-  const gpu = parsed.gpu?.name || GPU_PATTERNS.find(([, pattern]) => pattern.test(details))?.[0] || null;
+  const namedGpu = parsed.gpu?.name || GPU_PATTERNS.find(([, pattern]) => pattern.test(details))?.[0] || null;
+  // "Integrated graphics", "UHD", "Radeon 780M" and the like are built into the processor: not a graphics card.
+  // A mini PC whose title names no card has built-in graphics too, whatever its item specifics compare it with.
+  const builtIn = /integrated|\bUHD\b|\bIris\b|\bVega\b|Radeon\s+Graphics|Radeon\s*\d{3}M\b|Laptop GPU/i.test(namedGpu || '')
+    || (/\bmini\s*pc\b/i.test(title) && !/\b(?:RTX|GTX|RX)\s?-?\d{3,4}/i.test(title));
+  const gpu = builtIn ? null : namedGpu;
   const ram = item.variationAspects ? parsed.ram?.gb || 0 : Number(details.match(/(\d{1,3})\s*GB\s*(?:DDR\d|RAM|memory)/i)?.[1] || details.match(/(\d{1,3})\s*GB\s*RAM/i)?.[1] || parsed.ram?.gb || 0);
   const storageTb = item.variationAspects ? (parsed.storageTotalGB || 0) / 1000 : Number(details.match(/(\d+(?:\.\d+)?)\s*TB\s*(?:SSD|NVME|HDD|storage)/i)?.[1] || 0);
   const storageGb = item.variationAspects ? 0 : Number(details.match(/(\d{3,4})\s*GB\s*(?:SSD|NVME|storage)/i)?.[1] || 0);
   const cpu = item.variationAspects ? parsed.cpu?.name || '' : details.match(/\b(Ryzen\s*[3579]\s*\d{4,5}X?3?D?|Core\s+Ultra\s+[579]\s+\d{3}[A-Z]*|i[3579][\s-]?\d{4,5}[A-Z]*)\b/i)?.[0] || '';
   // Quality gate on the processor: old or unstated CPUs are how many listings pad a current GPU into a weak PC.
   const oldCpu = item.variationAspects ? /\b(?:[4-9]th|1[01]th)\s*gen|\bi[3579][\s-]?(?:[4-9]\d{3}|1[01]\d{3})\b|ryzen\s*[3579]\s*[1-4]\d{3}\b/i.test(parsed.cpu?.name || '')
-    : /\bquad\b|\b(?:[4-9]th|1[01]th)\s*gen|\bi[3579][\s-]?(?:[4-9]\d{3}|1[01]\d{3})\b|ryzen\s*[3579]\s*[1-4]\d{3}\b/i.test(details)
+    : /\bquad\b|\b(?:[4-9]th|1[01]th)\s*gen|\bi[3579][\s-]?(?:[2-9]\d{3}|1[01]\d{3})[A-Z]*\b|ryzen\s*[3579]\s*[1-4]\d{3}[A-Z]*\b/i.test(details)
       || /\b(?:[4-9]th|1[01]th)\s*gen|\bi[3579][\s-]?(?:[4-9]\d{3}|1[01]\d{3})\b|ryzen\s*[3579]\s*[1-4]\d{3}\b/i.test(parsed.cpu?.name || '');
   const modernCpu = /core\s+ultra|\b1[2-4]th\s*gen|\bi[3579][\s-]?1[2-4]\d{3}/i.test(details) || !!parsed.cpu;
   // A processor family without the model ("Ryzen 5", "Core i7") is accepted only alongside a 2020-or-newer graphics card.
@@ -49,10 +54,21 @@ export function normaliseItem(item, now = new Date()) {
   // Business workstations (HP Z, Pro Tower, Altos and similar) aren't gaming PCs and skew the "similar PCs" prices.
   if (/\bHP\s*Z\d|\bZ\d\s*G\d|\bZ\d\s*Tower|Pro\s*Tower|EliteDesk|\bDell\s*Pro\b|OptiPlex|Precision|ThinkStation|ThinkCentre|\bAltos\b|BrainSphere|Workstation/i.test(title)) reasons.push('workstation');
   if (/pre.?order/i.test(title) && !/\b20\d{2}-\d{2}-\d{2}\b/.test(title)) reasons.push('pre-order date missing');
-  if (amount(item) < 800 || amount(item) > 6000) reasons.push('outside price range');
-  if (!gpu) reasons.push('unknown GPU');
+  // Three catalogue sections, all from reliable sellers: full specs (scored and promoted), no graphics card
+  // (built-in graphics or "bring your own card") and vague specs (graphics or processor model not named).
+  // The last two only appear in their own tabs, never in picks, the radar or the guide pages.
+  const gpuAspect = (item.itemSpecifics || []).filter(s => /gpu|graphics/i.test(s.name || '')).map(s => s.value).join(' ');
+  const igpuMatch = `${title} ${gpuAspect}`.match(/\bRadeon\s*(?:\d{3}M|8\d{3}S)\b|\bRadeon\s+Graphics\b|\bVega\s*\d*\b|\bUHD\s*(?:Graphics)?\b|\bIris\s*Xe\b|\bIntel\s*(?:Arc\s*)?Graphics\b/i);
+  const byoGpu = /\bBYO\b|\bno\s+(?:gpu|graphics\s+card)\b|without\s+(?:a\s+)?(?:gpu|graphics)|add\s+your\s+own\s+(?:gpu|graphics)/i.test(`${title} ${gpuAspect}`);
+  const noCard = !gpu && !!(igpuMatch || byoGpu || /integrated|on-?board/i.test(gpuAspect) || /\bmini\s*pc\b/i.test(title));
+  const cpuMissing = !modernCpu && !familyOnly && !knownBuilder && !item._fakeStore;
+  const section = noCard ? 'nogpu' : (!gpu || cpuMissing) ? 'vague' : 'full';
+  const igpu = igpuMatch ? igpuMatch[0].replace(/\s+/g, ' ').replace(/^(?:Intel\s*)?(?:Arc\s*)?Graphics$/i, 'Intel Graphics').trim() : null;
+  if (/panel\s*pc|all.?in.?one|\bAIO\b|ProOne|industrial|embedded/i.test(title)) reasons.push('excluded title');
+  // Low-power chips (Intel N-series, Celeron, Pentium, Athlon) are office machines however they're titled.
+  if (/\b(?:N(?:95|97|100|150|200|250|300|305|355)|Celeron|Pentium|Athlon)\b/i.test(details)) reasons.push('low-power CPU');
+  if (amount(item) < (section === 'nogpu' ? 400 : 800) || amount(item) > 6000) reasons.push('outside price range');
   if (oldCpu) reasons.push('old CPU');
-  else if (!modernCpu && !familyOnly && !knownBuilder && !item._fakeStore) reasons.push('CPU not stated');
   if (!store && !(percentage >= 98 && feedbackCount >= 100)) reasons.push('seller below threshold');
   const itemLocation = item.itemLocation || {};
   const location = { city: String(itemLocation.city || '').trim(), state: normaliseState(itemLocation.stateOrProvince), postcode: String(itemLocation.postalCode || '').trim() };
@@ -60,7 +76,7 @@ export function normaliseItem(item, now = new Date()) {
     id: item.itemId || item.id || '', title, price: amount(item), currency: item.price?.currency || 'AUD', seller,
     image, shipping: Number.isFinite(shippingValue) ? shippingValue : null,
     ...(percentage >= 98 && feedbackCount >= 100 ? { sellerLabel: 'Established seller' } : {}), sellerFeedbackPercentage: Number.isFinite(percentage) ? percentage : 0, sellerRatings: Number.isFinite(feedbackCount) ? feedbackCount : 0,
-    location, store, gpu, ram: ram || parsed.ram?.gb || 0,
+    location, store, gpu, section, ...(section === 'nogpu' ? { igpu, byoGpu } : {}), ram: ram || parsed.ram?.gb || 0,
     storageTb: storageTb || storageGb / 1000 || (parsed.storageTotalGB || 0) / 1000, cpu: cpu || parsed.cpu?.name || '',
     ...(item.options ? { options: item.options } : {}),
     specs: parsed,

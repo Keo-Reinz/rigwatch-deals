@@ -1,4 +1,5 @@
 import { esc, money, icon, gpuColour, dealHref, photo } from '../web/desk-render.js';
+import { GPUS } from './analysis/parts-data.mjs';
 
 const REL = 'sponsored nofollow noopener';
 const PARTS = [
@@ -203,11 +204,80 @@ function gpuButtons(deals) {
   return `<button type="button" data-gpu="all" class="on" style="--c:#edf3f8"><i></i>All graphics</button>${[...families].sort((a, b) => b[1] - a[1]).map(([g, n]) => `<button type="button" data-gpu="${esc(g)}" style="--c:${gpuColour(g)}"><i></i>${esc(g)} <small>${n}</small></button>`).join('')}`;
 }
 
+// Graphics picker: brand, then series, then every model in that series (even ones with no PCs right now).
+const SERIES_ORDER = ['RTX 50 series', 'RTX 40 series', 'RTX 30 series', 'RTX 20 series', 'GTX 16 series', 'GTX 10 series', 'RX 9000 series', 'RX 7000 series', 'RX 6000 series', 'RX 5000 series', 'RX 500 series', 'Arc B series', 'Arc A series', 'Other'];
+export function seriesOf(name = '') {
+  let m;
+  if ((m = name.match(/^RTX (\d{2})\d{2}/))) return `RTX ${m[1]} series`;
+  if ((m = name.match(/^GTX (1[06])\d{2}/))) return `GTX ${m[1]} series`;
+  if ((m = name.match(/^RX ([5-9])\d{3}/))) return `RX ${m[1]}000 series`;
+  if (/^RX 5\d0\b/.test(name)) return 'RX 500 series';
+  if ((m = name.match(/^Arc ([AB])/))) return `Arc ${m[1]} series`;
+  return 'Other';
+}
+const brandOf = name => /^(?:RTX|GTX)/.test(name) ? 'NVIDIA' : /^RX/.test(name) ? 'AMD' : /^Arc/.test(name) ? 'Intel' : 'Other';
+export function gpuCatalog(deals) {
+  const counts = {}; for (const d of deals) counts[d.g] = (counts[d.g] || 0) + 1;
+  const perf = Object.fromEntries(Object.values(GPUS).map(g => [g.name, g.perf || 0]));
+  const names = [...new Set([...Object.values(GPUS).map(g => g.name), ...Object.keys(counts)])];
+  const brands = {};
+  for (const name of names) {
+    const b = brandOf(name), s = seriesOf(name);
+    if (b === 'Other' && !counts[name]) continue;
+    ((brands[b] ||= {})[s] ||= []).push([name, counts[name] || 0]);
+  }
+  return ['NVIDIA', 'AMD', 'Intel', 'Other'].filter(b => brands[b]).map(b => ({ brand: b, n: Object.values(brands[b]).flat().reduce((t, x) => t + x[1], 0),
+    series: Object.entries(brands[b]).sort((x, y) => SERIES_ORDER.indexOf(x[0]) - SERIES_ORDER.indexOf(y[0])).map(([s, models]) => ({ name: s, n: models.reduce((t, x) => t + x[1], 0), models: models.sort((x, y) => (perf[x[0]] || 0) - (perf[y[0]] || 0)) })) }));
+}
+function gpuPicker(deals) {
+  const catalog = gpuCatalog(deals);
+  return `<div class="gpu-pick" id="gpuPick" data-catalog="${esc(JSON.stringify(catalog))}"><span class="gpu-pick-label">${icon('gpu', 14)}Graphics card</span>
+<select id="gpuBrand" aria-label="Graphics card brand"><option value="">Any brand</option>${catalog.map(b => `<option value="${esc(b.brand)}">${esc(b.brand)} (${b.n})</option>`).join('')}</select>
+<select id="gpuSeries" aria-label="Graphics card series" disabled><option value="">Any series</option></select>
+<select id="gpuModel" aria-label="Graphics card model" disabled><option value="">Any model</option></select>
+<button type="button" id="gpuClear" class="link-btn" hidden>Clear</button></div>`;
+}
+
+// Cards for the two other tabs: no score ring, a plain label, and what's built in or missing.
+const BUILT_IN = {
+  strong: 'Strong built-in graphics: plays most games at 1080p on lower settings.',
+  light: 'Built-in graphics handle lighter games like Valorant, Fortnite and Minecraft at 1080p on low settings.',
+  basic: 'Built-in graphics: fine for office work and video, and only older or lighter games.',
+  none: 'Sold without a graphics card. You add your own before gaming.'
+};
+function extraCard(d) {
+  const nog = d.sec === 'nogpu', colour = nog ? '#94a3b8' : '#ffb547';
+  const tip = nog ? BUILT_IN[d.igTier] || BUILT_IN.basic : `${d.miss?.length ? `Not stated: ${d.miss.join(', ')}. ` : ''}Ask the seller for the exact parts before you buy.`;
+  const postage = d.ship === 0 ? 'free postage' : d.ship ? `+ ${money(d.ship)} postage` : 'postage shown on eBay';
+  return `<article class="card deal-card is-extra" data-deal data-sec="${d.sec}" data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="0" data-band="" data-perf="${d.gp || 0}" data-vpk="0" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}" style="--gpu:${colour};--bc:${colour}" hidden>
+    <div class="card-media">${safePhoto(d)}
+      <span class="seller-tag ${d.known ? 'known' : ''}">${icon('tag', 11)}${esc(d.seller || 'eBay seller')}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : ''}
+      <span class="badges"><span class="badge" style="--bc:${colour}">${nog ? 'No graphics card' : 'Vague specs'}</span></span>
+      <button class="watch" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this PC">${icon('star', 15)}</button>
+    </div>
+    <div class="card-body">
+      <h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small>
+      <div class="price-row"><b class="price">${money(d.p)}</b><span class="under flat">${postage}</span></div>
+      <p class="reason extra-tip">${esc(tip)}</p>
+      <div class="spec-lines">
+        <div class="spec-line">${icon('gpu', 15, ` style="color:${colour}"`)}<span class="${/not named|not stated/i.test(d.g) ? 'miss' : ''}">${esc(d.g)}${d.vr ? `<small>${d.vr} GB</small>` : ''}</span></div>
+        <div class="spec-line">${icon('cpu', 15)}<span class="${/not (?:stated|listed)/i.test(d.c || '') ? 'miss' : ''}">${esc(d.c || 'Processor not stated')}</span></div>
+      </div>
+      <div class="chips">
+        <span class="chip ${d.ram ? '' : 'miss'}">${icon('ram', 12)}${esc(d.ram || 'Memory not stated')}</span>
+        <span class="chip ${storageName(d) ? '' : 'miss'}">${icon('disk', 12)}${esc(storageName(d) || 'Storage not stated')}</span>
+      </div>
+      <div class="card-foot"><span class="signs">Not scored</span><a class="bd-btn" href="${dealHref(d)}" data-open="${esc(d.slug)}">Details</a><a class="icon-btn" href="${esc(d.url || '#')}" target="_blank" rel="${REL}" aria-label="View on eBay">${icon('out', 15)}</a></div>
+    </div>
+  </article>`;
+}
+
 export function panelShell() {
   return `<div class="bd-backdrop dw" data-panel hidden><div class="dw-scrim" data-close></div><aside class="bd-drawer dw-panel" role="dialog" aria-modal="true" aria-labelledby="bd-title" tabindex="-1"><div class="bd-top dw-top"><div class="bd-titles"><p class="eyebrow" data-bd-seller></p><h2 id="bd-title" data-bd-title></h2></div><a class="icon-btn" data-bd-page href="#" aria-label="Open the full deal page">${icon('out', 15)}</a><button type="button" class="icon-btn" data-close aria-label="Close breakdown">${icon('x', 16)}</button></div><div class="bd-body dw-body" data-bd-body></div></aside></div><div class="toast" role="status" aria-live="polite" hidden></div>`;
 }
 
-export function homeDeck(deals, summary, base, tickerMarkup) {
+export function homeDeck(deals, summary, base, extras = [], tickerMarkup) {
+  if (typeof extras === 'string') { tickerMarkup = extras; extras = []; }
   const ordered = [...deals].sort((a, b) => score(b) - score(a) || a.p - b.p);
   const counts = { Excellent: 0, Good: 0, Fair: 0, Skip: 0 };
   ordered.forEach(d => { counts[band(d)] = (counts[band(d)] || 0) + 1; });
@@ -230,12 +300,16 @@ export function homeDeck(deals, summary, base, tickerMarkup) {
   const lock = targetLock(leader, 0, Math.min(6, ordered.length));
   const lead = leaderboard(ordered);
   const pulse = marketPulse(ordered);
-  const cards = ordered.map((d, i) => card(d, i, maxVpk)).join('');
+  const extraList = [...extras].sort((a, b) => a.p - b.p);
+  const cards = ordered.map((d, i) => card(d, i, maxVpk)).join('') + extraList.map(extraCard).join('');
+  const nNoGpu = extras.filter(d => d.sec === 'nogpu').length, nVague = extras.filter(d => d.sec === 'vague').length;
+  const secTabs = `<div class="sec-tabs" id="secTabs" role="group" aria-label="Which PCs to show"><button type="button" data-sec-tab="full" aria-pressed="true"><b>Full specs</b><small>${ordered.length}</small><em>Every part named and scored</em></button><button type="button" data-sec-tab="nogpu" aria-pressed="false"><b>No graphics card</b><small>${nNoGpu}</small><em>Built-in graphics or bring your own card</em></button><button type="button" data-sec-tab="vague" aria-pressed="false"><b>Vague specs</b><small>${nVague}</small><em>Graphics card or processor model not named</em></button></div>
+  <p class="sec-note small muted" id="secNote" hidden></p>`;
   const picks = pickCards(ordered);
   const story = scoreStory(leader, ordered);
   const checked = esc(checking);
-  const gpuList = gpuButtons(ordered);
-  const tableRows = ordered.map(d => `<tr data-table-row data-id="${esc(d.id)}" hidden><td><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></td><td>${score(d)} · ${esc(band(d))}</td><td>${esc(d.g)}</td><td>${esc(d.c || 'Not stated')}</td><td>${esc(d.ram || 'Not stated')}</td><td>${esc(storageName(d) || 'Not stated')}</td><td>${money(d.p)}</td></tr>`).join('');
+  const gpuList = gpuPicker(ordered);
+  const tableRows = [...ordered, ...extraList].map(d => `<tr data-table-row data-id="${esc(d.id)}" hidden><td><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></td><td>${d.sec ? 'Not scored' : `${score(d)} · ${esc(band(d))}`}</td><td>${esc(d.g)}</td><td>${esc(d.c || 'Not stated')}</td><td>${esc(d.ram || 'Not stated')}</td><td>${esc(storageName(d) || 'Not stated')}</td><td>${money(d.p)}</td></tr>`).join('');
   const ticker = tickerMarkup || '';
   return `<canvas id="bg" aria-hidden="true"></canvas><div class="bg-grid" aria-hidden="true"></div><div class="bg-grain" aria-hidden="true"></div><div class="progress" aria-hidden="true"></div>
 <header class="top" id="top"><div class="hdr">
@@ -262,7 +336,8 @@ export function homeDeck(deals, summary, base, tickerMarkup) {
   <div class="rp-foot"><div class="legend" id="legend">${legends}</div>${lock}</div>
 </div></div></section>
 <section id="picks" class="wrap sec"><div class="sec-head"><div><div class="kicker reveal">01 <em>/ Today's picks</em></div><h2 class="h2 reveal">Best for <span class="dim">your budget.</span></h2><p class="sub reveal">The highest-scoring PC in each price range right now: under $1,500, $1,500 to $2,000, and $2,000 to $3,000.</p></div></div><div class="picks" id="picksGrid">${picks}</div></section>
-<section id="all" class="wrap sec cat-sec"><div class="kicker reveal">02 <em>/ Every PC</em></div><h2 class="h2 reveal">All <span id="allCount">${ordered.length}</span> PCs, <span class="dim">best first.</span></h2>
+<section id="all" class="wrap sec cat-sec"><div class="kicker reveal">02 <em>/ Every PC</em></div><h2 class="h2 reveal" id="allHeading">All <span id="allCount">${ordered.length}</span> PCs, <span class="dim">best first.</span></h2>
+  ${secTabs}
   <div class="toolbar"><div class="tb"><div class="seg" id="bandSeg" role="group" aria-label="Score band">${bandSeg(ordered)}</div>
     <details class="near-control" id="nearControl"><summary>Near</summary><div class="near-panel"><button type="button" id="useLocation">Use my location</button><label>Postcode or suburb<input id="nearInput" type="search" list="placeOptions" autocomplete="off" placeholder="Parramatta NSW 2150"></label><datalist id="placeOptions"></datalist><label>Radius<select id="radius"><option value="25">25 km</option><option value="50" selected>50 km</option><option value="100">100 km</option><option value="250">250 km</option><option value="500">500 km</option><option value="1000">1,000 km</option><option value="4000">All of Australia</option></select></label><button type="button" id="forgetLocation" hidden>Forget my location</button><small id="nearStatus" aria-live="polite"></small></div></details><select id="price" aria-label="Budget"><option value="any">Any budget</option><option value="lt2">Under $2,000</option><option value="b23">$2,000 to $3,000</option><option value="b34">$3,000 to $4,000</option><option value="gt4">$4,000 and up</option></select>
     <select id="vram" aria-label="Graphics memory, for running AI models"><option value="0">Any graphics memory</option><option value="12">12 GB+ graphics memory</option><option value="16">16 GB+ graphics memory</option><option value="24">24 GB+ graphics memory</option></select>
@@ -273,10 +348,10 @@ export function homeDeck(deals, summary, base, tickerMarkup) {
   <div class="catalog-extra"><div class="toggle-row" id="toggleRow"><span>Also show</span><button type="button" data-toggle="x3d" aria-pressed="false">X3D</button><button type="button" data-toggle="ram32" aria-pressed="false">32 GB+ memory</button><button type="button" data-toggle="tb1" aria-pressed="false">1 TB+ storage</button><button type="button" data-toggle="drops" aria-pressed="false">Price dropped</button></div><p class="small muted">PCs with under 16 GB of system memory (RAM) are hidden (${summary.hidden || 0}).</p></div>
   </div>
   <nav class="state-chips" id="stateChips" aria-label="Filter by state"></nav><p class="small muted" id="unknownLocationNote" hidden></p><section class="since" data-since hidden aria-live="polite"></section>
-  <div class="gpus" id="gpus" aria-label="Graphics card">${gpuList}</div>
-  <div class="result-line"><span><b data-shown>${Math.min(24, ordered.length)}</b> of ${ordered.length} PCs</span><span>Prices include delivery. Scores update every 30 minutes.</span></div>
+  ${gpuList}
+  <div class="result-line"><span><b data-shown>${Math.min(24, ordered.length)}</b> of <span data-total>${ordered.length}</span> PCs</span><span>Prices include delivery. Scores update every 30 minutes.</span></div>
   <div id="results"><div class="grid" id="deal-grid">${cards}</div><div class="table-wrap catalog-table" data-catalog-table hidden><table class="tbl"><thead><tr><th>PC</th><th>Score</th><th>Graphics</th><th>Processor</th><th>Memory</th><th>Storage</th><th>Price</th></tr></thead><tbody>${tableRows}</tbody></table></div></div>
-  <p class="empty" data-empty hidden>No PCs match these filters. <button type="button" class="link-btn" data-reset-inline>Reset filters</button></p><div id="nearEmpty" class="empty nearby-empty" hidden></div>
+  <p class="empty" data-empty hidden><span data-empty-hint></span> No PCs match these filters. <button type="button" class="link-btn" data-reset-inline>Reset filters</button></p><div id="nearEmpty" class="empty nearby-empty" hidden></div>
   <div class="more-row" id="moreRow"><button type="button" class="btn" data-more>Show more PCs</button><div class="more-bar"><i></i></div><small>${Math.min(24, ordered.length)} of ${ordered.length} shown</small></div>
 </section>
 <section id="board" class="wrap sec"><div class="sec-head"><div><div class="kicker reveal">03 <em>/ Speed for the money</em></div><h2 class="h2 reveal">Most frames <span class="dim">per dollar.</span></h2><p class="sub reveal">Our speed estimate for each PC, divided by its price. Then what every graphics card is going for today.</p></div></div>

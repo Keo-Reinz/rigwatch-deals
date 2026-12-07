@@ -42,3 +42,11 @@ test('compact deals expose only state and resolved location data, not seller ide
   assert.equal(compact.seller,'PC Case Gear');
   assert.doesNotMatch(JSON.stringify(compact), /username|sellerId|sellerName/i);
 });
+
+test('a postcode masked to one digit gives the state only, never a guessed point', async () => {
+  const { resolveLocation } = await import('../src/locate.mjs');
+  const places = [['4000', 'Brisbane City', 'QLD', -27.47, 153.02], ['4500', 'Strathpine', 'QLD', -27.3, 152.99], ['4870', 'Cairns', 'QLD', -16.92, 145.77]];
+  assert.deepEqual(resolveLocation({ postalCode: '4***' }, places), { state: 'QLD', city: '', postcode: '4***', ll: null, llq: null });
+  assert.equal(resolveLocation({ postalCode: '4***', city: 'Strathpine' }, places).llq, 'town');
+  assert.equal(resolveLocation({ city: 'Brisbane', stateOrProvince: 'Queensland' }, places).llq, 'town');
+});

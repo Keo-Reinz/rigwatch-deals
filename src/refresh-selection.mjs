@@ -8,7 +8,7 @@ const listingId = id => String(id || '').match(/^v1\|([^|]+)\|/)?.[1] || '';
 
 export function selectDetailCandidates(items, cache = {}, limit = 300, now = new Date()) {
   const unique = [...new Map(items.filter(x => x.itemId).map(x => [x.itemId, x])).values()];
-  const needsDetails = item => !cache[item.itemId] || cache[item.itemId].factsVersion !== FACTS_VERSION;
+  const needsDetails = item => !cache[item.itemId] || cache[item.itemId].factsVersion !== FACTS_VERSION || !cache[item.itemId].itemLocation; // itemLocation gives the town; older entries lack it
   const needsGroup = item => variationId(item.itemId) !== '0' && !cache.__groups?.[listingId(item.itemId)];
   const decorated = unique.map(item => ({ item, result: normaliseItem({ ...item, itemSpecifics: cache[item.itemId]?.localizedAspects?.map(x => ({ name:x.name, value:x.value })) || item.itemSpecifics || [], facts: cache[item.itemId]?.facts }, now) }));
   const eligible = decorated.filter(x => needsDetails(x.item) || needsGroup(x.item));

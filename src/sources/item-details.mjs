@@ -19,7 +19,7 @@ export async function fetchItemDetails(ids, { cache = {}, env = process.env, fet
     cache[id] = Object.fromEntries(ITEM_FIELDS.filter(key => item?.[key] !== undefined).map(key => [key, key === 'itemLocation' ? cleanItemLocation(item[key]) : item[key]]));
   }
   const uniqueIds = [...new Set(ids)];
-  const missing = uniqueIds.filter(id => !cache[id] || cache[id].factsVersion !== FACTS_VERSION);
+  const missing = uniqueIds.filter(id => !cache[id] || cache[id].factsVersion !== FACTS_VERSION || !cache[id].itemLocation);
   const variationListings = [...new Set(uniqueIds.filter(id => variationId(id) !== '0').map(listingId).filter(id => id && !(Date.now() - Date.parse(cache.__groups[id]?.fetchedAt || 0) < GROUP_MAX_AGE_MS)))];
   if ((!missing.length && !variationListings.length) || !env.EBAY_CLIENT_ID?.trim() || !env.EBAY_CLIENT_SECRET?.trim()) {
     return { cache, fetched: 0, fetchedGroups: 0, calls: 0, fetchedIds: [] };

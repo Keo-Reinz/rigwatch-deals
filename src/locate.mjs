@@ -17,14 +17,18 @@ export function resolveLocation(location = {}, places = []) {
     if (!state) { const counts = new Map(); for (const row of rows) { const code = normaliseState(row[2]); if (code) counts.set(code, (counts.get(code) || 0) + 1); } state = [...counts].sort((a,b) => b[1] - a[1])[0]?.[0] || ''; }
     return { state, city, postcode, ll: average(rows), llq: 'pc' };
   }
-  if (city && state) {
-    const row = places.find(r => String(r[1]).trim().toLowerCase() === city.toLowerCase() && normaliseState(r[2]) === state);
-    if (row) return { state, city, postcode, ll: [Number(row[3]), Number(row[4])], llq: 'town' };
-  }
   const digits = postcode.match(/^\d+/)?.[0] || '';
   // Australian postcodes start with a digit that names the state (2 is NSW, or ACT for 26xx and 29xx).
   if (!state && digits) state = { 0: 'NT', 3: 'VIC', 4: 'QLD', 5: 'SA', 6: 'WA', 7: 'TAS' }[digits[0]] || (digits[0] === '2' ? (/^2(6|9)/.test(digits) ? 'ACT' : 'NSW') : '');
-  if (digits && state) {
+  if (city && state) {
+    const name = city.toLowerCase().replace(/\s+/g, ' ');
+    const inState = places.filter(r => normaliseState(r[2]) === state);
+    // Exact town name first, then "<town> City" (eBay often says "Brisbane" where GeoNames has "Brisbane City").
+    const row = inState.find(r => String(r[1]).trim().toLowerCase() === name) || inState.find(r => String(r[1]).trim().toLowerCase() === name + ' city');
+    if (row) return { state, city, postcode, ll: [Number(row[3]), Number(row[4])], llq: 'town' };
+  }
+  // eBay usually hides all but the first postcode digit, which only names the state: never guess a point from that.
+  if (digits.length >= 2 && state) {
     rows = places.filter(r => normaliseState(r[2]) === state && String(r[0]).startsWith(digits));
     if (rows.length) return { state, city, postcode, ll: average(rows), llq: 'area' };
   }

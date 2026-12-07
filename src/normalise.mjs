@@ -78,7 +78,8 @@ export function normaliseItem(item, now = new Date()) {
   if (/\b(?:N(?:95|97|100|150|200|250|300|305|355)|Celeron|Pentium|Athlon)\b/i.test(details)) reasons.push('low-power CPU');
   if (amount(item) < (preOwned ? 300 : 400) || amount(item) > 8000) reasons.push('outside price range');
   if (oldCpu) reasons.push('old CPU');
-  if (!store && !(percentage >= 98 && feedbackCount >= 100)) reasons.push('seller below threshold');
+  // Seller rule: 98% positive feedback from at least 20 ratings. "Established seller" is kept for 100+ ratings.
+  if (!store && !(percentage >= 98 && feedbackCount >= 20)) reasons.push('seller below threshold');
   const itemLocation = item.itemLocation || {};
   const location = { city: String(itemLocation.city || '').trim(), state: normaliseState(itemLocation.stateOrProvince), postcode: String(itemLocation.postalCode || '').trim() };
   return {

@@ -24,13 +24,16 @@ test('distance and Australian state names normalise', () => {
   assert.equal(normaliseState('New South Wales'),'NSW');
 });
 
-test('seller threshold accepts 100 at 98 percent and rejects weaker feedback', async () => {
+test('seller threshold accepts 20 ratings at 98 percent and rejects weaker feedback', async () => {
   const fixture = JSON.parse(await fs.readFile('fixtures/ebay-search.json','utf8')).itemSummaries[0];
-  const accepted = normaliseItem({ ...fixture, _fakeStore:'', seller:{ feedbackPercentage:'98.0', feedbackScore:100 } });
+  const accepted = normaliseItem({ ...fixture, _fakeStore:'', seller:{ feedbackPercentage:'98.0', feedbackScore:20 } });
   const rejected = normaliseItem({ ...fixture, _fakeStore:'', seller:{ feedbackPercentage:'97.9', feedbackScore:5000 } });
+  const tooFew = normaliseItem({ ...fixture, _fakeStore:'', seller:{ feedbackPercentage:'100', feedbackScore:19 } });
   assert.equal(accepted.excluded,false);
-  assert.equal(accepted.sellerRatings,100);
+  assert.equal(accepted.sellerRatings,20);
+  assert.equal(accepted.sellerLabel, undefined); // "Established seller" needs 100+ ratings
   assert.equal(rejected.excluded,true);
+  assert.equal(tooFew.excluded,true);
 });
 
 test('compact deals expose only state and resolved location data, not seller identity', async () => {

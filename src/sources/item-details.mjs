@@ -11,7 +11,7 @@ const cleanPrice = price => price && { value: String(price.value ?? ''), currenc
 const cleanItemLocation = value => value && Object.fromEntries(['city','stateOrProvince','postalCode','country'].filter(key => value[key] != null).map(key => [key, String(value[key])]));
 const factsFor = (title, aspects, description = '') => extractListingFacts({ title, localizedAspects: aspects, description });
 
-export async function fetchItemDetails(ids, { cache = {}, env = process.env, fetchImpl = fetch, maxCalls = Infinity } = {}) {
+export async function fetchItemDetails(ids, { cache = {}, env = process.env, fetchImpl = fetch, maxCalls = Infinity, batch: useBatch = true } = {}) {
   const groups = cache.__groups || {};
   cache = { ...cache };
   cache.__groups = groups;
@@ -37,7 +37,7 @@ export async function fetchItemDetails(ids, { cache = {}, env = process.env, fet
     return response.ok ? response.json() : null;
   };
   // Up to 20 listings per request (getItems). If eBay refuses the batch call, fall back to one listing per request.
-  let batchOk = true;
+  let batchOk = useBatch;
   const read = async batch => {
     if (batch.length > 1 && batchOk && calls < maxCalls) {
       const res = await get(`https://api.ebay.com/buy/browse/v1/item/?item_ids=${batch.map(encodeURIComponent).join(',')}`);

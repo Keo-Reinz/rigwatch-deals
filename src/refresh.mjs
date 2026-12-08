@@ -23,10 +23,12 @@ try {
   // Detail requests read up to 20 listings each. Desktops first (up to 14 requests, so vague-title listings get their
   // descriptions read), laptops get the rest, including gaming laptops whose title doesn't name the graphics chip.
   const detailMax = siteConfig.maxDetailCallsPerRun ?? 28;
-  const desktopCandidates = selectDetailCandidates(desktopRows, cache, Math.min(14, detailMax), now, { perCall: 20 });
-  const laptopCandidates = selectDetailCandidates(laptopRows, cache, Math.max(0, detailMax - Math.ceil(desktopCandidates.calls)), now, { laptop: true, perCall: 20 });
+  // eBay's getItems (20 per call) is a limited-release method; turn on only once the app is approved for it.
+  const batchDetails = siteConfig.batchDetails === true, perCall = batchDetails ? 20 : 1;
+  const desktopCandidates = selectDetailCandidates(desktopRows, cache, Math.min(14, detailMax), now, { perCall });
+  const laptopCandidates = selectDetailCandidates(laptopRows, cache, Math.max(0, detailMax - Math.ceil(desktopCandidates.calls)), now, { laptop: true, perCall });
   const candidates = { items: [...desktopCandidates.items, ...laptopCandidates.items], kept: desktopCandidates.kept + laptopCandidates.kept };
-  const detailResult = await fetchItemDetails(candidates.items.map(x => x.itemId), { cache, maxCalls: siteConfig.maxDetailCallsPerRun ?? 300 });
+  const detailResult = await fetchItemDetails(candidates.items.map(x => x.itemId), { cache, maxCalls: siteConfig.maxDetailCallsPerRun ?? 300, batch: batchDetails });
   const seenIds = new Set(raw.map(x => x.itemId).filter(Boolean));
   for (const entry of Object.values(detailResult.cache)) if (!entry.lastSeen) entry.lastSeen = now.toISOString().slice(0, 10);
   for (const id of seenIds) if (detailResult.cache[id]) detailResult.cache[id].lastSeen = now.toISOString().slice(0, 10);

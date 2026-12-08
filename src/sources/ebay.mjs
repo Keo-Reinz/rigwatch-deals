@@ -114,8 +114,9 @@ async function gpuAspectSearches(categoryId, headers, budget, capKey, start, tot
   const params = new URLSearchParams({ category_ids: categoryId, limit: '1', fieldgroups: 'ASPECT_REFINEMENTS', filter: 'price:[300..8000],priceCurrency:AUD,buyingOptions:{FIXED_PRICE},itemLocationCountry:AU' });
   const probe = await request(`${API}/buy/browse/v1/item_summary/search?${params}`, headers, 0, { budget });
   const aspects = probe.refinement?.aspectDistributions || [];
-  const gpu = aspects.find(a => /^(?:gpu|graphics processing type|graphics card|gpu model|graphics chipset)$/i.test(a.localizedAspectName || ''))
-    || aspects.find(a => /\bgpu\b|graphics/i.test(a.localizedAspectName || ''));
+  // Pick the graphics aspect that actually holds card names ("Graphics Processing Type" holds Dedicated/Integrated).
+  const cardCount = a => (a.aspectValueDistributions || []).filter(v => DISCRETE.test(String(v.localizedAspectValue || ''))).length;
+  const gpu = aspects.filter(a => /\bgpu\b|graphics/i.test(a.localizedAspectName || '')).sort((a, b) => cardCount(b) - cardCount(a))[0];
   console.log(`${prefix}GPU item specific: ${gpu ? `"${gpu.localizedAspectName}"` : 'not found'} (aspects with graphics in the name: ${aspects.filter(a => /gpu|graphics/i.test(a.localizedAspectName || '')).map(a => a.localizedAspectName).join(', ') || 'none'})`);
   if (!gpu) return [];
   const values = (gpu.aspectValueDistributions || []).map(v => String(v.localizedAspectValue || '')).filter(v => DISCRETE.test(v) && !/[{}|,]/.test(v));

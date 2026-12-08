@@ -560876,6 +560876,2804 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-08"
   },
+  "v1|287731042812|0": {
+    "itemId": "v1|287731042812|0",
+    "title": "High end gaming setup",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Custom"
+      },
+      {
+        "name": "Series",
+        "value": "custom"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "All-in-One"
+      },
+      {
+        "name": "Processor",
+        "value": "7 5800x3d"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Model",
+        "value": "Custom"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "3650.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/287731042812",
+    "itemCreationDate": "2026-11-15T10:01:37.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Nerang",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "ryzen 7 5800x3d",
+        "name": "Ryzen 7 5800X3D",
+        "refName": "Ryzen 7 5800X3D",
+        "brand": "AMD",
+        "perf": 69,
+        "cores": 8,
+        "socket": "AM4",
+        "tdp": 105,
+        "approximate": false,
+        "label": "Ryzen 7 5800X3D",
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|377646897894|0": {
+    "itemId": "v1|377646897894|0",
+    "title": "retail $1,360 Gaming Desktop PC 3.60GHz Dedicated Gigabyte GPU AMD CPU RGB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Custom/Whitebox"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "1154.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/377646897894?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FHorduMDAQg2eryw2HNRHHWgEJ%2ByMPt3RVSwFzCytyNH4vtcXb2XzeI7VFODNSnpS2XYgmXsbznC6jBnyu9dUF7xq44IdOfDlh2mtZmZXblzufJFT6ooa%2BcFfrcYv%2B5VfqICErvG%2B6G%2Fh9Lp9At02Eka%2B8LjsZ4FdQKT2T02xglF7WAse8i%2BfeX96lqBcwKY4%3D",
+    "itemCreationDate": "2026-11-15T04:45:20.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Elwood",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|377646896175|0": {
+    "itemId": "v1|377646896175|0",
+    "title": "retail $1,360 Gaming Desktop PC 3.60GHz Dedicated Gigabyte GPU AMD CPU RGB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Custom/Whitebox"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "1049.66",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/377646896175?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FQP9t%2FcrHVEj%2BCoNO0sWbsdF280e5mkSlrSSZlzwAAfqSdlvStQJY4x6QXppbkSoKm%2BWmwprjU9t6XPBJ81k0oBBojCkU4o00WDB5WMxexi2hPDUgVqJFJKOV%2Fw68wGtY085MTKfX0JRzNjFosTEZSwns%2F9q%2BVrnoRf%2F8fSW2j8gGbnl4YCoOALuS1ploH61o%3D",
+    "itemCreationDate": "2026-11-15T04:43:49.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Elwood",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|377646895759|0": {
+    "itemId": "v1|377646895759|0",
+    "title": "retail $1,360 Gaming Desktop PC 3.60GHz Dedicated Gigabyte GPU AMD CPU RGB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Custom/Whitebox"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "945.66",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/377646895759?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2Bu5i5SgBGLKW%2BxGmFxkjNMjywHrefIdMJmkGEt4VX7WiaizYddMErLUKFxNVZ1Y9cWaYWIvd1krk50RHe%2B6Mzrd3gMSTO3So4Z0kEIEsyz08gMPuzf6bwSA6Cd1%2BDyziJpzpECdmWYjtpLlsqrSDwVRR3BdigjHaaOnigNFgS3J37fNzC4jROVfnyqFlK88PU%3D",
+    "itemCreationDate": "2026-11-15T04:42:57.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Elwood",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|900092076978|0": {
+    "itemId": "v1|900092076978|0",
+    "title": "KINGDEL Mini PC AMD Ryzen 7 6800H 24GB LPDDR5 256GB SSD Radeon 680M Windows 11",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "24 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Graphic Design, Gaming, Office, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Item Length",
+        "value": "~10cm"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon 680M"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.70 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Silver"
+      },
+      {
+        "name": "Brand",
+        "value": "Kingdel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Series",
+        "value": "K18"
+      },
+      {
+        "name": "Type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "24GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "none"
+      },
+      {
+        "name": "Item Height",
+        "value": "~3cm"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C, USB-A, USB 3.2, LAN, 3.5MM headphone jack"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "24 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Item Width",
+        "value": "~10cm"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      }
+    ],
+    "price": {
+      "value": "664.86",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900092076978",
+    "itemCreationDate": "2026-11-15T00:53:12.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Werribee",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 6800H",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 6800H",
+        "unknown": true,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 256,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|377645049079|0": {
+    "itemId": "v1|377645049079|0",
+    "title": "PC Basic Gaming Setup",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i5-10400F"
+      },
+      {
+        "name": "Screen Size",
+        "value": "27 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "8 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1650 SUPER"
+      },
+      {
+        "name": "Brand",
+        "value": "Dell"
+      },
+      {
+        "name": "Series",
+        "value": "Dell G"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "All-in-One"
+      },
+      {
+        "name": "Model",
+        "value": "Dell G5"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "790.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/377645049079",
+    "itemCreationDate": "2026-11-14T11:32:58.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "South Penrith",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1650 super",
+        "name": "GTX 1650 Super",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 12.5,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-10400F",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-10400F",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 8,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|920121543105|0": {
+    "itemId": "v1|920121543105|0",
+    "title": "GAMING PC FOR SALE - QUICK SALE!",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Custom/Whitebox"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "I have only just finished the build. Its Brand new."
+      },
+      {
+        "name": "Features",
+        "value": "Liquid Cooling, RGB Lighting"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "2298.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/920121543105",
+    "itemCreationDate": "2026-11-09T13:39:14.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Salisbury East",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 9060 xt",
+        "name": "RX 9060 XT",
+        "brand": "AMD",
+        "vram": null,
+        "perf": 42,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": "ryzen 5 9600x",
+        "name": "Ryzen 5 9600X",
+        "refName": "Ryzen 5 9600X",
+        "brand": "AMD",
+        "perf": 76,
+        "cores": 6,
+        "socket": "AM5",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 9600X",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": 6000,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 1250,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B850",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": true,
+        "model": "Gigabyte B850 AORUS ELITE WIFI 7",
+        "name": "Gigabyte B850 AORUS ELITE WIFI 7",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|407349591109|0": {
+    "itemId": "v1|407349591109|0",
+    "title": "ASUS ROG PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "Screen Size",
+        "value": "24 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 2060 SUPER"
+      },
+      {
+        "name": "Front Ports",
+        "value": "USB, Audio"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS ROG Strix"
+      },
+      {
+        "name": "Type",
+        "value": "All-in-One"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS ROG"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "Case Material",
+        "value": "Tempered Glass"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Product Line",
+        "value": "ROG"
+      }
+    ],
+    "price": {
+      "value": "686.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/407349591109",
+    "itemCreationDate": "2026-11-08T23:39:59.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Kogarah",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2060 super",
+        "name": "RTX 2060 Super",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 22,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|327445952402|0": {
+    "itemId": "v1|327445952402|0",
+    "title": "GPD WIN4 16GB+1TB White Portable Gaming PC Ryzen 7 6800U (Full Box)",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen"
+      },
+      {
+        "name": "Screen Size",
+        "value": "NA"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Color",
+        "value": "White"
+      },
+      {
+        "name": "MPN",
+        "value": "GPD WIN4"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "GPD"
+      },
+      {
+        "name": "Type",
+        "value": "Ultra-mobile PC (UMPC)"
+      },
+      {
+        "name": "Model",
+        "value": "GPD WIN 4"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB-C"
+      },
+      {
+        "name": "Operating System",
+        "value": "windows"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Japan"
+      }
+    ],
+    "price": {
+      "value": "1199.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/327445952402",
+    "itemCreationDate": "2026-11-08T13:01:44.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Adelaide",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 6800U",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 6800U",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|327442524444|0": {
+    "itemId": "v1|327442524444|0",
+    "title": "GPD Win Max 2020 Portable Gaming PC Intel i5-1035G7 16GB Ram / 1TB SSD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i5-1035G7"
+      },
+      {
+        "name": "Screen Size",
+        "value": "8 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Color",
+        "value": "Black"
+      },
+      {
+        "name": "MPN",
+        "value": "GPD Win Max"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming"
+      },
+      {
+        "name": "Materials sourced from",
+        "value": "Japan"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.7GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "GPD"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2020"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1280 x 800"
+      },
+      {
+        "name": "Model",
+        "value": "Win Max 2020"
+      },
+      {
+        "name": "Features",
+        "value": "Bluetooth, Touchscreen, Wi-Fi"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Japan"
+      }
+    ],
+    "price": {
+      "value": "899.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/327442524444",
+    "itemCreationDate": "2026-11-06T05:26:37.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Adelaide",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|820319575490|0": {
+    "itemId": "v1|820319575490|0",
+    "title": "gaming pc 5060",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "1674.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/820319575490",
+    "itemCreationDate": "2026-11-05T12:26:51.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Wyndham Vale",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": "ryzen 5 7500f",
+        "name": "Ryzen 5 7500F",
+        "refName": "Ryzen 5 7500F",
+        "brand": "AMD",
+        "perf": 69,
+        "cores": 6,
+        "socket": "AM5",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 7500F",
+        "source": "description"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": "MSI",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "agl",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "model": "DeepCool V2 AIO liquid cooler",
+        "name": "DeepCool V2 AIO liquid cooler",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 3,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "lian li Black Vector Mini",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|377622245081|0": {
+    "itemId": "v1|377622245081|0",
+    "title": "Gaming pc, 5 3500X, RTX 1660 Super, DDR4 RAM, 1T SSD.",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "5 3500x"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1660 SUPER"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.50 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS ROG"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, DisplayPort, USB 2.0"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD (Hard Disk Drive)"
+      }
+    ],
+    "price": {
+      "value": "738.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/377622245081",
+    "itemCreationDate": "2026-11-04T22:28:27.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Hughenden",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 super",
+        "name": "GTX 1660 Super",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|800866209473|0": {
+    "itemId": "v1|800866209473|0",
+    "title": "Desktop with Intel i7, 8 GB Ram, 512GB HDD",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel i7"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "8 GB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "8 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Office, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1660"
+      }
+    ],
+    "price": {
+      "value": "920.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/800866209473",
+    "itemCreationDate": "2026-11-02T07:27:02.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Goodna",
+      "stateOrProvince": "QLD",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660",
+        "name": "GTX 1660",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 13.5,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 8,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "hdd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|198763750570|0": {
+    "itemId": "v1|198763750570|0",
+    "title": "MINISFORUM MS-S1 MAX AI Mini PC Ryzen AI Max+ 395 128GB 2TB Radeon 8060S",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MINISFORUM"
+      },
+      {
+        "name": "Series",
+        "value": "MS-S1 MAX AI"
+      },
+      {
+        "name": "Type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen AI Max+ 395"
+      },
+      {
+        "name": "RAM Size",
+        "value": "128GB"
+      },
+      {
+        "name": "Model",
+        "value": "MS-S1 MAX"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2TB"
+      },
+      {
+        "name": "MPN",
+        "value": "MS-S1 MAX, MS-S1 MAX AI"
+      },
+      {
+        "name": "GPU",
+        "value": "Radeon 8060S Graphics"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "8000.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198763750570",
+    "itemCreationDate": "2026-11-02T00:45:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Balwyn North",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|307260786767|0": {
+    "itemId": "v1|307260786767|0",
+    "title": "Microsoft Surface Laptop Ultra 15in RTX Spark 24GB 1TB SSD W11P Copilot+ Platinu",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Microsoft"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Features",
+        "value": "Touchscreen"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Notebook"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA Blackwell RTX"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "EP2-80261"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "2 Years Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "24GB"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "3270 x 2180"
+      },
+      {
+        "name": "Model",
+        "value": "Surface Laptop Ultra"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Processor",
+        "value": "NVIDIA"
+      },
+      {
+        "name": "Processor Model",
+        "value": "RTX Spark"
+      },
+      {
+        "name": "RAM Size",
+        "value": "24GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15in"
+      },
+      {
+        "name": "UPC",
+        "value": "196388860807"
+      }
+    ],
+    "price": {
+      "value": "5277.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307260786767?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BcsnHcU47ZbU1qSIAcu9XI5yU6HRHckOAuRiG6VSgPeGHzL1PrTRzElJAcyo29ubd1USJe45IUKx0BEk1L3PqDnE%2FQX8D6b%2B%2FrUWqaElAhQ3Ea6HKG92mmyQdoIIt0tStZHl7dztykrSrt2qSmLsePZlI%2F2VIJo4rEl%2BcvmCB40OMEIzIuR9tD2W3qWY%2F2CnY%3D",
+    "itemCreationDate": "2026-11-01T19:32:08.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 24,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|227590584253|0": {
+    "itemId": "v1|227590584253|0",
+    "title": "MSI Cyborg 15 B13WFKG-1059AU Gaming Notebook. 15.6in FHD 19201080 - i5-13420H -",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      }
+    ],
+    "price": {
+      "value": "2760.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227590584253?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9qrznF7ONA1wZC1QQ5uHdVIRfQR%2FLdaFzsxB2ggYtBem9Pj8U%2Fk9r3PggE9aEdSKiqfCZMkx0eajWUXR1%2FkENxQ2WGF%2FZDnS6aMbVzHT5%2FpFFDXmrbmVkP22h%2B%2FHz%2Fc290G48QAFkulCcrFJ0HHTkfetd%2Ftz9aGmp0uaGzoz05SPnE30hAta4Ac1N7lK0qgtU%3D",
+    "itemCreationDate": "2026-10-30T22:20:59.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Campbelltown (no pickup)",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-13420H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-13420H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|880060667747|0": {
+    "itemId": "v1|880060667747|0",
+    "title": "HP ZBook 15 G6 4K Laptop Xeon E-2286M 8-Core 256GB 32GB RAM 6GB Quadro RTX 3000",
+    "condition": "Very Good - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Compatible Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256GB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "MPN",
+        "value": "MLLAP97406-B"
+      },
+      {
+        "name": "Manufacturer Part Number",
+        "value": "MLLAP97406-B"
+      }
+    ],
+    "price": {
+      "value": "1999.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/880060667747",
+    "itemCreationDate": "2026-10-29T04:59:23.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sydney",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|227587998420|0": {
+    "itemId": "v1|227587998420|0",
+    "title": "Microsoft Surface Laptop Ultra 15\" Wi-Fi, RTX Spark N1X 18-Core, 24GB RAM,...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Microsoft"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.0 Inch"
+      },
+      {
+        "name": "MPN",
+        "value": "EP2-56970"
+      },
+      {
+        "name": "Model",
+        "value": "EP2-56970"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "24 GB"
+      }
+    ],
+    "price": {
+      "value": "5058.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227587998420",
+    "itemCreationDate": "2026-10-29T03:24:29.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 24,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|377602791141|0": {
+    "itemId": "v1|377602791141|0",
+    "title": "MSI Cyborg 15 A13V 15.6in Gaming Laptop i7 GeForce RTX Win 11 Black",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "MPN",
+        "value": "Cyborg 15 A13V"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Series",
+        "value": "Cyborg"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Model",
+        "value": "MSI Cyborg 15 A13V"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard"
+      }
+    ],
+    "price": {
+      "value": "931.10",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/377602791141?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BAen2fRiDUTx0GYagVb%2FFmDlvuK20D9X0O1jmvbgLTBpU7t%2BjdAh5sx5SRKEWeNtREOrjao0S2jNfG8zX6Xv73jzOpJthvp%2FSDuyH%2FCxytonfp3yXZesf7tB2Ww9rOgcm55JgNyXwkju4lVkEC0ITljY8vD3iEoIKinE07vq8G6iQ5x7oJMQhwG4%2FqM7e6MAY%3D",
+    "itemCreationDate": "2026-10-28T04:35:41.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Concord",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|227586505555|0": {
+    "itemId": "v1|227586505555|0",
+    "title": "Microsoft Surface Laptop Ultra 15\" Wi-Fi, RTX Spark N1X 20-Core, 32GB RAM,...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Microsoft"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.0 Inch"
+      },
+      {
+        "name": "MPN",
+        "value": "EP2-57051"
+      },
+      {
+        "name": "Model",
+        "value": "EP2-57051"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      }
+    ],
+    "price": {
+      "value": "6786.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227586505555",
+    "itemCreationDate": "2026-10-28T03:30:35.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|227586505538|0": {
+    "itemId": "v1|227586505538|0",
+    "title": "Microsoft Surface Laptop Ultra 15\" Wi-Fi, RTX Spark N1X 18-Core, 32GB RAM,...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Microsoft"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.0 Inch"
+      },
+      {
+        "name": "MPN",
+        "value": "EP2-56997"
+      },
+      {
+        "name": "Model",
+        "value": "EP2-56997"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      }
+    ],
+    "price": {
+      "value": "6095.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227586505538",
+    "itemCreationDate": "2026-10-28T03:30:33.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|227586505502|0": {
+    "itemId": "v1|227586505502|0",
+    "title": "Microsoft Surface Laptop Ultra 15\" Wi-Fi, RTX Spark N1X 20-Core, 32GB RAM,...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Microsoft"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.0 Inch"
+      },
+      {
+        "name": "MPN",
+        "value": "EP2-56835"
+      },
+      {
+        "name": "Model",
+        "value": "EP2-56835"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      }
+    ],
+    "price": {
+      "value": "6786.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227586505502",
+    "itemCreationDate": "2026-10-28T03:30:30.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|227586505273|0": {
+    "itemId": "v1|227586505273|0",
+    "title": "Microsoft Surface Laptop Ultra 15\" Wi-Fi, RTX Spark N1X 18-Core, 24GB RAM,...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Microsoft"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.0 Inch"
+      },
+      {
+        "name": "MPN",
+        "value": "EP2-80288"
+      },
+      {
+        "name": "Model",
+        "value": "EP2-80288"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "24 GB"
+      }
+    ],
+    "price": {
+      "value": "5749.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227586505273",
+    "itemCreationDate": "2026-10-28T03:30:16.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 24,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|227586505234|0": {
+    "itemId": "v1|227586505234|0",
+    "title": "Microsoft Surface Laptop Ultra 15\" Wi-Fi, RTX Spark N1X 18-Core, 24GB RAM,...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Microsoft"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.0 Inch"
+      },
+      {
+        "name": "MPN",
+        "value": "EP2-80261"
+      },
+      {
+        "name": "Model",
+        "value": "EP2-80261"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "24 GB"
+      }
+    ],
+    "price": {
+      "value": "5749.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227586505234",
+    "itemCreationDate": "2026-10-28T03:30:13.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 24,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|117489994329|0": {
+    "itemId": "v1|117489994329|0",
+    "title": "Microsoft Surface Laptop Ultra 2115 15\" Touchscreen Notebook - NVIDIA RTX Spa...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Microsoft"
+      },
+      {
+        "name": "MPN",
+        "value": "EP2-56970"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15 in"
+      },
+      {
+        "name": "UPC",
+        "value": "196388702428"
+      }
+    ],
+    "price": {
+      "value": "5859.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117489994329",
+    "itemCreationDate": "2026-10-27T12:10:58.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-1355U",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-1355U",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|128159173894|0": {
+    "itemId": "v1|128159173894|0",
+    "title": "Microsoft Surface Laptop Ultra 2115 15\" Touchscreen Notebook - NVIDIA RTX Spa...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Microsoft"
+      },
+      {
+        "name": "MPN",
+        "value": "EP2-56835"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15 in"
+      },
+      {
+        "name": "UPC",
+        "value": "196388701179"
+      }
+    ],
+    "price": {
+      "value": "7709.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128159173894",
+    "itemCreationDate": "2026-10-27T12:09:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-1355U",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-1355U",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|407318980785|0": {
+    "itemId": "v1|407318980785|0",
+    "title": "Alienware x17 R2 17.3” QHD 165Hz Gaming Laptop - i9-12900H - 3070 Ti 8GB - 32GB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Alienware"
+      },
+      {
+        "name": "Model",
+        "value": "Alienware 17"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "32 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "32 GB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Processor",
+        "value": "I9"
+      },
+      {
+        "name": "Screen Size",
+        "value": "17"
+      }
+    ],
+    "price": {
+      "value": "4299.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/407318980785",
+    "itemCreationDate": "2026-10-27T04:24:26.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Melbourne",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3070 ti",
+        "name": "RTX 3070 Ti",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 42,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i9-12900H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i9-12900H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|257816265352|0": {
+    "itemId": "v1|257816265352|0",
+    "title": "MSI GP63 Leopard 8RE Gaming Laptop 32GB RAM 2.5TB SSD Windows 11 Pro",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel I7 8th gen"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2.5 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1060"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Model",
+        "value": "MSI GP63 Leopard 8RE"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Built-in Webcam, Wi-Fi"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "946.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257816265352",
+    "itemCreationDate": "2026-10-25T01:55:21.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Taigum",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1060",
+        "name": "GTX 1060",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 10,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 2500,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
   "__groups": {
     "227598870364": {
       "items": [

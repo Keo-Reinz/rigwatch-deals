@@ -144,9 +144,16 @@ function gpuNames() {
   if (gpuSel.model) return [gpuSel.model];
   return (gpuSel.series ? b.series.filter(s => s.name === gpuSel.series) : b.series).flatMap(s => s.models.map(m => m[0]));
 }
+// Live counts: how many PCs each card would show with every other filter as it is now (lower-rated sellers, state,
+// budget, search...). Null until the first apply(), then the server's counts are replaced.
+let liveCounts = null;
+const withCounts = catalog => !liveCounts ? catalog : catalog.map(b => {
+  const series = b.series.map(s => { const models = s.models.map(m => [m[0], liveCounts.get(m[0]) || 0]); return { ...s, models, n: models.reduce((t, m) => t + m[1], 0) }; });
+  return { ...b, series, n: series.reduce((t, s) => t + s.n, 0) };
+});
 function renderPicker() {
   if (!gpuPick) return;
-  const catalog = catalogNow(), b = catalog.find(x => x.brand === gpuSel.brand), s = b?.series.find(x => x.name === gpuSel.series);
+  const catalog = withCounts(catalogNow()), b = catalog.find(x => x.brand === gpuSel.brand), s = b?.series.find(x => x.name === gpuSel.series);
   $('#gpuBrand').innerHTML = `<option value="">Any brand</option>${catalog.map(x => `<option value="${esc(x.brand)}">${esc(x.brand)} (${x.n})</option>`).join('')}`;
   $('#gpuBrand').value = gpuSel.brand;
   const series = $('#gpuSeries'), model = $('#gpuModel');
@@ -197,7 +204,7 @@ function apply(push = true) {
   if (!isHome) return;
   const parsed = parseCommand(state.q || ''), f = parsed.filters || {}, [lo, hi] = BANDS[state.budget] || BANDS.any;
   const t = state.toggles, words = (f.q || (parsed.tokens?.length ? '' : state.q) || '').toLowerCase().split(/\s+/).filter(Boolean);
-  const pass = c => {
+  const pass = (c, ignoreGpu = false) => {
     const p = +c.dataset.price, ram = +c.dataset.ram, text = c.textContent.toLowerCase();
     const distance = nearby.location && Number.isFinite(+c.dataset.lat) && Number.isFinite(+c.dataset.lon) ? kmBetween([nearby.location.lat, nearby.location.lon], [+c.dataset.lat, +c.dataset.lon]) : null;
     c.dataset.distance = distance == null ? '' : String(distance);
@@ -209,7 +216,7 @@ function apply(push = true) {
     if (nearby.location && (distance == null || (nearby.radius < 4000 && distance > nearby.radius))) return false;
     if (p < lo || p >= hi) return false;
     if (scored() && state.band !== 'any' && c.dataset.band !== state.band) return false;
-    if (scored() && state.gpus.length && !state.gpus.includes(c.dataset.gpu)) return false;
+    if (!ignoreGpu && scored() && state.gpus.length && !state.gpus.includes(c.dataset.gpu)) return false;
     if (scored() && state.vram && +c.dataset.vram < state.vram) return false;
     if ((t.has('x3d') || f.x3dOnly) && !/x3d/i.test(c.dataset.cpu)) return false;
     if (t.has('ram32') && ram < 32) return false;
@@ -222,6 +229,7 @@ function apply(push = true) {
     return true;
   };
   currentPass = pass;
+  if (gpuPick && scored()) { liveCounts = new Map(); for (const c of cards) if (pass(c, true)) liveCounts.set(c.dataset.gpu, (liveCounts.get(c.dataset.gpu) || 0) + 1); renderPicker(); }
   for (const c of cards) if (nearby.location && Number.isFinite(+c.dataset.lat) && Number.isFinite(+c.dataset.lon)) c.dataset.distance = String(kmBetween([nearby.location.lat, nearby.location.lon], [+c.dataset.lat, +c.dataset.lon])); else c.dataset.distance = '';
   const sorted = [...cards].sort((a, b) => state.sort === 'nearest' ? (a.dataset.distance ? +a.dataset.distance : Infinity) - (b.dataset.distance ? +b.dataset.distance : Infinity) : state.sort === 'price' ? a.dataset.price - b.dataset.price : state.sort === 'perf' ? b.dataset.perf - a.dataset.perf || a.dataset.price - b.dataset.price : state.sort === 'vsdiy' ? (a.dataset.vsdiy === '' ? Infinity : +a.dataset.vsdiy) - (b.dataset.vsdiy === '' ? Infinity : +b.dataset.vsdiy) : state.sort === 'newest' ? new Date(b.dataset.created) - new Date(a.dataset.created) : b.dataset.score - a.dataset.score || a.dataset.price - b.dataset.price);
   const grid = $('#deal-grid'); let shown = 0, matched = 0;

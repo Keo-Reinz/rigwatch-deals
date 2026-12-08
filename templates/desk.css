@@ -1165,6 +1165,8 @@ html:not(.js) .vpk .bar i{transform:none}
 /* Graphics picker: brand, series, model */
 .gpu-pick{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:2px 0 12px}
 .gpu-pick[hidden]{display:none}
+.toolbar .gpu-pick{padding:8px 0 0}
+.toolbar .gpu-pick select{height:32px}
 .gpu-pick-label{display:inline-flex;align-items:center;gap:6px;font:600 12px/1 var(--mono);letter-spacing:.04em;color:var(--text-3);text-transform:uppercase}
 .gpu-pick select{height:36px;min-width:160px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--text);padding:0 10px;outline:none}
 .gpu-pick select:disabled{opacity:.45}

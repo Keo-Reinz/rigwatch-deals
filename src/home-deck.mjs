@@ -369,11 +369,10 @@ ${topHeader({ refreshedAt: summary.refreshedAt, ticker, home: true })}
     <select id="sort" aria-label="Sort"><option value="score">Best score</option><option value="nearest" hidden>Nearest</option><option value="price">Lowest price</option><option value="perf">Fastest graphics</option><option value="vsdiy">Biggest saving vs building it</option><option value="newest">Newest</option></select>
     <input type="search" id="q2" placeholder="Filter: 5070, 32GB, x3d…" aria-label="Filter PCs">
     <span class="grow"></span><div class="seg" id="viewSeg" role="group" aria-label="View"><button type="button" class="on" data-view="cards" aria-pressed="true">Cards</button><button type="button" data-view="table" aria-pressed="false">Table</button></div>
-  </div>
+  </div>${gpuList}
   <div class="catalog-extra"><div class="toggle-row" id="toggleRow"><span>Also show</span><button type="button" data-toggle="x3d" aria-pressed="false">X3D</button><button type="button" data-toggle="ram32" aria-pressed="false">32 GB+ memory</button><button type="button" data-toggle="tb1" aria-pressed="false">1 TB+ storage</button><button type="button" data-toggle="drops" aria-pressed="false">Price dropped</button></div><p class="small muted"><span id="sellerRule">Every seller has 98%+ positive feedback from 20+ ratings.</span> PCs with under 16 GB of system memory (RAM) are hidden (${summary.hidden || 0}).</p></div>
   </div>
   <div class="chips-row"><nav class="state-chips" id="stateChips" aria-label="Filter by state"></nav>${lowRatedControl(summary.lowRated)}</div><p class="lr-note small" id="lrNote" hidden></p><p class="small muted" id="unknownLocationNote" hidden></p><section class="since" data-since hidden aria-live="polite"></section>
-  ${gpuList}
   <div class="result-line"><span><b data-shown>${Math.min(PAGE, ordered.length)}</b> of <span data-total>${ordered.length}</span> PCs</span><span>Prices include delivery. Scores update every 30 minutes.</span></div>
   <div id="results"><div class="grid" id="deal-grid">${cards}</div><div class="table-wrap catalog-table" data-catalog-table hidden><table class="tbl"><thead><tr><th>PC</th><th>Score</th><th>Graphics</th><th>Processor</th><th>Memory</th><th>Storage</th><th>Compared with building</th><th>Price</th></tr></thead><tbody>${tableRows}</tbody></table></div></div>
   <p class="empty" data-empty hidden><span data-empty-hint></span> No PCs match these filters. <button type="button" class="link-btn" data-reset-inline>Reset filters</button></p><div id="nearEmpty" class="empty nearby-empty" hidden></div>

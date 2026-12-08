@@ -3,10 +3,13 @@ import { FACTS_VERSION } from './analysis/listing-facts.mjs';
 
 const newestFirst = (a, b) => Date.parse(b.itemCreationDate || 0) - Date.parse(a.itemCreationDate || 0);
 const desktopGaming = item => /\b(?:gaming|desktop|tower|computer|PC)\b/i.test(item.title || '') && !/laptop|notebook|parts\s*only|bundle/i.test(item.title || '');
+// Laptop titles that look like gaming laptops (a gaming word, a graphics name or a gaming range), worth fetching details for
+// when the title doesn't name the graphics chip: the listing's details usually do.
+const laptopGaming = item => /\b(?:gaming|rtx|gtx|geforce|radeon|rog|tuf|strix|zephyrus|scar|legion|loq|omen|victus|nitro|predator|helios|alienware|katana|cyborg|stealth|raider|vector|pulse|crosshair|sword|aorus|aero|blade|g15|g16)\b/i.test(item.title || '') && !/parts\s*only|for\s*parts|chromebook|macbook/i.test(item.title || '');
 const variationId = id => String(id || '').match(/^v1\|[^|]+\|([^|]+)$/)?.[1] || '0';
 const listingId = id => String(id || '').match(/^v1\|([^|]+)\|/)?.[1] || '';
 
-export function selectDetailCandidates(items, cache = {}, limit = 300, now = new Date()) {
+export function selectDetailCandidates(items, cache = {}, limit = 300, now = new Date(), { laptop = false } = {}) {
   const unique = [...new Map(items.filter(x => x.itemId).map(x => [x.itemId, x])).values()];
   const needsDetails = item => !cache[item.itemId] || cache[item.itemId].factsVersion !== FACTS_VERSION || !cache[item.itemId].itemLocation; // itemLocation gives the town; older entries lack it
   const needsGroup = item => variationId(item.itemId) !== '0' && !cache.__groups?.[listingId(item.itemId)];
@@ -15,7 +18,8 @@ export function selectDetailCandidates(items, cache = {}, limit = 300, now = new
   // Full-spec listings get details first; vague and no-graphics-card listings (their own tabs) come after.
   const fullFirst = (a, b) => Number(a.result.section !== 'full') - Number(b.result.section !== 'full') || newestFirst(a.item, b.item);
   const kept = eligible.filter(x => !x.result.excluded).sort(fullFirst).map(x => x.item);
-  const rescue = eligible.filter(x => x.result.excludeReasons.length > 0 && x.result.excludeReasons.every(r => r === 'CPU not stated' || r === 'unknown GPU') && desktopGaming(x.item))
+  const unclear = laptop ? ['laptop graphics not supported', 'CPU not stated', 'unknown GPU'] : ['CPU not stated', 'unknown GPU'];
+  const rescue = eligible.filter(x => x.result.excludeReasons.length > 0 && x.result.excludeReasons.every(r => unclear.includes(r)) && (laptop ? laptopGaming(x.item) : desktopGaming(x.item)))
     .map(x => x.item).sort(newestFirst);
   const secondChance = rescue.filter(x => !kept.some(k => k.itemId === x.itemId));
   const ordered = [...kept, ...secondChance];
@@ -27,7 +31,7 @@ export function selectDetailCandidates(items, cache = {}, limit = 300, now = new
     selected.push(item); calls += cost;
   }
   const keptIds = new Set(kept.map(x => x.itemId));
-  return { items: selected, kept: selected.filter(x => keptIds.has(x.itemId)).length, secondChance: selected.filter(x => !keptIds.has(x.itemId)).length };
+  return { items: selected, calls, kept: selected.filter(x => keptIds.has(x.itemId)).length, secondChance: selected.filter(x => !keptIds.has(x.itemId)).length };
 }
 
 export const selectDetailIds = (items, cache, limit, now) => selectDetailCandidates(items, cache, limit, now).items.map(x => x.itemId);

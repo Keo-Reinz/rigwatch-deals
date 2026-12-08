@@ -20,8 +20,11 @@ try {
   const searchable = raw.map(item => ({ ...item, _fakeStore: item._fakeStore || known.get(String(item.seller?.username || '').toLowerCase()) || '' }));
   const laptopRows = searchable.filter(x => /\b(?:laptop|notebook)\b/i.test(x.title || ''));
   const desktopRows = searchable.filter(x => !/\b(?:laptop|notebook)\b/i.test(x.title || ''));
-  const laptopCandidates = selectDetailCandidates(laptopRows, cache, Math.min(15, siteConfig.maxDetailCallsPerRun ?? 50), now);
-  const desktopCandidates = selectDetailCandidates(desktopRows, cache, Math.max(0, (siteConfig.maxDetailCallsPerRun ?? 50) - 15), now);
+  // Detail requests: desktops first, up to 16; laptops get the rest (at least 24), including gaming laptops whose
+  // title doesn't name the graphics chip. Details are cached for a week, so the laptop share fills in over a few days.
+  const detailMax = siteConfig.maxDetailCallsPerRun ?? 40;
+  const desktopCandidates = selectDetailCandidates(desktopRows, cache, Math.min(16, detailMax), now);
+  const laptopCandidates = selectDetailCandidates(laptopRows, cache, Math.max(0, detailMax - desktopCandidates.calls), now, { laptop: true });
   const candidates = { items: [...desktopCandidates.items, ...laptopCandidates.items], kept: desktopCandidates.kept + laptopCandidates.kept };
   const detailResult = await fetchItemDetails(candidates.items.map(x => x.itemId), { cache, maxCalls: siteConfig.maxDetailCallsPerRun ?? 300 });
   const seenIds = new Set(raw.map(x => x.itemId).filter(Boolean));

@@ -85,3 +85,14 @@ test('a vague eBay RAM field keeps the type the title states', () => {
   assert.equal(s.ram.type, 'DDR5');
   assert.equal(s.cpu.name, 'Core i5-12400F');
 });
+
+test('gaming laptops whose title does not name the graphics chip get a second chance at details', () => {
+  const now = new Date('2026-12-09T00:00:00Z');
+  const seller = { feedbackPercentage: '99.5', feedbackScore: 900 };
+  const unnamed = { itemId: 'v1|lap1|0', title: 'ASUS TUF Gaming F15 i7-12700H 16GB 512GB 144Hz Laptop', price: { value: 1500 }, condition: 'New', seller, itemCreationDate: '2026-12-08', _rigwatchCategory: 'laptop' };
+  const office = { itemId: 'v1|lap2|0', title: 'HP 250 G9 i5 8GB 256GB Laptop', price: { value: 700 }, condition: 'New', seller, itemCreationDate: '2026-12-08', _rigwatchCategory: 'laptop' };
+  const picked = selectDetailCandidates([unnamed, office], {}, 5, now, { laptop: true });
+  assert.deepEqual(picked.items.map(x => x.itemId), ['v1|lap1|0']);
+  assert.equal(picked.secondChance, 1); assert.equal(picked.calls, 1);
+  assert.equal(selectDetailCandidates([unnamed], {}, 5, now).items.length, 0, 'the desktop pass never spends requests on laptops');
+});

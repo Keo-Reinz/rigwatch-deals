@@ -26,7 +26,7 @@ export function selectDetailCandidates(items, cache = {}, limit = 300, now = new
   const lowReasons = [...unclear, 'seller below threshold'];
   const lowRated = eligible.filter(x => x.result.excludeReasons.includes('seller below threshold') && x.result.excludeReasons.every(r => lowReasons.includes(r))
     && !x.result.gpu && !secondChance.includes(x.item)).map(x => x.item)
-    .sort((a, b) => { const g = laptop ? laptopGaming : desktopGaming; return Number(!g(a)) - Number(!g(b)) || newestFirst(a, b); }); // gaming-titled first
+    .sort((a, b) => { const g = laptop ? laptopGaming : desktopGaming; return Number(!g(a)) - Number(!g(b)) || Number(b.price?.value || 0) - Number(a.price?.value || 0); }); // dearest first: a missing card matters most there // gaming-titled first
   const ordered = [...kept, ...secondChance, ...lowRated];
   const selected = [];
   let calls = 0;

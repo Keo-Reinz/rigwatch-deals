@@ -86,18 +86,33 @@ function initRadar() {
   if ('IntersectionObserver' in window) new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(stage);
   function setRadius(value) { const radius = Math.max(0, Math.min(6, [25,50,100,250,500,1000,4000].indexOf(+value))); if (radius < 0) return; const sel = $('#radius'); if (sel) { sel.value = String(value); sel.dispatchEvent(new Event('change', { bubbles: true })); } }
   const ZOOM_STEPS = [25, 50, 100, 250, 500, 1000, 4000];
-  const zoomBy = dir => { const i = Math.max(0, ZOOM_STEPS.indexOf(+(window.rwNearbyState?.radius || 50))); setRadius(ZOOM_STEPS[Math.max(0, Math.min(6, i + dir))]); }; // dir -1 zooms in (smaller radius), +1 zooms out
+  // Deal radar zoom: 1x to 5x, centred on the middle where the best deals sit. Nearby mode zooms by changing the radius instead.
+  let zoom = 1;
+  const isNear = () => nearbyMode && !!window.rwNearbyState?.location;
+  function setZoom(value) {
+    zoom = Math.max(1, Math.min(5, value));
+    if (Math.abs(zoom - 1) < .04) zoom = 1;
+    const reset = $('#radarZoomReset'), out = $('#radarZoomOut'), inn = $('#radarZoomIn');
+    if (reset) { reset.hidden = zoom === 1; reset.textContent = zoom.toFixed(zoom < 2 ? 1 : 0).replace(/\.0$/, '') + '×'; }
+    if (out) out.disabled = zoom === 1; if (inn) inn.disabled = zoom === 5;
+    drawOnce();
+  }
+  const zoomBy = dir => {
+    if (isNear()) { const i = Math.max(0, ZOOM_STEPS.indexOf(+(window.rwNearbyState?.radius || 50))); setRadius(ZOOM_STEPS[Math.max(0, Math.min(6, i + dir))]); return; } // dir -1 zooms in
+    setZoom(dir < 0 ? zoom * 1.5 : zoom / 1.5);
+  };
+  $('#radarZoomReset')?.addEventListener('click', () => setZoom(1));
   $('#radarZoomIn')?.addEventListener('click', () => zoomBy(-1));
   $('#radarZoomOut')?.addEventListener('click', () => zoomBy(1));
   $('#radarMode')?.addEventListener('click', () => { nearbyMode = !nearbyMode; drawOnce(); });
   window.addEventListener('rw-location-change', () => { nearbyMode = !!window.rwNearbyState?.location; drawOnce(); });
   window.addEventListener('rw-radius-change', drawOnce);
   function drawOnce() { if (!reduced) return; frame(performance.now()); }
-  let pinchStart = null;
-  cv.addEventListener('touchstart', e => { if (e.touches.length === 2) pinchStart = Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY); }, { passive:true });
-  cv.addEventListener('touchmove', e => { if (pinchStart == null || e.touches.length !== 2) return; const next=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY); if (Math.abs(next-pinchStart)>32) { const steps=[25,50,100,250,500,1000,4000],i=steps.indexOf(+(window.rwNearbyState?.radius || 50)); setRadius(steps[Math.max(0,Math.min(6,i+(next>pinchStart?-1:1)))]); pinchStart=next; } }, { passive:true });
+  let pinchStart = null, pinchZoom = 1;
+  cv.addEventListener('touchstart', e => { if (e.touches.length === 2) pinchZoom = zoom, pinchStart = Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY); }, { passive:true });
+  cv.addEventListener('touchmove', e => { if (pinchStart == null || e.touches.length !== 2) return; const next=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY); if (!isNear()) { setZoom(pinchZoom * next / pinchStart); return; } if (Math.abs(next-pinchStart)>32) { const steps=[25,50,100,250,500,1000,4000],i=steps.indexOf(+(window.rwNearbyState?.radius || 50)); setRadius(steps[Math.max(0,Math.min(6,i+(next>pinchStart?-1:1)))]); pinchStart=next; } }, { passive:true });
   cv.addEventListener('touchend', () => { pinchStart=null; }, { passive:true });
-  stage.addEventListener('wheel', e => { if (e.ctrlKey || e.target === cv) { e.preventDefault(); const steps=[25,50,100,250,500,1000,4000],i=steps.indexOf(+(window.rwNearbyState?.radius || 50)); setRadius(steps[Math.max(0,Math.min(6,i+(e.deltaY<0?-1:1)))]); } }, { passive:false });
+  stage.addEventListener('wheel', e => { if (!isNear() && (e.ctrlKey || e.target === cv)) { e.preventDefault(); setZoom(zoom * (e.deltaY < 0 ? 1.15 : 1 / 1.15)); return; } if (e.ctrlKey || e.target === cv) { e.preventDefault(); const steps=[25,50,100,250,500,1000,4000],i=steps.indexOf(+(window.rwNearbyState?.radius || 50)); setRadius(steps[Math.max(0,Math.min(6,i+(e.deltaY<0?-1:1)))]); } }, { passive:false });
 
   const lockList = D.slice(0, 6);
   let lockDeal = lockList[0] || null, lockIdx = 0, pinned = false, lockHover = false, lockTimer = performance.now();
@@ -146,7 +161,7 @@ function initRadar() {
     if (near) {
       [0.25,0.5,0.75,1].forEach((part,k) => { const r=R*part; ctx.strokeStyle=k===3?'rgba(148,178,210,.3)':'rgba(148,178,210,.16)';ctx.setLineDash(k===3?[]:[2,5]);ctx.beginPath();ctx.arc(cx,cy,r,0,TAU);ctx.stroke();ctx.setLineDash([]);ctx.fillStyle='rgba(167,180,194,.7)';ctx.font='600 9px Cascadia Code, Consolas, monospace';const km=nearRadius*part, nice=km>=100?Math.round(km/10)*10:Math.round(km); ctx.fillText(nearRadius===4000&&k===3?'Australia':`${nice.toLocaleString('en-AU')} km`,cx+5,cy-r+11); });
     } else [[90, 'EXCELLENT'], [75, 'GOOD'], [60, 'FAIR'], [0, '']].forEach(([s, label]) => {
-      const r = (s ? radial(s) : 1) * R;
+      const r = (s ? radial(s) * zoom : 1) * R; if (s && r > R * .98) return;
       ctx.strokeStyle = s ? 'rgba(148,178,210,.16)' : 'rgba(148,178,210,.28)'; ctx.setLineDash(s ? [2, 5] : []); ctx.beginPath(); ctx.arc(cx, cy, r, 0, TAU); ctx.stroke();
       if (label) { ctx.setLineDash([]); ctx.fillStyle = 'rgba(167,180,194,.65)'; ctx.font = '600 9px Cascadia Code, Consolas, monospace'; ctx.fillText(s + ' ' + label, cx + 6, cy - r + 12); }
     });
@@ -193,7 +208,7 @@ function initRadar() {
         if (card.dataset.matches === 'false') { b.visible=false; continue; }
         const bearing = bearingRadar([near.location.lat,near.location.lon],b.d.ll), rr=Math.min(1,pointDistance/nearRadius)*R;
         x=cx+Math.sin(bearing)*rr; y=cy-Math.cos(bearing)*rr; b.visible=true; visibleCount++;
-      } else { x=cx+Math.cos(b.ang)*b.rr*R; y=cy+Math.sin(b.ang)*b.rr*R; b.visible=true; }
+      } else { const rz = b.rr * zoom; if (rz > 1.03) { b.visible=false; continue; } x=cx+Math.cos(b.ang)*rz*R; y=cy+Math.sin(b.ang)*rz*R; b.visible=true; visibleCount++; }
       b.x = x; b.y = y;
       let since = (sweep - b.ang) % TAU; if (since < 0) since += TAU;
       const glow = near || reduced ? .6 : Math.exp(-since * 1.5), dim = focusFam && focusFam !== b.f.g, s = score(b.d);
@@ -221,7 +236,7 @@ function initRadar() {
     ctx.fillStyle = '#3df5a7'; ctx.shadowColor = '#3df5a7'; ctx.shadowBlur = 14; ctx.beginPath(); ctx.arc(cx, cy, 3.5, 0, TAU); ctx.fill(); ctx.shadowBlur = 0;
     const deg = Math.round(((sweep + Math.PI / 2) % TAU + TAU) % TAU / TAU * 360);
     if (panel.classList.contains('is-map')) { /* the map owns the header */ } else if (near) { $('#radarTitle').textContent=`Nearby radar · ${nearRadius===4000?'Australia':nearRadius.toLocaleString('en-AU')+' km'} · ${visibleCount} PCs`; $('#radarSub').textContent=''; $('#radarNote').hidden=false; $('#radarNote').textContent=beyondCount?`${beyondCount} more PCs are beyond this radius. Zoom out to see them.`:'Showing all PCs with a clear location in range.'; $('#radarMode').hidden=false; $('#radarMode').textContent='Deal radar'; $('#radarZoomIn').hidden=false; $('#radarZoomOut').hidden=false; $('#radarZoomIn').disabled=nearRadius===25; $('#radarZoomOut').disabled=nearRadius===4000; $('#sweepRead').textContent=`${visibleCount} PCs nearby`; }
-    else { $('#radarTitle').textContent='Deal radar'; $('#radarSub').textContent='closer to the centre = better deal'; $('#radarNote').hidden=true; $('#radarMode').hidden=!window.rwNearbyState?.location; $('#radarMode').textContent='Nearby radar'; $('#radarZoomIn').hidden=true; $('#radarZoomOut').hidden=true; if (frameNo++ % 6 === 0) $('#sweepRead').textContent = `SWEEP ${String(deg).padStart(3, '0')}° · ${D.length} PCs`; }
+    else { $('#radarTitle').textContent='Deal radar'; $('#radarSub').textContent='closer to the centre = better deal'; $('#radarNote').hidden=true; $('#radarMode').hidden=!window.rwNearbyState?.location; $('#radarMode').textContent='Nearby radar'; if (frameNo++ % 6 === 0 || reduced) $('#sweepRead').textContent = `SWEEP ${String(deg).padStart(3, '0')}° · ${zoom > 1 ? visibleCount + ' of ' : ''}${D.length} PCs`; }
     if (!reduced) requestAnimationFrame(frame);
   }
   frame(start);
@@ -384,10 +399,6 @@ function initMotion(story) {
   // Filtering, tabs and "Show more" change the page height: re-measure every scroll trigger when they do.
   { let t; new ResizeObserver(() => { clearTimeout(t); t = setTimeout(() => ScrollTrigger.refresh(), 150); }).observe(document.querySelector('#main') || document.body); }
   gsap.to('#bigWord', { '--fill': '100%', duration: 1.6, ease: 'power2.inOut', scrollTrigger: { trigger: '.big-word', start: 'top 98%', once: true } });
-  if (matchMedia('(pointer:fine)').matches) $$('.magnet').forEach(button => {
-    button.addEventListener('pointermove', e => { const r = button.getBoundingClientRect(); gsap.to(button, { x: (e.clientX - r.left - r.width / 2) * .25, y: (e.clientY - r.top - r.height / 2) * .35, duration: .4, ease: 'power3.out' }); });
-    button.addEventListener('pointerleave', () => gsap.to(button, { x: 0, y: 0, duration: .7, ease: 'elastic.out(1,.4)' }));
-  });
   $$('.pick').forEach(el => {
     el.addEventListener('pointermove', e => {
       const r = el.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;

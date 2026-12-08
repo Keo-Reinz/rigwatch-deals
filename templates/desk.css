@@ -1496,3 +1496,28 @@ body:not(.is-map-page){background:transparent}
 .rp-head>span:first-child{white-space:normal;min-width:0;line-height:1.5}
 /* Touch targets at least 24px tall on phones. */
 @media (max-width:760px){.laptop-filters select{min-height:40px}.req-row summary a,.band-h,.prose li>a{display:inline-block;min-height:24px;padding:3px 0}.ctas{display:grid;grid-template-columns:1fr;gap:10px}.ctas .btn{justify-content:center}}
+
+/* Radar header and zoom, 9 Dec 2026 */
+.radar-panel .rp-head{display:block;padding:14px 18px 0 44px;letter-spacing:.08em}
+.rp-row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:36px}
+.rp-row b{font-size:12px;letter-spacing:.12em}
+.rp-views{position:static;flex:none}
+.rp-sub{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin-top:4px;font-size:10.5px;line-height:1.5;text-transform:uppercase}
+.rp-sub #radarSub{color:var(--text-3)}.rp-sub #radarSub:empty{display:none}
+.rp-sub em{font-style:normal;color:var(--text-2);margin-left:auto}
+.radar-panel.is-map .rp-sub em{display:none}
+.radar-zoom{display:inline-flex;align-items:center;gap:4px;margin-left:auto}.radar-zoom+em{margin-left:0}
+.radar-zoom button{width:30px;height:28px;border:1px solid var(--line-2);border-radius:10px;background:rgba(var(--ink),.72);backdrop-filter:blur(8px);color:var(--text);font:600 16px/1 var(--mono);cursor:pointer;display:grid;place-items:center}
+.radar-zoom button:hover:not(:disabled){border-color:rgba(61,245,167,.5);color:var(--accent)}
+.radar-zoom button:disabled{opacity:.35;cursor:default}
+.radar-zoom #radarZoomReset{font-size:11px;color:var(--accent)}
+.radar-zoom button[hidden]{display:none}
+.radar-stage canvas{touch-action:pan-y}
+.btn.magnet{transition:border-color .2s,background-color .2s,box-shadow .2s}
+.ctas .btn:hover{transform:none}
+.h1 .ln{padding-bottom:.2em;margin-bottom:-.2em}
+@media (max-width:760px){.radar-panel .rp-head{padding:14px 16px 0}.rp-sub{font-size:10px;letter-spacing:.06em}.rp-sub #radarSub{flex-basis:100%}.rp-sub em{margin-left:0}}
+/* Map page: the body clips overflow, so give it the full screen height or the phone menu is cut off under the map. */
+.is-map-page{min-height:100vh;min-height:100dvh}
+.radar-panel.is-map .radar-zoom{display:none}
+@media (max-width:760px){.radar-panel .rp-head{padding-left:26px}.radar-zoom{margin-left:0}.rp-sub em{margin-left:auto}}

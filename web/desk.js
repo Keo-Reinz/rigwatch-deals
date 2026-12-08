@@ -78,7 +78,7 @@ syncWatch();
 })();
 
 // Filters, sort, search
-const PAGE = 24;
+const PAGE = 25;
 const params = new URLSearchParams(location.search);
 var state = { budget: params.get('budget') || 'any', gpus: (params.get('gpu') || '').split(',').filter(Boolean), toggles: new Set((params.get('only') || '').split(',').filter(Boolean)), sort: params.get('sort') === 'nearest' && !get('rw-loc', null) ? 'score' : params.get('sort') || (get('rw-loc', null) ? 'nearest' : 'score'), vram: +params.get('vram') || 0, sec: ['used', 'nogpu', 'vague'].includes(params.get('sec')) ? params.get('sec') : 'full', band: params.get('band') || 'any', view: 'cards', q: params.get('q') || '', limit: PAGE, only: null, onlySet: null };
 if (!['full', 'used'].includes(state.sec) && state.sort === 'score') state.sort = 'price'; // unscored tabs list cheapest first
@@ -301,7 +301,7 @@ function pinTabs() {
 }
 async function openPanel(slug, t = 'overview', fromHash = false) {
   if (!backdrop) return false;
-  await loadDeals().catch(() => null); if (!dealsBySlug?.[slug]) await loadUsed(); const d = dealsBySlug?.[slug]; if (!d) return false;
+  await loadDeals().catch(() => null); if (!dealsBySlug?.[slug]) await loadUsed(); if (!dealsBySlug?.[slug]) await loadAll().catch(() => null); const d = dealsBySlug?.[slug]; if (!d) return false;
   if (!fromHash) opener = document.activeElement;
   current = d; tab = ['overview', 'parts', 'history'].includes(t) ? t : 'overview';
   renderPanel(); backdrop.hidden = false; document.body.classList.add('panel-open'); if (window.lenis) window.lenis.stop();
@@ -341,4 +341,24 @@ function fromHash() { const m = location.hash.match(/^#deal=([A-Za-z0-9-]+)(?:&t
 window.addEventListener('hashchange', fromHash); if (location.hash.startsWith('#deal=')) fromHash();
 
 // Laptop list filters stay on the page and only filter the generated laptop cards.
-(function laptopFilters(){const controls=$$('[data-laptop-filter]');if(!controls.length)return;const apply=()=>{const v=Object.fromEntries(controls.map(x=>[x.dataset.laptopFilter,x.value]));$$('#deal-grid [data-deal]').forEach(c=>{const price=+c.dataset.price,screen=+c.dataset.laptopScreen,ok=(!v.gpu||c.dataset.laptopGpu===v.gpu)&&(!v.price||price<=+v.price)&&(!v.screen||(v.screen==='15'?screen>0&&screen<=15:screen>=16))&&(!v.condition||c.dataset.laptopCondition===v.condition);c.hidden=!ok;});};controls.forEach(x=>x.addEventListener('change',apply));})();
+// List pages show 25 cards at a time; "Show 25 more" adds the next 25 of the cards that pass the laptop filters.
+(function listPager() {
+  const more = $('[data-list-more]'), controls = $$('[data-laptop-filter]'), grid = $('#deal-grid');
+  if (isHome || !grid || (!more && !controls.length)) return;
+  const step = +(more?.dataset.page || 25); let limit = step;
+  const cards = $$('[data-deal]', grid);
+  const passes = c => {
+    if (!controls.length) return true;
+    const v = Object.fromEntries(controls.map(x => [x.dataset.laptopFilter, x.value])), price = +c.dataset.price, screen = +c.dataset.laptopScreen;
+    return (!v.gpu || c.dataset.laptopGpu === v.gpu) && (!v.price || price <= +v.price) && (!v.screen || (v.screen === '15' ? screen > 0 && screen <= 15 : screen >= 16)) && (!v.condition || c.dataset.laptopCondition === v.condition);
+  };
+  const show = () => {
+    let matched = 0, shown = 0;
+    for (const c of cards) { const ok = passes(c); if (ok) matched++; const vis = ok && shown < limit; if (vis) shown++; c.hidden = !vis; }
+    if (more) { more.hidden = matched <= limit; const n = $('[data-list-count]', more); if (n) n.textContent = `${shown} of ${matched} shown`; const b = $('[data-list-more-btn]', more); if (b) b.textContent = `Show ${Math.min(step, matched - shown)} more`; }
+    reveal();
+  };
+  more?.addEventListener('click', e => { if (!e.target.closest('[data-list-more-btn]')) return; limit += step; show(); });
+  controls.forEach(x => x.addEventListener('change', () => { limit = step; show(); }));
+  show();
+})();

@@ -87,7 +87,9 @@ export async function fetchEbayItems({ fixture = !process.env.EBAY_CLIENT_ID || 
     items.push(...page.map(item => ({ ...item, _rigwatchCategory: 'laptop', itemLocation: cleanItemLocation(item.itemLocation) })));
   }
   console.log(`eBay search totals: ${JSON.stringify(totals)}; desktop calls ${laptopStart}; laptop calls ${budget.used - laptopStart}`);
-  return [...new Map(items.map(item => [item.itemId, item])).values()];
+  // Keep the first copy of each listing: a desktop found by both searches stays a desktop.
+  const byId = new Map(); for (const item of items) if (!byId.has(item.itemId)) byId.set(item.itemId, item);
+  return [...byId.values()];
 }
 
 const cleanItemLocation = value => value && ({ city: String(value.city || ''), stateOrProvince: String(value.stateOrProvince || ''), postalCode: String(value.postalCode || ''), country: String(value.country || '') });

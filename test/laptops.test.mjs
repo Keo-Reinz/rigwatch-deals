@@ -68,3 +68,10 @@ test('fixture laptops render the laptop list and same-chip Specs panel', () => {
   assert.match(html, /Gaming laptops/);
   assert.ok(deals.every(x => x.sec === 'laptop'));
 });
+test('a desktop listed in the laptop category is treated as a desktop', () => {
+  const base = laptopFixture.itemSummaries[0];
+  const desk = normaliseItem({ ...base, title: 'G5 Intel i5 14600K GeForce RTX 5060 Ti 16G Gaming PC 60698', _rigwatchCategory: 'laptop' }, new Date());
+  assert.notEqual(desk.section, 'laptop');
+  const lap = normaliseItem({ ...base, _rigwatchCategory: 'laptop' }, new Date());
+  assert.equal(lap.section, 'laptop');
+});

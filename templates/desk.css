@@ -1481,6 +1481,7 @@ body:not(.is-map-page){background:transparent}
   .grid>.deal-card{display:grid;grid-template-rows:subgrid;grid-row:span 10;row-gap:0;align-content:start}
   .grid>.deal-card>.card-body{display:grid;grid-template-rows:subgrid;grid-row:span 9;row-gap:10px;align-content:start}
   .grid>.deal-card>.card-body>*{min-width:0;margin-top:0;margin-bottom:0}
+  .grid>.deal-card>.card-body>*{align-self:start}
   .grid>.deal-card>.card-body>.q-chip{justify-self:start;align-self:start}
   .grid>.deal-card>.card-body>.price-row{align-self:start}
   .grid>.deal-card>.card-body>.vpk{align-self:center}

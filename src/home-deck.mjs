@@ -11,7 +11,9 @@ const PARTS = [
 ];
 const score = d => d.rs?.[0] ?? d.sc ?? 0;
 const storageName = d => d.storage ?? (['NSW','VIC','QLD','WA','SA','TAS','ACT','NT'].includes(d.st) ? '' : d.st || '');
-const band = d => d.rs?.[1] || 'Skip';
+const band = d => d.rs?.[1] || (d.sec === 'laptop' ? (score(d) >= 85 ? 'Excellent' : score(d) >= 70 ? 'Good' : score(d) >= 55 ? 'Fair' : 'Skip') : 'Skip');
+// Cards shown before "Show more" on the home page and every list page.
+export const PAGE = 25;
 const BAND = { Excellent: '#3df5a7', Good: '#4cc9ff', Fair: '#ffb547', Skip: '#6d7d90' };
 const bandC = d => BAND[band(d)] || BAND.Skip;
 const median = xs => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[s.length >> 1] : 0; };
@@ -63,14 +65,16 @@ function pickCards(deals) {
   </article>`).join('');
 }
 
-function card(d, index, maxVpk) {
+export function card(d, index, maxVpk) {
   const gc = gpuColour(d.g), bc = bandC(d), s = score(d);
   const qualityClass = /weak|bad/i.test(d.qs || '') ? 'weak' : /good|solid|no weak/i.test(d.qs || '') ? 'good' : '';
   const warns = (d.flags || []).filter(f => f[0] === 'warn' || f[0] === 'bad').length;
   const goods = (d.q || []).filter(x => x[1] === 'good').length + Number(d.known) + Number(d.win);
   const signs = `${goods ? `<span class="g">✓ ${goods} good sign${goods === 1 ? '' : 's'}</span>` : ''}${warns ? `<span class="w">! ${warns} warning${warns === 1 ? '' : 's'}</span>` : ''}${!goods && !warns ? 'No warnings' : ''}`;
-  const hidden = index >= 24 ? ' hidden' : '';
-  return `<article class="card deal-card" data-deal${d.sec ? ` data-sec="${d.sec}"` : ''} data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-vsdiy="${d.vsDiy ?? ''}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="${s}" data-band="${esc(band(d))}" data-perf="${d.gp || 0}" data-vpk="${d.vpk || 0}" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}" style="--gpu:${gc};--bc:${bc};--s:${s};--d:${(index % 24 * .035).toFixed(3)}s"${hidden}>
+  const hidden = index >= PAGE ? ' hidden' : '';
+  const laptop = d.sec === 'laptop';
+  const screen = laptop ? [d.screenInches ? `${d.screenInches}″` : '', d.refreshHz ? `${d.refreshHz} Hz` : '', d.resolution || ''].filter(Boolean).join(' · ') : '';
+  return `<article class="card deal-card" data-deal${d.sec ? ` data-sec="${d.sec}"` : ''} data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-vsdiy="${d.vsDiy ?? ''}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="${s}" data-band="${esc(band(d))}" data-perf="${d.gp || 0}" data-vpk="${d.vpk || 0}" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}"${laptop ? ` data-laptop-gpu="${esc(d.g)}" data-laptop-screen="${d.screenInches || ''}" data-laptop-condition="${d.laptopUsed ? 'used' : 'new'}"` : ''} style="--gpu:${gc};--bc:${bc};--s:${s};--d:${(index % PAGE * .035).toFixed(3)}s"${hidden}>
     <div class="card-media">${safePhoto(d)}<span class="scan"></span>
       <span class="seller-tag ${d.known ? 'known' : ''}">${icon('tag', 11)}${esc(d.seller || 'eBay seller')}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : ''}
       <span class="ring" aria-label="Rigwatch Score ${s} out of 100"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="bg" cx="28" cy="28" r="23"/><circle class="fg" cx="28" cy="28" r="23" pathLength="100"/></svg><b>${s}</b></span>
@@ -81,8 +85,8 @@ function card(d, index, maxVpk) {
       <div class="card-title"><h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small></div>
       <div class="price-row"><b class="price">${money(d.p)}</b>${condBadge(d)}${underTag(d)}</div>
       ${diyLine(d) || '<p class="diy-comparison is-empty" aria-hidden="true"></p>'}
-      ${d.rs?.[6] ? `<p class="reason">${esc(d.rs[6])}</p>` : '<p class="reason is-empty" aria-hidden="true"></p>'}
-      <span class="q-chip ${qualityClass}">${icon('shield', 12)}${esc(`${d.statedParts ?? 0} of 8 parts stated`)}${d.qs ? ` · ${esc(d.qs)}` : ''}</span>
+      ${d.rs?.[6] ? `<p class="reason">${esc(d.rs[6])}</p>` : laptop && d.med ? `<p class="reason">Scored against other ${esc(d.g.replace(/ Laptop GPU$/, ''))} laptops${d.peers ? `` : ''}.</p>` : '<p class="reason is-empty" aria-hidden="true"></p>'}
+      ${laptop ? `<span class="q-chip">${icon('gpu', 12)}${esc(screen ? `Laptop · ${screen}` : 'Laptop · screen not stated')}${d.laptopUsed ? ' · used' : ''}</span>` : `<span class="q-chip ${qualityClass}">${icon('shield', 12)}${esc(`${d.statedParts ?? 0} of 8 parts stated`)}${d.qs ? ` · ${esc(d.qs)}` : ''}</span>`}
       <div class="spec-lines">
         <div class="spec-line">${icon('gpu', 15, ` style="color:${gc}"`)}<span>${esc(d.g)}${d.vr ? `<small>${d.vr} GB</small>` : ''}</span>${meter(d.gp, gc)}</div>
         <div class="spec-line">${icon('cpu', 15)}<span class="${d.c ? '' : 'miss'}">${esc(d.c || 'Processor not stated')}</span>${meter(d.cp, '#3df5a7')}</div>
@@ -90,7 +94,8 @@ function card(d, index, maxVpk) {
       <div class="chips">
         <span class="chip ${d.ram ? '' : 'miss'}">${icon('ram', 12)}${esc(d.ram || 'Memory not stated')}</span>
         <span class="chip ${storageName(d) ? '' : 'miss'}">${icon('disk', 12)}${esc(storageName(d) || 'Storage not stated')}</span>
-        ${d.psu ? `<span class="chip">${icon('bolt', 12)}${esc(d.psu)}</span>` : ''}
+        ${d.psu && !laptop ? `<span class="chip">${icon('bolt', 12)}${esc(d.psu)}</span>` : ''}
+        ${laptop && d.weightKg ? `<span class="chip">${d.weightKg} kg</span>` : ''}
         ${d.diy ? `<span class="chip">${money(d.diy)} in parts</span>` : ''}
       </div>
       <div class="vpk"><div class="bar"><i style="--w:${Math.min(100, (+d.vpk || 0) / maxVpk * 100).toFixed(1)}"></i></div><span><b>${(+d.vpk || 0).toFixed(1)}</b> speed / $1k</span></div>
@@ -305,7 +310,7 @@ export function homeDeck(deals, summary, base, extras = [], tickerMarkup) {
   const usedList = extras.filter(d => d.sec === 'used').sort((a, b) => score(b) - score(a) || a.p - b.p);
   const extraList = extras.filter(d => d.sec !== 'used').sort((a, b) => a.p - b.p);
   const maxUsedVpk = Math.max(1, ...usedList.map(d => +d.vpk || 0));
-  const cards = ordered.map((d, i) => card(d, i, maxVpk)).join('') + usedList.map(d => card(d, 24, maxUsedVpk)).join('') + extraList.map(extraCard).join('');
+  const cards = ordered.map((d, i) => card(d, i, maxVpk)).join('') + usedList.map(d => card(d, PAGE, maxUsedVpk)).join('') + extraList.map(extraCard).join('');
   const nNoGpu = extras.filter(d => d.sec === 'nogpu').length, nVague = extras.filter(d => d.sec === 'vague').length;
   const secTabs = `<div class="sec-tabs" id="secTabs" role="group" aria-label="Which PCs to show"><button type="button" data-sec-tab="full" aria-pressed="true"><b>Full specs</b><small>${ordered.length}</small><em>Every part named and scored</em></button><button type="button" data-sec-tab="used" aria-pressed="false"><b>Used &amp; refurbished</b><small>${usedList.length}</small><em>Scored against other used PCs</em></button><button type="button" data-sec-tab="nogpu" aria-pressed="false"><b>No graphics card</b><small>${nNoGpu}</small><em>Built-in graphics or bring your own card</em></button><button type="button" data-sec-tab="vague" aria-pressed="false"><b>Vague specs</b><small>${nVague}</small><em>Graphics card or processor model not named</em></button></div>
   <p class="sec-note small muted" id="secNote" hidden></p>`;
@@ -345,10 +350,10 @@ ${topHeader({ refreshedAt: summary.refreshedAt, ticker, home: true })}
   </div>
   <nav class="state-chips" id="stateChips" aria-label="Filter by state"></nav><p class="small muted" id="unknownLocationNote" hidden></p><section class="since" data-since hidden aria-live="polite"></section>
   ${gpuList}
-  <div class="result-line"><span><b data-shown>${Math.min(24, ordered.length)}</b> of <span data-total>${ordered.length}</span> PCs</span><span>Prices include delivery. Scores update every 30 minutes.</span></div>
+  <div class="result-line"><span><b data-shown>${Math.min(PAGE, ordered.length)}</b> of <span data-total>${ordered.length}</span> PCs</span><span>Prices include delivery. Scores update every 30 minutes.</span></div>
   <div id="results"><div class="grid" id="deal-grid">${cards}</div><div class="table-wrap catalog-table" data-catalog-table hidden><table class="tbl"><thead><tr><th>PC</th><th>Score</th><th>Graphics</th><th>Processor</th><th>Memory</th><th>Storage</th><th>Compared with building</th><th>Price</th></tr></thead><tbody>${tableRows}</tbody></table></div></div>
   <p class="empty" data-empty hidden><span data-empty-hint></span> No PCs match these filters. <button type="button" class="link-btn" data-reset-inline>Reset filters</button></p><div id="nearEmpty" class="empty nearby-empty" hidden></div>
-  <div class="more-row" id="moreRow"><button type="button" class="btn" data-more>Show more PCs</button><div class="more-bar"><i></i></div><small>${Math.min(24, ordered.length)} of ${ordered.length} shown</small></div>
+  <div class="more-row" id="moreRow"><button type="button" class="btn" data-more>Show more PCs</button><div class="more-bar"><i></i></div><small>${Math.min(PAGE, ordered.length)} of ${ordered.length} shown</small></div>
 </section>
 <section id="board" class="wrap sec"><div class="sec-head"><div><div class="kicker reveal">03 <em>/ Speed for the money</em></div><h2 class="h2 reveal">Most frames <span class="dim">per dollar.</span></h2><p class="sub reveal">Our speed estimate for each PC, divided by its price. Then what every graphics card is going for today.</p></div></div>
   <div class="board-grid"><div class="panel reveal" id="lbPanel"><div class="panel-h"><b>Value leaderboard</b><span>speed per $1,000</span></div><div id="lb">${lead}</div></div>

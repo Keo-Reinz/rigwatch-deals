@@ -14,7 +14,9 @@ export function normaliseItem(item, now = new Date()) {
   const parsed = parseSpecs({ ...item, facts });
   const title = item.title || '';
   const details = `${title} ${(item.itemSpecifics || []).map(s => `${s.name} ${s.value}`).join(' ')}`;
-  const isLaptop = item._rigwatchCategory === 'laptop';
+  // Some sellers list desktops in eBay's laptop category ("G5 Intel i5 14600K GeForce RTX 5060 Gaming PC"): treat those as desktops.
+  const desktopTitle = /\b(?:gaming\s*(?:pc|computer|desktop)|desktop|tower|mini\s*pc|pc\s*case|all[-\s]?in[-\s]?one)\b/i.test(title) && !/\b(?:laptop|notebook)\b/i.test(title);
+  const isLaptop = item._rigwatchCategory === 'laptop' && !desktopTitle;
   const laptopGpu = isLaptop ? findLaptopGpu(details) : null;
   const namedGpu = parsed.gpu?.name || GPU_PATTERNS.find(([, pattern]) => pattern.test(details))?.[0] || null;
   // "Integrated graphics", "UHD", "Radeon 780M" and the like are built into the processor: not a graphics card.

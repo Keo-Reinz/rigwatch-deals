@@ -132,7 +132,7 @@ test('v6 home build includes compact deal data and server-rendered sections and 
   const renderedCards = [...html.matchAll(/<article\b[^>]*\bdata-deal(?:\s|=)[^>]*>/g)].map(([tag]) => tag);
   const usedDesk = JSON.parse(await fs.readFile('dist/desk-used.json', 'utf8'));
   assert.equal(renderedCards.length, desk.filter(d => d.sec !== 'laptop').length + usedDesk.length, 'every compact desktop deal remains in the home HTML (laptops have their own pages)');
-  assert.ok(renderedCards.filter(tag => !/\shidden(?:\s|=|>)/.test(tag)).length <= 24, 'at most 24 cards are initially visible');
+  assert.ok(renderedCards.filter(tag => !/\shidden(?:\s|=|>)/.test(tag)).length <= 25, 'at most 25 cards are initially visible');
   assert.ok(renderedCards.some(tag => /\shidden(?:\s|=|>)/.test(tag)), 'cards after the first page are server-rendered hidden');
   assert.ok(await fs.stat('dist/vendor/gsap.min.js'));
   assert.ok(await fs.stat('dist/vendor/ScrollTrigger.min.js'));

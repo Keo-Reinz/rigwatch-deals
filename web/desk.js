@@ -289,7 +289,7 @@ const backdrop = $('[data-panel]'), drawer = $('.bd-drawer');
 let opener = null, current = null, tab = 'overview';
 function renderPanel() {
   const d = current; if (!d) return;
-  $('[data-bd-seller]').textContent = `${d.seller} · eBay Australia${d.sellerCount ? ` · ${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings` : ''}`; $('[data-bd-title]').textContent = d.t; $('[data-bd-page]').href = `/deal/${d.slug}/`;
+  $('[data-bd-seller]').textContent = `${d.seller} · ${d.rt ? 'Australian retailer' : 'eBay Australia'}${d.sellerCount ? ` · ${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings` : ''}`; $('[data-bd-title]').textContent = d.t; $('[data-bd-page]').href = `/deal/${d.slug}/`;
   $('[data-bd-body]').innerHTML = breakdown(d, { byId: dealsById }, { mode: 'panel', tab });
   syncWatch(); reveal();
   pinTabs(); requestAnimationFrame(pinTabs);
@@ -313,7 +313,7 @@ window.rwOpenDeal = slug => openPanel(slug);
 // Every listing (desktops, used, laptops) for the watch list and compare pages.
 let loadingAll = null;
 function loadAll() {
-  return loadingAll ||= Promise.all([loadDeals(), loadUsed(), fetch('/desk-laptops.json').then(r => r.ok ? r.json() : []).catch(() => [])])
+  return loadingAll ||= Promise.all([loadDeals(), loadUsed(), fetch('/desk-laptops.json').then(r => r.ok ? r.json() : []).catch(() => []), document.querySelector('a[href="/retailers/"]') ? fetch('/desk-retail.json').then(r => r.ok ? r.json() : []).catch(() => []) : []])
     .then(([deals, used, laptops]) => { for (const d of laptops) { dealsById[d.id] = d; dealsBySlug[d.slug] = d; } return [...deals, ...used, ...laptops]; });
 }
 if ($('[data-shortlist]')) import('./shortlist.js').then(m => m.init({ watches, saveWatches: () => { set('rw-watch', watches); syncWatch(); }, sync: syncWatch, toast, loadAll, copy }));

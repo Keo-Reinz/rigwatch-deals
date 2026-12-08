@@ -26,7 +26,7 @@ function gpuColour(g) {
   return SPARE[h % SPARE.length];
 }
 function safeImage(d, width = 600, height = 380) {
-  if (!d?.img || !String(d.img).startsWith('https://i.ebayimg.com/')) return '';
+  if (!d?.img || !(String(d.img).startsWith('https://i.ebayimg.com/') || (d.rt && String(d.img).startsWith('https://')))) return '';
   return `<img src="${esc(d.img)}" alt="${esc(d.t)}" width="${width}" height="${height}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
 }
 

@@ -17,7 +17,7 @@ export const PAGE = 25;
 const BAND = { Excellent: '#3df5a7', Good: '#4cc9ff', Fair: '#ffb547', Skip: '#6d7d90' };
 const bandC = d => BAND[band(d)] || BAND.Skip;
 const median = xs => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[s.length >> 1] : 0; };
-const safePhoto = d => d.img && String(d.img).startsWith('https://i.ebayimg.com/') ? photo(d, 600, 380) : photo({ ...d, img: null });
+const safePhoto = d => d.img && (String(d.img).startsWith('https://i.ebayimg.com/') || (d.rt && String(d.img).startsWith('https://'))) ? photo(d, 600, 380) : photo({ ...d, img: null });
 const underTag = d => {
   if (!d.med) return '';
   const gap = d.med - d.p;
@@ -99,7 +99,7 @@ export function card(d, index, maxVpk) {
         ${d.diy ? `<span class="chip">${money(d.diy)} in parts</span>` : ''}
       </div>
       <div class="vpk"><div class="bar"><i style="--w:${Math.min(100, (+d.vpk || 0) / maxVpk * 100).toFixed(1)}"></i></div><span><b>${(+d.vpk || 0).toFixed(1)}</b> speed / $1k</span></div>
-      <div class="card-foot"><span class="signs">${signs}</span><a class="bd-btn" href="${dealHref(d)}" data-open="${esc(d.slug)}">Full breakdown</a><a class="icon-btn" href="${esc(d.url || '#')}" target="_blank" rel="${REL}" aria-label="View on eBay">${icon('out', 15)}</a></div>
+      <div class="card-foot"><span class="signs">${signs}</span><a class="bd-btn" href="${dealHref(d)}" data-open="${esc(d.slug)}">Full breakdown</a><a class="icon-btn" href="${esc(d.url || '#')}" target="_blank" rel="${REL}" aria-label="${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'}">${icon('out', 15)}</a></div>
     </div>
   </article>`;
 }
@@ -114,7 +114,7 @@ function leaderboard(deals) {
   const max = list[0]?.vpk || 1;
   return list.map((d, i) => `<div class="lb-row" data-open="${esc(d.slug)}" style="--c:${gpuColour(d.g)}">
     <span class="lb-rank">${String(i + 1).padStart(2, '0')}</span>
-    <span class="lb-ph">${d.img && String(d.img).startsWith('https://i.ebayimg.com/') ? `<img src="${esc(d.img)}" alt="${esc(d.t)}" width="46" height="38" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '<svg class="case-art" viewBox="0 0 300 190" aria-hidden="true"><use href="#case-art"/></svg>'}</span>
+    <span class="lb-ph">${d.img && (String(d.img).startsWith('https://i.ebayimg.com/') || (d.rt && String(d.img).startsWith('https://'))) ? `<img src="${esc(d.img)}" alt="${esc(d.t)}" width="46" height="38" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '<svg class="case-art" viewBox="0 0 300 190" aria-hidden="true"><use href="#case-art"/></svg>'}</span>
     <div class="lb-t"><p>${esc(d.t)}</p><div class="lb-bar"><i style="--w:${(d.vpk / max * 100).toFixed(1)}%;--dl:${(i * .08).toFixed(2)}s"></i></div></div>
     <div class="lb-v"><b>${(+d.vpk).toFixed(1)}</b><span>${money(d.p)} · <span class="gpu-tag" style="--c:${gpuColour(d.g)}">${esc(d.g.replace(/^RTX /, ''))}</span></span></div>
   </div>`).join('');
@@ -255,7 +255,7 @@ const BUILT_IN = {
 function extraCard(d) {
   const nog = d.sec === 'nogpu', colour = nog ? '#94a3b8' : '#ffb547';
   const tip = nog ? BUILT_IN[d.igTier] || BUILT_IN.basic : `${d.miss?.length ? `Not stated: ${d.miss.join(', ')}. ` : ''}Ask the seller for the exact parts before you buy.`;
-  const postage = d.ship === 0 ? 'free postage' : d.ship ? `+ ${money(d.ship)} postage` : 'postage shown on eBay';
+  const postage = d.ship === 0 ? 'free postage' : d.ship ? `+ ${money(d.ship)} postage` : (d.rt ? `postage shown at ${esc(d.rt)}` : 'postage shown on eBay');
   return `<article class="card deal-card is-extra" data-deal data-sec="${d.sec}" data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="0" data-band="" data-perf="${d.gp || 0}" data-vpk="0" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}" style="--gpu:${colour};--bc:${colour}" hidden>
     <div class="card-media">${safePhoto(d)}
       <span class="seller-tag ${d.known ? 'known' : ''}">${icon('tag', 11)}${esc(d.seller || 'eBay seller')}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : ''}
@@ -274,7 +274,7 @@ function extraCard(d) {
         <span class="chip ${d.ram ? '' : 'miss'}">${icon('ram', 12)}${esc(d.ram || 'Memory not stated')}</span>
         <span class="chip ${storageName(d) ? '' : 'miss'}">${icon('disk', 12)}${esc(storageName(d) || 'Storage not stated')}</span>
       </div>
-      <div class="card-foot"><span class="signs">Not scored</span><a class="bd-btn" href="${dealHref(d)}" data-open="${esc(d.slug)}">Details</a><a class="icon-btn" href="${esc(d.url || '#')}" target="_blank" rel="${REL}" aria-label="View on eBay">${icon('out', 15)}</a></div>
+      <div class="card-foot"><span class="signs">Not scored</span><a class="bd-btn" href="${dealHref(d)}" data-open="${esc(d.slug)}">Details</a><a class="icon-btn" href="${esc(d.url || '#')}" target="_blank" rel="${REL}" aria-label="${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'}">${icon('out', 15)}</a></div>
     </div>
   </article>`;
 }

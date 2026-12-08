@@ -80,7 +80,7 @@ function watchRow({ id, w, d, change }) {
 <div class="sl-trend">${spark(d.hist)}${low}</div>
 <div class="sl-target"><label>${icon('bell', 14)}Target price <span class="sl-input"><span>$</span><input type="number" inputmode="numeric" min="1" step="10" placeholder="${Math.round(d.p * .9 / 10) * 10}" value="${w.target || ''}" data-target="${esc(id)}" aria-label="Target price for ${esc(d.t)}"></span></label>${hit ? `<span class="sl-hit">${icon('check', 14)}At or under your target</span>` : gap > 0 ? `<span class="muted small">${money(gap)} to go</span>` : ''}</div></div>
 <div class="sl-side">${ring(scoreOf(d), 58)}<span class="band-badge band-${esc(bandOf(d).toLowerCase())}">${esc(bandOf(d) || 'Unrated')}</span>
-<div class="sl-actions"><a class="btn btn-ghost" href="${dealHref(d)}" data-open="${esc(d.slug)}">Breakdown</a><a class="btn btn-accent" href="${esc(d.url)}" target="_blank" rel="${REL}">View on eBay ${icon('out', 13)}</a>
+<div class="sl-actions"><a class="btn btn-ghost" href="${dealHref(d)}" data-open="${esc(d.slug)}">Breakdown</a><a class="btn btn-accent" href="${esc(d.url)}" target="_blank" rel="${REL}">${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'} ${icon('out', 13)}</a>
 <button class="btn btn-ghost" type="button" data-compare="${esc(id)}" aria-pressed="false"><span data-compare-label>Compare</span></button><button class="btn btn-ghost sl-remove" type="button" data-watch="${esc(id)}" aria-pressed="true" aria-label="Stop watching ${esc(d.t)}">${icon('x', 13)}<span>Remove</span></button></div></div>
 </article>`;
 }

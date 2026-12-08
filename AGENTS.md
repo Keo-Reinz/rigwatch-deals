@@ -6,7 +6,7 @@ Public static deals site for prebuilt gaming PCs in Australia, earning through a
 
 - Data only from official APIs or affiliate feeds. Never scrape retailer sites for this site. Don't read from or change the Rigwatch app's repository or data (reading its code for reference is fine).
 - No secrets, personal names, paths or emails in the repo. Keys come from environment variables. Fixture mode must always build.
-- No cookies, analytics or third-party requests from pages except listing photos from `https://i.ebayimg.com/` with lazy loading, async decoding, no referrer, explicit dimensions and title-based alt text. Affiliate links use `rel="sponsored nofollow noopener"`. The disclosure stays visible.
+- No cookies, analytics or third-party requests from pages except listing photos from `https://i.ebayimg.com/` and, on store listings only, photos from the image hosts named for that store in `config/stores.json` (the CSP allows those hosts only once a store has listings) with lazy loading, async decoding, no referrer, explicit dimensions and title-based alt text. Affiliate links use `rel="sponsored nofollow noopener"`. The disclosure stays visible.
 - Commits use increasing three-digit numbers (`001 Description`). Work on branches when Codex builds. Claude merges to `main` and deploys.
 
 ## Checks

@@ -8,6 +8,7 @@ import { compactDeals, compactExtras, deskSummary, hiddenLowRam } from './desk-d
 import { homeDesk, dealDesk, listDesk, boxingDayDesk, checkPage, shortlistPage } from './desk-page.mjs';
 import { mapPage } from './map-page.mjs';
 import { setTopBar, BUILD } from './shell.mjs';
+import { scoreRetail } from './refresh-retail.mjs';
 import { ticker as tickerMarkup } from './desk-page.mjs';
 import { page, homePage, gpuPage, budgetPage, calculators, aboutPage, privacyPage, notFoundPage, dealCard, dealSlug, esc } from './render.mjs';
 import { buildGamePages, gamePageUrls, gamesHub } from './game-pages.mjs';
@@ -50,7 +51,17 @@ const deals = compactDeals(data.items, places), laptops = comingSoon ? [] : comp
 summary.hidden = hiddenLowRam(data.items);
 const extras = comingSoon ? [] : compactExtras(data.items, places);
 const used = comingSoon ? [] : compactDeals(data.items, places, 'used');
-setTopBar({ refreshedAt: data.refreshedAt, ticker: comingSoon ? '' : tickerMarkup(deals, summary, Object.fromEntries(deals.map(d => [d.id, d]))) });
+// Store listings (affiliate product feeds) go on their own Retailers tab, scored against the eBay PCs. No listings, no tab.
+const storeConfig = (await readJson('config/stores.json')).stores;
+const retailData = comingSoon ? null : await readJson(process.env.RETAIL_FILE || 'data/retail.json').catch(() => null);
+const retailScored = retailData?.items?.length ? scoreRetail(retailData.items, data.items, historyForBuild, new Date(data.refreshedAt || Date.now()), livePrices) : [];
+const retail = [...compactDeals(retailScored, places), ...compactDeals(retailScored, places, 'laptop')].filter(d => d.url).map(d => ({ ...d, rt: d.seller }));
+// eBay breakdowns: the best new PC with the same graphics card at a store, within about 25% of the eBay price.
+for (const d of [...deals, ...laptops]) {
+  const alt = retail.filter(r => r.g === d.g && (r.sec === 'laptop') === (d.sec === 'laptop') && Math.abs(r.p - d.p) <= d.p * 0.25).sort((a, b) => b.sc - a.sc || a.p - b.p)[0];
+  if (alt) d.alt = { t: alt.t.slice(0, 120), p: alt.p, sc: alt.sc, url: alt.url, rt: alt.rt, slug: alt.slug };
+}
+setTopBar({ retailers: retail.length > 0, refreshedAt: data.refreshedAt, ticker: comingSoon ? '' : tickerMarkup(deals, summary, Object.fromEntries(deals.map(d => [d.id, d]))) });
 summary.extras = { used: used.length, nogpu: extras.filter(d => d.sec === 'nogpu').length, vague: extras.filter(d => d.sec === 'vague').length };
 const month = new Date(data.refreshedAt || Date.now()).toLocaleDateString('en-AU', { month: 'long', year: 'numeric', timeZone: 'Australia/Sydney' });
 tiers = Object.keys(summary.tiers);
@@ -78,6 +89,7 @@ await write('desk.json', JSON.stringify([...deals, ...extras, ...laptops]));
 await write('desk-laptops.json', JSON.stringify(laptops));
 // Used and refurbished PCs load separately, only when one of them is opened.
 await write('desk-used.json', JSON.stringify(used));
+if (retail.length) await write('desk-retail.json', JSON.stringify(retail));
 await write('index.html', comingSoon
   ? page('Australian gaming PC deals', '<h1>Australian gaming PC deals</h1><p>Live deals from Australian stores on eBay are being switched on. Check back soon.</p><p>In the meantime, try the <a href="/calculators/psu/">PSU wattage estimator</a> or the <a href="/calculators/monitor/">monitor pixel density calculator</a>.</p>', siteConfig.siteUrl, '/')
   : homeDesk(deals, summary, siteConfig.siteUrl, [...used, ...extras]));
@@ -108,6 +120,11 @@ await write('about/index.html', page('About Rigwatch Deals', aboutPage, siteConf
 await write('privacy/index.html', page('Privacy', privacyPage, siteConfig.siteUrl, '/privacy/', "Rigwatch Deals uses no accounts, cookies or analytics. What stays in your browser and what eBay sees."));
 for (const d of [...deals, ...laptops]) await write(`deal/${d.slug}/index.html`, dealDesk(d, deals, summary, siteConfig.siteUrl));
 // Pages for the other two tabs exist so links and shares work, but stay out of the sitemap.
+if (retail.length) {
+  const names = [...new Set(retail.map(d => d.rt))].join(' and ');
+  await write('retailers/index.html', listDesk({ title: 'Gaming PCs from Australian retailers', heading: 'From Australian retailers', label: 'gaming PC from a retailer', source: 'Australian retailers', intro: `New gaming PCs and laptops straight from ${names}, scored on the same scale as the eBay PCs and checked every 30 minutes.`, list: retail, deals: retail, summary, base: siteConfig.siteUrl, path: '/retailers/' }));
+  for (const d of retail) await write(`deal/${d.slug}/index.html`, dealDesk(d, retail, summary, siteConfig.siteUrl));
+}
 for (const d of [...used, ...extras]) await write(`deal/${d.slug}/index.html`, dealDesk(d, deals, summary, siteConfig.siteUrl));
 const guideBody='<h1>Find me a PC</h1><p>Choose a budget, games or genres, and screen target. Get three picks with downsides.</p><label>Budget <input id="guide-budget" type="number" value="2500"></label><label>Resolution <select id="guide-resolution"><option>1080p</option><option selected>1440p</option><option>4K</option></select></label><label>Refresh rate <select id="guide-refresh"><option value="60">60</option><option value="144" selected>144</option><option value="240">240</option></select></label><label>Genre <select id="guide-genre"><option>Any</option><option>Action and adventure</option><option>Competitive shooters</option><option>Simulation and strategy</option><option>Role-playing games</option></select></label><button id="guide-submit">Show picks</button><div id="guide-picks"></div>';
 await fs.copyFile(path.join(root,'src/analysis/pc-guide.mjs'),path.join(output,'guide.js'));
@@ -117,7 +134,7 @@ await write('compare/index.html', shortlistPage('compare', siteConfig.siteUrl, s
 await write('check/index.html', checkPage(siteConfig.siteUrl));
 if (!comingSoon) await write('map/index.html', mapPage({ deals, extras, used, laptops, summary, base: siteConfig.siteUrl }));
 await write('404.html', notFoundPage(siteConfig.siteUrl));
-const urls = ['/', ...(comingSoon ? [] : ['/boxing-day/','/cheaper-than-building/']), '/calculators/', '/calculators/psu/', '/calculators/monitor/', '/about/', '/privacy/','/guide/','/watchlist/','/compare/','/check/', ...(comingSoon ? [] : ['/map/']), ...tiers.map(t => `/gpu/${encodeURIComponent(t.toLowerCase().replaceAll(' ', '-'))}/`), ...gamePageUrls(gamePages), AI_PAGE_URL, ...(comingSoon ? [] : bands.map(b => `/budget/${b[0]}/`)),...laptops.map(d=>`/deal/${d.slug}/`), ...(comingSoon ? [] : ['/laptops/','/laptops/under-1500/','/laptops/1500-2500/','/laptops/2500-plus/', ...[...new Set(laptops.map(d=>d.g))].filter(g=>laptops.filter(d=>d.g===g).length>=5).map(g=>`/laptops/${encodeURIComponent(g.toLowerCase().replaceAll(' ','-'))}/`)]), ...deals.map(d=>`/deal/${d.slug}/`)];
+const urls = ['/', ...(comingSoon ? [] : ['/boxing-day/','/cheaper-than-building/']), '/calculators/', '/calculators/psu/', '/calculators/monitor/', '/about/', '/privacy/','/guide/','/watchlist/','/compare/','/check/', ...(comingSoon ? [] : ['/map/']), ...(retail.length ? ['/retailers/'] : []), ...tiers.map(t => `/gpu/${encodeURIComponent(t.toLowerCase().replaceAll(' ', '-'))}/`), ...gamePageUrls(gamePages), AI_PAGE_URL, ...(comingSoon ? [] : bands.map(b => `/budget/${b[0]}/`)),...laptops.map(d=>`/deal/${d.slug}/`), ...(comingSoon ? [] : ['/laptops/','/laptops/under-1500/','/laptops/1500-2500/','/laptops/2500-plus/', ...[...new Set(laptops.map(d=>d.g))].filter(g=>laptops.filter(d=>d.g===g).length>=5).map(g=>`/laptops/${encodeURIComponent(g.toLowerCase().replaceAll(' ','-'))}/`)]), ...deals.map(d=>`/deal/${d.slug}/`)];
 await write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(url => `<url><loc>${siteConfig.siteUrl}${url}</loc></url>`).join('')}</urlset>\n`);
 // Google Search Console ownership file. Keep it, or the site loses verification.
 await write('google3d719f88d22f606e.html', 'google-site-verification: google3d719f88d22f606e.html');
@@ -146,7 +163,7 @@ await write('3004f542c5c98759bed8e4eb653cf207.txt', '3004f542c5c98759bed8e4eb653
   await walk(output);
   const csp = [
     "default-src 'self'", `script-src 'self' ${[...hashes].sort().join(' ')}`, "style-src 'self' 'unsafe-inline'",
-    "img-src 'self' data: https://i.ebayimg.com", "connect-src 'self'", "font-src 'self'", "object-src 'none'",
+    `img-src 'self' data: https://i.ebayimg.com${retail.length ? storeConfig.flatMap(s => s.imageHosts).map(h => ` https://${h} https://*.${h}`).join('') : ''}`, "connect-src 'self'", "font-src 'self'", "object-src 'none'",
     "base-uri 'self'", "form-action 'self'", "frame-ancestors 'none'", 'upgrade-insecure-requests'
   ].join('; ');
   await write('_headers', [

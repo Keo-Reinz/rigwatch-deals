@@ -32,6 +32,12 @@ jobs:
       - name: Explain skipped refresh
         if: ${{ env.HAS_EBAY != 'true' }}
         run: echo 'eBay credentials are not configured; continuing with committed data and fixtures.'
+      - name: Refresh store listings (affiliate product feeds)
+        continue-on-error: true
+        env:
+          PCCG_FEED_URL: ${{ secrets.PCCG_FEED_URL }}
+          MWAVE_FEED_URL: ${{ secrets.MWAVE_FEED_URL }}
+        run: node src/refresh-retail.mjs
       - run: npm test
       - run: npm run build
         env:

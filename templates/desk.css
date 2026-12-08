@@ -1521,3 +1521,6 @@ body:not(.is-map-page){background:transparent}
 .is-map-page{min-height:100vh;min-height:100dvh}
 .radar-panel.is-map .radar-zoom{display:none}
 @media (max-width:760px){.radar-panel .rp-head{padding-left:26px}.radar-zoom{margin-left:0}.rp-sub em{margin-left:auto}}
+/* Retailers tab: the "also new at a store" line on eBay breakdowns. */
+.alt-line{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 0;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2);color:var(--text-2)}
+.alt-line a{color:var(--text);text-decoration:underline;text-underline-offset:2px}.alt-line b{color:var(--text)}

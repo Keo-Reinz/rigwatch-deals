@@ -1,0 +1,21 @@
+{
+  "_note": "Store product feeds from affiliate networks. Each feed address is private (it carries an access key), so it lives in a GitHub secret named by feedEnv, never here. linkHosts and imageHosts list the only domains a store's links and photos may use (a subdomain of a listed host is allowed too); check them against the first real feed.",
+  "stores": [
+    {
+      "id": "pccg",
+      "name": "PC Case Gear",
+      "network": "Awin",
+      "feedEnv": "PCCG_FEED_URL",
+      "linkHosts": ["awin1.com", "pccasegear.com"],
+      "imageHosts": ["productserve.com", "pccasegear.com"]
+    },
+    {
+      "id": "mwave",
+      "name": "Mwave",
+      "network": "Commission Factory",
+      "feedEnv": "MWAVE_FEED_URL",
+      "linkHosts": ["cfjump.com", "mwave.com.au"],
+      "imageHosts": ["mwave.com.au"]
+    }
+  ]
+}

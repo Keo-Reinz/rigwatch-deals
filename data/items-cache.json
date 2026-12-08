@@ -508072,6 +508072,6405 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-08"
   },
+  "v1|198805849345|0": {
+    "itemId": "v1|198805849345|0",
+    "title": "G7 Ryzen 7 5700X GeForce RTX 5060 Ti 8G Gaming PC 62167",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "62167"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "2803.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198805849345",
+    "itemCreationDate": "2026-11-18T18:27:09.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060 ti",
+        "name": "RTX 5060 Ti",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 44,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 5700x",
+        "name": "Ryzen 7 5700X",
+        "refName": "Ryzen 7 5700X",
+        "brand": "AMD",
+        "perf": 58,
+        "cores": 8,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 7 5700X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": "Bronze",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|198805509577|0": {
+    "itemId": "v1|198805509577|0",
+    "title": "ASUS ROG Strix G15 Ryzen 5900HX RX 6800M 12GB | 32GB Ram 1tb Gaming 15.6in 165hz",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 9 5900HX with Radeon Graphics"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "ESMP512GMB47C3-E13TS"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon RX 6800M"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.30 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS ROG Strix"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2024"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1440"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS ROG Strix G15 Advantage Edition"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C, USB-A, Ethernet"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11"
+      },
+      {
+        "name": "Features",
+        "value": "Wi-Fi 6, Bluetooth, Built-in Microphone, Wi-Fi"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe"
+      }
+    ],
+    "price": {
+      "value": "1489.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198805509577",
+    "itemCreationDate": "2026-11-18T15:30:16.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northgate",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RX 6800 Laptop GPU",
+        "brand": "AMD",
+        "vram": null,
+        "perf": null,
+        "mobile": true,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 5900HX",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 5900HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|960209392954|0": {
+    "itemId": "v1|960209392954|0",
+    "title": "Acer Predator Helios Neo Ultra Core 9 275HX 32GB 1TB SSD RTX5070Ti 16'OLED Grd A",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ultra Core 9 275HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "NH.QX7SA.002"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia RTX 5070Ti"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1600"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Model",
+        "value": "PHN16S-71-9871"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "3800.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960209392954",
+    "itemCreationDate": "2026-11-17T23:58:56.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Granville",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|307287937152|0": {
+    "itemId": "v1|307287937152|0",
+    "title": "ASUS TUF Gaming A16 FA608UP 16in FHD+ 165Hz Ryzen 7 253 RTX 5070 32GB 512GB W11H",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Notebook"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA® GeForce RTX™ 5070"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "FA608UP-RV324W"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "32GB"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1200"
+      },
+      {
+        "name": "Model",
+        "value": "FA608UP"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD"
+      },
+      {
+        "name": "Processor Model",
+        "value": "AMD Ryzen™ 7 253"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "3628.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307287937152?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8%2FmCPa6TBF%2FWI%2F4STDG1D250IgKTVpd5ZQfUyxcGqNdMsaDxe8nyJDpiqPeruN9awu2Flq9g2L%2BcrCNxnQ0ogPP1PDs%2F8S3dP%2FZ7EBhZWDN7Fgle0LEkBI8KBchaWuJFEtNpvVvOtgZdvgREPARTKznoDZfeq0jx9%2FRaYJ4MuUwLo7AuzqXGUrQI%2BiEZDxOlw%3D",
+    "itemCreationDate": "2026-11-18T00:40:40.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 8940HX",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 8940HX",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 4000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|267846398372|0": {
+    "itemId": "v1|267846398372|0",
+    "title": "Lenovo Legion Slim 5 16AHP9 Ryzen 7 8845HS RTX 4070 32GB RAM 1TB SSD - Excellent",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 8845HS"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4070 Laptop GPU"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.80 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Grey"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Series",
+        "value": "Legion"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2024"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1600"
+      },
+      {
+        "name": "Model",
+        "value": "Lenovo Legion Slim 5 16AHP9"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C, USB-C (USB-PD), USB 3.0, Ethernet"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2000.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/267846398372?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BAHFrTNVPQPD0NV95J7wUB2PIqPC%2Bye3UveJlP53I11NJofdeZeaofMXe94ED7LPCOkIwYyIYgpFpQoIbHUhzY93x5M5fn8%2F5xqPxVajkczVbkIGvZgAkw7NqNQB8U3SsurNmcCDfzWTmlRmbzfclPBde3OK54bH8KRmXOCPuph9saPjOUCNV0WY334bbP%2Fvc%3D",
+    "itemCreationDate": "2026-11-17T22:14:18.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Mount Waverley",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4070",
+        "name": "RTX 4070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 51,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 8845HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 8845HS",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|147685422746|0": {
+    "itemId": "v1|147685422746|0",
+    "title": "HP OMEN Transcend 16 i9-13900HX 32GB 2TB SSD RTX 4070 Black 16\"",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i9-13900HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "16-u0071TX"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4070"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Series",
+        "value": "HP OMEN"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Model",
+        "value": "OMEN by HP Transcend 16"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Webcam, Backlit Keyboard, Wi-Fi, Bluetooth"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2401.66",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/147685422746",
+    "itemCreationDate": "2026-11-17T21:45:09.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Altona",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4070",
+        "name": "RTX 4070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 51,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i9-13900HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i9-13900HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|336901260862|0": {
+    "itemId": "v1|336901260862|0",
+    "title": "HP ZBook Studio 16 G9 i9-12900HK 32GB RAM 1TB SSD RTX 3070 Ti 8GB HP warranty",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "i9-12900HK"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.7 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3070 Ti"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5000MHZ"
+      },
+      {
+        "name": "Colour",
+        "value": "Silver"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Series",
+        "value": "HP ZBook"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "3840 x 2400"
+      },
+      {
+        "name": "Model",
+        "value": "zbook studio G9"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "5G, Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      }
+    ],
+    "price": {
+      "value": "2199.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/336901260862",
+    "itemCreationDate": "2026-11-17T04:19:09.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Canberra",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3070 ti",
+        "name": "RTX 3070 Ti",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 42,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i9-12900HK",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i9-12900HK",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|198800455960|0": {
+    "itemId": "v1|198800455960|0",
+    "title": "MSI Cyborg 15 Max C2WG 15.6in FHD IPS 144Hz Core 7 240H RTX 5070 512GB SSD 16GB",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "MPN",
+        "value": "Cyborg 15 Max C2WG-244AU"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "824142463727"
+      }
+    ],
+    "price": {
+      "value": "3251.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198800455960",
+    "itemCreationDate": "2026-11-16T18:22:57.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|960201774371|0": {
+    "itemId": "v1|960201774371|0",
+    "title": "Acer Aspire 14 A14-71GM-75Y7 Ultra 7 155H 16GB RAM 512GB SSD RTX 3050 14' GrdA",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 7 155H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "14 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "NX.J6YSA.001"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia RTX 3050"
+      },
+      {
+        "name": "Colour",
+        "value": "Silver"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "A14-71GM-75Y7"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "1299.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960201774371",
+    "itemCreationDate": "2026-11-16T02:24:10.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Granville",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 7 155H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 7 155H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|800917746077|0": {
+    "itemId": "v1|800917746077|0",
+    "title": "Lenovo Legion Pro 7i i9 32G 1TB RTX 4090 240Hz  16\" 2560*1600 16IRX8H - 82WQ",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i9 13th Gen."
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Model",
+        "value": "LEGION PRO 17"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      }
+    ],
+    "price": {
+      "value": "4441.10",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/800917746077",
+    "itemCreationDate": "2026-11-14T23:33:26.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Nowra",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4090",
+        "name": "RTX 4090",
+        "brand": "NVIDIA",
+        "vram": 24,
+        "perf": 100,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i9-13900HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i9-13900HX",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|198792514971|0": {
+    "itemId": "v1|198792514971|0",
+    "title": "Gigabyte Aero X16 16in QHD+ 165Hz Ryzen Ai 9 465 RTX 5070 1TB SSD 16GB RAM W11H",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Gigabyte"
+      },
+      {
+        "name": "MPN",
+        "value": "AERO X16 4WHN3AUC94AH"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "4719331773113"
+      }
+    ],
+    "price": {
+      "value": "4259.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198792514971",
+    "itemCreationDate": "2026-11-13T18:25:00.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|198792514520|0": {
+    "itemId": "v1|198792514520|0",
+    "title": "G7 Ryzen 7 5800X3D GeForce RTX 5070 Gaming PC 62030",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "62030"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "3699.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198792514520",
+    "itemCreationDate": "2026-11-13T18:24:41.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 5800x3d",
+        "name": "Ryzen 7 5800X3D",
+        "refName": "Ryzen 7 5800X3D",
+        "brand": "AMD",
+        "perf": 69,
+        "cores": 8,
+        "socket": "AM4",
+        "tdp": 105,
+        "approximate": false,
+        "label": "Ryzen 7 5800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|198792514500|0": {
+    "itemId": "v1|198792514500|0",
+    "title": "G5 Ryzen 7 5800X3D GeForce RTX 5070 Gaming PC - Powered by MSI 61480",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "61480"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "3587.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198792514500",
+    "itemCreationDate": "2026-11-13T18:24:39.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 5800x3d",
+        "name": "Ryzen 7 5800X3D",
+        "refName": "Ryzen 7 5800X3D",
+        "brand": "AMD",
+        "perf": 69,
+        "cores": 8,
+        "socket": "AM4",
+        "tdp": 105,
+        "approximate": false,
+        "label": "Ryzen 7 5800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "MSI B550M PRO-VDH WiFi mATX",
+        "name": "MSI B550M PRO-VDH WiFi mATX",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|960189329297|0": {
+    "itemId": "v1|960189329297|0",
+    "title": "Acer Predator Helios Neo Ultra 9 275HX 64GB DDR5 1TB SSD RTX 5070Ti 16'OLED GrdA",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ultra Core 9 275HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "NH.QX7SA.006"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia RTX 5070Ti"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Series",
+        "value": "Predator"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1600"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Model",
+        "value": "PHN16S-71-99BR"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "4200.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960189329297",
+    "itemCreationDate": "2026-11-13T03:51:45.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Granville",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|960189480065|0": {
+    "itemId": "v1|960189480065|0",
+    "title": "Acer Nitro V15 ANV15-42-R5C7 Ryzen7 7445HS 16GB DDR5 1TB SSD RTX 4050 15.6' GrdA",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 7445HS"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "NH.U2ZSA.005"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia RTX 4050"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Model",
+        "value": "ANV15-42-R5C7"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "1200.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960189480065",
+    "itemCreationDate": "2026-11-13T04:48:22.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Granville",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 7445HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 7445HS",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|960189450634|0": {
+    "itemId": "v1|960189450634|0",
+    "title": "Acer Nitro V16S ANV16S-41-R3QL Ryzen 7 260 16GB DDR5 1TB SSD RTX 5050 16' GrdA",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 260"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "NH.QZZSA.006"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA RTX 5050"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1200"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Model",
+        "value": "ANV16S-41-R3QL"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "1500.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960189450634",
+    "itemCreationDate": "2026-11-13T04:41:21.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Granville",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|960189338832|0": {
+    "itemId": "v1|960189338832|0",
+    "title": "Acer Predator Helios Neo Ultra 7 255HX 32GB DDR5 1TB SSD RTX 5060 16'OLED GrdA",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ultra Core 7 255HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "NH.QX7SA.006"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia RTX 5060"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Series",
+        "value": "Predator"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1600"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Model",
+        "value": "PHN16S-71-99BR"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "2500.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960189338832",
+    "itemCreationDate": "2026-11-13T04:00:07.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Granville",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 7 255HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 7 255HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|960189275382|0": {
+    "itemId": "v1|960189275382|0",
+    "title": "Acer Aspire 7 A715-59G-78KV i7-13620H 16GB DDR4 512GB SSD RTX 3050 15.6' GrdA",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-13620H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "NH.QX6SA.004"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia RTX 3050"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Model",
+        "value": "Acer Aspire 7"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "999.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960189275382",
+    "itemCreationDate": "2026-11-13T03:33:43.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Granville",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13620H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13620H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|960189047869|0": {
+    "itemId": "v1|960189047869|0",
+    "title": "Acer Nitro V15 ANV15-52-52JD Core 5 210H 16GB DDR5 512GB SSD RTX 4050 15.6' GrdA",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core 5 210H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "NH.QUASA.002"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia RTX 4050"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Series",
+        "value": "Nitro"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Model",
+        "value": "ANV15-52-52JD"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "1200.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960189047869",
+    "itemCreationDate": "2026-11-13T02:11:09.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Granville",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|960188996852|0": {
+    "itemId": "v1|960188996852|0",
+    "title": "Acer Nitro V15 ANV15-52-70SQ Core 7 240H 16GB DDR5 512GB SSD RTX 4050 15.6' GrdA",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core 7 240H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "NH.QUASA.001"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia RTX 4050"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Series",
+        "value": "Nitro"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Model",
+        "value": "ANV15-52-70SQ"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "1300.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960188996852",
+    "itemCreationDate": "2026-11-13T01:53:41.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Granville",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|960188953666|0": {
+    "itemId": "v1|960188953666|0",
+    "title": "Acer Nitro V15 ANV15-41-R59W Ryzen 5 6600H 16GB RAM 512GB SSD RTX3050 15.6'Grd A",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 6600H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "NH.QPFSA.001"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3050"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Series",
+        "value": "Nitro"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Model",
+        "value": "Acer Nitro V 15"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "999.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960188953666",
+    "itemCreationDate": "2026-11-13T01:42:54.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Granville",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 5 6600H",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 5 6600H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|117518345832|0": {
+    "itemId": "v1|117518345832|0",
+    "title": "MSI Cyborg 15 C13WFO, 15.6' FHD 144Hz, Raptor Lake i7-13620H, RTX 5060 GDDR7 ...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "MPN",
+        "value": "Cyborg-15-C13WFO-626AU"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not supplied"
+      }
+    ],
+    "price": {
+      "value": "3539.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117518345832",
+    "itemCreationDate": "2026-11-12T23:57:21.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13620H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13620H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|117518345800|0": {
+    "itemId": "v1|117518345800|0",
+    "title": "MSI Cyborg 15 C13WEO, 15.6' FHD 144Hz, Raptor Lake i5-13420H, RTX 5050 GDDR7 ...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "MPN",
+        "value": "Cyborg-15-C13WEO-628AU"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not supplied"
+      }
+    ],
+    "price": {
+      "value": "3119.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117518345800",
+    "itemCreationDate": "2026-11-12T23:57:10.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-13420H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-13420H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|117518345780|0": {
+    "itemId": "v1|117518345780|0",
+    "title": "MSI Cyborg 15 C13WFO, 15.6' FHD 144Hz, Raptor Lake i5-13420H, RTX 5060 GDDR7 ...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "MPN",
+        "value": "Cyborg-15-C13WFO-627AU"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not supplied"
+      }
+    ],
+    "price": {
+      "value": "3479.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117518345780",
+    "itemCreationDate": "2026-11-12T23:57:04.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-13420H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-13420H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|128191529357|0": {
+    "itemId": "v1|128191529357|0",
+    "title": "MSI Cyborg 15 Max C2WG, 15.6' FHD 144Hz, Intel Core 7 240H, RTX 5070 GDDR7 8G...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "MPN",
+        "value": "Cyborg-15-Max-C2WG-625AU"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not supplied"
+      }
+    ],
+    "price": {
+      "value": "4249.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128191529357",
+    "itemCreationDate": "2026-11-12T23:57:00.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-1355U",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-1355U",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|198790308523|0": {
+    "itemId": "v1|198790308523|0",
+    "title": "G5 Ryzen 5 5600 GeForce RTX 3060 12G Gaming PC 62248",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "62248"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "2075.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198790308523",
+    "itemCreationDate": "2026-11-12T18:25:35.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060",
+        "name": "RTX 3060",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 25,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600",
+        "name": "Ryzen 5 5600",
+        "refName": "Ryzen 5 5600",
+        "brand": "AMD",
+        "perf": 55,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": "Bronze",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "air",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|840120100811|0": {
+    "itemId": "v1|840120100811|0",
+    "title": "Asus ROG G615LR STRIX G16 Ultra 9 275HX 32GB RAM 1TB SSD RTX5070Ti 16\" 2.5K  W11",
+    "condition": "Certified - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Ultra 9 275HX"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB PCIe® 4.0 NVMe™ M.2 Performance SSD"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Features",
+        "value": "10/100 LAN Card, Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, Double Screen"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "SSD Only"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "QHD+ 16:10 (2560 x 1600, WQXGA)"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "24 Core (8P + 16E) 2.7~5.4 GHz 24 Theads"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16\" 2.5K Non Touch(2560 x 1600) 16:10 IPS 240Hz 3ms"
+      },
+      {
+        "name": "MPN",
+        "value": "G615LR-S5128W"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA®GeForce RTX 5070Ti Laptop GPU 12GB GDDR7"
+      },
+      {
+        "name": "Colour",
+        "value": "Eclipse Grey"
+      },
+      {
+        "name": "Series",
+        "value": "Asus ROG Strix G16"
+      },
+      {
+        "name": "Type",
+        "value": "ROG Strix G16"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Model",
+        "value": "G615LR-S5128W"
+      }
+    ],
+    "price": {
+      "value": "3894.05",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/840120100811",
+    "itemCreationDate": "2026-11-12T06:10:59.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Rowville",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 615,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "glr",
+        "source": "title"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|880103561405|0": {
+    "itemId": "v1|880103561405|0",
+    "title": "Alienware 16X Aurora 16\" 240Hz Ultra 7 255HX 20-Cores 1TB 16GB RAM 8GB RTX5060 -",
+    "condition": "Excellent - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Compatible Brand",
+        "value": "Alienware"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core"
+      },
+      {
+        "name": "Brand",
+        "value": "Alienware"
+      },
+      {
+        "name": "MPN",
+        "value": "MLLAP87009-AN"
+      },
+      {
+        "name": "Manufacturer Part Number",
+        "value": "MLLAP87009-AN"
+      }
+    ],
+    "price": {
+      "value": "2499.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/880103561405",
+    "itemCreationDate": "2026-11-10T22:53:27.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sydney",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 7 255HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 7 255HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|128185194473|0": {
+    "itemId": "v1|128185194473|0",
+    "title": "ASUS TUF Gaming F16 - 16.0 FHD+ 165Hz / i7-14650HX / RTX5070 / DDR5 16GB / 1T...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "MPN",
+        "value": "90NR0NG1-M004Y0"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not supplied"
+      },
+      {
+        "name": "UPC",
+        "value": "4711636038522"
+      }
+    ],
+    "price": {
+      "value": "5129.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128185194473",
+    "itemCreationDate": "2026-11-09T15:52:36.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-14650HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-14650HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|128185194475|0": {
+    "itemId": "v1|128185194475|0",
+    "title": "ASUS G614PP-TS161W ROG Strix G16 - 16 2.5k WQXGA 300Hz / R9-8940HX / RTX 5070...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "MPN",
+        "value": "90NR0L67-M007J0"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not supplied"
+      },
+      {
+        "name": "UPC",
+        "value": "4711636687461"
+      }
+    ],
+    "price": {
+      "value": "5889.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128185194475",
+    "itemCreationDate": "2026-11-09T15:52:36.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 8940HX",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 8940HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 614,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "gpp",
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|880097486920|0": {
+    "itemId": "v1|880097486920|0",
+    "title": "Asus G614PM-RV066W ROG Strix G16 AMD R9 8940HX 32GB RAM 1TB SSD 16\" FHD+ RTX5060",
+    "condition": "Certified - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen™ 9 8940HX Processor"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16\" 165Hz FHD+ 16:10 (1920 x 1200) Non Touch"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB PCIe® 4.0 NVMe™ M.2 SSD"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Features",
+        "value": "10/100 LAN Card, Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "SSD Only"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Type",
+        "value": "ROG Strix G16"
+      },
+      {
+        "name": "Colour",
+        "value": "Eclipse Gray"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1200"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.4GHz (80MB Cache, up to 5.3GHz, 16 cores, 32 Threads)"
+      },
+      {
+        "name": "Series",
+        "value": "ROG Strix G16"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32GB DDR5"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Graphic Design"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "MPN",
+        "value": "G614PM-RV066W"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA® GeForce RTX™ 5060 Laptop GPU 8GB GDDR7"
+      },
+      {
+        "name": "Model",
+        "value": "G614PM-RV066W"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      }
+    ],
+    "price": {
+      "value": "2399.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/880097486920",
+    "itemCreationDate": "2026-11-09T03:12:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Rowville",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 8940HX",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 8940HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 614,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "gpm",
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|880097741436|0": {
+    "itemId": "v1|880097741436|0",
+    "title": "Asus TUF Gaming F16 FX608JHR-RV029W  i7 14650HX 16GB RAM 1TB SSD RTX5050 8GB 16\"",
+    "condition": "Certified - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel i7 14650HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16\" (1920 x 1200, WUXGA) Non Touch 165Hz"
+      },
+      {
+        "name": "Model",
+        "value": "FX608JHR-RV029W"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB SSD"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "SSD Only"
+      },
+      {
+        "name": "Features",
+        "value": "10/100 LAN Card, Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA® GeForce RTX™ 5050 Laptop GPU 8GB GDDR7"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Type",
+        "value": "TUF GAMING F16"
+      },
+      {
+        "name": "Colour",
+        "value": "Jaeger Gray"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1200"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "i7 14650HX 16 Core 2.2~5.2Ghz 24 Threads"
+      },
+      {
+        "name": "MPN",
+        "value": "FX608JHR-RV029W"
+      },
+      {
+        "name": "Series",
+        "value": "TUF GAMING F16"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Graphic Design"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      }
+    ],
+    "price": {
+      "value": "1799.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/880097741436",
+    "itemCreationDate": "2026-11-09T04:47:59.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Rowville",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-14650HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-14650HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 280,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|820333107586|0": {
+    "itemId": "v1|820333107586|0",
+    "title": "Acer Nitro 5 15\"  i7 12th G  16 GB | 512GB SSD | RTX3050 4GB | AN515-58 WIN11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 12th Gen."
+      },
+      {
+        "name": "Screen Size",
+        "value": "15 in"
+      },
+      {
+        "name": "Model",
+        "value": "Acer Nitro 5"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "GPU",
+        "value": "RTX3050"
+      }
+    ],
+    "price": {
+      "value": "930.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/820333107586",
+    "itemCreationDate": "2026-11-09T02:31:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Maddington",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-12700H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-12700H",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|227601567149|0": {
+    "itemId": "v1|227601567149|0",
+    "title": "Gigabyte Aero X16 16\" R AI 7, 16GB RAM, 512GB SSD, RTX5060, Windows 11 Home -...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Gigabyte"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16.0 Inch"
+      },
+      {
+        "name": "MPN",
+        "value": "AERO X16 1VH93AUC93AH"
+      },
+      {
+        "name": "Model",
+        "value": "AERO X16 1VH93AUC93AH"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "UPC",
+        "value": "04719331772871"
+      }
+    ],
+    "price": {
+      "value": "2498.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227601567149",
+    "itemCreationDate": "2026-11-06T16:37:03.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|198772277250|0": {
+    "itemId": "v1|198772277250|0",
+    "title": "G7 Ryzen 7 7800X3D GeForce RTX 5080 Gaming PC 60565",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "60565"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "5939.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198772277250",
+    "itemCreationDate": "2026-11-04T18:34:51.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 7800x3d",
+        "name": "Ryzen 7 7800X3D",
+        "refName": "Ryzen 7 7800X3D",
+        "brand": "AMD",
+        "perf": 88,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 7800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "ATX",
+        "wifi": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|307304173617|0": {
+    "itemId": "v1|307304173617|0",
+    "title": "MSI Cyborg 15 C13W 15.6in FHD i7-13620H RTX 5060 16GB 512GB W11H Gaming Laptop",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Notebook"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5060 8GB GDDR7"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "Cyborg 15 C13WFO-626AU"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16GB"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "Cyborg 15 C13W"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home Plus"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel"
+      },
+      {
+        "name": "Processor Model",
+        "value": "Intel Core i7-13620H"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      }
+    ],
+    "price": {
+      "value": "2869.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307304173617?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FsKb%2F5ygH2lP1AmX4Ckwj67m8BGBaqpgkcA2HlfWZzJVMQOGZ431nJffsz4hO5Hg5DQjzuUffVAx%2BVOhfyTExWog%2FkKdJYdUfAhrWxZ%2Bzu40jA6et%2FRjd6cHzhz5z6i3AIonwVgxooLd%2FON%2FUbKFsrJM9U3HPT0Ox7FhK399OVVSKn9%2BdQX7hCTi%2BZI7sJkRQ%3D",
+    "itemCreationDate": "2026-11-27T06:49:21.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13620H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13620H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "dram": "dram",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|307304173587|0": {
+    "itemId": "v1|307304173587|0",
+    "title": "MSI Katana 15 HX C14W 15.6in QHD i7-14650HX RTX 5070 16GB 1TB W11H Gaming Laptop",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Notebook"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5070 8GB GDDR7"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "Katana 15 HX C14WGK-004AU"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16GB"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "Katana 15 HX C14W"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home Advanced"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel"
+      },
+      {
+        "name": "Processor Model",
+        "value": "Intel Core i7-14650HX"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      }
+    ],
+    "price": {
+      "value": "3739.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307304173587?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9BJCkal7ehirWU%2Fg1uoqwK5m%2B0gxgoWOtbJY%2FkTz2NOOmFggPW1zyavgGU9%2B2oQDkCEL9jTNyzXatTRSHaiHUwTrPwx695cwyN%2BzpVfKYOlwnKB6ym%2FBPzNZu1wo6Ynd4WiZnmuTLKolK4cwT5ALlNEKP4XYuWKSFylAXAuhxTTQzJm77A9SnOgZZbfpO8iK0%3D",
+    "itemCreationDate": "2026-11-27T06:49:20.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-14650HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-14650HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "dram": "dram",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|307304173607|0": {
+    "itemId": "v1|307304173607|0",
+    "title": "MSI Cyborg 15 C13W 15.6in FHD i5-13420H RTX 5060 16GB 512GB W11H Gaming Laptop",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Notebook"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5060 8GB GDDR7"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "Cyborg 15 C13WFO-627AU"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16GB"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "Cyborg 15 C13W"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home Plus"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel"
+      },
+      {
+        "name": "Processor Model",
+        "value": "Intel Core i5-13420H"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      }
+    ],
+    "price": {
+      "value": "2816.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307304173607?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2F4ARJJxSGt1ksVfJrjwlic7aeo8QRLxFedoKyZ36CHwlnAiW7gX3bU%2B8XxEYnEyNf%2F6NPgM%2FTlLb2B0l1T2hPlmwfQyBP6yKLXVoAzrJWcg2YBWaqTSLXTSbL3OXte8ZdXD2OnPva6uZL36lqE2QSlMa1ZMsx93iLi0qpKg%2BVDJp14gHbs%2FU2pvJU8eWvAQTQ%3D",
+    "itemCreationDate": "2026-11-27T06:49:20.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-13420H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-13420H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "dram": "dram",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|307304173564|0": {
+    "itemId": "v1|307304173564|0",
+    "title": "MSI Katana 15 HX C14W 15.6in QHD i9-14900HX RTX 5070 16GB 1TB W11H Gaming Laptop",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Notebook"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5070 8GB GDDR7"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "Katana 15 HX C14WGK-005AU"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16GB"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "Katana 15 HX C14W"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel"
+      },
+      {
+        "name": "Processor Model",
+        "value": "Intel Core i9-14900HX"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Windows 11 Home Advanced"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      }
+    ],
+    "price": {
+      "value": "3953.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307304173564?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8N3IcW8kh46qgKP56nceG75SS%2Bh5KeqNyIQqNRtNxHC9a%2BwRqzywMBOsR9dLeJ%2BiADlHYvVQdozkvILH7ntBwcZ2d%2FtP28GGLZf9PKnAv602HmmuPbsrUUnuyj%2F9cIbKcrBvV3mL70tOxYKNhldaj1lbkUPPaW0dcbDLdTfO8QgFxEZ%2BT%2B%2F8fhkKVUzLXq190%3D",
+    "itemCreationDate": "2026-11-27T06:49:19.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i9-14900HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i9-14900HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "dram": "dram",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|307304162422|0": {
+    "itemId": "v1|307304162422|0",
+    "title": "MSI Katana 15 HX C14W 15.6in FHD i7-14650HX RTX 5050 16GB 512GB SSD W11H Laptop",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Notebook"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA® GeForce RTX™ 5050"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "Katana 15 HX C14WEOK-015AU"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16GB"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "Katana 15 HX C14W"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows® 11 Home Advanced"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel"
+      },
+      {
+        "name": "Processor Model",
+        "value": "Intel® Core™ i7-14650HX"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      }
+    ],
+    "price": {
+      "value": "2780.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307304162422?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2Bj61pWGAmoN%2Bs75G8uhxAXmssw8dAXsEu9UFc4348ayVNrUoGn0YqTHaEMvu1Y9MmquBbHJJDWgxMYWADo75SfdlHXRFHdBx5R0sfzIXcbx2fB8iT3vNqnmVcd%2FVdSy7FNFyg0AdAtRTui6ClldQNl3zmF6OAHnQzj%2F3eF5Xx6zlDzlCohcYOkLXtuBCTc%2FC0%3D",
+    "itemCreationDate": "2026-11-27T06:35:29.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-14650HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-14650HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "dram": "dram",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|880156133336|0": {
+    "itemId": "v1|880156133336|0",
+    "title": "Asus TUF Gaming A15 Laptop FA506N AMD R7 7435HS 16GB RAM 512GB SSD 15.6\" RTX3050",
+    "condition": "Certified - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 7435HS"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6\" FHD 144Hz Non Touch"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "AMD R7 7435HS 8 Core 3.1~4.5Ghz 16 Threads"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "MPN",
+        "value": "FA506NCR-HN040W"
+      },
+      {
+        "name": "Model",
+        "value": "FA506NCR-HN040W"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "SSD Only"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Release Year",
+        "value": "2023"
+      },
+      {
+        "name": "Colour",
+        "value": "Graphite Black"
+      },
+      {
+        "name": "Features",
+        "value": "10/100 LAN Card, Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, Wi-Fi"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX3050 4GB GDDR6"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB-C, USB 3.2"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year Asus Australia Pick up return"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Graphic Design"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Series",
+        "value": "TUF Gaming A15"
+      },
+      {
+        "name": "Manufacturer Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      }
+    ],
+    "price": {
+      "value": "999.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/880156133336",
+    "itemCreationDate": "2026-11-27T05:56:43.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Rowville",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 7435HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 7435HS",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|960245007185|0": {
+    "itemId": "v1|960245007185|0",
+    "title": "Razer Blade 16  「RTX 4080」 Gaming laptop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i9 13th Gen."
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Device Charging Range",
+        "value": "200-230"
+      },
+      {
+        "name": "MPN",
+        "value": "RZ09-0409"
+      },
+      {
+        "name": "Item Length",
+        "value": "35.5 cm"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4080"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Release Year",
+        "value": "2023"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Item Height",
+        "value": "1.7 cm"
+      },
+      {
+        "name": "FCC ID",
+        "value": "QDD-BTP"
+      },
+      {
+        "name": "Features",
+        "value": "Bluetooth, Built-in Webcam, Wi-Fi, Backlit Keyboard, Built-in Microphone"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Item Width",
+        "value": "23.5 cm"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16.1 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.50 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Razer"
+      },
+      {
+        "name": "Series",
+        "value": "Blade"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1440"
+      },
+      {
+        "name": "Model",
+        "value": "Razer blade 16"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, SD Card Slot, USB 3.2, USB-C"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Battery Health",
+        "value": "100%"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Item Weight",
+        "value": "2.01 kg"
+      }
+    ],
+    "price": {
+      "value": "3130.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960245007185?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9G0lEcNHJ%2FYX%2BjlV%2Fj4mIrCuniBEJnDYvWfBte%2FRc7eaPYWcagbTAfV6WD8Nf22v2uge1zBCdiz18niR%2FjqN0H5myfH75WNqD%2B2Z0duU0jFa8Vpg1ilwKWU07%2FPgmxNIDObjaKBtwl5DtfDIOAXT8qiMuFd0OxWodpHQ4I6KVH37Exd8TOpCpfOqOZhY29phk%3D",
+    "itemCreationDate": "2026-11-27T03:06:43.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Noble Park",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4080",
+        "name": "RTX 4080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 77,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i9-13950HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i9-13950HX",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|227629262650|0": {
+    "itemId": "v1|227629262650|0",
+    "title": "Laptop MSI Katana 15 B13V I7-13620H NVIDIA RTX 4050",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel core I7-13620H 13th Gen"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.40 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Model",
+        "value": "Katana 15 B13V"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, Micro-USB, USB-C"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2499.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227629262650?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9wpy8YYACfmi6I9HUliyERm64Pl6cSU57FgyKYaIyarJHhN7c5Wmro9lrtqqiAF00nqHrq%2FhatnMPZYBgaBTKYLVr2%2B9EHV%2FGupVDKL%2B0eZ36VB8RqPjd8Kd0aqmk9UKKmdUkyYgddGYXVqTRQrIFmmOjI7Vhi0xZeFdqLgC8p1DawEYxyyMlUPuXanXjAE8A%3D",
+    "itemCreationDate": "2026-11-24T03:11:05.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Kogarah",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13620H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13620H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|800958171834|0": {
+    "itemId": "v1|800958171834|0",
+    "title": "HP Omen Transcend 14 Gaming Laptop Ultra 7 155H RTX 4060 16GB 1TB OLED 120Hz",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 7 155H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "14 in"
+      },
+      {
+        "name": "Model",
+        "value": "HP Omen"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "1840.06",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/800958171834",
+    "itemCreationDate": "2026-11-24T00:15:07.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Carlton",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 7 155H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 7 155H",
+        "unknown": true,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|327467343772|0": {
+    "itemId": "v1|327467343772|0",
+    "title": "Razer Blade 15 2023 64GB DDR5 RTX 4070 i7-13800H 1TB QHD 240Hz Gaming Laptop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "i7-13800H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "Device Charging Range",
+        "value": "230-330"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4070"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.2GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Razer"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2023"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1440"
+      },
+      {
+        "name": "Model",
+        "value": "Razer Blade"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C, SD Card Slot, USB 3.2"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, USB-PD (fast charging), Wi-Fi"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2099.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/327467343772",
+    "itemCreationDate": "2026-11-20T21:27:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Melbourne",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4070",
+        "name": "RTX 4070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 51,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13800H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13800H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|237191161061|0": {
+    "itemId": "v1|237191161061|0",
+    "title": "ASUS TUF Gaming A15 Laptop 15.6\" 144Hz Ryzen7 16GB RAM 512GBSSD RTX3050 Open Box",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 8845HS"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "FA506NCG-HN319W"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Parts"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "up to 5.1 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Graphite Black"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS TUF"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Years Limited Manufacturer Warranty"
+      },
+      {
+        "name": "Model",
+        "value": "TUF Gaming A15"
+      },
+      {
+        "name": "Connectivity",
+        "value": "Gigabit Ethernet, USB-C, HDMI"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Bluetooth, Built-in Webcam, Wi-Fi, 720P HD camera, Type-C with support for DisplayPort, Wi-Fi 6(802.11ax)"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "UPC",
+        "value": "199291584730"
+      }
+    ],
+    "price": {
+      "value": "1259.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/237191161061",
+    "itemCreationDate": "2026-11-18T22:50:43.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sydney",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 8845HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 8845HS",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|198803869366|0": {
+    "itemId": "v1|198803869366|0",
+    "title": "Dell Alienware M15 R5 Gaming Laptop – RTX 3070 – New Dell Battery",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Dell"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 5800H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "NVIDIA GeForce RTX3070 8GB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Model",
+        "value": "Dell Alienware M15 R5"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3070"
+      }
+    ],
+    "price": {
+      "value": "1102.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198803869366",
+    "itemCreationDate": "2026-11-18T02:09:25.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Penshurst",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3070",
+        "name": "RTX 3070",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 39,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 5800H",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 5800H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|128191266086|0": {
+    "itemId": "v1|128191266086|0",
+    "title": "ASUS TUF Gaming A16 16\" 165Hz Laptop (FA608UP-RV324W) - Ryzen 7 253, RTX 5070...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "MPN",
+        "value": "FA608UP-RV324W"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "UPC",
+        "value": "4711636770330"
+      }
+    ],
+    "price": {
+      "value": "4729.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128191266086",
+    "itemCreationDate": "2026-11-12T20:13:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-1355U",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-1355U",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|128191266092|0": {
+    "itemId": "v1|128191266092|0",
+    "title": "MSI Cyborg 15 Max 15.6\" Gaming Laptop (C2WG-244AU) - RTX 5070, 16GB RAM, 512G...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "MPN",
+        "value": "CYBORG-15-MAX-C2WG-244AU"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "UPC",
+        "value": "4711377456852"
+      }
+    ],
+    "price": {
+      "value": "4139.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128191266092",
+    "itemCreationDate": "2026-11-12T20:13:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-1355U",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-1355U",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|198789831658|0": {
+    "itemId": "v1|198789831658|0",
+    "title": "MSI Cyborg 15.6\" Full HD 144Hz i7 RTX 4050 Gaming Laptop (16GB, 512GB",
+    "condition": "Excellent - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Type",
+        "value": "Windows Laptops"
+      },
+      {
+        "name": "MPN",
+        "value": "824142314531"
+      },
+      {
+        "name": "Model",
+        "value": "MSI-A13VE-093AU-R"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Colour",
+        "value": "Grey"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080 Full HD"
+      },
+      {
+        "name": "Connectivity",
+        "value": "Bluetooth"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Item Height",
+        "value": "11.000"
+      },
+      {
+        "name": "Item Length",
+        "value": "43.000"
+      },
+      {
+        "name": "Item Width",
+        "value": "28.000"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "UPC",
+        "value": "824142314531"
+      }
+    ],
+    "price": {
+      "value": "1543.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198789831658?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9l3CGMQ6CdMayQXDeydii1YLabSH%2FzxProFvirHMuFMIsdqPZoa9PbFVYmTSPp3FebyWi5HWrZRVAk5011H7Mc%2BI6dfMu%2FZlnEU1c8gAsioyEGvjuh1Kmr5aIFfRaCrHshEm2wPKqtHCNIL7m8mYOZzR%2FPQBmBRnJVydzyBwcNfhVTkQBoNzRsJSMinJ4BSNk%3D",
+    "itemCreationDate": "2026-11-12T13:46:38.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Melbourne",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 4800,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
   "__groups": {
     "227598870364": {
       "items": [

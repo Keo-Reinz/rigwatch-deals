@@ -29,7 +29,7 @@ for (const it of desktops) {
   const n = normaliseItem(merged, now);
   console.log([
     String(it.title || '').slice(0, 70), `$${it.price?.value}`, (it.buyingOptions || []).join('+'), `cat ${(it.categories || [])[0]?.categoryId}`,
-    it.condition, `seller ${it.seller?.feedbackPercentage}%/${it.seller?.feedbackScore}`, `gpu ${n.gpu?.name || '-'}`, `cpu ${n.cpu?.name || n.specs?.cpu?.name || '-'}`,
+    it.condition, `seller ${it.seller?.feedbackPercentage}%/${it.seller?.feedbackScore}`, `gpu ${n.gpu || "-"} (desc ${JSON.stringify(d?.facts?.gpu || null)})`, `cpu ${n.cpu || "-"}`,
     `section ${n.section}`, n.excludeReasons.length ? `OUT: ${n.excludeReasons.join(', ')}` : 'KEPT', d ? 'details read' : 'no details'
   ].join(' | '));
 }

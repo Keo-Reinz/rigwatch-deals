@@ -7,8 +7,9 @@ const esc = x => String(x ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const money = n => '$' + Math.round(+n || 0).toLocaleString('en-AU');
 const thumb = d => d.img && String(d.img).startsWith('https://i.ebayimg.com/')
   ? `<img src="${esc(d.img.replace(/s-l\d+/, 's-l140'))}" alt="" width="64" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '<span class="mpg-noimg"></span>';
-const tag = d => d.sec === 'laptop' ? (d.laptopUsed ? 'Used laptop' : 'Gaming laptop') : d.sec === 'used' ? (d.cond || 'Used') : d.sec === 'nogpu' ? 'No graphics card' : d.sec === 'vague' ? 'Vague specs' : d.rs ? `Score ${d.rs[0]}` : '';
+const tag = d => d.sec === 'laptop' ? `${d.laptopUsed ? 'Used laptop' : 'Laptop'}${d.sc ? ' · score ' + d.sc : ''}` : d.sec === 'used' ? (d.cond || 'Used') : d.sec === 'nogpu' ? 'No graphics card' : d.sec === 'vague' ? 'Vague specs' : d.rs ? `Score ${d.rs[0]}` : '';
 const LIMIT = 60;
+const scoreOf = d => +(d.rs?.[0] ?? (d.sec === 'laptop' ? d.sc : 0)) || 0, unscored = d => (d.sec && d.sec !== 'used' && d.sec !== 'laptop' ? 1 : 0);
 
 const state = { sec: '', gpu: '', max: 0, sort: 'best', picked: null, inView: [] };
 const q = new URLSearchParams(location.search);
@@ -45,13 +46,13 @@ function sorted(list) {
   const rows = [...list];
   if (state.sort === 'price') return rows.sort((a, b) => a.p - b.p);
   if (state.sort === 'new') return rows.sort((a, b) => String(b.created || '').localeCompare(String(a.created || '')));
-  return rows.sort((a, b) => (a.sec ? 1 : 0) - (b.sec ? 1 : 0) || (+(b.rs?.[0] || 0) - +(a.rs?.[0] || 0)) || a.p - b.p);
+  return rows.sort((a, b) => unscored(a) - unscored(b) || scoreOf(b) - scoreOf(a) || a.p - b.p);
 }
 
 function render() {
   const list = state.picked ? state.picked.deals : state.inView;
   const rows = sorted(list);
-  $('#mpCount').textContent = state.picked ? `${state.picked.title} · ${rows.length} PC${rows.length === 1 ? '' : 's'}` : `${rows.length} PC${rows.length === 1 ? '' : 's'} in view`;
+  const noun = state.sec === 'laptop' ? 'laptop' : 'PC'; $('#mpCount').textContent = state.picked ? `${state.picked.title} · ${rows.length} ${noun}${rows.length === 1 ? '' : 's'}` : `${rows.length} ${noun}${rows.length === 1 ? '' : 's'} in view`;
   $('#mpBack').hidden = !state.picked;
   $('#mpRows').innerHTML = rows.slice(0, LIMIT).map(d => `<li><button type="button" data-slug="${esc(d.slug)}" data-ll="${d.ll ? esc(d.ll.join(',')) : ''}">${thumb(d)}<span class="mpg-row"><b class="mono">${money(d.p)}</b><span class="mpg-t">${esc(d.t)}</span><small>${esc(d.g || '')}${tag(d) ? ' · ' + esc(tag(d)) : ''} · ${esc(d.loc || d.st || '')}</small></span></button></li>`).join('')
     || '<li class="mpg-empty">No PCs here with these filters. Zoom out or change a filter.</li>';

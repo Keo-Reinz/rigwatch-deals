@@ -3,19 +3,19 @@ import { esc } from '../web/desk-render.js';
 import { shell } from './shell.mjs';
 import { panelShell } from './home-deck.mjs';
 
-export function mapPage({ deals = [], extras = [], used = [], summary = {}, base }) {
-  const all = [...deals, ...used, ...extras];
+export function mapPage({ deals = [], extras = [], used = [], laptops = [], summary = {}, base }) {
+  const all = [...deals, ...used, ...extras, ...laptops];
   const placed = all.filter(d => d.ll).length;
   const suburbs = new Set(all.filter(d => d.ll).map(d => d.ll.join())).size;
   const count = (sec) => all.filter(d => (d.sec || 'full') === sec).length;
   const secs = [['', 'All', all.length], ['full', 'Full specs', count('full')], ['used', 'Used & refurbished', count('used')], ['nogpu', 'No graphics card', count('nogpu')], ['vague', 'Vague specs', count('vague')], ['laptop', 'Laptops', count('laptop')]];
-  const gpus = [...all.filter(d => !d.sec || d.sec === 'used').reduce((m, d) => m.set(d.g, (m.get(d.g) || 0) + 1), new Map())]
+  const gpus = [...all.filter(d => !d.sec || d.sec === 'used' || d.sec === 'laptop').reduce((m, d) => m.set(d.g, (m.get(d.g) || 0) + 1), new Map())]
     .filter(([g]) => g && !/not stated/i.test(g)).sort((a, b) => b[1] - a[1]);
   const body = `<div class="mpg" id="mapPage">
   <div class="map-stage mpg-map" id="mpMap" aria-label="Map"></div>
   <button type="button" class="mpg-chip" id="mpFiltersBtn" aria-controls="mpSide" aria-expanded="false">Filters</button>
   <aside class="mpg-side mpg-float" id="mpSide" aria-label="Map filters">
-    <header class="mpg-head"><h1>Gaming PCs for sale near you</h1><p>${placed} of ${all.length} PCs on the map, in ${suburbs} suburbs. Updated every 30 minutes.</p><button type="button" class="mpg-x" id="mpSideClose" aria-label="Close filters">×</button></header>
+    <header class="mpg-head"><h1>Gaming PCs and laptops for sale near you</h1><p>${placed} of ${all.length} PCs and laptops on the map, in ${suburbs} suburbs. Updated every 30 minutes.</p><button type="button" class="mpg-x" id="mpSideClose" aria-label="Close filters">×</button></header>
     <form class="mpg-go" id="mpGoForm" autocomplete="off"><label for="mpGo">Go to a suburb or postcode</label><div class="mpg-go-row"><input id="mpGo" type="search" list="mpPlaces" placeholder="e.g. Parramatta or 4000"><button type="submit">Go</button></div><datalist id="mpPlaces"></datalist>
       <button type="button" class="mpg-near" id="mpNear">Use my location</button><small id="mpGoStatus" aria-live="polite">Your location stays in your browser.</small></form>
     <fieldset class="mpg-secs"><legend>Show</legend>${secs.map(([v, label, n]) => `<button type="button" data-sec="${v}" aria-pressed="${v === '' ? 'true' : 'false'}">${esc(label)}<b>${n}</b></button>`).join('')}</fieldset>
@@ -28,6 +28,6 @@ export function mapPage({ deals = [], extras = [], used = [], summary = {}, base
 </div>
 <script type="module" src="/map-page.js"></script>
 ${panelShell()}`;
-  return shell({ title: 'Map of gaming PCs for sale in Australia', body, base, path: '/map/', script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list is-map-page',
-    description: `See ${all.length} gaming PCs for sale across Australia on one map, from reliable eBay sellers. Zoom into your suburb, filter by graphics card and price, and open any PC for a full breakdown.` });
+  return shell({ title: 'Map of gaming PCs and laptops for sale in Australia', body, base, path: '/map/', script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list is-map-page',
+    description: `See ${all.length} gaming PCs and laptops for sale across Australia on one map, from reliable eBay sellers. Zoom into your suburb, filter by graphics card and price, and open any PC for a full breakdown.` });
 }

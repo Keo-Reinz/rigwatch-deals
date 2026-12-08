@@ -201,9 +201,9 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView, fill } = {}) 
 
   function showList(title, items) {
     if (onPick) { onPick(title, items); return; }
-    const order = d => (d.sec ? 1 : 0);
-    const rows = [...items].sort((a, b) => order(a) - order(b) || (+(b.rs?.[0] || 0) - +(a.rs?.[0] || 0)) || a.p - b.p);
-    const tag = d => d.sec === 'used' ? 'Used' : d.sec === 'nogpu' ? 'No graphics card' : d.sec === 'vague' ? 'Vague specs' : d.rs ? `Score ${d.rs[0]}` : '';
+    const scoreOf = d => +(d.rs?.[0] ?? (d.sec === 'laptop' ? d.sc : 0)) || 0, unscored = d => (d.sec && d.sec !== 'used' && d.sec !== 'laptop' ? 1 : 0);
+    const rows = [...items].sort((a, b) => unscored(a) - unscored(b) || scoreOf(b) - scoreOf(a) || a.p - b.p);
+    const tag = d => d.sec === 'laptop' ? `${d.laptopUsed ? 'Used laptop' : 'Laptop'}${d.sc ? ' · score ' + d.sc : ''}` : d.sec === 'used' ? 'Used' : d.sec === 'nogpu' ? 'No graphics card' : d.sec === 'vague' ? 'Vague specs' : d.rs ? `Score ${d.rs[0]}` : '';
     list.innerHTML = `<header><b>${esc(title)}</b><span>${rows.length} PC${rows.length === 1 ? '' : 's'}</span><button type="button" data-close aria-label="Close list">×</button></header>
       <ol>${rows.map(d => `<li><button type="button" data-slug="${esc(d.slug)}"><b class="mono">${money(d.p)}</b><span class="m-t">${esc(d.t)}</span><small>${esc(d.g || '')}${tag(d) ? ' · ' + esc(tag(d)) : ''}</small></button></li>`).join('')}</ol>`;
     list.hidden = false;

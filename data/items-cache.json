@@ -523889,6 +523889,456 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-08"
   },
+  "v1|198854411188|0": {
+    "itemId": "v1|198854411188|0",
+    "title": "G9 Ryzen 7 9800X3D GeForce RTX 5080 Gaming PC 60083",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "60083"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "6387.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198854411188",
+    "itemCreationDate": "2026-12-08T18:23:29.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 9800x3d",
+        "name": "Ryzen 7 9800X3D",
+        "refName": "Ryzen 7 9800X3D",
+        "brand": "AMD",
+        "perf": 100,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 9800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 1000,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "X870",
+        "socket": "AM5",
+        "tier": 3,
+        "formFactor": "ATX",
+        "wifi": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|198854411156|0": {
+    "itemId": "v1|198854411156|0",
+    "title": "G5 Intel i5 14600K GeForce RTX 5060 Ti 8G Gaming PC 62443",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "62443"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "2803.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198854411156",
+    "itemCreationDate": "2026-12-08T18:23:27.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060 ti",
+        "name": "RTX 5060 Ti",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 44,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i5 14600k",
+        "name": "Core i5-14600K",
+        "refName": "Core i5-14600K",
+        "brand": "Intel",
+        "perf": 79,
+        "cores": 14,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i5-14600K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Bronze",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "Z790",
+        "socket": "LGA1700",
+        "tier": 3,
+        "formFactor": "ATX",
+        "wifi": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|198854403500|0": {
+    "itemId": "v1|198854403500|0",
+    "title": "Asus TUF Gaming F16 16in FHD+ 165Hz i7-14650HX RTX 5070 1TB SSD 16GB RAM W11H Ga",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "MPN",
+        "value": "FX608JPR-RV064W"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "199291038523"
+      }
+    ],
+    "price": {
+      "value": "4483.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198854403500",
+    "itemCreationDate": "2026-12-08T18:19:47.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-14650HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-14650HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 280,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|840201732776|0": {
+    "itemId": "v1|840201732776|0",
+    "title": "Lenovo Legion 16\" 165Hz Gaming Laptop i7 16GB 1TB RTX4060 Excellent Refurbished",
+    "condition": "Excellent - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Colour",
+        "value": "Luna Grey"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560x1600"
+      },
+      {
+        "name": "Model",
+        "value": "83DG00G8AU"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-13650HX"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16\""
+      },
+      {
+        "name": "Series",
+        "value": "Legion 5 16IRX9"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD"
+      },
+      {
+        "name": "UPC",
+        "value": "198154347499"
+      }
+    ],
+    "price": {
+      "value": "1399.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/840201732776",
+    "itemCreationDate": "2026-12-08T04:10:59.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Auburn",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13650HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13650HX",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
   "__groups": {
     "227598870364": {
       "items": [

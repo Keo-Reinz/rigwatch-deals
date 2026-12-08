@@ -552071,6 +552071,2810 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-08"
   },
+  "v1|960287662599|0": {
+    "itemId": "v1|960287662599|0",
+    "title": "Intel i5 Desktop PC 256 GB SSD 500 GB HDD 16GB DDR4 RAM GPU 1050 TI 4GB Win11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "i5-8400"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.80 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "580.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960287662599?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde87JicsFD2Miy3Z0fVhFW1Kr91kIJn0tDYr557sIrB%2BTYn6QEN8arjyA%2FGOqp3r65Zt5D3PSWudkMYnHb190DEYZOODanvvNUSYoaEWIwMBKfxDzsaw0AsAebbDi5FAG6DNkzXAi1cNvbX0NRRIo9znNzmCZhIolOYSnp1pFS5QxYGa3HzvUYJTUnRNDHMJxwo%3D",
+    "itemCreationDate": "2026-12-08T14:14:57.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1060",
+        "name": "GTX 1060",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 10,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-8400",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-8400",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 350,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 256,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|128221533696|0": {
+    "itemId": "v1|128221533696|0",
+    "title": "HP D93KCPT, Z1 TWR G1i, Intel Ultra 7-265, 32GB DDR5 RAM, 1TB NVMe SSD, Nvidi...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "MPN",
+        "value": "D93KCPT"
+      },
+      {
+        "name": "Type",
+        "value": "Tower"
+      }
+    ],
+    "price": {
+      "value": "6702.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128221533696",
+    "itemCreationDate": "2026-11-28T09:28:57.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 17,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-12500T",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-12500T",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|128221533045|0": {
+    "itemId": "v1|128221533045|0",
+    "title": "HP D93GQPT, Z1 TWR G1i, Intel Ultra 7-265, 16GB DDR5 RAM, 512GB NVMe SSD, Nvi...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "MPN",
+        "value": "D93GQPT"
+      },
+      {
+        "name": "Type",
+        "value": "Not supplied"
+      }
+    ],
+    "price": {
+      "value": "5502.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128221533045",
+    "itemCreationDate": "2026-11-28T09:28:36.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 17,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-12500T",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-12500T",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|860154307786|0": {
+    "itemId": "v1|860154307786|0",
+    "title": "#73 Winter Ice ASUS i7 Custom Wooden (2019) (Tower & Content) Retro Blaster",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "i7-4790S 3.2GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB 1600 DDR3"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Office, Casual Computing"
+      },
+      {
+        "name": "Item Length",
+        "value": "42.cm Estimate Only"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia GeForce GTX960 PCI-E"
+      },
+      {
+        "name": "Colour",
+        "value": "Semi-Modern"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Custom Tower"
+      },
+      {
+        "name": "Series",
+        "value": "i7 Series"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "ASUS CS-B/CDM/SI"
+      },
+      {
+        "name": "Release Year",
+        "value": "2019"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "14 day from arrival"
+      },
+      {
+        "name": "Item Height",
+        "value": "32cm Estimate Only"
+      },
+      {
+        "name": "Model",
+        "value": "Winter Ice"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Features",
+        "value": "Rustic Computer"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "Sata"
+      },
+      {
+        "name": "Item Width",
+        "value": "19cm Estimate Only"
+      }
+    ],
+    "price": {
+      "value": "690.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/860154307786",
+    "itemCreationDate": "2026-11-18T08:12:22.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Donnybrook",
+      "stateOrProvince": "WA",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "psu": {
+        "watts": 750,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": "sata",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|860154267000|0": {
+    "itemId": "v1|860154267000|0",
+    "title": "#67 Framed HP/Compaq 6000 Wooden (2013) (Tower & Content) Retro Blaster",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "i7-2600 3.4GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB DDR3 1600"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Office, Casual Computing"
+      },
+      {
+        "name": "Item Length",
+        "value": "42.cm Estimate Only"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce 210"
+      },
+      {
+        "name": "Colour",
+        "value": "Semi-Modern"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Custom Tower"
+      },
+      {
+        "name": "Series",
+        "value": "HP Compaq"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "HP Elite 8300 SFF"
+      },
+      {
+        "name": "Release Year",
+        "value": "2013"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "14 day from arrival"
+      },
+      {
+        "name": "Item Height",
+        "value": "32cm Estimate Only"
+      },
+      {
+        "name": "Model",
+        "value": "HP 6000"
+      },
+      {
+        "name": "Operating System",
+        "value": "Win10 & 7"
+      },
+      {
+        "name": "Features",
+        "value": "Rustic Computer"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1TB Combined"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD & Sata"
+      },
+      {
+        "name": "Item Width",
+        "value": "19cm Estimate Only"
+      }
+    ],
+    "price": {
+      "value": "590.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/860154267000",
+    "itemCreationDate": "2026-11-18T07:55:36.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Donnybrook",
+      "stateOrProvince": "WA",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-2600",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-2600",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": "sata",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|860154092281|0": {
+    "itemId": "v1|860154092281|0",
+    "title": "#01 Pryon Intel i7 ATX Tower (2014) (Tower & Content) Retro Blaster",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "i7-4790 4GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB Fury Hyper"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Office, Casual Computing"
+      },
+      {
+        "name": "Item Length",
+        "value": "42.cm Estimate Only"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia GeForce GTX1650 PCIe Card"
+      },
+      {
+        "name": "Colour",
+        "value": "Semi-Modern"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Custom Tower"
+      },
+      {
+        "name": "Series",
+        "value": "i7-4790 Series"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "MSI Z87-G43"
+      },
+      {
+        "name": "Release Year",
+        "value": "2014"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "14 day from arrival"
+      },
+      {
+        "name": "Item Height",
+        "value": "32cm Estimate Only"
+      },
+      {
+        "name": "Model",
+        "value": "Retro Blaster #01"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Features",
+        "value": "Rustic Computer"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "500GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "Sata"
+      },
+      {
+        "name": "Item Width",
+        "value": "19cm Estimate Only"
+      }
+    ],
+    "price": {
+      "value": "690.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/860154092281",
+    "itemCreationDate": "2026-11-18T06:22:08.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Donnybrook",
+      "stateOrProvince": "WA",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1650",
+        "name": "GTX 1650",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 10,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-4790",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-4790",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": "sata",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|860154025031|0": {
+    "itemId": "v1|860154025031|0",
+    "title": "#46 HP P6395A Midi Tower (2010) (Tower & Content) Retro Blaster",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Xeon X3470 2.93GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB DDR3 Ram"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Office, Casual Computing"
+      },
+      {
+        "name": "Item Length",
+        "value": "42.cm Estimate Only"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia GeForce GTX1650 PCIe Card"
+      },
+      {
+        "name": "Colour",
+        "value": "Semi-Modern"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Custom Tower"
+      },
+      {
+        "name": "Series",
+        "value": "Xoen X3470 Series"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "HP P6395A"
+      },
+      {
+        "name": "Release Year",
+        "value": "2010"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "14 day from arrival"
+      },
+      {
+        "name": "Item Height",
+        "value": "32cm Estimate Only"
+      },
+      {
+        "name": "Model",
+        "value": "Retro Blaster #46"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Features",
+        "value": "Rustic Computer"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "Sata"
+      },
+      {
+        "name": "Item Width",
+        "value": "19cm Estimate Only"
+      }
+    ],
+    "price": {
+      "value": "590.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/860154025031",
+    "itemCreationDate": "2026-11-18T05:43:27.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Donnybrook",
+      "stateOrProvince": "WA",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1650",
+        "name": "GTX 1650",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 10,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": "sata",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|117290392900|0": {
+    "itemId": "v1|117290392900|0",
+    "title": "ASUS ExpertCenter D7 D701MERES Desktop - Core i7-14700, 16GB RAM, 512GB SSD, ...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "MPN",
+        "value": "D701MERES-714700365X"
+      },
+      {
+        "name": "Type",
+        "value": "Not supplied"
+      }
+    ],
+    "price": {
+      "value": "3799.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117290392900",
+    "itemCreationDate": "2026-07-08T00:22:59.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": null,
+        "source": "description"
+      },
+      "cpu": {
+        "key": "core i7 14700k",
+        "name": "Core i7-14700",
+        "refName": "Core i7-14700K",
+        "brand": "Intel",
+        "perf": 84,
+        "cores": 20,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i7-14700",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B760",
+        "socket": "LGA1700",
+        "tier": 1,
+        "formFactor": null,
+        "wifi": true,
+        "model": "Asus ExpertCenter D7 D701MERES-714700365X Desktop Com",
+        "name": "Asus ExpertCenter D7 D701MERES-714700365X Desktop Com",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|117290365829|0": {
+    "itemId": "v1|117290365829|0",
+    "title": "Asus ExpertCenter D7 D701SERES-514400052X Desktop Computer - Intel Core i5 14...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "MPN",
+        "value": "D701SERES-514400052X"
+      },
+      {
+        "name": "Type",
+        "value": "Not supplied"
+      }
+    ],
+    "price": {
+      "value": "2309.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117290365829",
+    "itemCreationDate": "2026-07-07T23:54:45.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "core i5 14400",
+        "name": "Core i5-14400",
+        "refName": "Core i5-14400",
+        "brand": "Intel",
+        "perf": 68,
+        "cores": 10,
+        "socket": "LGA1700",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Core i5-14400",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 128,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 330,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B760",
+        "socket": "LGA1700",
+        "tier": 1,
+        "formFactor": null,
+        "wifi": true,
+        "model": "Asus ExpertCenter D7 D701SERES-514400052X Desktop Com",
+        "name": "Asus ExpertCenter D7 D701SERES-514400052X Desktop Com",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|227410919458|0": {
+    "itemId": "v1|227410919458|0",
+    "title": "Asus EC D701SER Small Form Factor i5-14400, 16GB RAM, 512GB SSD, Windows 11 Pro",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "Model",
+        "value": "D701SERES-514400052X"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i5"
+      },
+      {
+        "name": "MPN",
+        "value": "D701SERES-514400052X"
+      }
+    ],
+    "price": {
+      "value": "1792.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227410919458",
+    "itemCreationDate": "2026-07-01T03:25:07.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "core i5 14400",
+        "name": "Core i5-14400",
+        "refName": "Core i5-14400",
+        "brand": "Intel",
+        "perf": 68,
+        "cores": 10,
+        "socket": "LGA1700",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Core i5-14400",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|257137017036|0": {
+    "itemId": "v1|257137017036|0",
+    "title": "Home Office PC Ryzen 5 @ 3.90GHz | 16GB RAM | 256GB M.2 NVMe | WIFI | Windows 11",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Office, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GT 730"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.90 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Series",
+        "value": "Home & Office"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "Dark Player"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, VGA, DVI, RJ-45"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Storage Type",
+        "value": "M.2 NVMe SSD"
+      }
+    ],
+    "price": {
+      "value": "749.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257137017036",
+    "itemCreationDate": "2025-10-03T02:45:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Maroubra",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|226640132671|0": {
+    "itemId": "v1|226640132671|0",
+    "title": "Intel Core 16GB RAM M.2 NVMe SSD Office Desktop PC Computer Windows 11 Pro Wifi",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      },
+      {
+        "name": "Processor",
+        "value": "i3-10105F"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "CPU Core",
+        "value": "4"
+      },
+      {
+        "name": "RAM Size",
+        "value": "DDR4 16GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office, Workstation, Student, General Use"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GT 710"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.40 GHz"
+      },
+      {
+        "name": "CPU Thread",
+        "value": "8"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2024"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "CPU Max Boost Clock",
+        "value": "4.40GHz"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, VGA, DVI, Ethernet LAN Gigbit, Front and Rear Audio Ports"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Office PC, Home PC, Windows PC"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "999.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/226640132671?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FIx0%2FClP33ICRCYS0PraNeoYS%2BgoiwprLUWDJaAWG2Nh36CXU1k85eIiIyMaIihCzzdUfSObDu1eSogTh9Ki7XqvSN7Fi8eMbiYiEB9rrOq%2B%2BHF8O1A5%2BtSdYwZTWYwSsbi798wcaOqdXah6R7d7PENn40NeRIesLHlbg87C%2BARkA78ytW2mhq0YuKGcMHgjs%3D",
+    "itemCreationDate": "2025-03-10T22:49:53.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Maroubra",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i3-10105F",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i3-10105F",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "air",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|235023290671|534932823546": {
+    "itemId": "v1|235023290671|534932823546",
+    "title": "Intel Core i7 16GB RAM DDR4 512GB SSD NVIDIA Desktop PC Computer Home Office",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Cases",
+        "value": "Antec VSK-4000B-U3"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 6th Gen."
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GT 710"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.40 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Series",
+        "value": "6700 CPU"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "Intel i7"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1199.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=534932823546",
+    "itemCreationDate": "2023-05-24T05:04:40.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Strathpine",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-6700",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-6700",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|257885855387|0": {
+    "itemId": "v1|257885855387|0",
+    "title": "Infinity Cobra 6 (WQXGA) Gaming Notebook (Model Cobra 6-DRAR9-899)",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Infinity"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "UPC",
+        "value": "728238777128"
+      }
+    ],
+    "price": {
+      "value": "2880.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257885855387",
+    "itemCreationDate": "2026-12-04T23:20:57.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Moorabbin",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 8940HX",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 8940HX",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 5600,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 250,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|257885855388|0": {
+    "itemId": "v1|257885855388|0",
+    "title": "Infinity Fox 5 (WQXGA) Gaming Notebook (Model Fox 5-HPTR7-899)",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Infinity"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 7000 Series"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "UPC",
+        "value": "728238777159"
+      }
+    ],
+    "price": {
+      "value": "2226.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257885855388",
+    "itemCreationDate": "2026-12-04T23:20:57.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Moorabbin",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 7000",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 7000",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 5600,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|257885855025|0": {
+    "itemId": "v1|257885855025|0",
+    "title": "Gigabyte A16 Pro (WQXGA) Gaming Notebook (Model A16 Pro DXHG4AUCC4SH)",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Gigabyte"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "4052.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257885855025",
+    "itemCreationDate": "2026-12-04T23:20:29.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Moorabbin",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 5070 Ti Laptop GPU",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": null,
+        "mobile": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|257885855014|0": {
+    "itemId": "v1|257885855014|0",
+    "title": "Gigabyte A16 Pro (WQXGA) Gaming Notebook (Model A16 Pro DYHG5AUCC4SH)",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Gigabyte"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "5009.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257885855014",
+    "itemCreationDate": "2026-12-04T23:20:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Moorabbin",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 5080 Laptop GPU",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": null,
+        "mobile": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|257885833446|0": {
+    "itemId": "v1|257885833446|0",
+    "title": "Gigabyte Aero X16 (WQXGA) Gaming Notebook (Model Aero X16 1VH93AUC93DH)",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Gigabyte"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "2566.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257885833446",
+    "itemCreationDate": "2026-12-04T23:02:08.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Moorabbin",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 5060 Laptop GPU",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": null,
+        "mobile": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 5600,
+        "sticks": 1,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|257885833315|0": {
+    "itemId": "v1|257885833315|0",
+    "title": "Gigabyte A16 (WUXGA) Gaming Notebook (Model A16 CMHI2AU893SH)",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Gigabyte"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "1870.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257885833315",
+    "itemCreationDate": "2026-12-04T23:01:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Moorabbin",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13620H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13620H",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 5200,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|257885833211|0": {
+    "itemId": "v1|257885833211|0",
+    "title": "Gigabyte Aero X16 (WQXGA) Gaming Notebook (Model Aero X16 1VH93AUC93AH)",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Gigabyte"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "2566.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257885833211",
+    "itemCreationDate": "2026-12-04T23:01:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Moorabbin",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 5060 Laptop GPU",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": null,
+        "mobile": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 5600,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|257885833197|0": {
+    "itemId": "v1|257885833197|0",
+    "title": "Gigabyte A16 (WUXGA) Gaming Notebook (Model A16 CTHI3AU893SH)",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Gigabyte"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "1978.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257885833197",
+    "itemCreationDate": "2026-12-04T23:01:31.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Moorabbin",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 5050 Laptop GPU",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": null,
+        "mobile": true,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13620H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13620H",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 5200,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|820434286864|0": {
+    "itemId": "v1|820434286864|0",
+    "title": "ASUS ROG Zephyrus M16 Gaming Laptop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3050 Ti"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Series",
+        "value": "ROG Zephyrus"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS ROG Zephyrus"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Bluetooth, Wi-Fi, Built-in Webcam"
+      }
+    ],
+    "price": {
+      "value": "1674.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/820434286864",
+    "itemCreationDate": "2026-12-04T07:06:13.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Greenvale",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-12700H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-12700H",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 4800,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|147712725025|0": {
+    "itemId": "v1|147712725025|0",
+    "title": "ASUS Lamborghini VX7 15in i7 Dual-Core Gaming Laptop Black Wi‑Fi Webcam",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 12th Gen."
+      },
+      {
+        "name": "Screen Size",
+        "value": "15 in"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.00 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Series",
+        "value": "Lamborghini VX7"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS Lamborghini VX7"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, VGA"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Webcam, Wi-Fi"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD (Hard Disk Drive)"
+      }
+    ],
+    "price": {
+      "value": "520.10",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/147712725025",
+    "itemCreationDate": "2026-12-03T20:07:22.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Glenorchy",
+      "stateOrProvince": "TAS",
+      "postalCode": "7***",
+      "country": "AU"
+    },
+    "facts": {
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|227645126083|0": {
+    "itemId": "v1|227645126083|0",
+    "title": "Asus TUF A16 16\" FHD+ IPS 165Hz Laptop, Ryzen 7-260, 32GB RAM, 512GB SSD, RTX...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16.0 Inch"
+      },
+      {
+        "name": "MPN",
+        "value": "FA608UP-RV324W"
+      },
+      {
+        "name": "Model",
+        "value": "FA608UP-RV324W"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      }
+    ],
+    "price": {
+      "value": "4334.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227645126083",
+    "itemCreationDate": "2026-12-03T16:36:50.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|237224871444|0": {
+    "itemId": "v1|237224871444|0",
+    "title": "MSI RAIDER 16 MAX HX B2WI-403AU Raider Series Gaming Notebook 16\" QHD Intel Core",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 9 290HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "MPN",
+        "value": "RAIDER 16 MAX HX B2WI-403AU"
+      }
+    ],
+    "price": {
+      "value": "7793.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/237224871444",
+    "itemCreationDate": "2026-12-03T10:45:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sydney",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 290HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 290HX",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "dram": "dram",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|237224871361|0": {
+    "itemId": "v1|237224871361|0",
+    "title": "MSI RAIDER 16 HX B2WH-406AU Raider Series Gaming Notebook 16\" QHD Intel Core™ Ul",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 7 255HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "MPN",
+        "value": "RAIDER 16 HX B2WH-406AU"
+      }
+    ],
+    "price": {
+      "value": "4853.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/237224871361",
+    "itemCreationDate": "2026-12-03T10:45:21.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sydney",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 7 255HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 7 255HX",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "dram": "dram",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|366856511336|0": {
+    "itemId": "v1|366856511336|0",
+    "title": "MSI RAIDER 16 MAX HX B2WH-401AU Raider Series Gaming Notebook 16\" QHD Intel Core",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 9 290HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "MPN",
+        "value": "RAIDER 16 MAX HX B2WH-401AU"
+      }
+    ],
+    "price": {
+      "value": "5794.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/366856511336",
+    "itemCreationDate": "2026-12-03T10:45:21.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sydney",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 290HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 290HX",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "dram": "dram",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
   "__groups": {
     "227598870364": {
       "items": [
@@ -735749,6 +738553,1805 @@
         }
       ],
       "fetchedAt": "2026-12-07T13:55:42.078Z"
+    },
+    "235023290671": {
+      "items": [
+        {
+          "itemId": "v1|235023290671|534932823546",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Antec VSK-4000B-U3"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=534932823546"
+        },
+        {
+          "itemId": "v1|235023290671|535411459105",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "CoolerMaster MB320L"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=535411459105"
+        },
+        {
+          "itemId": "v1|235023290671|535411459106",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "MasterBox K501L"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=535411459106"
+        },
+        {
+          "itemId": "v1|235023290671|535411459107",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Antec Dark Phantom"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=535411459107"
+        },
+        {
+          "itemId": "v1|235023290671|535540537519",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Fara 312Z RGB"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=535540537519"
+        },
+        {
+          "itemId": "v1|235023290671|535920211340",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Gamemax Destroyer"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=535920211340"
+        },
+        {
+          "itemId": "v1|235023290671|535920211343",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Silverstone PS16B"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=535920211343"
+        },
+        {
+          "itemId": "v1|235023290671|535920211344",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Equites B57"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=535920211344"
+        },
+        {
+          "itemId": "v1|235023290671|535920211347",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Antec NX200M"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=535920211347"
+        },
+        {
+          "itemId": "v1|235023290671|535920211348",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Antec CX200"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=535920211348"
+        },
+        {
+          "itemId": "v1|235023290671|536191785582",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "MSI MAG FORGE 112R"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785582"
+        },
+        {
+          "itemId": "v1|235023290671|536191785583",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Gamemaxx Diamond"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785583"
+        },
+        {
+          "itemId": "v1|235023290671|536191785584",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Gamemax Diamond White"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785584"
+        },
+        {
+          "itemId": "v1|235023290671|536191785585",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Fara H1M"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785585"
+        },
+        {
+          "itemId": "v1|235023290671|536191785586",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Matrexx 30"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785586"
+        },
+        {
+          "itemId": "v1|235023290671|536191785587",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "NX200M"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785587"
+        },
+        {
+          "itemId": "v1|235023290671|536191785588",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "H2 Black"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785588"
+        },
+        {
+          "itemId": "v1|235023290671|536191785589",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "H2 White"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785589"
+        },
+        {
+          "itemId": "v1|235023290671|536191785590",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "View 170 White"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785590"
+        },
+        {
+          "itemId": "v1|235023290671|536191785591",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Gigabyte C102 Glass Ice"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785591"
+        },
+        {
+          "itemId": "v1|235023290671|536191785592",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Thermaltake S100 Snow"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785592"
+        },
+        {
+          "itemId": "v1|235023290671|536191785594",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Versa H18"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785594"
+        },
+        {
+          "itemId": "v1|235023290671|536191785595",
+          "localizedAspects": [
+            {
+              "name": "Cases",
+              "value": "Versa H25"
+            },
+            {
+              "name": "Processor",
+              "value": "Intel Core i7 6th Gen."
+            },
+            {
+              "name": "RAM Size",
+              "value": "16 GB"
+            },
+            {
+              "name": "SSD Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Most Suitable For",
+              "value": "Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+            },
+            {
+              "name": "GPU",
+              "value": "NVIDIA GeForce GT 710"
+            },
+            {
+              "name": "Processor Speed",
+              "value": "3.40 GHz"
+            },
+            {
+              "name": "Brand",
+              "value": "Intel"
+            },
+            {
+              "name": "Series",
+              "value": "6700 CPU"
+            },
+            {
+              "name": "Form Factor",
+              "value": "Tower"
+            },
+            {
+              "name": "Type",
+              "value": "Desktop"
+            },
+            {
+              "name": "Model",
+              "value": "Intel i7"
+            },
+            {
+              "name": "Connectivity",
+              "value": "HDMI, USB 3.0, DVI, USB-A, Ethernet Gigabit LAN, HD Audio Ports"
+            },
+            {
+              "name": "Hard Drive Capacity",
+              "value": "512 GB"
+            },
+            {
+              "name": "Operating System",
+              "value": "Windows 11 Pro"
+            },
+            {
+              "name": "Features",
+              "value": "Office PC, Home PC, Student, School, Music Production, Professionally Custom Built, 2 Year Warranty, Intel i7"
+            },
+            {
+              "name": "Storage Type",
+              "value": "SSD (Solid State Drive)"
+            }
+          ],
+          "price": {
+            "value": "1199.00",
+            "currency": "AUD"
+          },
+          "itemWebUrl": "https://www.ebay.com.au/itm/235023290671?var=536191785595"
+        }
+      ],
+      "fetchedAt": "2026-12-08T20:48:22.691Z"
     }
   }
 }

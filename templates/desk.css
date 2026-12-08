@@ -521,7 +521,7 @@ img{display:block}
 .lede b{color:var(--text);font-weight:600}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .ctas .btn{height:50px;padding:0 22px;font-size:15px;border-radius:14px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:30px;max-width:640px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:30px;max-width:800px}
 .stat{padding:14px 14px 12px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,rgba(18,25,34,.65),rgba(10,14,19,.5));position:relative;overflow:hidden}
 .stat::before{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:linear-gradient(90deg,var(--c,var(--accent)),transparent);opacity:.8}
 .stat b{display:block;font:700 26px/1.1 var(--mono);letter-spacing:-.02em;color:var(--c,var(--text))}
@@ -893,6 +893,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:900px}
   .wrap{width:calc(100% - 28px)}
   .hdr{padding:0 14px;gap:10px}
   .stats{grid-template-columns:repeat(2,1fr)}
+  .stats .stat:first-child{grid-column:1/-1}
   .rp-foot{grid-template-columns:1fr}
   .lock{width:100%}
   .lb-row{grid-template-columns:22px 40px 1fr 84px;gap:9px}

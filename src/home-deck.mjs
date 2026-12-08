@@ -322,7 +322,9 @@ export function homeDeck(deals, summary, base, extras = [], tickerMarkup) {
   ordered.forEach(d => { radarFamilies.set(d.g, (radarFamilies.get(d.g) || 0) + 1); });
   const legends = [...radarFamilies].filter(([, n]) => n >= 5).map(([g]) => `<button type="button" style="--c:${gpuColour(g)}" data-g="${esc(g)}"><i></i>${esc(g.replace(/^RTX /, ''))}</button>`).join('');
   const category = [
-    [ordered.length + extras.length, 'gaming PCs tracked right now', '#edf3f8', ''],
+    // Everything we track: PCs from reliable sellers, gaming laptops and lower-rated sellers' listings (shown on request).
+    [ordered.length + extras.length + (summary.laptops || 0) + (summary.lowRated || 0), 'total listings tracked', '#a58bff', ''],
+    [ordered.length + extras.length, 'PCs from reliable sellers', '#edf3f8', ''],
     [counts.Excellent, 'rated Excellent today', '#3df5a7', ''],
     [Math.round(middleMarkup * 100), 'typical markup over the parts', '#ffb547', '%'],
     [bestScore, 'best score today', '#4cc9ff', ''],

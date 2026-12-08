@@ -197,7 +197,8 @@ function historyTab(d) {
 function lrWarn(d) {
   if (!d.lr) return '';
   const who = d.sellerCount ? `${(+d.sellerPct || 0).toFixed(1)}% positive from ${d.sellerCount.toLocaleString('en-AU')} rating${d.sellerCount === 1 ? '' : 's'}` : 'a new seller with no ratings yet';
-  return `<div class="lr-alert" role="note">${icon('shield', 15)}<div><b>Lower-rated seller: ${esc(who)}</b><p>Below our usual bar of 98% positive from 20 or more ratings. Pay only through eBay checkout so eBay's Money Back Guarantee covers you, and never pay by bank transfer or outside eBay.</p>${d.chk?.length ? `<ul>${d.chk.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}</div></div>`;
+  const risk = d.rk?.length ? `<div class="lr-alert lr-alert-risk" role="alert">${icon('shield', 15)}<div><b>High-risk listing</b><ul>${d.rk.map(r => `<li>${esc(r[1])}</li>`).join('')}</ul><p>Rigwatch doesn’t check sellers. Never pay outside eBay, and walk away if the seller asks you to.</p></div></div>` : '';
+  return `${risk}<div class="lr-alert" role="note">${icon('shield', 15)}<div><b>Lower-rated seller: ${esc(who)}</b><p>Below our usual bar of 98% positive from 20 or more ratings. Pay only through eBay checkout so eBay's Money Back Guarantee covers you, and never pay by bank transfer or outside eBay.</p>${d.chk?.length ? `<ul>${d.chk.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}</div></div>`;
 }
 function extraBreakdown(d, mode) {
   const nog = d.sec === 'nogpu', colour = nog ? '#94a3b8' : '#ffb547';

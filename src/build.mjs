@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { normaliseItems } from './normalise.mjs';
 import { scoreDeals, scoreAlongside } from './scorer.mjs';
-import { lowRatedSafe } from './low-rated.mjs';
+import { lowRatedRisk } from './low-rated.mjs';
 import { lowRatedFragment } from './home-deck.mjs';
 import { performanceBands } from './analysis/performance.mjs';
 import { readJson, root, siteConfig } from './util.mjs';
@@ -58,9 +58,10 @@ const storeConfig = (await readJson('config/stores.json')).stores;
 // Lower-rated sellers: hidden until a visitor switches them on after a warning. Scored on the same scale without
 // changing the main scores; never on the radar, picks, ticker or guide pages, and kept out of the sitemap and Google.
 const lowData = comingSoon ? null : await readJson(process.env.LOWRATED_FILE || 'data/lowrated.json').catch(() => null);
-const lowScored = lowData?.items?.length ? scoreAlongside(lowData.items.map(i => ({ ...i, lowRated: true })), data.items, historyForBuild, new Date(data.refreshedAt || Date.now()), livePrices).filter(lowRatedSafe) : [];
+const lowScored = lowData?.items?.length ? scoreAlongside(lowData.items.map(i => ({ ...i, lowRated: true })), data.items, historyForBuild, new Date(data.refreshedAt || Date.now()), livePrices) : [];
 const lowChecks = new Map(lowScored.map(i => [i.id, (i.checkThis || []).slice(0, 4)]));
-const lowRated = [...compactDeals(lowScored, places), ...compactDeals(lowScored, places, 'used'), ...compactExtras(lowScored, places)].map(d => ({ ...d, seller: 'Lower-rated seller', lr: 1, chk: lowChecks.get(d.id) || [] }));
+const lowRisks = new Map(lowScored.map(i => [i.id, lowRatedRisk(i)]).filter(([, r]) => r.length));
+const lowRated = [...compactDeals(lowScored, places), ...compactDeals(lowScored, places, 'used'), ...compactExtras(lowScored, places)].map(d => ({ ...d, seller: 'Lower-rated seller', lr: 1, chk: lowChecks.get(d.id) || [], ...(lowRisks.has(d.id) ? { rk: lowRisks.get(d.id) } : {}) }));
 const retailData = comingSoon ? null : await readJson(process.env.RETAIL_FILE || 'data/retail.json').catch(() => null);
 const retailScored = retailData?.items?.length ? scoreRetail(retailData.items, data.items, historyForBuild, new Date(data.refreshedAt || Date.now()), livePrices) : [];
 const retail = [...compactDeals(retailScored, places), ...compactDeals(retailScored, places, 'laptop')].filter(d => d.url).map(d => ({ ...d, rt: d.seller }));

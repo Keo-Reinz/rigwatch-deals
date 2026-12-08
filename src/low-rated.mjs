@@ -1,7 +1,7 @@
 // Lower-rated sellers: listings whose only problem is the seller rule (98% positive from 20+ ratings).
-// They are kept apart and only shown when a visitor switches them on, after a warning. A fixed safety floor
-// applies whatever the visitor chooses: listings priced far below the typical PC with that graphics card, and
-// new accounts (under 5 ratings) selling a PC of $3,000 or more, are never shown.
+// They are kept apart and only shown when a visitor switches them on, after a warning. Listings with the most
+// common scam signs (priced far below similar PCs, or a new account selling an expensive PC) are still listed, but
+// carry a red high-risk notice on the card, the breakdown and the deal page.
 import { normaliseItem } from './normalise.mjs';
 
 const SELLER_ONLY = n => n.excludeReasons.length === 1 && n.excludeReasons[0] === 'seller below threshold';
@@ -20,8 +20,10 @@ export function lowRatedListings(decorated, kept, now = new Date()) {
   return items;
 }
 
-export function lowRatedSafe(item) {
-  if ((item.checkThis || []).some(text => /far below|brand new at a very low price/i.test(text))) return false;
-  if ((Number(item.sellerRatings) || 0) < 5 && item.price >= 3000) return false;
-  return true;
+// High-risk notices for a lower-rated listing: short label for cards, full sentence for the breakdown.
+export function lowRatedRisk(item) {
+  const risks = [];
+  if ((item.checkThis || []).some(text => /far below|brand new at a very low price/i.test(text))) risks.push(['Price far below similar PCs', 'The price is far below similar PCs. An unusually low price is the most common sign of a scam listing.']);
+  if ((Number(item.sellerRatings) || 0) < 5 && item.price >= 3000) risks.push(['New seller, expensive PC', 'A new account with under 5 ratings is selling an expensive PC. Check the seller’s history and ask questions through eBay before you buy.']);
+  return risks;
 }

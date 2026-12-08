@@ -17,6 +17,8 @@ export const PAGE = 25;
 const BAND = { Excellent: '#3df5a7', Good: '#4cc9ff', Fair: '#ffb547', Skip: '#6d7d90' };
 const bandC = d => BAND[band(d)] || BAND.Skip;
 const median = xs => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[s.length >> 1] : 0; };
+// Red high-risk line on lower-rated cards with common scam signs.
+const riskLine = d => d.rk?.length ? `<p class="lr-risk">${icon('shield', 12)}<b>High risk:</b> ${esc(d.rk.map(r => r[0]).join(' · '))}</p>` : '';
 const safePhoto = d => d.img && (String(d.img).startsWith('https://i.ebayimg.com/') || (d.rt && String(d.img).startsWith('https://'))) ? photo(d, 600, 380) : photo({ ...d, img: null });
 const underTag = d => {
   if (!d.med) return '';
@@ -81,7 +83,7 @@ export function card(d, index, maxVpk) {
       <span class="badges"><span class="badge" style="--bc:${bc}">${esc(band(d))}</span>${d.top && d.top <= 10 ? `<span class="badge" style="--bc:#edf3f8">Top ${d.top}%</span>` : ''}</span>
       <button class="watch" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this PC">${icon('star', 15)}</button>
     </div>
-    <div class="card-body">
+    <div class="card-body">${riskLine(d)}
       <div class="card-title"><h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small></div>
       <div class="price-row"><b class="price">${money(d.p)}</b>${condBadge(d)}${underTag(d)}</div>
       ${diyLine(d) || '<p class="diy-comparison is-empty" aria-hidden="true"></p>'}
@@ -252,7 +254,7 @@ const BUILT_IN = {
   basic: 'Built-in graphics: fine for office work and video, and only older or lighter games.',
   none: 'Sold without a graphics card. You add your own before gaming.'
 };
-const tableRow = d => `<tr data-table-row data-id="${esc(d.id)}"${d.lr ? ' data-lr="1"' : ''} hidden><td><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a>${d.lr ? ' <small class="lr-mark">Lower-rated seller</small>' : ''}</td><td>${d.sec && d.sec !== 'used' ? 'Not scored' : `${score(d)} · ${esc(band(d))}`}</td><td>${esc(d.g)}</td><td>${esc(d.c || 'Not stated')}</td><td>${esc(d.ram || 'Not stated')}</td><td>${esc(storageName(d) || 'Not stated')}</td><td>${d.vsDiy == null ? '?' : d.vsDiy < 0 ? `Saves ${money(-d.vsDiy)} vs building` : `${money(d.vsDiy)} more vs building`}</td><td>${money(d.p)}</td></tr>`;
+const tableRow = d => `<tr data-table-row data-id="${esc(d.id)}"${d.lr ? ' data-lr="1"' : ''} hidden><td><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a>${d.lr ? ' <small class="lr-mark">Lower-rated seller</small>' : ''}${d.rk?.length ? ' <small class="lr-mark lr-risk-mark">High risk</small>' : ''}</td><td>${d.sec && d.sec !== 'used' ? 'Not scored' : `${score(d)} · ${esc(band(d))}`}</td><td>${esc(d.g)}</td><td>${esc(d.c || 'Not stated')}</td><td>${esc(d.ram || 'Not stated')}</td><td>${esc(storageName(d) || 'Not stated')}</td><td>${d.vsDiy == null ? '?' : d.vsDiy < 0 ? `Saves ${money(-d.vsDiy)} vs building` : `${money(d.vsDiy)} more vs building`}</td><td>${money(d.p)}</td></tr>`;
 
 // Lower-rated sellers: cards and table rows, loaded only when a visitor switches them on.
 export function lowRatedFragment(list) {
@@ -284,7 +286,7 @@ function extraCard(d) {
       <span class="badges"><span class="badge" style="--bc:${colour}">${nog ? 'No graphics card' : 'Vague specs'}</span></span>
       <button class="watch" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this PC">${icon('star', 15)}</button>
     </div>
-    <div class="card-body">
+    <div class="card-body">${riskLine(d)}
       <h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small>
       <div class="price-row"><b class="price">${money(d.p)}</b>${condBadge(d)}<span class="under flat">${postage}</span></div>
       <p class="reason extra-tip">${esc(tip)}</p>

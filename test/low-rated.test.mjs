@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { normaliseItem } from '../src/normalise.mjs';
 import { scoreDeals, scoreAlongside } from '../src/scorer.mjs';
-import { lowRatedListings, lowRatedSafe } from '../src/low-rated.mjs';
+import { lowRatedListings, lowRatedRisk } from '../src/low-rated.mjs';
 import { compactDeals } from '../src/desk-data.mjs';
 import { lowRatedFragment } from '../src/home-deck.mjs';
 import { dealDesk } from '../src/desk-page.mjs';
@@ -39,11 +39,11 @@ test('lower-rated listings are scored without changing the main scores', () => {
   assert.deepEqual(scoreDeals(kept, [], now).map(i => i.score), main.map(i => i.score));
 });
 
-test('the safety floor drops very cheap listings and new accounts selling expensive PCs', () => {
-  assert.equal(lowRatedSafe({ price: 2000, sellerRatings: 12, checkThis: [] }), true);
-  assert.equal(lowRatedSafe({ price: 900, sellerRatings: 50, checkThis: ['Price is far below this GPU tier’s observed median; check this listing carefully.'] }), false);
-  assert.equal(lowRatedSafe({ price: 3200, sellerRatings: 2, checkThis: [] }), false);
-  assert.equal(lowRatedSafe({ price: 1800, sellerRatings: 0, checkThis: [] }), true);
+test('risky lower-rated listings are kept with a high-risk notice instead of being dropped', () => {
+  assert.deepEqual(lowRatedRisk({ price: 2000, sellerRatings: 12, checkThis: [] }), []);
+  assert.equal(lowRatedRisk({ price: 900, sellerRatings: 50, checkThis: ['Price is far below this GPU tier’s observed median; check this listing carefully.'] })[0][0], 'Price far below similar PCs');
+  assert.equal(lowRatedRisk({ price: 3200, sellerRatings: 2, checkThis: [] })[0][0], 'New seller, expensive PC');
+  assert.deepEqual(lowRatedRisk({ price: 1800, sellerRatings: 0, checkThis: [] }), []);
 });
 
 test('lower-rated cards are marked, and their pages carry a warning and stay out of Google', () => {

@@ -20,12 +20,12 @@ try {
   const searchable = raw.map(item => ({ ...item, _fakeStore: item._fakeStore || known.get(String(item.seller?.username || '').toLowerCase()) || '' }));
   const laptopRows = searchable.filter(x => /\b(?:laptop|notebook)\b/i.test(x.title || ''));
   const desktopRows = searchable.filter(x => !/\b(?:laptop|notebook)\b/i.test(x.title || ''));
-  // Detail requests read up to 20 listings each. Desktops first (up to 14 requests, so vague-title listings get their
+  // Detail requests read up to 20 listings each. Desktops first (up to 20 requests, so vague-title listings get their
   // descriptions read), laptops get the rest, including gaming laptops whose title doesn't name the graphics chip.
   const detailMax = siteConfig.maxDetailCallsPerRun ?? 28;
   // eBay's getItems (20 per call) is a limited-release method; turn on only once the app is approved for it.
   const batchDetails = siteConfig.batchDetails === true, perCall = batchDetails ? 20 : 1;
-  const desktopCandidates = selectDetailCandidates(desktopRows, cache, Math.min(14, detailMax), now, { perCall });
+  const desktopCandidates = selectDetailCandidates(desktopRows, cache, Math.min(20, detailMax), now, { perCall });
   const laptopCandidates = selectDetailCandidates(laptopRows, cache, Math.max(0, detailMax - Math.ceil(desktopCandidates.calls)), now, { laptop: true, perCall });
   const candidates = { items: [...desktopCandidates.items, ...laptopCandidates.items], kept: desktopCandidates.kept + laptopCandidates.kept, lowRated: desktopCandidates.lowRated + laptopCandidates.lowRated };
   const detailResult = await fetchItemDetails(candidates.items.map(x => x.itemId), { cache, maxCalls: siteConfig.maxDetailCallsPerRun ?? 300, batch: batchDetails });

@@ -27,7 +27,7 @@ try {
   const batchDetails = siteConfig.batchDetails === true, perCall = batchDetails ? 20 : 1;
   const desktopCandidates = selectDetailCandidates(desktopRows, cache, Math.min(14, detailMax), now, { perCall });
   const laptopCandidates = selectDetailCandidates(laptopRows, cache, Math.max(0, detailMax - Math.ceil(desktopCandidates.calls)), now, { laptop: true, perCall });
-  const candidates = { items: [...desktopCandidates.items, ...laptopCandidates.items], kept: desktopCandidates.kept + laptopCandidates.kept };
+  const candidates = { items: [...desktopCandidates.items, ...laptopCandidates.items], kept: desktopCandidates.kept + laptopCandidates.kept, lowRated: desktopCandidates.lowRated + laptopCandidates.lowRated };
   const detailResult = await fetchItemDetails(candidates.items.map(x => x.itemId), { cache, maxCalls: siteConfig.maxDetailCallsPerRun ?? 300, batch: batchDetails });
   const seenIds = new Set(raw.map(x => x.itemId).filter(Boolean));
   for (const entry of Object.values(detailResult.cache)) if (!entry.lastSeen) entry.lastSeen = now.toISOString().slice(0, 10);
@@ -55,7 +55,7 @@ try {
   console.log(`Listing location counts: ${JSON.stringify(locationCounts)}`);
   const normal = normaliseItems(decorated, now);
   const fetchedKept = detailResult.fetchedIds.filter(id => candidates.items.slice(0, candidates.kept).some(x => x.itemId === id)).length;
-  console.log(`Details: fetched ${detailResult.fetched} (${detailResult.fetchedIds.filter(id => laptopRows.some(x => x.itemId === id)).length} laptops) and ${detailResult.fetchedGroups} option groups in ${detailResult.calls} calls (kept ${fetchedKept}, second chance ${detailResult.fetched - fetchedKept}); cache size ${Object.keys(prunedCache).length - 1}`);
+  console.log(`Details: fetched ${detailResult.fetched} (${detailResult.fetchedIds.filter(id => laptopRows.some(x => x.itemId === id)).length} laptops) and ${detailResult.fetchedGroups} option groups in ${detailResult.calls} calls (kept ${fetchedKept}, second chance or lower-rated ${detailResult.fetched - fetchedKept}; lower-rated picked ${candidates.lowRated}); cache size ${Object.keys(prunedCache).length - 1}`);
   // Counts only (no listing or member data): why listings were left out.
   // Counts only: which graphics the laptops we can't score name (or don't), so the laptop table can grow.
   {

@@ -22,7 +22,11 @@ export function selectDetailCandidates(items, cache = {}, limit = 300, now = new
   const rescue = eligible.filter(x => x.result.excludeReasons.length > 0 && x.result.excludeReasons.every(r => unclear.includes(r)) && (laptop ? laptopGaming(x.item) : desktopGaming(x.item)))
     .map(x => x.item).sort(newestFirst);
   const secondChance = rescue.filter(x => !kept.some(k => k.itemId === x.itemId));
-  const ordered = [...kept, ...secondChance];
+  // Last: lower-rated sellers' listings whose title doesn't name the graphics card ("Aftershock PC - Custom Built").
+  const lowReasons = [...unclear, 'seller below threshold'];
+  const lowRated = eligible.filter(x => x.result.excludeReasons.includes('seller below threshold') && x.result.excludeReasons.every(r => lowReasons.includes(r))
+    && !x.result.gpu && !secondChance.includes(x.item)).map(x => x.item).sort(newestFirst);
+  const ordered = [...kept, ...secondChance, ...lowRated];
   const selected = [];
   let calls = 0;
   for (const item of ordered) {
@@ -31,7 +35,7 @@ export function selectDetailCandidates(items, cache = {}, limit = 300, now = new
     selected.push(item); calls += cost;
   }
   const keptIds = new Set(kept.map(x => x.itemId));
-  return { items: selected, calls, kept: selected.filter(x => keptIds.has(x.itemId)).length, secondChance: selected.filter(x => !keptIds.has(x.itemId)).length };
+  return { items: selected, calls, kept: selected.filter(x => keptIds.has(x.itemId)).length, secondChance: selected.filter(x => secondChance.includes(x)).length, lowRated: selected.filter(x => lowRated.includes(x)).length };
 }
 
 export const selectDetailIds = (items, cache, limit, now) => selectDetailCandidates(items, cache, limit, now).items.map(x => x.itemId);

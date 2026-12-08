@@ -124,3 +124,14 @@ test('listing details are read 20 at a time, with descriptions, and fall back to
   } });
   assert.equal(single.length, 4, 'one failed batch call, then three single calls');
 });
+
+test('lower-rated sellers\' vague desktops get their details read after the normal listings', () => {
+  const now = new Date('2026-12-09T00:00:00Z');
+  const good = { feedbackPercentage: '99.5', feedbackScore: 900 }, fresh = { feedbackPercentage: '100', feedbackScore: 2 };
+  const normal = { itemId: 'v1|d1|0', title: 'Gaming PC Ryzen 7 7800X3D RTX 4070 Super 32GB', price: { value: 2500 }, condition: 'New', seller: good, itemCreationDate: '2026-12-08' };
+  const vague = { itemId: 'v1|d2|0', title: 'Aftershock PC - Custom Built Desktop PC', price: { value: 5200 }, condition: 'Used', seller: fresh, itemCreationDate: '2026-12-08' };
+  const named = { itemId: 'v1|d3|0', title: 'Gaming PC Ryzen 5 5600 RTX 3060 16GB', price: { value: 900 }, condition: 'Used', seller: fresh, itemCreationDate: '2026-12-08' };
+  const picked = selectDetailCandidates([vague, named, normal], {}, 5, now);
+  assert.deepEqual(picked.items.map(x => x.itemId), ['v1|d1|0', 'v1|d2|0']);
+  assert.equal(picked.lowRated, 1);
+});

@@ -1,3 +1,4 @@
+import './desk.js'; // shared top bar: theme, menu, watch and compare counts, breakdown panel
 import { parseSpecs } from './analysis/specs.mjs';
 import { analyseDeal } from './analysis/analysis.mjs';
 import { scamCheck } from './analysis/scam-check.mjs';
@@ -21,9 +22,9 @@ function median(values) {
 function esc(text) {
   return String(text ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 }
-function verdictFor(score, price, typical, hasGpu) {
+function verdictFor(score, price, typical, hasGpu, gpu = 'graphics card') {
   if (!hasGpu) return { label: "Can't judge", kind: 'unknown', reason: 'We need the graphics card model to compare gaming performance and current prices.' };
-  if (typical > 0 && price > typical * 1.15) return { label: 'Overpriced', kind: 'overpriced', reason: `This is more than 15% above the typical ${'GPU'} price on Rigwatch.` };
+  if (typical > 0 && price > typical * 1.15) return { label: 'Overpriced', kind: 'overpriced', reason: `This is more than 15% above the typical price of a ${gpu} PC on Rigwatch.` };
   if (score >= 85 && typical > 0 && price < typical) return { label: 'Great deal', kind: 'great', reason: 'It scores strongly for gaming performance per dollar and costs less than the typical price for this graphics card.' };
   if (score >= 65 && score <= 84) return { label: 'Fair price', kind: 'fair', reason: 'Its performance per dollar sits in the middle of the deals we track.' };
   if (score < 65) return { label: 'Overpriced', kind: 'overpriced', reason: 'It offers less gaming performance per dollar than most deals we track.' };
@@ -43,13 +44,15 @@ function makeReport({ title, price, shipping }, deals) {
   const live = [...market, scored];
   const rank = [...live].sort((a, b) => (b.valuePer1k || 0) - (a.valuePer1k || 0)).findIndex(deal => deal.id === scored.id);
   const compact = compactDeal(scored, live, Math.max(0, rank));
-  compact.sc = score;
-  const verdict = verdictFor(score, price, typical, !!gpu);
+  // Headline with the same deal score the breakdown and every listing on the site show.
+  const shown = gpu ? (compact.rs?.[0] ?? score) : score;
+  compact.sc = shown;
+  const verdict = verdictFor(shown, price, typical, !!gpu, gpu);
   if (gpu) verdict.reason = verdict.reason.replace('this graphics card', gpu).replace('this graphics card', gpu).replace('the GPU price', `${gpu} price`);
   const caution = scamCheck(item, typical);
-  const better = gpu ? deals.filter(deal => deal.gp >= (specs.gpu?.perf || 0) && deal.sc > score && deal.p >= price * .85 && deal.p <= price * 1.15)
+  const better = gpu ? deals.filter(deal => deal.gp >= (specs.gpu?.perf || 0) && deal.sc > shown && deal.p >= price * .85 && deal.p <= price * 1.15)
     .sort((a, b) => b.sc - a.sc || a.p - b.p).slice(0, 3) : [];
-  return { specs, gpu, typical, score, item: compact, verdict, caution, better, deals };
+  return { specs, gpu, typical, score: shown, item: compact, verdict, caution, better, deals };
 }
 function understood(specs, gpu) {
   const parts = [gpu, specs.cpu?.name, specs.ram?.gb ? `${specs.ram.gb} GB${specs.ram.type ? ' ' + specs.ram.type : ''}` : null,
@@ -113,3 +116,9 @@ if (sharedTitle != null && params.has('p')) {
   titleInput.value = sharedTitle.slice(0, 600); priceInput.value = params.get('p'); shipInput.value = params.get('s') || '';
   run(readForm(), { updateUrl: false });
 }
+// Example listings fill the form and run the check, so first-time visitors see what a report looks like.
+form.addEventListener('click', event => {
+  const b = event.target.closest('[data-example]'); if (!b) return;
+  titleInput.value = b.dataset.example; priceInput.value = b.dataset.examplePrice; shipInput.value = '';
+  run(readForm());
+});

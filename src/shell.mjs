@@ -1,7 +1,7 @@
 // Page shell shared by every page: metadata, header, footer and background.
 import { esc, icon, sprite } from '../web/desk-render.js';
 
-const BUILD = Date.now().toString(36);
+export const BUILD = Date.now().toString(36);
 const nextCheck = refreshedAt => refreshedAt
   ? { text: 'Checked recently', sub: 'checked every 30 minutes' }
   : { text: 'Deals are checked every 30 minutes', sub: '' };
@@ -27,8 +27,9 @@ export function topHeader({ refreshedAt = null, ticker = '', home = false } = {}
 </div>${ticker}</header>`;
 }
 
-function standardHeader({ ticker = '', fresh }) {
-  return `<div class="wallpaper" aria-hidden="true"><div class="wallpaper-fallback"></div><canvas></canvas></div><div class="atmos" aria-hidden="true"></div>
+// Every page except the map shares the home page's moving background (the map fills the screen itself).
+function standardHeader({ ticker = '', fresh, motion = true }) {
+  return `${motion ? '<canvas id="bg" aria-hidden="true"></canvas><div class="bg-grid" aria-hidden="true"></div><div class="bg-grain" aria-hidden="true"></div>' : ''}
 ${topHeader({ refreshedAt: fresh.at, ticker })}`;
 }
 
@@ -52,9 +53,10 @@ export function shell({ title, body, base, path = '/', description = 'Every new 
 <script src="/vendor/gsap.min.js"></script><script src="/vendor/ScrollTrigger.min.js"></script><script src="/vendor/lenis.min.js"></script>
 <script type="module" src="/desk.js?v=${BUILD}"></script><script type="module" src="/deck.js?v=${BUILD}"></script></body></html>`;
   }
-  return `${meta}<div class="scroll-progress" aria-hidden="true"><i></i></div>${standardHeader({ title, ticker, fresh })}
+  const motion = !bodyClass.split(/\s+/).includes('is-map-page');
+  return `${meta}<div class="scroll-progress" aria-hidden="true"><i></i></div>${standardHeader({ title, ticker, fresh, motion })}
 <main id="main" class="wrap">${body}</main>${standardFooter()}
 <script type="module" src="${esc(script)}?v=${BUILD}"></script>
-<script type="module">import {createWallpaper} from '/wallpaper.js';if(!matchMedia('(prefers-reduced-motion: reduce)').matches)createWallpaper(document.querySelector('.wallpaper'))('aurora',42);</script>
+${motion ? `<script type="module">import {initShader} from '/bg-shader.js?v=${BUILD}';initShader(document.querySelector('#bg'));</script>` : ''}
 </body></html>`;
 }

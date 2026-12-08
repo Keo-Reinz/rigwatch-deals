@@ -34,15 +34,25 @@ menuBtn?.addEventListener('click', () => { const open = menuBtn.getAttribute('ar
 // Watch list and compare
 const watches = get('rw-watch', {});
 function syncWatch() {
-  const n = Object.keys(watches).length; const c = $('#watch-count'); if (c) { c.textContent = n; c.classList.toggle('is-zero', !n); }
+  const n = Object.keys(watches).length; const c = $('#watch-count'); if (c) { const hits = targetHits().length; c.textContent = n; c.classList.toggle('is-zero', !n); c.classList.toggle('has-hit', hits > 0); c.title = hits ? `${hits} watched PC${hits === 1 ? ' is' : 's are'} at or under your target price` : ''; }
   for (const b of $$('[data-watch]')) { const on = !!watches[b.dataset.watch]; b.setAttribute('aria-pressed', String(on)); const l = $('[data-watch-label]', b); if (l) l.textContent = on ? 'Watching' : 'Watch'; }
   const ids = compareIds(); const cc = $('#compare-count'); if (cc) cc.textContent = ids.length;
   for (const b of $$('[data-compare]')) { const on = ids.includes(b.dataset.compare); b.setAttribute('aria-pressed', String(on)); const l = $('[data-compare-label]', b); if (l) l.textContent = on ? 'In compare' : 'Compare'; }
 }
 const priceOf = id => { const c = document.querySelector(`[data-deal][data-id="${CSS.escape(id)}"]`); return c ? +c.dataset.price : dealsById?.[id]?.p; };
+// A watched PC keeps its title and graphics card, so the watch list can still name it and suggest similar PCs after the listing ends.
+function snapshotOf(id) {
+  const d = dealsById?.[id], c = document.querySelector(`[data-deal][data-id="${CSS.escape(id)}"]`);
+  const t = d?.t || c?.querySelector('h3')?.textContent?.trim() || '', g = d?.g || c?.dataset.gpu || '', slug = d?.slug || c?.dataset.slug || '';
+  return { t: t.slice(0, 140), g, slug };
+}
+// Deal pages have no card to read, so fill in the saved price and name from the deal files.
+function fillWatch(id) { loadAll().then(() => { const d = dealsById[id], w = watches[id]; if (!d || !w) return; Object.assign(w, { price: w.price ?? d.p, t: d.t.slice(0, 140), g: d.g || '', slug: d.slug }); set('rw-watch', watches); syncWatch(); }).catch(() => {}); }
+// Price targets: a watched PC at or under the price its watcher set lights the Watch list count.
+function targetHits() { return Object.entries(watches).filter(([id, w]) => { const p = priceOf(id); return w.target > 0 && p > 0 && p <= w.target; }).map(([id]) => id); }
 document.addEventListener('click', e => {
   const w = e.target.closest('[data-watch]');
-  if (w) { e.preventDefault(); e.stopImmediatePropagation(); const id = w.dataset.watch; if (watches[id]) { delete watches[id]; toast('Removed from your watch list'); } else { watches[id] = { price: priceOf(id) ?? null, date: new Date().toISOString() }; toast('Added to your watch list'); } set('rw-watch', watches); syncWatch(); return; }
+  if (w) { e.preventDefault(); e.stopImmediatePropagation(); const id = w.dataset.watch; if (watches[id]) { delete watches[id]; toast('Removed from your watch list'); } else { watches[id] = { price: priceOf(id) ?? null, date: new Date().toISOString(), ...snapshotOf(id) }; toast('Added to your watch list'); if (watches[id].price == null || !watches[id].t) fillWatch(id); } set('rw-watch', watches); syncWatch(); return; }
   const c = e.target.closest('[data-compare]');
   if (c) { const before = compareIds().length; const ids = toggleCompare(c.dataset.compare); toast(ids.includes(c.dataset.compare) ? `Added to compare (${ids.length} of 3)` : before >= 3 && !ids.includes(c.dataset.compare) ? 'Compare holds 3 PCs. Remove one first.' : 'Removed from compare'); syncWatch(); }
 });
@@ -57,11 +67,11 @@ syncWatch();
   if (!last?.prices) return;
   const ids = Object.keys(now), fresh = ids.filter(id => !(id in last.prices)), drops = ids.filter(id => id in last.prices && now[id] < last.prices[id]);
   const watched = Object.entries(watches).filter(([id, w]) => id in now && w.price && now[id] !== w.price);
-  const gone = Object.keys(watches).filter(id => !(id in now)).length;
-  if (!fresh.length && !drops.length && !watched.length && !gone) return;
+  const gone = Object.keys(watches).filter(id => !(id in now)).length, hits = targetHits().filter(id => id in now);
+  if (!fresh.length && !drops.length && !watched.length && !gone && !hits.length) return;
   const when = new Date(last.at).toLocaleString('en-AU', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
   const chip = (n, label, cls, filter) => n ? `<button type="button" class="since-chip ${cls}" ${filter ? `data-since-filter="${filter}"` : ''}><b>${n}</b> ${label}</button>` : '';
-  box.innerHTML = `<p class="eyebrow">Since you last looked · ${esc(when)}</p><div class="since-chips">${chip(fresh.length, fresh.length === 1 ? 'new PC' : 'new PCs', 'c-green', 'new')}${chip(drops.length, drops.length === 1 ? 'price drop' : 'price drops', 'c-blue', 'drops')}${chip(watched.length, 'watched PC' + (watched.length === 1 ? '' : 's') + ' changed price', 'c-amber', 'watch')}${gone ? `<span class="since-chip c-muted"><b>${gone}</b> watched PC${gone === 1 ? '' : 's'} no longer listed</span>` : ''}</div><p class="muted small">Worked out in your browser. No account needed.</p>`;
+  box.innerHTML = `<p class="eyebrow">Since you last looked · ${esc(when)}</p><div class="since-chips">${chip(fresh.length, fresh.length === 1 ? 'new PC' : 'new PCs', 'c-green', 'new')}${chip(drops.length, drops.length === 1 ? 'price drop' : 'price drops', 'c-blue', 'drops')}${hits.length ? `<a class="since-chip c-green" href="/watchlist/"><b>${hits.length}</b> at or under your target price</a>` : ''}${chip(watched.length, 'watched PC' + (watched.length === 1 ? '' : 's') + ' changed price', 'c-amber', 'watch')}${gone ? `<span class="since-chip c-muted"><b>${gone}</b> watched PC${gone === 1 ? '' : 's'} no longer listed</span>` : ''}</div><p class="muted small">Worked out in your browser. No account needed.</p>`;
   box.hidden = false;
   const sets = { new: new Set(fresh), drops: new Set(drops), watch: new Set(watched.map(w => w[0])) };
   box.addEventListener('click', e => { const b = e.target.closest('[data-since-filter]'); if (!b) return; state.only = state.only === b.dataset.sinceFilter ? null : b.dataset.sinceFilter; state.onlySet = sets[state.only] || null; $$('[data-since-filter]', box).forEach(x => x.classList.toggle('is-on', x.dataset.sinceFilter === state.only)); apply(); $('#all')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' }); });
@@ -300,6 +310,13 @@ async function openPanel(slug, t = 'overview', fromHash = false) {
   return true;
 }
 window.rwOpenDeal = slug => openPanel(slug);
+// Every listing (desktops, used, laptops) for the watch list and compare pages.
+let loadingAll = null;
+function loadAll() {
+  return loadingAll ||= Promise.all([loadDeals(), loadUsed(), fetch('/desk-laptops.json').then(r => r.ok ? r.json() : []).catch(() => [])])
+    .then(([deals, used, laptops]) => { for (const d of laptops) { dealsById[d.id] = d; dealsBySlug[d.slug] = d; } return [...deals, ...used, ...laptops]; });
+}
+if ($('[data-shortlist]')) import('./shortlist.js').then(m => m.init({ watches, saveWatches: () => { set('rw-watch', watches); syncWatch(); }, sync: syncWatch, toast, loadAll, copy }));
 function closePanel() {
   if (!backdrop || backdrop.hidden) return;
   backdrop.classList.remove('is-open'); document.body.classList.remove('panel-open');

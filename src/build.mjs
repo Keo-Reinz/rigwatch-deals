@@ -5,9 +5,9 @@ import { scoreDeals } from './scorer.mjs';
 import { performanceBands } from './analysis/performance.mjs';
 import { readJson, root, siteConfig } from './util.mjs';
 import { compactDeals, compactExtras, deskSummary, hiddenLowRam } from './desk-data.mjs';
-import { homeDesk, dealDesk, listDesk, boxingDayDesk, checkPage } from './desk-page.mjs';
+import { homeDesk, dealDesk, listDesk, boxingDayDesk, checkPage, shortlistPage } from './desk-page.mjs';
 import { mapPage } from './map-page.mjs';
-import { setTopBar } from './shell.mjs';
+import { setTopBar, BUILD } from './shell.mjs';
 import { ticker as tickerMarkup } from './desk-page.mjs';
 import { page, homePage, gpuPage, budgetPage, calculators, aboutPage, privacyPage, notFoundPage, dealCard, dealSlug, esc } from './render.mjs';
 import { buildGamePages, gamePageUrls, gamesHub } from './game-pages.mjs';
@@ -57,9 +57,11 @@ tiers = Object.keys(summary.tiers);
 await write('site.css', css);
 for (const asset of ['favicon.png','apple-touch-icon.png']) await fs.copyFile(path.join(root,'web/assets',asset),path.join(output,asset));
 await fs.mkdir(path.join(output,'assets'),{recursive:true}); await fs.copyFile(path.join(root,'web/assets/logo.svg'),path.join(output,'assets/logo.svg'));
-for (const asset of ['site.js','desk.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','au-map.js','map-page.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
+for (const asset of ['site.js','desk.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','bg-shader.js','shortlist.js','au-map.js','map-page.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
 await fs.cp(path.join(root, 'web/vendor'), path.join(output, 'vendor'), { recursive: true });
 await fs.cp(path.join(root, 'src/analysis'), path.join(output, 'analysis'), { recursive: true, filter: async source => (await fs.stat(source)).isDirectory() || source.endsWith('.mjs') });
+// compact-deal.mjs (used by the listing check in the browser) imports ../locate.mjs.
+await fs.copyFile(path.join(root, 'src/locate.mjs'), path.join(output, 'locate.mjs'));
 await write('deals.json', JSON.stringify(data.items.map(item => ({
   id:item.id,slug:dealSlug(item.id),title:item.title,price:item.price,shipping:item.shipping??null,image:item.image??null,url:item.url,
   store:item.store||'',sellerLabel:item.sellerLabel||'',gpu:item.gpu,cpu:item.cpu,ram:item.ram,storageTb:item.storageTb,
@@ -110,8 +112,8 @@ for (const d of [...used, ...extras]) await write(`deal/${d.slug}/index.html`, d
 const guideBody='<h1>Find me a PC</h1><p>Choose a budget, games or genres, and screen target. Get three picks with downsides.</p><label>Budget <input id="guide-budget" type="number" value="2500"></label><label>Resolution <select id="guide-resolution"><option>1080p</option><option selected>1440p</option><option>4K</option></select></label><label>Refresh rate <select id="guide-refresh"><option value="60">60</option><option value="144" selected>144</option><option value="240">240</option></select></label><label>Genre <select id="guide-genre"><option>Any</option><option>Action and adventure</option><option>Competitive shooters</option><option>Simulation and strategy</option><option>Role-playing games</option></select></label><button id="guide-submit">Show picks</button><div id="guide-picks"></div>';
 await fs.copyFile(path.join(root,'src/analysis/pc-guide.mjs'),path.join(output,'guide.js'));
 await write('guide/index.html',page('Find me a PC',guideBody,siteConfig.siteUrl,'/guide/'));
-await write('watchlist/index.html',page('Watch list','<h1>Your watch list</h1><p>Saved only in this browser.</p><div id="watch-items"></div>',siteConfig.siteUrl,'/watchlist/'));
-await write('compare/index.html',page('Compare PCs','<h1>Compare shortlist</h1><p>Choose up to three deals using Compare on the cards. Saved in this browser.</p><div id="compare-items"></div>',siteConfig.siteUrl,'/compare/'));
+await write('watchlist/index.html', shortlistPage('watch', siteConfig.siteUrl, summary));
+await write('compare/index.html', shortlistPage('compare', siteConfig.siteUrl, summary));
 await write('check/index.html', checkPage(siteConfig.siteUrl));
 if (!comingSoon) await write('map/index.html', mapPage({ deals, extras, used, laptops, summary, base: siteConfig.siteUrl }));
 await write('404.html', notFoundPage(siteConfig.siteUrl));
@@ -121,5 +123,20 @@ await write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmln
 await write('google3d719f88d22f606e.html', 'google-site-verification: google3d719f88d22f606e.html');
 // IndexNow ownership key (see scripts/indexnow.mjs).
 await write('3004f542c5c98759bed8e4eb653cf207.txt', '3004f542c5c98759bed8e4eb653cf207');
+// Browsers keep scripts for hours on the custom domain, so every script-to-script import carries this build's id.
+// Without it a returning visitor could mix a new page script with an old helper and the page would fail to start.
+{
+  const stamp = async dir => {
+    for (const entry of await fs.readdir(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) { if (entry.name !== 'vendor') await stamp(full); continue; }
+      if (!/\.m?js$/.test(entry.name)) continue;
+      const text = await fs.readFile(full, 'utf8');
+      const next = text.replace(/((?:from|import)\s*\(?\s*)(['"])(\.{1,2}\/[\w./-]+\.m?js)\2/g, (m, pre, q, spec) => `${pre}${q}${spec}?v=${BUILD}${q}`);
+      if (next !== text) await fs.writeFile(full, next);
+    }
+  };
+  await stamp(output);
+}
 await write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${siteConfig.siteUrl}/sitemap.xml\n`);
 console.log(`Built ${urls.length + 1} pages to dist/ from ${data.items.length} deals (${deals.length} full specs, ${used.length} used or refurbished, ${summary.extras.nogpu} without a graphics card, ${summary.extras.vague} with vague specs).`);

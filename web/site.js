@@ -8,6 +8,7 @@ const requestedTheme=new URLSearchParams(location.search).get('theme');root.data
 document.querySelector('[data-theme-toggle]')?.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';set('rw-theme',root.dataset.theme)});
 const watches=get('rw-watch',{}), compare=get('rw-compare',[]);
 const count=document.querySelector('#watch-count'); if(count)count.textContent=Object.keys(watches).length;
+const cc=document.querySelector('#compare-count'); if(cc)cc.textContent=compare.length;
 for(const b of document.querySelectorAll('[data-watch]')){const id=b.dataset.watch;b.textContent=watches[id]?'★':'☆';b.onclick=()=>{if(watches[id])delete watches[id];else watches[id]={price:+b.closest('[data-deal]').dataset.price,date:new Date().toISOString()};set('rw-watch',watches);b.textContent=watches[id]?'★':'☆';if(count)count.textContent=Object.keys(watches).length}}
 for(const b of document.querySelectorAll('[data-compare]'))b.onclick=()=>{const id=b.dataset.compare;const i=compare.indexOf(id);if(i>=0)compare.splice(i,1);else if(compare.length<3)compare.push(id);set('rw-compare',compare);b.textContent=compare.includes(id)?'Selected':'Compare'};
 const cards=[...document.querySelectorAll('[data-deal]')], query=document.querySelector('#query');

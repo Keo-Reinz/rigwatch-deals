@@ -39,7 +39,11 @@ const PATHS = {
   users: '<circle cx="9" cy="8" r="3.5"/><path d="M2 20c.8-3.5 3.6-5.5 7-5.5s6.2 2 7 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.8.8 3 2.5 3.5 5.2"/>',
   receipt: '<path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/>',
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-  x: '<path d="M6 6l12 12M18 6 6 18"/>'
+  x: '<path d="M6 6l12 12M18 6 6 18"/>',
+  bell: '<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>',
+  check: '<path d="m5 12.5 4.5 4.5L19 7"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>'
 };
 export const icon = (name, size = 16, extra = '') => `<svg class="ic" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${extra}><use href="#i-${name}"/></svg>`;
 
@@ -58,7 +62,7 @@ const meter = (perf, colour) => {
   const lit = Math.max(1, Math.min(5, Math.ceil((perf || 0) / 20)));
   return `<span class="meter" style="--c:${colour}" aria-label="${lit} of 5">${[0, 1, 2, 3, 4].map(n => `<i${n < lit ? ' class="on"' : ''}></i>`).join('')}</span>`;
 };
-const ring = (sc, size = 56) => `<span class="ring" style="--s:${Math.max(0, Math.min(100, sc))};width:${size}px;height:${size}px" aria-label="Deal score ${sc} out of 100"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="23" class="ring-bg"/><circle cx="28" cy="28" r="23" class="ring-fg" pathLength="100"/></svg><b>${sc}</b></span>`;
+export const ring = (sc, size = 56) => `<span class="ring" style="--s:${Math.max(0, Math.min(100, sc))};width:${size}px;height:${size}px" aria-label="Deal score ${sc} out of 100"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="23" class="ring-bg"/><circle cx="28" cy="28" r="23" class="ring-fg" pathLength="100"/></svg><b>${sc}</b></span>`;
 const goodCount = d => d.flags.filter(f => f[0] === 'good').length + (d.paid < d.med ? 1 : 0);
 const under = d => (d.med && d.paid < d.med ? `−${money(d.med - d.paid)}` : '');
 export const diyLine = d => d.vsDiy == null ? '' : `<p class="diy-comparison${d.vsDiy < 0 ? ' is-saving' : ''}">${d.vsDiy < 0 ? `Saves ${money(-d.vsDiy)} compared with building it yourself` : `${money(d.vsDiy)} more than building it yourself`}<small>${d.diyLive >= .999 ? `Parts priced from new Australian listings on ${esc(d.diyDate || 'the latest check')}` : 'Some parts use typical prices'}</small></p>`;

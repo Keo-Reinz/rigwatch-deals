@@ -197,11 +197,13 @@ main.wrap{padding:26px 0 70px;display:flex;flex-direction:column;gap:18px}
 .card-media{position:relative;height:176px;background:radial-gradient(circle at 50% 65%,color-mix(in srgb,var(--gpu) 20%,transparent),transparent 65%),linear-gradient(180deg,rgba(var(--hi),.03),transparent)}
 .card-media::after{content:"";position:absolute;inset:auto 0 0;height:50%;background:linear-gradient(transparent,rgba(var(--ink),.55));pointer-events:none}
 .photo{position:relative;width:100%;height:100%;overflow:hidden}
-.photo.is-art{background:#101820}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10px;background:#fff;transition:transform .5s var(--ease)}
+.photo img.no-photo-fallback{object-fit:cover;padding:0;background:#101820}
+.photo img.listing-photo{z-index:1}
+.photo.is-fallback{background:#101820}
+.photo:has(.listing-photo) .no-photo-label{display:none}
+.no-photo-label{position:absolute;z-index:2;left:50%;bottom:10px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 20px);padding:5px 9px;border:1px solid rgba(255,255,255,.14);border-radius:7px;background:rgba(6,10,13,.82);color:#f1f5f6;text-align:center;font-size:clamp(10px,2.8vw,12px);font-weight:600;line-height:1.2;white-space:normal;backdrop-filter:blur(6px)}
 .deal-card:hover .photo img{transform:scale(1.04)}
-.case-art{position:absolute;inset:0;width:100%;height:100%;transition:transform .5s var(--ease)}
-.deal-card:hover .case-art{transform:scale(1.05)}
 .seller-tag{position:absolute;left:12px;top:12px;z-index:2;display:flex;align-items:center;gap:6px;max-width:58%;padding:4px 9px;border-radius:8px;background:rgba(var(--ink),.78);border:1px solid rgba(var(--hi),.08);backdrop-filter:blur(8px);font:700 10.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--amber);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .seller-tag.is-store{color:var(--cyan)}
 .ring{position:absolute;right:10px;top:10px;z-index:2;display:grid;place-items:center;border-radius:50%;background:rgba(var(--ink),.82);backdrop-filter:blur(8px)}
@@ -726,8 +728,6 @@ section{position:relative}
 .card-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
 .card:hover .card-media img{transform:scale(1.05)}
 .card-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,10,.25),transparent 30%,transparent 70%,rgba(5,7,10,.55));pointer-events:none}
-.case-art{position:absolute;inset:18% 30%;color:rgba(148,178,210,.22)}
-.has-img .case-art{display:none}
 .scan{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--gpu) 30%,transparent) 48%,color-mix(in srgb,var(--gpu) 70%,transparent) 50%,transparent 52%);transform:translateY(-100%);opacity:0}
 .card.enter .scan{animation:scan 1s var(--ease) var(--d,0s) both}
 @keyframes scan{0%{transform:translateY(-60%);opacity:1}100%{transform:translateY(60%);opacity:0}}
@@ -942,7 +942,6 @@ table.tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:900px}
 .pick-media .pick-label{position:absolute}
 .card-media .photo{position:absolute;inset:0;padding:0;border:0;border-radius:0;background:transparent}
 .card-media .photo img{width:100%;height:100%;object-fit:cover}
-.card-media .case-art{position:absolute;inset:18% 30%;width:40%;height:64%;color:rgba(148,178,210,.22)}
 .card-body h3{min-height:2.76em}
 .card-body .chip.miss{color:var(--text-3);border:1px dashed var(--line-2);background:none}
 .card-body .q-chip.weak{color:var(--amber);background:rgba(255,181,71,.09)}
@@ -1054,7 +1053,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:760px}
 /* Card photos: the old half-height overlay rule left a visible line through each photo. */
 .card-media{height:auto}
 .card-media::after{height:auto;inset:0}
-.card-media img,.card-media .photo img{object-fit:cover;background:#fff}
+.card-media img:not(.no-photo-fallback),.card-media .photo img:not(.no-photo-fallback){object-fit:cover;background:#fff}
 /* Card footer: signs on their own line so buttons never wrap. */
 .card-foot{flex-wrap:wrap;row-gap:10px;padding-top:12px;border-top:1px solid var(--line)}
 .card-foot .signs{flex:1 1 100%;white-space:nowrap;font-size:11.5px}
@@ -1062,9 +1061,9 @@ table.tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:760px}
 .card-foot .bd-btn,.card-foot .btn{margin-left:auto;white-space:nowrap}
 /* Pick cards: keep the score label inside the photo. */
 .pick-score{bottom:12px}
-/* Leaderboard: placeholder art when a listing has no photo. */
-.lb-ph{display:grid;place-items:center}
-.lb-ph .case-art{width:70%;height:70%;color:rgba(148,178,210,.3)}
+/* Leaderboard: generated thumbnails fill the compact image frame. */
+.lb-ph{overflow:hidden}
+.lb-ph img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
 /* Market pulse: price axis under the rows. */
 .mp-row{grid-template-columns:104px 1fr 132px}
 .mp-v{white-space:nowrap}

@@ -6,7 +6,7 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = x => String(x ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const money = n => '$' + Math.round(+n || 0).toLocaleString('en-AU');
 const thumb = d => d.img && String(d.img).startsWith('https://i.ebayimg.com/')
-  ? `<img src="${esc(d.img.replace(/s-l\d+/, 's-l140'))}" alt="" width="64" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '<span class="mpg-noimg"></span>';
+  ? `<img src="${esc(d.img.replace(/s-l\d+/, 's-l140'))}" alt="" width="64" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : `<img class="mpg-noimg" src="/assets/no-photo-${d.sec === 'laptop' ? 'laptop' : 'desktop'}-sm.webp" alt="" width="64" height="48" loading="lazy" decoding="async">`;
 const tag = d => d.sec === 'laptop' ? `${d.laptopUsed ? 'Used laptop' : 'Laptop'}${d.sc ? ' · score ' + d.sc : ''}` : d.sec === 'used' ? (d.cond || 'Used') : d.sec === 'nogpu' ? 'No graphics card' : d.sec === 'vague' ? 'Vague specs' : d.rs ? `Score ${d.rs[0]}` : '';
 const LIMIT = 60;
 const scoreOf = d => +(d.rs?.[0] ?? (d.sec === 'laptop' ? d.sc : 0)) || 0, unscored = d => (d.sec && d.sec !== 'used' && d.sec !== 'laptop' ? 1 : 0);

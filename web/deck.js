@@ -26,7 +26,7 @@ function gpuColour(g) {
   return SPARE[h % SPARE.length];
 }
 function safeImage(d, width = 600, height = 380) {
-  if (!d?.img || !(String(d.img).startsWith('https://i.ebayimg.com/') || (d.rt && String(d.img).startsWith('https://')))) return '';
+  if (!d?.img || !(String(d.img).startsWith('https://i.ebayimg.com/') || (d.rt && String(d.img).startsWith('https://')))) return `<img src="/assets/no-photo-${d?.sec === 'laptop' ? 'laptop' : 'desktop'}-sm.webp" alt="" width="${width}" height="${height}" loading="lazy" decoding="async">`;
   return `<img src="${esc(d.img)}" alt="${esc(d.t)}" width="${width}" height="${height}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
 }
 

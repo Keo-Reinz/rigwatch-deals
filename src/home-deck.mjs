@@ -114,7 +114,7 @@ function leaderboard(deals) {
   const max = list[0]?.vpk || 1;
   return list.map((d, i) => `<div class="lb-row" data-open="${esc(d.slug)}" style="--c:${gpuColour(d.g)}">
     <span class="lb-rank">${String(i + 1).padStart(2, '0')}</span>
-    <span class="lb-ph">${d.img && (String(d.img).startsWith('https://i.ebayimg.com/') || (d.rt && String(d.img).startsWith('https://'))) ? `<img src="${esc(d.img)}" alt="${esc(d.t)}" width="46" height="38" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '<svg class="case-art" viewBox="0 0 300 190" aria-hidden="true"><use href="#case-art"/></svg>'}</span>
+    <span class="lb-ph">${d.img && (String(d.img).startsWith('https://i.ebayimg.com/') || (d.rt && String(d.img).startsWith('https://'))) ? `<img src="${esc(d.img)}" alt="${esc(d.t)}" width="46" height="38" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : `<img src="/assets/no-photo-${d.sec === 'laptop' ? 'laptop' : 'desktop'}-sm.webp" alt="" width="46" height="38" loading="lazy" decoding="async">`}</span>
     <div class="lb-t"><p>${esc(d.t)}</p><div class="lb-bar"><i style="--w:${(d.vpk / max * 100).toFixed(1)}%;--dl:${(i * .08).toFixed(2)}s"></i></div></div>
     <div class="lb-v"><b>${(+d.vpk).toFixed(1)}</b><span>${money(d.p)} · <span class="gpu-tag" style="--c:${gpuColour(d.g)}">${esc(d.g.replace(/^RTX /, ''))}</span></span></div>
   </div>`).join('');

@@ -54,7 +54,7 @@ test('committed data ranking has sane top deals and complete reasons and DIY est
   const topSix = ranked.slice(0, 6);
   assert.ok(topSix.every(item => item.price <= item.medianPrice * 1.4), 'top six should not be over 40% above their tier median');
   assert.ok(ranked.every(item => item.reasons?.length >= 1), 'each deal needs at least one reason');
-  assert.ok(ranked.filter(item => item.specs.gpu && item.specs.cpu).every(item => item.diyEstimate?.total > 0), 'known CPU and GPU need a parts estimate');
+  assert.ok(ranked.filter(item => item.section !== 'laptop' && item.specs.gpu && item.specs.cpu).every(item => item.diyEstimate?.total > 0), 'known CPU and GPU need a parts estimate (laptops have none)');
   assert.ok(ranked.slice(0, 6).every(item => item.score <= 100));
 });
 
@@ -131,7 +131,7 @@ test('v6 home build includes compact deal data and server-rendered sections and 
   assert.equal([...html.matchAll(/class="step"/g)].length, 4, 'the score story has four server-rendered steps');
   const renderedCards = [...html.matchAll(/<article\b[^>]*\bdata-deal(?:\s|=)[^>]*>/g)].map(([tag]) => tag);
   const usedDesk = JSON.parse(await fs.readFile('dist/desk-used.json', 'utf8'));
-  assert.equal(renderedCards.length, desk.length + usedDesk.length, 'every compact deal remains in the home HTML');
+  assert.equal(renderedCards.length, desk.filter(d => d.sec !== 'laptop').length + usedDesk.length, 'every compact desktop deal remains in the home HTML (laptops have their own pages)');
   assert.ok(renderedCards.filter(tag => !/\shidden(?:\s|=|>)/.test(tag)).length <= 24, 'at most 24 cards are initially visible');
   assert.ok(renderedCards.some(tag => /\shidden(?:\s|=|>)/.test(tag)), 'cards after the first page are server-rendered hidden');
   assert.ok(await fs.stat('dist/vendor/gsap.min.js'));

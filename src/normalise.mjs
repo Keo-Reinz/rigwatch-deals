@@ -46,6 +46,11 @@ function laptopFill(parsed, details) {
   return out;
 }
 
+// A listing link is only kept when it is an https eBay address (defence in depth: it goes straight into href).
+export function ebayLink(value) {
+  try { const url = new URL(value); return url.protocol === 'https:' && /(^|\.)ebay\.com(\.au)?$/i.test(url.hostname) ? url.toString() : ''; } catch { return ''; }
+}
+
 export function normaliseItem(item, now = new Date()) {
   const facts = item.facts || extractListingFacts({ title: item.title || '', localizedAspects: item.itemSpecifics || [], description: '' });
   const parsed = parseSpecs({ ...item, facts });
@@ -140,7 +145,7 @@ export function normaliseItem(item, now = new Date()) {
     specs: isLaptop ? { ...parsed, gpu: laptopGpu, laptop: { screenInches: Number(details.match(/\b(\d{2}(?:\.\d)?)\s*(?:inch|in\.?|\")/i)?.[1]) || null, refreshHz: Number(details.match(/\b(\d{2,3})\s*Hz\b/i)?.[1]) || null, resolution: details.match(/\b(3840\s*[xX?]\s*2160|2560\s*[x?]\s*1600|2560\s*[x?]\s*1440|1920\s*[x?]\s*1080|WQXGA|QHD|FHD|UHD)\b/i)?.[0] || null, weightKg: Number(details.match(/\b([0-5](?:\.\d+)?)\s*kg\b/i)?.[1]) || null, singleChannel: /\b(?:single[ -]channel|1\s*[x?]\s*\d+\s*GB)\b/i.test(details), oldCpu: oldCpu, used: preOwned } } : parsed,
     formFactor: /mini.?itx|small form factor|sff/i.test(details) ? 'Small form factor' : /tower/i.test(details) ? 'Tower' : '',
     checkedAt: now.toISOString(), createdAt: date,
-    url: variationUrl(item.itemAffiliateWebUrl || item.itemWebUrl || '', item.itemId), excluded: reasons.length > 0, excludeReasons: reasons,
+    url: ebayLink(variationUrl(item.itemAffiliateWebUrl || item.itemWebUrl || '', item.itemId)), excluded: reasons.length > 0, excludeReasons: reasons,
     drops: false, score: 0
   };
 }

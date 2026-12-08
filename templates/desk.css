@@ -417,7 +417,7 @@ output{display:block;padding:12px;border-radius:11px;background:var(--panel-2);f
 :root{
   --bg:#05070a;--bg-2:#0a0e13;--panel:#0d1218;--panel-2:#121922;--panel-3:#1a2430;
   --line:rgba(148,178,210,.10);--line-2:rgba(148,178,210,.18);--line-3:rgba(148,178,210,.28);
-  --text:#edf3f8;--text-2:#a7b4c2;--text-3:#6d7d90;
+  --text:#edf3f8;--text-2:#a7b4c2;--text-3:#8394a7;
   --accent:#3df5a7;--accent-2:#19c98a;--accent-ink:#03140d;--accent-soft:rgba(61,245,167,.10);
   --cyan:#4cc9ff;--violet:#a58bff;--amber:#ffb547;--red:#ff5d73;
   --ease:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.34,1.56,.64,1);
@@ -1011,7 +1011,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:760px}
 .foot{margin-top:72px}
 .big-word{background:linear-gradient(90deg,var(--accent),var(--cyan));-webkit-background-clip:text;background-clip:text}
 .big-word span{background:linear-gradient(90deg,var(--accent),var(--cyan));-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:0;color:transparent;clip-path:inset(0 calc(100% - var(--fill,0%)) 0 0);display:inline-block}
-:root[data-theme=light]{--bg:#f1f5f8;--bg-2:#e6edf2;--panel:#fff;--panel-2:#f4f7fa;--panel-3:#e7edf3;--text:#10202b;--text-2:#405464;--text-3:#647785;--line:rgba(30,55,75,.12);--line-2:rgba(30,55,75,.2);--accent:#098e5c;--accent-2:#087c51;--accent-ink:#fff;--cyan:#057eb8;--violet:#644aca;--amber:#a85f00;--red:#c72f46;color-scheme:light}
+:root[data-theme=light]{--bg:#f1f5f8;--bg-2:#e6edf2;--panel:#fff;--panel-2:#f4f7fa;--panel-3:#e7edf3;--text:#10202b;--text-2:#405464;--text-3:#566a7a;--line:rgba(30,55,75,.12);--line-2:rgba(30,55,75,.2);--accent:#098e5c;--accent-2:#087c51;--accent-ink:#fff;--cyan:#057eb8;--violet:#644aca;--amber:#a85f00;--red:#c72f46;color-scheme:light}
 :root[data-theme=light] #bg{opacity:.16}
 :root[data-theme=light] .top .hdr,:root[data-theme=light] .ticker,:root[data-theme=light] .toolbar{background:rgba(244,248,250,.9)}
 :root[data-theme=light] .status,:root[data-theme=light] .lock,:root[data-theme=light] .card,:root[data-theme=light] .pick-in,:root[data-theme=light] .panel,:root[data-theme=light] .step,:root[data-theme=light] .tb{background-color:rgba(255,255,255,.9)}
@@ -1488,3 +1488,11 @@ body:not(.is-map-page){background:transparent}
   .grid>.deal-card>.card-body>.card-foot{align-self:end;margin-top:0}
   .grid>.deal-card .card-title .near-distance{margin:3px 0 0}
 }
+
+/* Audit fixes, 8 Dec 2026 */
+/* Tablet and small laptop widths: the search gets its own row instead of being squeezed to a sliver. */
+@media (min-width:761px) and (max-width:1180px){:root{--hdr:110px}.top .hdr{flex-wrap:wrap;row-gap:8px;align-content:center}.top .search{order:3;flex:1 1 100%;max-width:none;margin-left:0}}
+/* Radar heading wraps instead of running under the Radar/Map switch. */
+.rp-head>span:first-child{white-space:normal;min-width:0;line-height:1.5}
+/* Touch targets at least 24px tall on phones. */
+@media (max-width:760px){.laptop-filters select{min-height:40px}.req-row summary a,.band-h,.prose li>a{display:inline-block;min-height:24px;padding:3px 0}.ctas{display:grid;grid-template-columns:1fr;gap:10px}.ctas .btn{justify-content:center}}

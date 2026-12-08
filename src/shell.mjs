@@ -22,7 +22,7 @@ export function topHeader({ refreshedAt = null, ticker = '', home = false } = {}
   <nav class="nav site-nav" id="site-nav" aria-label="Main navigation">
     <a class="btn btn-accent" href="${to('all')}">Find a PC</a><a href="/laptops/">Laptops</a><a href="${to('score')}">How we score</a><a href="/map/">Map</a><a href="/check/">Check a listing</a>
     <a href="/compare/">Compare <span class="count" id="compare-count">0</span></a><a href="/watchlist/">Watch list <span class="count" id="watch-count">0</span></a>
-    <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme">${icon('clock', 15)}</button>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme">${icon('moon', 15)}</button>
   </nav><button class="menu-btn icon-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-menu><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>${ticker}</header>`;
 }
@@ -46,7 +46,7 @@ export function shell({ title, body, base, path = '/', description = 'Every new 
 <title>${esc(title)} | Rigwatch Deals</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(canonical)}">
 <meta property="og:title" content="${esc(title)} | Rigwatch Deals"><meta property="og:description" content="${esc(description)}"><meta property="og:type" content="website"><meta name="theme-color" content="#06080b">
 <link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/site.css?v=${BUILD}">
-<script>try{var t=JSON.parse(localStorage.getItem('rw-theme')||'null');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=JSON.parse(localStorage.getItem('rw-theme')||'null');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}document.addEventListener('error',function(e){var i=e.target;if(i&&i.tagName==='IMG'&&i.closest('.photo,.lb-ph,.ph,.sl-photo,.mpg-ph'))i.remove()},true)</script>
 </head><body class="${esc(bodyClass)}">${sprite()}<a class="skip" href="#main">Skip to deals</a>`;
   if (home) {
     return `${meta}${body}

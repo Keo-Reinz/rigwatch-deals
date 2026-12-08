@@ -39,6 +39,7 @@ const PATHS = {
   users: '<circle cx="9" cy="8" r="3.5"/><path d="M2 20c.8-3.5 3.6-5.5 7-5.5s6.2 2 7 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.8.8 3 2.5 3.5 5.2"/>',
   receipt: '<path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/>',
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  moon: '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
   x: '<path d="M6 6l12 12M18 6 6 18"/>',
   bell: '<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>',
   check: '<path d="m5 12.5 4.5 4.5L19 7"/>',
@@ -54,8 +55,8 @@ export const caseArt = (cls = 'case-art') => `<svg class="${cls}" viewBox="0 0 3
 
 export function photo(d, w = 500, h = 340) {
   const art = caseArt();
-  if (!d.img) return `<div class="photo is-art">${art}</div>`;
-  return `<div class="photo">${art}<img src="${esc(d.img)}" alt="${esc(d.t)}" width="${w}" height="${h}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"></div>`;
+  if (!d.img || !String(d.img).startsWith('https://i.ebayimg.com/')) return `<div class="photo is-art">${art}</div>`;
+  return `<div class="photo">${art}<img src="${esc(d.img)}" alt="${esc(d.t)}" width="${w}" height="${h}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`;
 }
 
 const meter = (perf, colour) => {

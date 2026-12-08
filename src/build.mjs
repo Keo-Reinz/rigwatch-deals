@@ -101,17 +101,17 @@ if (!comingSoon) {
     intro: savings.length ? 'Desktop PCs priced below the estimated cost of buying the same parts new in Australia. Biggest saving first.' : 'No desktop PCs are below their estimated parts total right now. These are the closest current deals.',
     list: savings.length ? savings : closest, deals, summary, base: siteConfig.siteUrl, path: '/cheaper-than-building/', sortBySavings: true }));
 }
-await write('calculators/index.html', page('Calculators', '<h1>PC calculators</h1><p>Simple tools to help plan a gaming PC setup.</p><ul><li><a href="/calculators/psu/">PSU wattage estimator</a></li><li><a href="/calculators/monitor/">Monitor pixel density calculator</a></li></ul>', siteConfig.siteUrl, '/calculators/'));
-await write('calculators/psu/index.html', page('PSU calculator', calculators.psu, siteConfig.siteUrl, '/calculators/psu/'));
-await write('calculators/monitor/index.html', page('Monitor calculator', calculators.monitor, siteConfig.siteUrl, '/calculators/monitor/'));
-await write('about/index.html', page('About Rigwatch Deals', aboutPage, siteConfig.siteUrl, '/about/'));
-await write('privacy/index.html', page('Privacy', privacyPage, siteConfig.siteUrl, '/privacy/'));
+await write('calculators/index.html', page('Calculators', '<h1>PC calculators</h1><p>Simple tools to help plan a gaming PC setup.</p><ul><li><a href="/calculators/psu/">PSU wattage estimator</a></li><li><a href="/calculators/monitor/">Monitor pixel density calculator</a></li></ul>', siteConfig.siteUrl, '/calculators/', "Free gaming PC calculators: power supply wattage and monitor pixel density."));
+await write('calculators/psu/index.html', page('PSU calculator', calculators.psu, siteConfig.siteUrl, '/calculators/psu/', "Estimate the power supply wattage a gaming PC needs from its processor and graphics card."));
+await write('calculators/monitor/index.html', page('Monitor calculator', calculators.monitor, siteConfig.siteUrl, '/calculators/monitor/', "Work out a monitor’s pixel density from its resolution and screen size."));
+await write('about/index.html', page('About Rigwatch Deals', aboutPage, siteConfig.siteUrl, '/about/', "Who runs Rigwatch Deals, where the listings come from and how each gaming PC is scored."));
+await write('privacy/index.html', page('Privacy', privacyPage, siteConfig.siteUrl, '/privacy/', "Rigwatch Deals uses no accounts, cookies or analytics. What stays in your browser and what eBay sees."));
 for (const d of [...deals, ...laptops]) await write(`deal/${d.slug}/index.html`, dealDesk(d, deals, summary, siteConfig.siteUrl));
 // Pages for the other two tabs exist so links and shares work, but stay out of the sitemap.
 for (const d of [...used, ...extras]) await write(`deal/${d.slug}/index.html`, dealDesk(d, deals, summary, siteConfig.siteUrl));
 const guideBody='<h1>Find me a PC</h1><p>Choose a budget, games or genres, and screen target. Get three picks with downsides.</p><label>Budget <input id="guide-budget" type="number" value="2500"></label><label>Resolution <select id="guide-resolution"><option>1080p</option><option selected>1440p</option><option>4K</option></select></label><label>Refresh rate <select id="guide-refresh"><option value="60">60</option><option value="144" selected>144</option><option value="240">240</option></select></label><label>Genre <select id="guide-genre"><option>Any</option><option>Action and adventure</option><option>Competitive shooters</option><option>Simulation and strategy</option><option>Role-playing games</option></select></label><button id="guide-submit">Show picks</button><div id="guide-picks"></div>';
 await fs.copyFile(path.join(root,'src/analysis/pc-guide.mjs'),path.join(output,'guide.js'));
-await write('guide/index.html',page('Find me a PC',guideBody,siteConfig.siteUrl,'/guide/'));
+await write('guide/index.html',page('Find me a PC',guideBody,siteConfig.siteUrl,'/guide/', "Answer a few questions about games, budget and size, and get matching gaming PCs from eBay Australia."));
 await write('watchlist/index.html', shortlistPage('watch', siteConfig.siteUrl, summary));
 await write('compare/index.html', shortlistPage('compare', siteConfig.siteUrl, summary));
 await write('check/index.html', checkPage(siteConfig.siteUrl));
@@ -137,6 +137,29 @@ await write('3004f542c5c98759bed8e4eb653cf207.txt', '3004f542c5c98759bed8e4eb653
     }
   };
   await stamp(output);
+}
+// Security headers. Inline scripts are allowed by hash only, so the policy is rebuilt from the pages every build.
+{
+  const crypto = await import('node:crypto');
+  const hashes = new Set();
+  const walk = async dir => { for (const entry of await fs.readdir(dir, { withFileTypes: true })) { const full = path.join(dir, entry.name); if (entry.isDirectory()) await walk(full); else if (entry.name.endsWith('.html')) { const html = await fs.readFile(full, 'utf8'); for (const m of html.matchAll(/<script(?![^>]*\bsrc=)([^>]*)>([\s\S]*?)<\/script>/g)) if (!/application\/ld\+json/.test(m[1])) hashes.add(`'sha256-${crypto.createHash('sha256').update(m[2]).digest('base64')}'`); } } };
+  await walk(output);
+  const csp = [
+    "default-src 'self'", `script-src 'self' ${[...hashes].sort().join(' ')}`, "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data: https://i.ebayimg.com", "connect-src 'self'", "font-src 'self'", "object-src 'none'",
+    "base-uri 'self'", "form-action 'self'", "frame-ancestors 'none'", 'upgrade-insecure-requests'
+  ].join('; ');
+  await write('_headers', [
+    '/*',
+    `  Content-Security-Policy: ${csp}`,
+    '  Strict-Transport-Security: max-age=31536000',
+    '  X-Frame-Options: DENY',
+    '  X-Content-Type-Options: nosniff',
+    '  Referrer-Policy: strict-origin-when-cross-origin',
+    '  Permissions-Policy: geolocation=(self), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()',
+    '  Cross-Origin-Opener-Policy: same-origin',
+    ''
+  ].join('\n'));
 }
 await write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${siteConfig.siteUrl}/sitemap.xml\n`);
 console.log(`Built ${urls.length + 1} pages to dist/ from ${data.items.length} deals (${deals.length} full specs, ${used.length} used or refurbished, ${summary.extras.nogpu} without a graphics card, ${summary.extras.vague} with vague specs).`);

@@ -328,7 +328,7 @@ ${topHeader({ refreshedAt: summary.refreshedAt, ticker, home: true })}
   <span class="eyebrow"><span class="pulse"></span> Live <span class="sep">/</span> eBay Australia <span class="sep">/</span> <span id="eyeCount">${ordered.length + extras.length}</span> PCs</span>
   <h1 class="h1"><span class="ln"><span>Every gaming PC</span></span><span class="ln"><span>on eBay Australia,</span></span><span class="ln"><span class="hl" id="hl">scored.</span></span></h1>
   <p class="lede">We check <b>every reliable Australian seller every 30 minutes</b>, price every part, and score each PC out of 100 against everything else for sale. The good ones sit near the centre of the radar.</p>
-  <div class="ctas"><a class="btn btn-accent magnet" href="#picks">See today's best deals ${icon('out', 15)}</a><a class="btn magnet" href="#score">How the score works</a><a class="btn magnet" href="/laptops/">Gaming laptops</a></div>
+  <div class="ctas"><a class="btn btn-accent magnet" href="#picks">See today's best deals</a><a class="btn magnet" href="#score">How the score works</a><a class="btn magnet" href="/laptops/">Gaming laptops</a></div>
   <div class="stats" id="stats">${stats}</div>
 </div><div class="radar-wrap"><div class="radar-panel" id="radarPanel">
   <div class="rp-views" role="tablist" aria-label="Radar or map"><button type="button" role="tab" aria-selected="true" data-view="radar">Radar</button><button type="button" role="tab" aria-selected="false" data-view="map">Map</button></div>

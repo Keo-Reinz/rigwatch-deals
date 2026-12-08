@@ -96,3 +96,31 @@ test('gaming laptops whose title does not name the graphics chip get a second ch
   assert.equal(picked.secondChance, 1); assert.equal(picked.calls, 1);
   assert.equal(selectDetailCandidates([unnamed], {}, 5, now).items.length, 0, 'the desktop pass never spends requests on laptops');
 });
+
+test('listing details are read 20 at a time, with descriptions, and fall back to one at a time if the batch call fails', async () => {
+  const ids = Array.from({ length: 25 }, (_, i) => `v1|${100 + i}|0`);
+  const urls = [];
+  const env = { EBAY_CLIENT_ID: 'x', EBAY_CLIENT_SECRET: 'y' };
+  const token = { ok: true, json: async () => ({ access_token: 'token' }) };
+  const result = await fetchItemDetails(ids, { cache: {}, env, fetchImpl: async url => {
+    if (String(url).includes('oauth2/token')) return token;
+    urls.push(String(url));
+    const asked = new URL(url).searchParams.get('item_ids')?.split(',') || [decodeURIComponent(String(url).split('/item/')[1])];
+    return { ok: true, json: async () => asked.length > 1
+      ? { items: asked.map(id => ({ itemId: id, title: 'Custom Built Desktop PC', localizedAspects: [{ name: 'GPU', value: 'NVIDIA GeForce RTX 3090' }] })), commonDescriptions: [{ description: 'Ryzen 9 5900X, RTX 3090, 32GB DDR4, 2TB NVMe', itemIds: asked }] }
+      : { itemId: asked[0], title: 'Custom Built Desktop PC', description: 'RTX 3090' } };
+  } });
+  assert.equal(urls.length, 2, '25 listings take 2 requests');
+  assert.match(urls[0], /item_ids=/);
+  assert.equal(result.fetched, 25);
+  assert.equal(result.cache[ids[0]].localizedAspects[0].value, 'NVIDIA GeForce RTX 3090');
+  assert.equal(JSON.stringify(result.cache).includes('Ryzen 9 5900X, RTX 3090'), false, 'descriptions are read for parts but never stored');
+  const single = [];
+  await fetchItemDetails(ids.slice(0, 3), { cache: {}, env, fetchImpl: async url => {
+    if (String(url).includes('oauth2/token')) return token;
+    single.push(String(url));
+    if (String(url).includes('item_ids=')) return { ok: false, json: async () => ({}) };
+    return { ok: true, json: async () => ({ itemId: decodeURIComponent(String(url).split('/item/')[1]), title: 'PC' }) };
+  } });
+  assert.equal(single.length, 4, 'one failed batch call, then three single calls');
+});

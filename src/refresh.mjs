@@ -20,11 +20,11 @@ try {
   const searchable = raw.map(item => ({ ...item, _fakeStore: item._fakeStore || known.get(String(item.seller?.username || '').toLowerCase()) || '' }));
   const laptopRows = searchable.filter(x => /\b(?:laptop|notebook)\b/i.test(x.title || ''));
   const desktopRows = searchable.filter(x => !/\b(?:laptop|notebook)\b/i.test(x.title || ''));
-  // Detail requests: desktops first, up to 16; laptops get the rest (at least 24), including gaming laptops whose
-  // title doesn't name the graphics chip. Details are cached for a week, so the laptop share fills in over a few days.
-  const detailMax = siteConfig.maxDetailCallsPerRun ?? 40;
-  const desktopCandidates = selectDetailCandidates(desktopRows, cache, Math.min(16, detailMax), now);
-  const laptopCandidates = selectDetailCandidates(laptopRows, cache, Math.max(0, detailMax - desktopCandidates.calls), now, { laptop: true });
+  // Detail requests read up to 20 listings each. Desktops first (up to 14 requests, so vague-title listings get their
+  // descriptions read), laptops get the rest, including gaming laptops whose title doesn't name the graphics chip.
+  const detailMax = siteConfig.maxDetailCallsPerRun ?? 28;
+  const desktopCandidates = selectDetailCandidates(desktopRows, cache, Math.min(14, detailMax), now, { perCall: 20 });
+  const laptopCandidates = selectDetailCandidates(laptopRows, cache, Math.max(0, detailMax - Math.ceil(desktopCandidates.calls)), now, { laptop: true, perCall: 20 });
   const candidates = { items: [...desktopCandidates.items, ...laptopCandidates.items], kept: desktopCandidates.kept + laptopCandidates.kept };
   const detailResult = await fetchItemDetails(candidates.items.map(x => x.itemId), { cache, maxCalls: siteConfig.maxDetailCallsPerRun ?? 300 });
   const seenIds = new Set(raw.map(x => x.itemId).filter(Boolean));

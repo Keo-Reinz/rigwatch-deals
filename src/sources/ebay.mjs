@@ -42,9 +42,9 @@ export async function fetchEbayItems({ fixture = !process.env.EBAY_CLIENT_ID || 
   }
   // Trim in case a pasted key picked up a stray space or newline.
   const credentials = Buffer.from(`${process.env.EBAY_CLIENT_ID.trim()}:${process.env.EBAY_CLIENT_SECRET.trim()}`).toString('base64');
-  // Search budget per run: desktops up to 48 calls, laptops up to 15; per-item details have their own cap (40).
-  // With the token call that is at most 104 calls a run, under eBay's 5,000 a day even at 48 runs a day.
-  const desktopMax = Math.max(0, Math.min(48, siteConfig.maxCallsPerRun - 50)), laptopMax = 15;
+  // Search budget per run: desktops up to 56 calls, laptops up to 18; listing details have their own cap (28 requests,
+  // up to 20 listings each). With the two token calls that is at most 104 calls a run, under eBay's 5,000 a day.
+  const desktopMax = Math.max(0, Math.min(56, siteConfig.maxCallsPerRun - 40)), laptopMax = 18;
   const budget = { used: 0, max: desktopMax + laptopMax, desktopMax, laptopMax };
   const tokenResponse = await request(`${API}/identity/v1/oauth2/token`, {
     Authorization: `Basic ${credentials}`, 'Content-Type': 'application/x-www-form-urlencoded'
@@ -63,10 +63,16 @@ export async function fetchEbayItems({ fixture = !process.env.EBAY_CLIENT_ID || 
     ...(siteConfig.moreQueries || []).map(q => ({ q, key: q, condition: 'conditions:{NEW}', price: '400..8000' })),
     ...(siteConfig.moreUsedQueries || []).map(q => ({ q, key: `${q} (used)`, condition: 'conditionIds:{2000|2010|2020|2030|2500|3000}', price: '300..8000' }))
   ];
-  for (const { q: query, key, condition, price } of searches) {
+  // Listings with vague titles whose item specifics name a graphics card ("Black RGB Gaming PC" with GPU: RTX 3090) run
+  // after the main new and used searches and before the extra words.
+  const mainCount = siteConfig.queries.length + (siteConfig.usedQueries || []).length;
+  const desktopGpu = await gpuAspectSearches(siteConfig.categoryId, headers, budget, 'desktopMax', 0, totals).catch(error => { console.error(`GPU item-specifics search skipped: ${error.message}`); return []; });
+  searches.splice(mainCount, 0, ...desktopGpu);
+  for (const { q: query, key, condition, price, aspect } of searches) {
     // eBay serves at most 10,000 results per search.
     for (let offset = 0; offset < 9800 && budget.used < budget.desktopMax; offset += 200) {
-      const params = new URLSearchParams({ q: query, limit: '200', offset: String(offset), sort: 'newlyListed', filter: `price:[${price}],priceCurrency:AUD,${condition},buyingOptions:{FIXED_PRICE},itemLocationCountry:AU` });
+      const params = new URLSearchParams({ ...(query ? { q: query } : {}), limit: '200', offset: String(offset), sort: 'newlyListed', filter: `price:[${price}],priceCurrency:AUD,${condition},buyingOptions:{FIXED_PRICE},itemLocationCountry:AU` });
+      if (aspect) params.set('aspect_filter', aspect);
       if (!siteConfig.categoryId.startsWith('TODO_')) params.set('category_ids', siteConfig.categoryId);
       const result = await request(`${API}/buy/browse/v1/item_summary/search?${params}`, headers, 0, { budget });
       const page = result.itemSummaries || [];
@@ -78,15 +84,18 @@ export async function fetchEbayItems({ fixture = !process.env.EBAY_CLIENT_ID || 
   const laptopStart = budget.used;
   // Used laptops use the same search words, filtered by condition (a literal "used" in the query would miss most).
   const laptopQueries = [...(siteConfig.laptopQueries || []).map(q => [q, false]), ...(siteConfig.laptopUsedQueries || []).map(q => [q, true])];
-  for (const [query, used] of laptopQueries) {
+  const laptopGpu = await gpuAspectSearches(siteConfig.laptopCategoryId || '177', headers, budget, 'laptopMax', laptopStart, totals, 'laptop:').catch(error => { console.error(`Laptop GPU item-specifics search skipped: ${error.message}`); return []; });
+  laptopQueries.push(...laptopGpu.map(s => [s.q, s.used, s.aspect, s.key]));
+  for (const [query, used, aspect, aspectKey] of laptopQueries) {
     if (budget.used - laptopStart >= budget.laptopMax) break;
     const condition = used ? 'conditionIds:{2000|2010|2020|2030|2500|3000}' : 'conditions:{NEW}';
     const price = used ? '300..8000' : '400..8000';
     for (let offset = 0; offset < 1000 && budget.used - laptopStart < budget.laptopMax; offset += 200) {
-      const params = new URLSearchParams({ q: query, limit: '200', offset: String(offset), sort: 'newlyListed', filter: `price:[${price}],priceCurrency:AUD,${condition},buyingOptions:{FIXED_PRICE},itemLocationCountry:AU` });
+      const params = new URLSearchParams({ ...(query ? { q: query } : {}), limit: '200', offset: String(offset), sort: 'newlyListed', filter: `price:[${price}],priceCurrency:AUD,${condition},buyingOptions:{FIXED_PRICE},itemLocationCountry:AU` });
+      if (aspect) params.set('aspect_filter', aspect);
       params.set('category_ids', siteConfig.laptopCategoryId || '177');
       const result = await request(`${API}/buy/browse/v1/item_summary/search?${params}`, headers, 0, { budget });
-      const page = result.itemSummaries || []; totals[`laptop:${query}${used ? " (used)" : ""}`] = result.total ?? page.length;
+      const page = result.itemSummaries || []; totals[aspectKey || `laptop:${query}${used ? " (used)" : ""}`] = result.total ?? page.length;
       items.push(...page.map(item => ({ ...item, _rigwatchCategory: 'laptop', itemLocation: cleanItemLocation(item.itemLocation) })));
       if (page.length < 200 || offset + 200 >= (result.total || 0)) break;
     }
@@ -95,6 +104,30 @@ export async function fetchEbayItems({ fixture = !process.env.EBAY_CLIENT_ID || 
   // Keep the first copy of each listing: a desktop found by both searches stays a desktop.
   const byId = new Map(); for (const item of items) if (!byId.has(item.itemId)) byId.set(item.itemId, item);
   return [...byId.values()];
+}
+
+// Searches by the category's "GPU" item specific: one call reads which graphics cards sellers picked (with counts),
+// then the discrete cards are searched in groups, new and used. Counts only are logged.
+const DISCRETE = /\b(?:RTX|GTX|GeForce|Radeon\s*RX|RX\s*\d{3,4}|Arc\s*[AB]\d{3})/i;
+async function gpuAspectSearches(categoryId, headers, budget, capKey, start, totals, prefix = '') {
+  if (!categoryId || categoryId.startsWith('TODO_') || budget.used - start >= budget[capKey]) return [];
+  const params = new URLSearchParams({ category_ids: categoryId, limit: '1', fieldgroups: 'ASPECT_REFINEMENTS', filter: 'price:[300..8000],priceCurrency:AUD,buyingOptions:{FIXED_PRICE},itemLocationCountry:AU' });
+  const probe = await request(`${API}/buy/browse/v1/item_summary/search?${params}`, headers, 0, { budget });
+  const aspects = probe.refinement?.aspectDistributions || [];
+  const gpu = aspects.find(a => /^(?:gpu|graphics processing type|graphics card|gpu model|graphics chipset)$/i.test(a.localizedAspectName || ''))
+    || aspects.find(a => /\bgpu\b|graphics/i.test(a.localizedAspectName || ''));
+  console.log(`${prefix}GPU item specific: ${gpu ? `"${gpu.localizedAspectName}"` : 'not found'} (aspects with graphics in the name: ${aspects.filter(a => /gpu|graphics/i.test(a.localizedAspectName || '')).map(a => a.localizedAspectName).join(', ') || 'none'})`);
+  if (!gpu) return [];
+  const values = (gpu.aspectValueDistributions || []).map(v => String(v.localizedAspectValue || '')).filter(v => DISCRETE.test(v) && !/[{}|,]/.test(v));
+  totals[`${prefix}gpu values`] = values.length;
+  const groups = []; let group = [];
+  for (const v of values) { if (group.length && (group.join('|').length + v.length > 900 || group.length >= 40)) { groups.push(group); group = []; } group.push(v); }
+  if (group.length) groups.push(group);
+  const name = gpu.localizedAspectName;
+  return groups.flatMap((g, i) => [
+    { q: '', key: `${prefix}GPU specifics ${i + 1}`, used: false, condition: 'conditions:{NEW}', price: '400..8000', aspect: `categoryId:${categoryId},${name}:{${g.join('|')}}` },
+    { q: '', key: `${prefix}GPU specifics ${i + 1} (used)`, used: true, condition: 'conditionIds:{2000|2010|2020|2030|2500|3000}', price: '300..8000', aspect: `categoryId:${categoryId},${name}:{${g.join('|')}}` }
+  ]);
 }
 
 const cleanItemLocation = value => value && ({ city: String(value.city || ''), stateOrProvince: String(value.stateOrProvince || ''), postalCode: String(value.postalCode || ''), country: String(value.country || '') });

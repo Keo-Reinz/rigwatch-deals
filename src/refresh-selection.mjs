@@ -9,7 +9,7 @@ const laptopGaming = item => /\b(?:gaming|rtx|gtx|geforce|radeon|rog|tuf|strix|z
 const variationId = id => String(id || '').match(/^v1\|[^|]+\|([^|]+)$/)?.[1] || '0';
 const listingId = id => String(id || '').match(/^v1\|([^|]+)\|/)?.[1] || '';
 
-export function selectDetailCandidates(items, cache = {}, limit = 300, now = new Date(), { laptop = false } = {}) {
+export function selectDetailCandidates(items, cache = {}, limit = 300, now = new Date(), { laptop = false, perCall = 1 } = {}) {
   const unique = [...new Map(items.filter(x => x.itemId).map(x => [x.itemId, x])).values()];
   const needsDetails = item => !cache[item.itemId] || cache[item.itemId].factsVersion !== FACTS_VERSION || !cache[item.itemId].itemLocation; // itemLocation gives the town; older entries lack it
   const needsGroup = item => variationId(item.itemId) !== '0' && !cache.__groups?.[listingId(item.itemId)];
@@ -26,7 +26,7 @@ export function selectDetailCandidates(items, cache = {}, limit = 300, now = new
   const selected = [];
   let calls = 0;
   for (const item of ordered) {
-    const cost = Number(needsDetails(item)) + Number(needsGroup(item));
+    const cost = Number(needsDetails(item)) / perCall + Number(needsGroup(item));
     if (calls + cost > Math.max(0, limit)) continue;
     selected.push(item); calls += cost;
   }

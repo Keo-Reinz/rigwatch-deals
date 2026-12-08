@@ -36,9 +36,27 @@ export async function fetchItemDetails(ids, { cache = {}, env = process.env, fet
     const response=await fetchImpl(url,{headers});
     return response.ok ? response.json() : null;
   };
-  for (const id of missing) {
-    const item=await get(`https://api.ebay.com/buy/browse/v1/item/${encodeURIComponent(id)}`);
-    if (!item) continue;
+  // Up to 20 listings per request (getItems). If eBay refuses the batch call, fall back to one listing per request.
+  let batchOk = true;
+  const read = async batch => {
+    if (batch.length > 1 && batchOk && calls < maxCalls) {
+      const res = await get(`https://api.ebay.com/buy/browse/v1/item/?item_ids=${batch.map(encodeURIComponent).join(',')}`);
+      if (res && Array.isArray(res.items)) {
+        const shared = new Map((res.commonDescriptions || []).flatMap(c => (c.itemIds || []).map(id => [String(id), c.description || ''])));
+        return (res.items || []).map(item => ({ ...item, description: item.description || shared.get(String(item.itemId)) || '' }));
+      }
+      batchOk = false;
+    }
+    const out = [];
+    for (const id of batch) { const item = await get(`https://api.ebay.com/buy/browse/v1/item/${encodeURIComponent(id)}`); if (item) out.push(item); }
+    return out;
+  };
+  const items = [];
+  for (let i = 0; i < missing.length && calls < maxCalls; i += 20) items.push(...await read(missing.slice(i, i + 20)));
+  const wanted = new Set(missing);
+  for (const item of items) {
+    const id = String(item.itemId || '');
+    if (!wanted.has(id)) continue;
     const aspects=cleanAspects(item.localizedAspects);
     cache[id]=Object.fromEntries(ITEM_FIELDS.filter(key=>item[key]!==undefined && !['facts','factsVersion','lastSeen'].includes(key)).map(key=>[key,key==='itemLocation'?cleanItemLocation(item[key]):item[key]]));
     cache[id].localizedAspects=aspects;

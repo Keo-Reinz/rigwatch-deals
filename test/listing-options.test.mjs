@@ -46,11 +46,12 @@ test('item and group lookups are cached and the group costs one detail call', as
     if (String(url).includes('oauth2/token')) return { ok: true, json: async () => ({ access_token: 'fixture' }) };
     if (String(url).includes('get_items_by_item_group')) { groupCalls++; return { ok: true, json: async () => group }; }
     itemCalls++;
+    if (String(url).includes('item_ids=')) return { ok: true, json: async () => ({ items: [itemId, otherId].map(id => ({ itemId: id, title, localizedAspects: [], price: { value: '2200', currency: 'AUD' } })) }) };
     return { ok: true, json: async () => ({ itemId, title, localizedAspects: [], price: { value: '2200', currency: 'AUD' } }) };
   };
   const result = await fetchItemDetails([itemId, otherId], { cache: {}, env: { EBAY_CLIENT_ID: 'fixture', EBAY_CLIENT_SECRET: 'fixture' }, fetchImpl, maxCalls: 3 });
-  assert.equal(result.calls, 3);
-  assert.equal(itemCalls, 2);
+  assert.equal(result.calls, 2);
+  assert.equal(itemCalls, 1);
   assert.equal(groupCalls, 1);
   assert.equal(result.cache.__groups['286725105398'].items.length, 2);
   assert.doesNotMatch(JSON.stringify(result.cache), /description|seller|username/i);

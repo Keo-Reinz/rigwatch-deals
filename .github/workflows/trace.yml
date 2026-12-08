@@ -1,0 +1,26 @@
+name: Trace a search
+on:
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: Search words, comma separated
+        default: 3090 pc,3090
+permissions:
+  contents: read
+jobs:
+  trace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts || true
+      - name: Trace
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          QUERIES: ${{ inputs.queries }}
+        run: |
+          IFS=',' read -ra Q <<< "$QUERIES"
+          node scripts/trace-search.mjs "${Q[@]}"

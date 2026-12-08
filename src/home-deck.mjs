@@ -46,6 +46,8 @@ function pickCards(deals) {
     take('Best under $1,500', deals.filter(d => d.p < 1500)),
     take('Best $1,500 to $2,000', deals.filter(d => d.p >= 1500 && d.p < 2000)),
     take('Best $2,000 to $3,000', deals.filter(d => d.p >= 2000 && d.p < 3000)),
+    take('Best $3,000 to $4,000', deals.filter(d => d.p >= 3000 && d.p < 4000)),
+    take('Best over $4,000', deals.filter(d => d.p >= 4000)),
   ].filter(Boolean);
   return sets.map(([label, d]) => `<article class="pick reveal" data-open="${esc(d.slug)}" style="--c:${bandC(d)}">
     <div class="pick-in">
@@ -362,7 +364,7 @@ ${topHeader({ refreshedAt: summary.refreshedAt, ticker, home: true })}
   <div class="radar-near" id="radarNear"><span>See PCs near you</span><button type="button" data-near-use>Use my location</button><input id="radarNearInput" type="search" list="placeOptions" autocomplete="off" placeholder="or type a postcode or suburb" aria-label="Postcode or suburb"><small id="radarNearStatus" aria-live="polite"></small></div><p id="radarNote" class="small muted" hidden></p><div class="radar-stage" id="radarStage"><canvas id="radar" tabindex="0" role="img" aria-label="Deal radar. Use arrow keys to cycle through the six top PCs, then press Enter to open a breakdown."></canvas><div class="rtip" id="rtip"></div></div><div class="map-stage" id="mapStage" data-lenis-prevent hidden></div>
   <div class="rp-foot"><div class="legend" id="legend">${legends}</div>${lock}</div>
 </div></div></section>
-<section id="picks" class="wrap sec"><div class="sec-head"><div><div class="kicker reveal">01 <em>/ Today's picks</em></div><h2 class="h2 reveal">Best for <span class="dim">your budget.</span></h2><p class="sub reveal">The highest-scoring PC in each price range right now: under $1,500, $1,500 to $2,000, and $2,000 to $3,000.</p></div></div><div class="picks" id="picksGrid">${picks}</div></section>
+<section id="picks" class="wrap sec"><div class="sec-head"><div><div class="kicker reveal">01 <em>/ Today's picks</em></div><h2 class="h2 reveal">Best for <span class="dim">your budget.</span></h2><p class="sub reveal">The highest-scoring PC in each price range right now: under $1,500, $1,500 to $2,000, $2,000 to $3,000, $3,000 to $4,000, and over $4,000.</p></div></div><div class="picks" id="picksGrid">${picks}</div></section>
 <section id="all" class="wrap sec cat-sec"><div class="kicker reveal">02 <em>/ Every PC</em></div><h2 class="h2 reveal" id="allHeading">All <span id="allCount">${ordered.length}</span> PCs, <span class="dim">best first.</span></h2>
   ${secTabs}
   <div class="toolbar"><div class="tb"><div class="seg" id="bandSeg" role="group" aria-label="Score band">${bandSeg(ordered)}</div>

@@ -583,6 +583,8 @@ section{position:relative}
 
 /* ---------- picks ---------- */
 .picks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+/* Five budget picks: three across, then the two dearer ones a little wider. */
+@media (min-width:981px){.picks{grid-template-columns:repeat(6,1fr)}.picks .pick{grid-column:span 2}.picks .pick:nth-child(n+4){grid-column:span 3}.picks .pick:nth-child(n+4) .pick-media{aspect-ratio:16/8}}
 .pick{--c:var(--accent);position:relative;border-radius:22px;padding:1px;background:linear-gradient(160deg,var(--line-2),rgba(148,178,210,.05));cursor:pointer;transform-style:preserve-3d;will-change:transform;isolation:isolate}
 @property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
 .pick::before{content:"";position:absolute;inset:0;border-radius:22px;padding:1px;background:conic-gradient(from var(--ang),transparent 0 62%,var(--c) 78%,transparent 92%);

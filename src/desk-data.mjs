@@ -22,10 +22,10 @@ export { compactDeal };
 export function compactDeals(items, places = [], section = 'full') {
   // Integrated graphics only (no graphics card) is not a gaming PC, so it never reaches the desk.
   const integrated = i => i.specs?.noGpu || /UHD|Iris|Vega|integrated|Radeon\s+Graphics|Radeon\s*\d{3}M\b|Radeon\s*8\d{3}S\b/i.test(i.gpu || '');
-  const live = items.filter(i => !i.excluded && (i.section || 'full') === section && i.gpu && !integrated(i) && !lowRam(i));
+  const live = items.filter(i => !i.excluded && (i.section || 'full') === section && i.gpu && !integrated(i) && (section === 'laptop' || !lowRam(i)));
   const byVpk = [...live].sort((a, b) => (b.valuePer1k || 0) - (a.valuePer1k || 0));
   const rankOf = new Map(byVpk.map((x, n) => [x.id, n]));
-  return live.map(i => ({ ...compactDeal(i, live, rankOf.get(i.id) ?? 0, places), ...(section === 'used' ? { sec: 'used' } : {}) }));
+  return live.map(i => ({ ...compactDeal(i, live, rankOf.get(i.id) ?? 0, places), ...(section === 'used' ? { sec: 'used' } : section === 'laptop' ? { sec: 'laptop', laptopUsed: !!i.specs?.laptop?.used, screenInches: i.specs?.laptop?.screenInches || null, refreshHz: i.specs?.laptop?.refreshHz || null, resolution: i.specs?.laptop?.resolution || null, weightKg: i.specs?.laptop?.weightKg || null } : {}) }));
 }
 
 // The two other catalogue tabs: PCs with no graphics card and PCs whose listing doesn't name the main parts.

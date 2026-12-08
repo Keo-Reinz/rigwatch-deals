@@ -12,31 +12,41 @@ import { ticker as tickerMarkup } from './desk-page.mjs';
 import { page, homePage, gpuPage, budgetPage, calculators, aboutPage, privacyPage, notFoundPage, dealCard, dealSlug, esc } from './render.mjs';
 import { buildGamePages, gamePageUrls, gamesHub } from './game-pages.mjs';
 import { aiModelsPage, AI_PAGE_URL } from './ai-pages.mjs';
+import { livePriceShape } from './sources/part-prices.mjs';
 
 const output = path.join(root, 'dist');
 await fs.rm(output, { recursive: true, force: true });
 await fs.mkdir(output, { recursive: true });
 let data = await readJson('data/deals.json').catch(() => null);
+const hasEbayCredentials = !!(process.env.EBAY_CLIENT_ID && process.env.EBAY_CLIENT_SECRET);
+const livePrices = livePriceShape(await (hasEbayCredentials ? readJson('data/part-prices.json').catch(() => readJson('fixtures/part-prices.json').catch(() => ({}))) : readJson('fixtures/part-prices.json').catch(() => ({}))));
+if (process.env.RIGWATCH_FIXTURE_BUILD === '1') {
+  const fake = await readJson('fixtures/ebay-search.json');
+  const laptopFake = await readJson('fixtures/laptops-search.json');
+  const normal = normaliseItems([...fake.itemSummaries.map(item=>({...item,_rigwatchCategory:'desktop'})), ...laptopFake.itemSummaries.map(item=>({...item,_rigwatchCategory:'laptop'}))], new Date(fake.checkedAt));
+  const history = await readJson('data/history.json').catch(() => []);
+  data = { refreshedAt: fake.checkedAt, items: scoreDeals(normal, history, new Date(fake.checkedAt), livePrices), fixtureMode: true };
+}
 if (!data?.items?.length) {
   const fake = await readJson('fixtures/ebay-search.json');
   const normal = normaliseItems(fake.itemSummaries, new Date(fake.checkedAt));
   const history = await readJson('data/history.json').catch(() => []);
-  data = { refreshedAt: fake.checkedAt, items: scoreDeals(normal, history, new Date(fake.checkedAt)), fixtureMode: true };
+  data = { refreshedAt: fake.checkedAt, items: scoreDeals(normal, history, new Date(fake.checkedAt), livePrices), fixtureMode: true };
 }
 const historyForBuild = await readJson('data/history.json').catch(() => []);
-data = { ...data, items: scoreDeals(data.items, historyForBuild, new Date(data.refreshedAt || Date.now())) };
+data = { ...data, items: scoreDeals(data.items, historyForBuild, new Date(data.refreshedAt || Date.now()), livePrices) };
 // Public builds never show sample data: until real eBay data exists, publish calculators and a launch notice only.
 const publicBuild = process.env.PUBLIC_BUILD === '1';
 const comingSoon = publicBuild && (data.fixtureMode || !data.items?.length);
 if (comingSoon) data = { refreshedAt: null, items: [], fixtureMode: false };
-let tiers = [...new Set(data.items.map(i => i.gpu))];
+let tiers = [...new Set(data.items.filter(i => i.section !== 'laptop').map(i => i.gpu))];
 const bands = [
   ['under-1500', 'Under $1,500', 0, 1500], ['1500-2000', '$1,500–$2,000', 1500, 2000], ['2000-3000', '$2,000–$3,000', 2000, 3000], ['3000-4000', '$3,000–$4,000', 3000, 4000], ['4000-plus', '$4,000+', 4000, Infinity]
 ];
 const write = async (file, content) => { const full = path.join(output, file); await fs.mkdir(path.dirname(full), { recursive: true }); await fs.writeFile(full, content); };
 const css = await fs.readFile(path.join(root, 'templates/desk.css'), 'utf8');
 const places = await readJson('web/au-places.json').catch(() => []);
-const deals = compactDeals(data.items, places), summary = deskSummary(deals, data.refreshedAt);
+const deals = compactDeals(data.items, places), laptops = comingSoon ? [] : compactDeals(data.items, places, 'laptop'), summary = deskSummary(deals, data.refreshedAt);
 summary.hidden = hiddenLowRam(data.items);
 const extras = comingSoon ? [] : compactExtras(data.items, places);
 const used = comingSoon ? [] : compactDeals(data.items, places, 'used');
@@ -62,7 +72,8 @@ await write('deals.json', JSON.stringify(data.items.map(item => ({
   priceHistory:item.priceHistory,lowestSeen:item.lowestSeen,drops:item.drops,dropAmount:item.dropAmount,
   createdAt:item.createdAt,checkedAt:item.checkedAt
 }))));
-await write('desk.json', JSON.stringify([...deals, ...extras]));
+await write('desk.json', JSON.stringify([...deals, ...extras, ...laptops]));
+await write('desk-laptops.json', JSON.stringify(laptops));
 // Used and refurbished PCs load separately, only when one of them is opened.
 await write('desk-used.json', JSON.stringify(used));
 await write('index.html', comingSoon
@@ -74,13 +85,26 @@ await write('games/index.html', gamesHub({ deals, summary, base: siteConfig.site
 for (const gamePage of gamePages) await write(gamePage.file, gamePage.html);
 await write('pcs-for-ai-models/index.html', aiModelsPage({ deals, summary, base: siteConfig.siteUrl }));
 if (!comingSoon) for (const [slug, label, low, high] of bands) { const phrase = label.startsWith('Under') ? label.toLowerCase().replace('under', 'under') : label.endsWith('+') ? `over ${label.slice(0, -1)}` : `from ${label.replace('–', ' to ')}`; await write(`budget/${slug}/index.html`, listDesk({ title: `Best gaming PC ${phrase} in Australia (${month})`, heading: `Best gaming PCs ${phrase}`, label: `gaming PC ${phrase}`, intro: `New prebuilt gaming PCs ${phrase} from Australian stores on eBay, best value first, checked every 30 minutes.`, list: deals.filter(d => d.p >= low && d.p < high), deals, summary, base: siteConfig.siteUrl, path: `/budget/${slug}/` })); }
+if (!comingSoon) {
+  const laptopChips = [...new Set(laptops.map(d => d.g))];
+  await write('laptops/index.html', listDesk({ title: 'Gaming laptop deals in Australia', heading: 'Gaming laptops', label: 'gaming laptop', intro: 'Gaming laptops scored on performance per dollar and compared only with laptops using the same graphics chip.', list: laptops, deals: laptops, summary, base: siteConfig.siteUrl, path: '/laptops/' }));
+  for (const chip of laptopChips) { const matches=laptops.filter(d=>d.g===chip); if(matches.length>=5){ const slug=encodeURIComponent(chip.toLowerCase().replaceAll(' ','-')); await write(`laptops/${slug}/index.html`,listDesk({title:`${chip} gaming laptop deals`,heading:`${chip} laptops`,label:'gaming laptop',intro:`Gaming laptops with ${chip}, compared with the same chip only.`,list:matches,deals:laptops,summary,base:siteConfig.siteUrl,path:`/laptops/${slug}/`})); } }
+  for (const [slug,label,low,high] of [['under-1500','under $1,500',0,1500],['1500-2500','$1,500 to $2,500',1500,2500],['2500-plus','$2,500 and over',2500,Infinity]]) await write(`laptops/${slug}/index.html`,listDesk({title:`Gaming laptops ${label}`,heading:`Gaming laptops ${label}`,label:'gaming laptop',intro:`Current gaming laptops ${label}, scored against laptops only.`,list:laptops.filter(d=>d.p>=low&&d.p<high),deals:laptops,summary,base:siteConfig.siteUrl,path:`/laptops/${slug}/`}));
+}
 if (!comingSoon) await write('boxing-day/index.html', boxingDayDesk({ deals, summary, base: siteConfig.siteUrl, bands }));
+if (!comingSoon) {
+  const savings = deals.filter(d => d.vsDiy != null && d.vsDiy < 0).sort((a, b) => a.vsDiy - b.vsDiy);
+  const closest = [...deals].filter(d => d.vsDiy != null).sort((a, b) => a.vsDiy - b.vsDiy).slice(0, 6);
+  await write('cheaper-than-building/index.html', listDesk({ title: 'PCs cheaper than building in Australia', heading: 'Cheaper than building it yourself',
+    intro: savings.length ? 'Desktop PCs priced below the estimated cost of buying the same parts new in Australia. Biggest saving first.' : 'No desktop PCs are below their estimated parts total right now. These are the closest current deals.',
+    list: savings.length ? savings : closest, deals, summary, base: siteConfig.siteUrl, path: '/cheaper-than-building/', sortBySavings: true }));
+}
 await write('calculators/index.html', page('Calculators', '<h1>PC calculators</h1><p>Simple tools to help plan a gaming PC setup.</p><ul><li><a href="/calculators/psu/">PSU wattage estimator</a></li><li><a href="/calculators/monitor/">Monitor pixel density calculator</a></li></ul>', siteConfig.siteUrl, '/calculators/'));
 await write('calculators/psu/index.html', page('PSU calculator', calculators.psu, siteConfig.siteUrl, '/calculators/psu/'));
 await write('calculators/monitor/index.html', page('Monitor calculator', calculators.monitor, siteConfig.siteUrl, '/calculators/monitor/'));
 await write('about/index.html', page('About Rigwatch Deals', aboutPage, siteConfig.siteUrl, '/about/'));
 await write('privacy/index.html', page('Privacy', privacyPage, siteConfig.siteUrl, '/privacy/'));
-for (const d of deals) await write(`deal/${d.slug}/index.html`, dealDesk(d, deals, summary, siteConfig.siteUrl));
+for (const d of [...deals, ...laptops]) await write(`deal/${d.slug}/index.html`, dealDesk(d, deals, summary, siteConfig.siteUrl));
 // Pages for the other two tabs exist so links and shares work, but stay out of the sitemap.
 for (const d of [...used, ...extras]) await write(`deal/${d.slug}/index.html`, dealDesk(d, deals, summary, siteConfig.siteUrl));
 const guideBody='<h1>Find me a PC</h1><p>Choose a budget, games or genres, and screen target. Get three picks with downsides.</p><label>Budget <input id="guide-budget" type="number" value="2500"></label><label>Resolution <select id="guide-resolution"><option>1080p</option><option selected>1440p</option><option>4K</option></select></label><label>Refresh rate <select id="guide-refresh"><option value="60">60</option><option value="144" selected>144</option><option value="240">240</option></select></label><label>Genre <select id="guide-genre"><option>Any</option><option>Action and adventure</option><option>Competitive shooters</option><option>Simulation and strategy</option><option>Role-playing games</option></select></label><button id="guide-submit">Show picks</button><div id="guide-picks"></div>';
@@ -89,9 +113,9 @@ await write('guide/index.html',page('Find me a PC',guideBody,siteConfig.siteUrl,
 await write('watchlist/index.html',page('Watch list','<h1>Your watch list</h1><p>Saved only in this browser.</p><div id="watch-items"></div>',siteConfig.siteUrl,'/watchlist/'));
 await write('compare/index.html',page('Compare PCs','<h1>Compare shortlist</h1><p>Choose up to three deals using Compare on the cards. Saved in this browser.</p><div id="compare-items"></div>',siteConfig.siteUrl,'/compare/'));
 await write('check/index.html', checkPage(siteConfig.siteUrl));
-if (!comingSoon) await write('map/index.html', mapPage({ deals, extras, used, summary, base: siteConfig.siteUrl }));
+if (!comingSoon) await write('map/index.html', mapPage({ deals, extras, used, laptops, summary, base: siteConfig.siteUrl }));
 await write('404.html', notFoundPage(siteConfig.siteUrl));
-const urls = ['/', ...(comingSoon ? [] : ['/boxing-day/']), '/calculators/', '/calculators/psu/', '/calculators/monitor/', '/about/', '/privacy/','/guide/','/watchlist/','/compare/','/check/', ...(comingSoon ? [] : ['/map/']), ...tiers.map(t => `/gpu/${encodeURIComponent(t.toLowerCase().replaceAll(' ', '-'))}/`), ...gamePageUrls(gamePages), AI_PAGE_URL, ...(comingSoon ? [] : bands.map(b => `/budget/${b[0]}/`)),...deals.map(d=>`/deal/${d.slug}/`)];
+const urls = ['/', ...(comingSoon ? [] : ['/boxing-day/','/cheaper-than-building/']), '/calculators/', '/calculators/psu/', '/calculators/monitor/', '/about/', '/privacy/','/guide/','/watchlist/','/compare/','/check/', ...(comingSoon ? [] : ['/map/']), ...tiers.map(t => `/gpu/${encodeURIComponent(t.toLowerCase().replaceAll(' ', '-'))}/`), ...gamePageUrls(gamePages), AI_PAGE_URL, ...(comingSoon ? [] : bands.map(b => `/budget/${b[0]}/`)),...laptops.map(d=>`/deal/${d.slug}/`), ...(comingSoon ? [] : ['/laptops/','/laptops/under-1500/','/laptops/1500-2500/','/laptops/2500-plus/', ...[...new Set(laptops.map(d=>d.g))].filter(g=>laptops.filter(d=>d.g===g).length>=5).map(g=>`/laptops/${encodeURIComponent(g.toLowerCase().replaceAll(' ','-'))}/`)]), ...deals.map(d=>`/deal/${d.slug}/`)];
 await write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(url => `<url><loc>${siteConfig.siteUrl}${url}</loc></url>`).join('')}</urlset>\n`);
 // Google Search Console ownership file. Keep it, or the site loses verification.
 await write('google3d719f88d22f606e.html', 'google-site-verification: google3d719f88d22f606e.html');

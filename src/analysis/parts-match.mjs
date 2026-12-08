@@ -152,7 +152,7 @@ export function cheapestOffers(offers, now) {
   const sorted = offers.filter(offer => Number.isFinite(offer.price) && offer.price > 0 && offer.seenAt + LIVE_PRICE_AGE > now)
     .sort((a, b) => a.price - b.price || b.seenAt - a.seenAt);
   for (const offer of sorted) {
-    const id = offerIdentity(offer);
+    const id = offerIdentity(offer) || `price:${offer.seenAt}:${offer.price}:${unique.size}`;
     if (!unique.has(id)) unique.set(id, offer);
   }
   return [...unique.values()].slice(0, 3);
@@ -209,6 +209,7 @@ export function matchParts(specs, livePrices = {}, overrides = {}, now = Date.no
     name: stated ? (['gpu', 'cpu', 'ram', 'ssd'].includes(kind) ? note : (title || note)) : 'Not stated', stated,
       source: stated ? (parsed?.source || specs.listingSources?.[factKey] || null) : null,
       priceSource: override != null ? 'your price' : best ? liveSource(best, now) : 'typical price',
+      priceSeenAt: best?.seenAt ?? null,
       ...result });
   }
   const gpu = specs.suspect || specs.noGpu ? null : specs.gpu;

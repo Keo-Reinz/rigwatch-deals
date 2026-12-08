@@ -1325,3 +1325,7 @@ html[data-theme="light"] .gpu-pick select option{background:#fff}
 .bd-drawer .bd-body .bd-tabs{top:var(--bd-top-h,64px)}
 .bd-titles{min-width:0;flex:1}
 @media (max-width:760px){.bd-body .bd-tabs{order:-1}.bd-top [data-bd-title]{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:15px;line-height:1.3}.bd-top [data-bd-seller]{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+
+.diy-comparison{margin:0;color:var(--text);font-size:12px;font-weight:650;line-height:1.35}.diy-comparison.is-saving{color:var(--accent)}.diy-comparison small{display:block;margin-top:3px;color:var(--text-3);font-size:10.5px;font-weight:450}
+
+.deal-card[hidden]{display:none!important}.laptop-filters{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}.laptop-filters label{display:grid;gap:5px;color:var(--text-2);font-size:.85rem}

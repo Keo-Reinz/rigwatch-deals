@@ -7,12 +7,12 @@ const esc = x => String(x ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const money = n => '$' + Math.round(+n || 0).toLocaleString('en-AU');
 const thumb = d => d.img && String(d.img).startsWith('https://i.ebayimg.com/')
   ? `<img src="${esc(d.img.replace(/s-l\d+/, 's-l140'))}" alt="" width="64" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '<span class="mpg-noimg"></span>';
-const tag = d => d.sec === 'used' ? (d.cond || 'Used') : d.sec === 'nogpu' ? 'No graphics card' : d.sec === 'vague' ? 'Vague specs' : d.rs ? `Score ${d.rs[0]}` : '';
+const tag = d => d.sec === 'laptop' ? (d.laptopUsed ? 'Used laptop' : 'Gaming laptop') : d.sec === 'used' ? (d.cond || 'Used') : d.sec === 'nogpu' ? 'No graphics card' : d.sec === 'vague' ? 'Vague specs' : d.rs ? `Score ${d.rs[0]}` : '';
 const LIMIT = 60;
 
 const state = { sec: '', gpu: '', max: 0, sort: 'best', picked: null, inView: [] };
 const q = new URLSearchParams(location.search);
-state.sec = ['full', 'used', 'nogpu', 'vague'].includes(q.get('sec')) ? q.get('sec') : '';
+state.sec = ['full', 'used', 'nogpu', 'vague', 'laptop'].includes(q.get('sec')) ? q.get('sec') : '';
 state.gpu = q.get('gpu') || '';
 state.max = Number(q.get('max')) || 0;
 

@@ -1,0 +1,50 @@
+{
+  "itemSummaries": [
+    {
+      "itemId": "fixture-laptop-1",
+      "title": "Lenovo Legion 5 Gaming Laptop RTX 4060 Laptop 16GB DDR5 1TB SSD 165Hz 15.6 inch Ryzen 7 7840HS",
+      "price": {
+        "value": "1899",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "conditionId": "1000",
+      "seller": {
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemLocation": {
+        "country": "AU",
+        "city": "Sydney",
+        "stateOrProvince": "NSW"
+      },
+      "itemCreationDate": "2026-12-08T00:00:00.000Z",
+      "itemWebUrl": "https://www.ebay.com.au/itm/fixture-laptop-1",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/fixture-laptop-1",
+      "_rigwatchCategory": "laptop"
+    },
+    {
+      "itemId": "fixture-laptop-2",
+      "title": "ASUS TUF Gaming Laptop RTX 4050 Laptop 16GB DDR5 512GB SSD 144Hz 15.6 inch Intel Core i7-13620H",
+      "price": {
+        "value": "1399",
+        "currency": "AUD"
+      },
+      "condition": "New",
+      "conditionId": "1000",
+      "seller": {
+        "feedbackPercentage": "99.8",
+        "feedbackScore": 2400
+      },
+      "itemLocation": {
+        "country": "AU",
+        "city": "Sydney",
+        "stateOrProvince": "NSW"
+      },
+      "itemCreationDate": "2026-12-08T00:00:00.000Z",
+      "itemWebUrl": "https://www.ebay.com.au/itm/fixture-laptop-2",
+      "itemAffiliateWebUrl": "https://www.ebay.com.au/itm/fixture-laptop-2",
+      "_rigwatchCategory": "laptop"
+    }
+  ]
+}

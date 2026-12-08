@@ -14,12 +14,14 @@ export function normaliseItem(item, now = new Date()) {
   const parsed = parseSpecs({ ...item, facts });
   const title = item.title || '';
   const details = `${title} ${(item.itemSpecifics || []).map(s => `${s.name} ${s.value}`).join(' ')}`;
+  const isLaptop = item._rigwatchCategory === 'laptop';
+  const laptopGpu = isLaptop ? findLaptopGpu(details) : null;
   const namedGpu = parsed.gpu?.name || GPU_PATTERNS.find(([, pattern]) => pattern.test(details))?.[0] || null;
   // "Integrated graphics", "UHD", "Radeon 780M" and the like are built into the processor: not a graphics card.
   // A mini PC whose title names no card has built-in graphics too, whatever its item specifics compare it with.
   const builtIn = /integrated|\bUHD\b|\bIris\b|\bVega\b|Radeon\s+Graphics|Radeon\s*\d{3}M\b|Laptop GPU/i.test(namedGpu || '')
     || (/\bmini\s*pc\b/i.test(title) && !/\b(?:RTX|GTX|RX)\s?-?\d{3,4}/i.test(title));
-  const gpu = builtIn ? null : namedGpu;
+  const gpu = isLaptop ? laptopGpu?.name || null : builtIn ? null : namedGpu;
   const ram = item.variationAspects ? parsed.ram?.gb || 0 : Number(details.match(/(\d{1,3})\s*GB\s*(?:DDR\d|RAM|memory)/i)?.[1] || details.match(/(\d{1,3})\s*GB\s*RAM/i)?.[1] || parsed.ram?.gb || 0);
   const storageTb = item.variationAspects ? (parsed.storageTotalGB || 0) / 1000 : Number(details.match(/(\d+(?:\.\d+)?)\s*TB\s*(?:SSD|NVME|HDD|storage)/i)?.[1] || 0);
   const storageGb = item.variationAspects ? 0 : Number(details.match(/(\d{3,4})\s*GB\s*(?:SSD|NVME|storage)/i)?.[1] || 0);
@@ -46,8 +48,10 @@ export function normaliseItem(item, now = new Date()) {
   const condition = item.condition || '';
   const date = item.itemCreationDate || now.toISOString();
   const reasons = [];
+  if (isLaptop && !laptopGpu) reasons.push('laptop graphics not supported');
+  if (isLaptop && /\b(?:chromebook|macbook|for parts|parts only|broken|not working)\b/i.test(details)) reasons.push('excluded laptop');
   if (item.itemLocation?.country && String(item.itemLocation.country).toUpperCase() !== 'AU') reasons.push('Ships from overseas');
-  if (/laptop|notebook|parts\s*only|for parts|monitor|bundle|pre.?order/i.test(title)) reasons.push('excluded title');
+  if ((!isLaptop && /laptop|notebook/i.test(title)) || /parts\s*only|for parts|monitor|bundle|pre.?order/i.test(title)) reasons.push('excluded title');
   // Condition: new and open box sit with the new PCs; refurbished and used PCs get their own scored tab.
   const conditionId = Number(item.conditionId || 0);
   const cond = conditionId >= 7000 || /for parts|not working/i.test(condition) ? 'For parts'
@@ -56,7 +60,7 @@ export function normaliseItem(item, now = new Date()) {
     : conditionId === 1500 || conditionId === 1750 || /open\s*box|new\s*(?:-|:)?\s*other/i.test(condition) ? 'Open box' : 'New';
   if (cond === 'For parts') reasons.push('for parts');
   // Mini PCs built on laptop chips (HX processors, NUC, ZBOX) have laptop graphics, which are far slower than the desktop card of the same name.
-  if (/\b\d{3,4}HX(?:3D)?\b|\bNUC\b|\bRNUC|\bZBOX\b/i.test(title)) reasons.push('laptop parts');
+  if (!isLaptop && /\b\d{3,4}HX(?:3D)?\b|\bNUC\b|\bRNUC|\bZBOX\b/i.test(title)) reasons.push('laptop parts');
   // Business workstations (HP Z, Pro Tower, Altos and similar) aren't gaming PCs and skew the "similar PCs" prices.
   if (/\bHP\s*Z\d|\bZ\d\s*G\d|\bZ\d\s*Tower|Pro\s*Tower|EliteDesk|\bDell\s*Pro\b|OptiPlex|Precision|ThinkStation|ThinkCentre|\bAltos\b|BrainSphere|Workstation/i.test(title)) reasons.push('workstation');
   if (/pre.?order/i.test(title) && !/\b20\d{2}-\d{2}-\d{2}\b/.test(title)) reasons.push('pre-order date missing');
@@ -69,7 +73,7 @@ export function normaliseItem(item, now = new Date()) {
   const noCard = !gpu && !!(igpuMatch || byoGpu || /integrated|on-?board/i.test(gpuAspect) || /\bmini\s*pc\b/i.test(title));
   const cpuMissing = !modernCpu && !familyOnly && !knownBuilder && !item._fakeStore;
   const preOwned = cond === 'Used' || cond === 'Refurbished';
-  const section = noCard ? 'nogpu' : (!gpu || cpuMissing) ? 'vague' : preOwned ? 'used' : 'full';
+  const section = isLaptop && laptopGpu ? 'laptop' : noCard ? 'nogpu' : (!gpu || cpuMissing) ? 'vague' : preOwned ? 'used' : 'full';
   const igpu = igpuMatch ? igpuMatch[0].replace(/\s+/g, ' ').replace(/^(?:Intel\s*)?(?:Arc\s*)?Graphics$/i, 'Intel Graphics').trim() : null;
   if (/panel\s*pc|all.?in.?one|\bAIO\b|ProOne|Surface\s+Studio|\biMac\b|industrial|embedded/i.test(title)) reasons.push('excluded title');
   // Graphics card upgrade add-ons sold against a store's own builds aren't PCs.
@@ -92,7 +96,7 @@ export function normaliseItem(item, now = new Date()) {
     location, store, gpu, section, cond, ...(section === 'nogpu' ? { igpu, byoGpu } : {}), ram: ram || parsed.ram?.gb || 0,
     storageTb: storageTb || storageGb / 1000 || (parsed.storageTotalGB || 0) / 1000, cpu: cpu || parsed.cpu?.name || '',
     ...(item.options ? { options: item.options } : {}),
-    specs: parsed,
+    specs: isLaptop ? { ...parsed, gpu: laptopGpu, laptop: { screenInches: Number(details.match(/\b(\d{2}(?:\.\d)?)\s*(?:inch|in\.?|\")/i)?.[1]) || null, refreshHz: Number(details.match(/\b(\d{2,3})\s*Hz\b/i)?.[1]) || null, resolution: details.match(/\b(3840\s*[xX?]\s*2160|2560\s*[x?]\s*1600|2560\s*[x?]\s*1440|1920\s*[x?]\s*1080|WQXGA|QHD|FHD|UHD)\b/i)?.[0] || null, weightKg: Number(details.match(/\b([0-5](?:\.\d+)?)\s*kg\b/i)?.[1]) || null, singleChannel: /\b(?:single[ -]channel|1\s*[x?]\s*\d+\s*GB)\b/i.test(details), oldCpu: oldCpu, used: preOwned } } : parsed,
     formFactor: /mini.?itx|small form factor|sff/i.test(details) ? 'Small form factor' : /tower/i.test(details) ? 'Tower' : '',
     checkedAt: now.toISOString(), createdAt: date,
     url: variationUrl(item.itemAffiliateWebUrl || item.itemWebUrl || '', item.itemId), excluded: reasons.length > 0, excludeReasons: reasons,
@@ -112,6 +116,6 @@ export function normaliseItems(items, now) {
     return true;
   });
 }
-import { parseSpecs } from './analysis/specs.mjs';
+import { parseSpecs, findLaptopGpu } from './analysis/specs.mjs';
 import { extractListingFacts } from './analysis/listing-facts.mjs';
 import { variationUrl } from './options.mjs';

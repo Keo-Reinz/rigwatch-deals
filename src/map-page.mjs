@@ -8,7 +8,7 @@ export function mapPage({ deals = [], extras = [], used = [], summary = {}, base
   const placed = all.filter(d => d.ll).length;
   const suburbs = new Set(all.filter(d => d.ll).map(d => d.ll.join())).size;
   const count = (sec) => all.filter(d => (d.sec || 'full') === sec).length;
-  const secs = [['', 'All', all.length], ['full', 'Full specs', count('full')], ['used', 'Used & refurbished', count('used')], ['nogpu', 'No graphics card', count('nogpu')], ['vague', 'Vague specs', count('vague')]];
+  const secs = [['', 'All', all.length], ['full', 'Full specs', count('full')], ['used', 'Used & refurbished', count('used')], ['nogpu', 'No graphics card', count('nogpu')], ['vague', 'Vague specs', count('vague')], ['laptop', 'Laptops', count('laptop')]];
   const gpus = [...all.filter(d => !d.sec || d.sec === 'used').reduce((m, d) => m.set(d.g, (m.get(d.g) || 0) + 1), new Map())]
     .filter(([g]) => g && !/not stated/i.test(g)).sort((a, b) => b[1] - a[1]);
   const body = `<div class="mpg" id="mapPage">

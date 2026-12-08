@@ -7,6 +7,7 @@ import { fetchItemDetails } from './sources/item-details.mjs';
 import { selectDetailCandidates, pruneItemCache } from './refresh-selection.mjs';
 import { applyVariation, listingId } from './options.mjs';
 import { resolveLocation } from './locate.mjs';
+import { collectPartPrices, livePriceShape } from './sources/part-prices.mjs';
 
 const now = new Date();
 const previous = await readJson('data/deals.json').catch(() => ({ items: [], refreshedAt: null, failures: [] }));
@@ -16,7 +17,11 @@ try {
   const sellersConfig = await readJson('config/sellers.json');
   const known = new Map(sellersConfig.sellers.filter(s => !s.username.startsWith('TODO_')).map(s => [s.username.toLowerCase(), s.store]));
   const searchable = raw.map(item => ({ ...item, _fakeStore: item._fakeStore || known.get(String(item.seller?.username || '').toLowerCase()) || '' }));
-  const candidates = selectDetailCandidates(searchable, cache, siteConfig.maxDetailCallsPerRun ?? 300, now);
+  const laptopRows = searchable.filter(x => /\b(?:laptop|notebook)\b/i.test(x.title || ''));
+  const desktopRows = searchable.filter(x => !/\b(?:laptop|notebook)\b/i.test(x.title || ''));
+  const laptopCandidates = selectDetailCandidates(laptopRows, cache, Math.min(15, siteConfig.maxDetailCallsPerRun ?? 50), now);
+  const desktopCandidates = selectDetailCandidates(desktopRows, cache, Math.max(0, (siteConfig.maxDetailCallsPerRun ?? 50) - 15), now);
+  const candidates = { items: [...desktopCandidates.items, ...laptopCandidates.items], kept: desktopCandidates.kept + laptopCandidates.kept };
   const detailResult = await fetchItemDetails(candidates.items.map(x => x.itemId), { cache, maxCalls: siteConfig.maxDetailCallsPerRun ?? 300 });
   const seenIds = new Set(raw.map(x => x.itemId).filter(Boolean));
   for (const entry of Object.values(detailResult.cache)) if (!entry.lastSeen) entry.lastSeen = now.toISOString().slice(0, 10);
@@ -44,7 +49,7 @@ try {
   console.log(`Listing location counts: ${JSON.stringify(locationCounts)}`);
   const normal = normaliseItems(decorated, now);
   const fetchedKept = detailResult.fetchedIds.filter(id => candidates.items.slice(0, candidates.kept).some(x => x.itemId === id)).length;
-  console.log(`Details: fetched ${detailResult.fetched} and ${detailResult.fetchedGroups} option groups in ${detailResult.calls} calls (kept ${fetchedKept}, second chance ${detailResult.fetched - fetchedKept}); cache size ${Object.keys(prunedCache).length - 1}`);
+  console.log(`Details: fetched ${detailResult.fetched} (${detailResult.fetchedIds.filter(id => laptopRows.some(x => x.itemId === id)).length} laptops) and ${detailResult.fetchedGroups} option groups in ${detailResult.calls} calls (kept ${fetchedKept}, second chance ${detailResult.fetched - fetchedKept}); cache size ${Object.keys(prunedCache).length - 1}`);
   // Counts only (no listing or member data): why listings were left out.
   const why = {};
   for (const item of decorated) for (const r of normaliseItem(item, now).excludeReasons) why[r] = (why[r] || 0) + 1;
@@ -67,7 +72,11 @@ try {
   }
   console.log(`Fetched ${raw.length} listings; kept ${normal.length} ${JSON.stringify(sections)}. Left out: ${JSON.stringify(why)}`);
   const history = await readJson('data/history.json').catch(() => []);
-  const deals = scoreDeals(normal, history, now);
+  const priceData = await collectPartPrices({ deals: normal, now: now.getTime() }).catch(async error => {
+    console.error(`Part price refresh skipped: ${error.message}`);
+    return await readJson('data/part-prices.json').catch(() => readJson('fixtures/part-prices.json').catch(() => ({ exact: {} })));
+  });
+  const deals = scoreDeals(normal, history, now, livePriceShape(priceData));
   await writeJson('data/history.json', updateHistory(history, deals, now));
   await writeJson('data/deals.json', { refreshedAt: now.toISOString(), fixtureMode: !process.env.EBAY_CLIENT_ID || !process.env.EBAY_CLIENT_SECRET, failures: [], items: deals });
   console.log(`Refreshed ${deals.length} eligible deals.`);

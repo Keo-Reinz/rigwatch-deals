@@ -16,6 +16,29 @@ export function isPartOption(text) {
 }
 
 const amdIntegrated = { '8500G': '740M', '8600G': '760M', '8700G': '780M' };
+// Mobile graphics have their own performance scale; they must never enter desktop GPU groups.
+export const LAPTOP_GPUS = Object.fromEntries([
+  ['RTX 5090 Laptop GPU', 115, 24], ['RTX 5080 Laptop GPU', 100, 16], ['RTX 5070 Ti Laptop GPU', 84, 12], ['RTX 5070 Laptop GPU', 74, 8], ['RTX 5060 Laptop GPU', 62, 8], ['RTX 5050 Laptop GPU', 48, 8],
+  ['RTX 4090 Laptop GPU', 90, 16], ['RTX 4080 Laptop GPU', 78, 12], ['RTX 4070 Laptop GPU', 63, 8], ['RTX 4060 Laptop GPU', 51, 8], ['RTX 4050 Laptop GPU', 39, 6],
+  ['RTX 3080 Laptop GPU', 67, 8], ['RTX 3070 Laptop GPU', 57, 8], ['RTX 3060 Laptop GPU', 43, 6], ['RTX 3050 Laptop GPU', 29, 4], ['RTX 2080 Laptop GPU', 48, 8], ['RTX 2070 Laptop GPU', 43, 8], ['RTX 2060 Laptop GPU', 35, 6],
+  ['RX 5700M', 43, 8], ['RX 5600M', 36, 6], ['RX 7900M', 78, 16], ['RX 7800M', 65, 12], ['RX 7700S', 54, 8], ['RX 7600S', 45, 8], ['RX 6800M', 61, 12], ['RX 6700M', 51, 10], ['RX 6600M', 40, 8], ['RX 6500M', 25, 4]
+].map(([name, perf, vram]) => [name, { name, perf, vram }]));
+export function findLaptopGpu(text = '') {
+  const t = clean(text);
+  if (/\b(?:chromebook|macbook|for parts|parts only|broken|not working)\b/i.test(t)) return null;
+  const patterns = [
+    [/\bRTX\s*5090\s*(?:Laptop|Mobile)?\s*(?:GPU)?\b/i, 'RTX 5090 Laptop GPU'], [/\bRTX\s*5080\s*(?:Laptop|Mobile)?\s*(?:GPU)?\b/i, 'RTX 5080 Laptop GPU'],
+    [/\bRTX\s*5070\s*Ti\s*(?:Laptop|Mobile)?\s*(?:GPU)?\b/i, 'RTX 5070 Ti Laptop GPU'], [/\bRTX\s*5070\s*(?:Laptop|Mobile)?\s*(?:GPU)?\b/i, 'RTX 5070 Laptop GPU'],
+    [/\bRTX\s*5060\s*(?:Laptop|Mobile)?\s*(?:GPU)?\b/i, 'RTX 5060 Laptop GPU'], [/\bRTX\s*5050\s*(?:Laptop|Mobile)?\s*(?:GPU)?\b/i, 'RTX 5050 Laptop GPU'],
+    ...['4090','4080','4070','4060','4050','3080','3070','3060','3050','2080','2070','2060'].map(n => [new RegExp(`\\bRTX\\s*${n}\\s*(?:Laptop|Mobile)?\\s*(?:GPU)?\\b`, 'i'), `RTX ${n} Laptop GPU`]),
+    ...['5700M','5600M','7900M','7800M','7700S','7600S','6800M','6700M','6600M','6500M'].map(n => [new RegExp(`\\bRX\\s*${n}\\b`, 'i'), `RX ${n}`])
+  ];
+  const found = patterns.find(([re]) => re.test(t));
+  if (!found) return null;
+  const gpu = LAPTOP_GPUS[found[1]];
+  if (!gpu) return null;
+  return { ...gpu, key: `laptop:${found[1].toLowerCase()}`, brand: found[1].startsWith('RTX') ? 'NVIDIA' : 'AMD', mobile: true };
+}
 function integratedGpu(line, allowGeneric = false) {
   const s = clean(line);
   if (isPartOption(s) || gpuAdvice.test(s)) return null;

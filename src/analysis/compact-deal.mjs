@@ -25,7 +25,7 @@ export function cpuFamily(title = '') {
 }
 
 export function compactDeal(i, live = [i], rank = 0, places = []) {
-  const peers = live.filter(x => x.id !== i.id && gpuLabel(x) === gpuLabel(i));
+  const peers = live.filter(x => x.id !== i.id && gpuLabel(x) === gpuLabel(i) && (x.section === 'laptop') === (i.section === 'laptop') && (!!x.specs?.laptop?.used === !!i.specs?.laptop?.used));
   const paid = Number(i.totalPrice ?? (i.price + (Number.isFinite(Number(i.shipping)) ? Number(i.shipping) : 0)));
   const specs = i.specs || {}, quality = ratePartQuality(specs), games = performanceBands(specs)?.games || [];
   const diy = i.diyEstimate, ramGb = specs.ram?.gb || i.ram || 0;
@@ -51,11 +51,14 @@ export function compactDeal(i, live = [i], rank = 0, places = []) {
     psu: specs.psu?.name || (specs.psu?.watts ? specs.psu.watts + ' W' : null),
     board: specs.motherboard?.name || null, warranty: specs.warrantyYears ?? null,
     win: !!(specs.os || specs.windowsLicence) || /win(dows)?\s*1[01]/i.test(i.title),
-    rs: rs ? [rs.score, rs.band, rs.parts.market, rs.parts.speed, rs.parts.parts, rs.parts.build, rs.reason] : null,
+    rs: i.section === 'laptop' ? null : rs ? [rs.score, rs.band, rs.parts.market, rs.parts.speed, rs.parts.parts, rs.parts.build, rs.reason] : null,
     sc: Math.round(i.score || 0), med: i.medianPrice || 0, vpk: Math.round((i.valuePer1k || 0) * 10) / 10,
     top: Math.max(1, Math.ceil((rank + 1) / Math.max(1, live.length) * 100)),
     diy: diy?.total != null ? Math.round(diy.total) : null,
-    parts: statedParts.map(x => [x.part, String(x.name || x.note || '').replace(/\s+/g, ' ').trim(), Math.round(x.price), !!x.stated]),
+    vsDiy: diy?.total != null ? Math.round(paid - diy.total) : null,
+    diyLive: diy?.total > 0 ? Math.max(0, Math.min(1, statedParts.filter(x => String(x.priceSource || '').startsWith('live')).reduce((n,x) => n + x.price, 0) / diy.total)) : 0,
+    diyDate: statedParts.some(x => x.priceSeenAt) ? new Date(Math.max(...statedParts.map(x => x.priceSeenAt || 0))).toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Australia/Sydney' }) : null,
+    parts: statedParts.map(x => [x.part, String(x.name || x.note || '').replace(/\s+/g, ' ').trim(), Math.round(x.price), !!x.stated, String(x.priceSource || '').startsWith('live')]),
     flags: (i.flags || []).map(f => [f.level, f.text]),
     q: quality.areas.map(a => [a.label, a.rating, a.reason, a.impact || '', a.fixCost || '']), qs: quality.summary || '', statedParts: partsStatedCount,
     games: games.map(x => [x.name, band(x.bands?.['1080p']), band(x.bands?.['1440p'])]),

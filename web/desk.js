@@ -170,7 +170,7 @@ function apply(push = true) {
   };
   currentPass = pass;
   for (const c of cards) if (nearby.location && Number.isFinite(+c.dataset.lat) && Number.isFinite(+c.dataset.lon)) c.dataset.distance = String(kmBetween([nearby.location.lat, nearby.location.lon], [+c.dataset.lat, +c.dataset.lon])); else c.dataset.distance = '';
-  const sorted = [...cards].sort((a, b) => state.sort === 'nearest' ? (a.dataset.distance ? +a.dataset.distance : Infinity) - (b.dataset.distance ? +b.dataset.distance : Infinity) : state.sort === 'price' ? a.dataset.price - b.dataset.price : state.sort === 'perf' ? b.dataset.perf - a.dataset.perf || a.dataset.price - b.dataset.price : state.sort === 'newest' ? new Date(b.dataset.created) - new Date(a.dataset.created) : b.dataset.score - a.dataset.score || a.dataset.price - b.dataset.price);
+  const sorted = [...cards].sort((a, b) => state.sort === 'nearest' ? (a.dataset.distance ? +a.dataset.distance : Infinity) - (b.dataset.distance ? +b.dataset.distance : Infinity) : state.sort === 'price' ? a.dataset.price - b.dataset.price : state.sort === 'perf' ? b.dataset.perf - a.dataset.perf || a.dataset.price - b.dataset.price : state.sort === 'vsdiy' ? (a.dataset.vsdiy === '' ? Infinity : +a.dataset.vsdiy) - (b.dataset.vsdiy === '' ? Infinity : +b.dataset.vsdiy) : state.sort === 'newest' ? new Date(b.dataset.created) - new Date(a.dataset.created) : b.dataset.score - a.dataset.score || a.dataset.price - b.dataset.price);
   const grid = $('#deal-grid'); let shown = 0, matched = 0;
   const matchedIds = new Set();
   for (const c of sorted) { grid.append(c); const ok = pass(c); c.dataset.matches = String(ok); if (ok) { matched++; matchedIds.add(c.dataset.id); } const vis = ok && shown < state.limit; if (vis) shown++; c.hidden = !vis; }
@@ -322,3 +322,6 @@ document.addEventListener('keydown', e => {
 });
 function fromHash() { const m = location.hash.match(/^#deal=([A-Za-z0-9-]+)(?:&tab=(\w+))?/); if (m) openPanel(m[1], m[2], true); else closePanel(); }
 window.addEventListener('hashchange', fromHash); if (location.hash.startsWith('#deal=')) fromHash();
+
+// Laptop list filters stay on the page and only filter the generated laptop cards.
+(function laptopFilters(){const controls=$$('[data-laptop-filter]');if(!controls.length)return;const apply=()=>{const v=Object.fromEntries(controls.map(x=>[x.dataset.laptopFilter,x.value]));$$('#deal-grid [data-deal]').forEach(c=>{const price=+c.dataset.price,screen=+c.dataset.laptopScreen,ok=(!v.gpu||c.dataset.laptopGpu===v.gpu)&&(!v.price||price<=+v.price)&&(!v.screen||(v.screen==='15'?screen>0&&screen<=15:screen>=16))&&(!v.condition||c.dataset.laptopCondition===v.condition);c.hidden=!ok;});};controls.forEach(x=>x.addEventListener('change',apply));})();

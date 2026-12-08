@@ -59,11 +59,12 @@ test('detail selection prioritises passing listings, then eligible second chance
 
 test('compact parts rows preserve stated flags and evidence source', () => {
   const d = compactDeal({ id: 'sample', title: 'Sample gaming desktop', price: 2000, gpu: 'RTX 5070', score: 50, specs: {}, diyEstimate: { total: 700, parts: [
-    { part: 'Graphics card', name: 'RTX 5070', price: 500, stated: true, source: 'title' },
+    { part: 'Graphics card', name: 'RTX 5070', price: 500, stated: true, source: 'title', priceSource: 'live · eBay (new)' },
     { part: 'Processor', name: 'Not stated', price: 200, stated: false }
   ] } });
-  assert.deepEqual(d.parts.map(x => x.length), [4, 4]);
+  assert.deepEqual(d.parts.map(x => x.length), [5, 5]);
   assert.deepEqual(d.parts.map(x => x[3]), [true, false]);
+  assert.deepEqual(d.parts.map(x => x[4]), [true, false]);
   const html = breakdown(d, {}, { tab: 'parts' });
   assert.match(html, /Stated by the seller/);
   assert.match(html, /Not stated <span class="muted">— we used a typical \$200 part/);

@@ -60,12 +60,12 @@ export function flagsFor(listing, specs, quality = ratePartQuality(specs)) {
   return flags;
 }
 
-export function analyseDeal(item, tierMedian = 0) {
+export function analyseDeal(item, tierMedian = 0, livePrices = {}, now = Date.now()) {
   const specs = item.specs || {};
   const score = gameScore(specs);
   const quality = ratePartQuality(specs);
   const flags = flagsFor(item, specs, quality);
-  const parts = diyEstimate(specs);
+  const parts = diyEstimate(specs, {}, livePrices, now);
   const performance = performanceBands(specs);
   const perf = performance?.bands || performance;
   const reasons = [];

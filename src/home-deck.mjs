@@ -74,9 +74,9 @@ export function card(d, index, maxVpk) {
   const hidden = index >= PAGE ? ' hidden' : '';
   const laptop = d.sec === 'laptop';
   const screen = laptop ? [d.screenInches ? `${d.screenInches}″` : '', d.refreshHz ? `${d.refreshHz} Hz` : '', d.resolution || ''].filter(Boolean).join(' · ') : '';
-  return `<article class="card deal-card" data-deal${d.sec ? ` data-sec="${d.sec}"` : ''} data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-vsdiy="${d.vsDiy ?? ''}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="${s}" data-band="${esc(band(d))}" data-perf="${d.gp || 0}" data-vpk="${d.vpk || 0}" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}"${laptop ? ` data-laptop-gpu="${esc(d.g)}" data-laptop-screen="${d.screenInches || ''}" data-laptop-condition="${d.laptopUsed ? 'used' : 'new'}"` : ''} style="--gpu:${gc};--bc:${bc};--s:${s};--d:${(index % PAGE * .035).toFixed(3)}s"${hidden}>
+  return `<article class="card deal-card${d.lr ? ' is-lowrated' : ''}" data-deal${d.lr ? ` data-lr="1" data-spct="${d.sellerPct || 0}" data-scount="${d.sellerCount || 0}"` : ''}${d.sec ? ` data-sec="${d.sec}"` : ''} data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-vsdiy="${d.vsDiy ?? ''}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="${s}" data-band="${esc(band(d))}" data-perf="${d.gp || 0}" data-vpk="${d.vpk || 0}" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}"${laptop ? ` data-laptop-gpu="${esc(d.g)}" data-laptop-screen="${d.screenInches || ''}" data-laptop-condition="${d.laptopUsed ? 'used' : 'new'}"` : ''} style="--gpu:${gc};--bc:${bc};--s:${s};--d:${(index % PAGE * .035).toFixed(3)}s"${hidden}>
     <div class="card-media">${safePhoto(d)}<span class="scan"></span>
-      <span class="seller-tag ${d.known ? 'known' : ''}">${icon('tag', 11)}${esc(d.seller || 'eBay seller')}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : ''}
+      <span class="seller-tag ${d.lr ? 'lowrated' : d.known ? 'known' : ''}">${icon(d.lr ? 'shield' : 'tag', 11)}${d.lr ? 'Lower-rated seller' : esc(d.seller || 'eBay seller')}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : d.lr ? '<small class="seller-rating">New seller · no ratings yet</small>' : ''}
       <span class="ring" aria-label="Rigwatch Score ${s} out of 100"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="bg" cx="28" cy="28" r="23"/><circle class="fg" cx="28" cy="28" r="23" pathLength="100"/></svg><b>${s}</b></span>
       <span class="badges"><span class="badge" style="--bc:${bc}">${esc(band(d))}</span>${d.top && d.top <= 10 ? `<span class="badge" style="--bc:#edf3f8">Top ${d.top}%</span>` : ''}</span>
       <button class="watch" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this PC">${icon('star', 15)}</button>
@@ -252,13 +252,35 @@ const BUILT_IN = {
   basic: 'Built-in graphics: fine for office work and video, and only older or lighter games.',
   none: 'Sold without a graphics card. You add your own before gaming.'
 };
+const tableRow = d => `<tr data-table-row data-id="${esc(d.id)}"${d.lr ? ' data-lr="1"' : ''} hidden><td><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a>${d.lr ? ' <small class="lr-mark">Lower-rated seller</small>' : ''}</td><td>${d.sec && d.sec !== 'used' ? 'Not scored' : `${score(d)} · ${esc(band(d))}`}</td><td>${esc(d.g)}</td><td>${esc(d.c || 'Not stated')}</td><td>${esc(d.ram || 'Not stated')}</td><td>${esc(storageName(d) || 'Not stated')}</td><td>${d.vsDiy == null ? '?' : d.vsDiy < 0 ? `Saves ${money(-d.vsDiy)} vs building` : `${money(d.vsDiy)} more vs building`}</td><td>${money(d.p)}</td></tr>`;
+
+// Lower-rated sellers: cards and table rows, loaded only when a visitor switches them on.
+export function lowRatedFragment(list) {
+  const full = list.filter(d => !d.sec).sort((a, b) => score(b) - score(a) || a.p - b.p);
+  const used = list.filter(d => d.sec === 'used').sort((a, b) => score(b) - score(a) || a.p - b.p);
+  const extra = list.filter(d => d.sec === 'nogpu' || d.sec === 'vague').sort((a, b) => a.p - b.p);
+  const maxFull = Math.max(1, ...full.map(d => +d.vpk || 0)), maxUsed = Math.max(1, ...used.map(d => +d.vpk || 0));
+  const cards = full.map(d => card(d, PAGE, maxFull)).join('') + used.map(d => card(d, PAGE, maxUsed)).join('') + extra.map(extraCard).join('');
+  return `<template id="lrCards">${cards}</template><table><tbody id="lrRows">${[...full, ...used, ...extra].map(tableRow).join('')}</tbody></table>`;
+}
+
+function lowRatedControl(total) {
+  if (!total) return '';
+  return `<div class="lr-control" id="lrControl"><button type="button" class="lr-switch" id="lrSwitch" role="switch" aria-checked="false" aria-controls="lrPanel"><span class="sw" aria-hidden="true"><i></i></span>${icon('shield', 13)} Include lower-rated sellers <small>+${total}</small></button>
+<div class="lr-panel" id="lrPanel" hidden><label><span>Lowest positive feedback <output id="lrPctOut"></output></span><input type="range" id="lrPct" min="0" max="6" step="1" aria-describedby="lrWarn"></label><label><span>Fewest ratings <output id="lrCountOut"></output></span><input type="range" id="lrCount" min="0" max="4" step="1" aria-describedby="lrWarn"></label><p class="lr-warn small" id="lrWarn" hidden>Below 90% positive or under 5 ratings, many listings come from brand-new or problem accounts. Check the seller's feedback on eBay before you buy.</p></div></div>
+<dialog class="lr-dialog" id="lrDialog" aria-labelledby="lrTitle"><h3 id="lrTitle">${icon('shield', 16)} Show PCs from lower-rated sellers?</h3>
+<p>Rigwatch normally lists only sellers with 98% or more positive feedback from at least 20 ratings. This adds up to ${total} more PCs from sellers below that bar, including brand-new eBay accounts.</p>
+<ul><li>Scams are more common among these sellers.</li><li>eBay's Money Back Guarantee only covers you when you pay through eBay checkout. Never pay by bank transfer, gift card or anywhere outside eBay.</li><li>These PCs are marked in amber, and they never appear in our picks or on the radar.</li><li>You choose how low to go with the two sliders. This setting is off again the next time you visit.</li></ul>
+<div class="lr-actions"><button type="button" class="btn" data-lr-cancel>Keep reliable only</button><button type="button" class="btn btn-accent" data-lr-confirm>Show them</button></div></dialog>`;
+}
+
 function extraCard(d) {
   const nog = d.sec === 'nogpu', colour = nog ? '#94a3b8' : '#ffb547';
   const tip = nog ? BUILT_IN[d.igTier] || BUILT_IN.basic : `${d.miss?.length ? `Not stated: ${d.miss.join(', ')}. ` : ''}Ask the seller for the exact parts before you buy.`;
   const postage = d.ship === 0 ? 'free postage' : d.ship ? `+ ${money(d.ship)} postage` : (d.rt ? `postage shown at ${esc(d.rt)}` : 'postage shown on eBay');
-  return `<article class="card deal-card is-extra" data-deal data-sec="${d.sec}" data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="0" data-band="" data-perf="${d.gp || 0}" data-vpk="0" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}" style="--gpu:${colour};--bc:${colour}" hidden>
+  return `<article class="card deal-card is-extra${d.lr ? ' is-lowrated' : ''}" data-deal${d.lr ? ` data-lr="1" data-spct="${d.sellerPct || 0}" data-scount="${d.sellerCount || 0}"` : ''} data-sec="${d.sec}" data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="0" data-band="" data-perf="${d.gp || 0}" data-vpk="0" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}" style="--gpu:${colour};--bc:${colour}" hidden>
     <div class="card-media">${safePhoto(d)}
-      <span class="seller-tag ${d.known ? 'known' : ''}">${icon('tag', 11)}${esc(d.seller || 'eBay seller')}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : ''}
+      <span class="seller-tag ${d.lr ? 'lowrated' : d.known ? 'known' : ''}">${icon(d.lr ? 'shield' : 'tag', 11)}${d.lr ? 'Lower-rated seller' : esc(d.seller || 'eBay seller')}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : d.lr ? '<small class="seller-rating">New seller · no ratings yet</small>' : ''}
       <span class="badges"><span class="badge" style="--bc:${colour}">${nog ? 'No graphics card' : 'Vague specs'}</span></span>
       <button class="watch" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this PC">${icon('star', 15)}</button>
     </div>
@@ -318,7 +340,7 @@ export function homeDeck(deals, summary, base, extras = [], tickerMarkup) {
   const story = scoreStory(leader, ordered);
   const checked = esc(checking);
   const gpuList = gpuPicker(ordered, usedList);
-  const tableRows = [...ordered, ...usedList, ...extraList].map(d => `<tr data-table-row data-id="${esc(d.id)}" hidden><td><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></td><td>${d.sec && d.sec !== 'used' ? 'Not scored' : `${score(d)} · ${esc(band(d))}`}</td><td>${esc(d.g)}</td><td>${esc(d.c || 'Not stated')}</td><td>${esc(d.ram || 'Not stated')}</td><td>${esc(storageName(d) || 'Not stated')}</td><td>${d.vsDiy == null ? '?' : d.vsDiy < 0 ? `Saves ${money(-d.vsDiy)} vs building` : `${money(d.vsDiy)} more vs building`}</td><td>${money(d.p)}</td></tr>`).join('');
+  const tableRows = [...ordered, ...usedList, ...extraList].map(tableRow).join('');
   const ticker = tickerMarkup || '';
   return `<canvas id="bg" aria-hidden="true"></canvas><div class="bg-grid" aria-hidden="true"></div><div class="bg-grain" aria-hidden="true"></div><div class="progress" aria-hidden="true"></div>
 ${topHeader({ refreshedAt: summary.refreshedAt, ticker, home: true })}
@@ -346,9 +368,9 @@ ${topHeader({ refreshedAt: summary.refreshedAt, ticker, home: true })}
     <input type="search" id="q2" placeholder="Filter: 5070, 32GB, x3d…" aria-label="Filter PCs">
     <span class="grow"></span><div class="seg" id="viewSeg" role="group" aria-label="View"><button type="button" class="on" data-view="cards" aria-pressed="true">Cards</button><button type="button" data-view="table" aria-pressed="false">Table</button></div>
   </div>
-  <div class="catalog-extra"><div class="toggle-row" id="toggleRow"><span>Also show</span><button type="button" data-toggle="x3d" aria-pressed="false">X3D</button><button type="button" data-toggle="ram32" aria-pressed="false">32 GB+ memory</button><button type="button" data-toggle="tb1" aria-pressed="false">1 TB+ storage</button><button type="button" data-toggle="drops" aria-pressed="false">Price dropped</button></div><p class="small muted">Every seller has 98%+ positive feedback from 20+ ratings. PCs with under 16 GB of system memory (RAM) are hidden (${summary.hidden || 0}).</p></div>
+  <div class="catalog-extra"><div class="toggle-row" id="toggleRow"><span>Also show</span><button type="button" data-toggle="x3d" aria-pressed="false">X3D</button><button type="button" data-toggle="ram32" aria-pressed="false">32 GB+ memory</button><button type="button" data-toggle="tb1" aria-pressed="false">1 TB+ storage</button><button type="button" data-toggle="drops" aria-pressed="false">Price dropped</button></div><p class="small muted"><span id="sellerRule">Every seller has 98%+ positive feedback from 20+ ratings.</span> PCs with under 16 GB of system memory (RAM) are hidden (${summary.hidden || 0}).</p></div>
   </div>
-  <nav class="state-chips" id="stateChips" aria-label="Filter by state"></nav><p class="small muted" id="unknownLocationNote" hidden></p><section class="since" data-since hidden aria-live="polite"></section>
+  <div class="chips-row"><nav class="state-chips" id="stateChips" aria-label="Filter by state"></nav>${lowRatedControl(summary.lowRated)}</div><p class="lr-note small" id="lrNote" hidden></p><p class="small muted" id="unknownLocationNote" hidden></p><section class="since" data-since hidden aria-live="polite"></section>
   ${gpuList}
   <div class="result-line"><span><b data-shown>${Math.min(PAGE, ordered.length)}</b> of <span data-total>${ordered.length}</span> PCs</span><span>Prices include delivery. Scores update every 30 minutes.</span></div>
   <div id="results"><div class="grid" id="deal-grid">${cards}</div><div class="table-wrap catalog-table" data-catalog-table hidden><table class="tbl"><thead><tr><th>PC</th><th>Score</th><th>Graphics</th><th>Processor</th><th>Memory</th><th>Storage</th><th>Compared with building</th><th>Price</th></tr></thead><tbody>${tableRows}</tbody></table></div></div>

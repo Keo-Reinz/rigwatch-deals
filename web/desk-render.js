@@ -194,11 +194,17 @@ function historyTab(d) {
 }
 
 // PCs from the other two tabs (no graphics card, vague specs): no score, just what you'd pay, what's listed and price history.
+// Lower-rated sellers: the breakdown opens with a warning and this listing's own warning signs.
+function lrWarn(d) {
+  if (!d.lr) return '';
+  const who = d.sellerCount ? `${(+d.sellerPct || 0).toFixed(1)}% positive from ${d.sellerCount.toLocaleString('en-AU')} rating${d.sellerCount === 1 ? '' : 's'}` : 'a new seller with no ratings yet';
+  return `<div class="lr-alert" role="note">${icon('shield', 15)}<div><b>Lower-rated seller: ${esc(who)}</b><p>Below our usual bar of 98% positive from 20 or more ratings. Pay only through eBay checkout so eBay's Money Back Guarantee covers you, and never pay by bank transfer or outside eBay.</p>${d.chk?.length ? `<ul>${d.chk.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}</div></div>`;
+}
 function extraBreakdown(d, mode) {
   const nog = d.sec === 'nogpu', colour = nog ? '#94a3b8' : '#ffb547';
   const why = nog ? (d.igTier === 'none' ? 'Sold without a graphics card. You add your own before gaming, so it isn’t scored against the gaming PCs.' : 'Graphics are built into the processor, so it isn’t scored against PCs with a graphics card. Fine for office work, video and lighter games.')
     : `The listing doesn’t name ${d.miss?.length ? 'the ' + d.miss.join(', the ') : 'every main part'}, so we can’t score it. Ask the seller for the exact parts before you buy.`;
-  const hero = `<div class="bd-hero" style="--gpu:${colour}"><div class="bd-photo">${photo(d)}</div><div class="bd-main">
+  const hero = `${lrWarn(d)}<div class="bd-hero" style="--gpu:${colour}"><div class="bd-photo">${photo(d)}</div><div class="bd-main">
 <b class="bd-price mono">${money(d.p)}</b>${condBadge(d)}${d.sellerCount ? `<span class="seller-rating-breakdown">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</span>` : ''}
 <p class="extra-why"><span class="badge" style="--bc:${colour}">${nog ? 'No graphics card' : 'Vague specs'}</span> ${esc(why)}</p>
 <div class="bd-actions">${d.url ? `<a class="btn btn-primary" href="${esc(d.url)}" target="_blank" rel="${REL}">${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'} ${icon('out', 14)}</a>` : ''}<button class="btn" type="button" data-watch="${esc(d.id)}" aria-pressed="false">${icon('star', 14)}<span data-watch-label>Watch</span></button><button class="btn" type="button" data-share="${esc(d.slug)}">${icon('share', 14)}Share</button></div>
@@ -219,7 +225,7 @@ function laptopBreakdown(d, ctx, { mode = 'panel', tab = 'overview', listingChec
   const colour = gpuColour(d.g), score = d.rs?.[0] ?? d.sc, chip = chipName(d.g), kind = d.laptopUsed ? 'used laptop' : 'laptop';
   const bars = [['Price', d.peers ? d.pRank : null], ['Value', d.peers ? d.vRank : null], ['Graphics', d.gp ?? null], ['Screen', d.refreshHz ? Math.min(100, Math.round(d.refreshHz / 240 * 100)) : null]];
   const gap = d.med ? d.med - d.paid : null;
-  const hero = `<div class="bd-hero" style="--gpu:${colour}"><div class="bd-photo">${photo(d)}</div><div class="bd-main">
+  const hero = `${lrWarn(d)}<div class="bd-hero" style="--gpu:${colour}"><div class="bd-photo">${photo(d)}</div><div class="bd-main">
 <b class="bd-price mono">${money(d.p)}</b>${condBadge(d)}${d.sellerCount ? `<span class="seller-rating-breakdown">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</span>` : ''}${gap > 0 ? `<span class="under">${money(gap)} under the typical ${esc(chip)} ${kind}</span>` : ''}
 <div class="bd-scoreline"><span class="score-dial" style="--score:${score}"><b>${score}</b><small>${esc(laptopBand(score))}</small></span><div class="bd-scoreparts">${bars.map(([name, value]) => `<div><span>${name}</span><b>${value == null ? '—' : value}</b><i><em style="width:${value ?? 0}%"></em></i></div>`).join('')}</div></div>
 <div class="kpis"><div><b class="mono t-good">${score}</b><small>Rigwatch score</small></div><div><b class="mono">${(+d.vpk || 0).toFixed(1)}</b><small>Perf per $1k</small></div><div><b class="mono ${gap > 0 ? 't-good' : 't-amber'}">${gap == null ? '—' : (gap >= 0 ? '−' : '+') + money(Math.abs(gap))}</b><small>vs typical ${esc(chip)}</small></div></div>
@@ -250,7 +256,7 @@ export function breakdown(d, ctx, { mode = 'panel', tab = 'overview', listingChe
   if (d.sec === 'nogpu' || d.sec === 'vague') return extraBreakdown(d, mode);
   const colour = gpuColour(d.g), over = d.diy != null ? d.paid - d.diy : null, score = d.rs?.[0] ?? d.sc;
   const partScores = [['Market',d.rs?.[2]],['Speed',d.rs?.[3]],['Parts',d.rs?.[4]],['Build',d.rs?.[5]]];
-  const hero = `<div class="bd-hero" style="--gpu:${colour}"><div class="bd-photo">${photo(d)}</div><div class="bd-main">
+  const hero = `${lrWarn(d)}<div class="bd-hero" style="--gpu:${colour}"><div class="bd-photo">${photo(d)}</div><div class="bd-main">
 <b class="bd-price mono">${money(d.p)}</b>${condBadge(d)}${d.sellerCount ? `<span class="seller-rating-breakdown">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</span>` : ''}${d.med && d.paid < d.med ? `<span class="under">${money(d.med - d.paid)} under the typical ${esc(d.g)} PC</span>` : ''}
 <div class="bd-scoreline"><span class="score-dial" style="--score:${score}"><b>${score}</b><small>${esc(d.rs?.[1]||'Score')}</small></span><div class="bd-scoreparts">${partScores.map(([name,value])=>`<div><span>${name}</span><b>${value==null?'—':value}</b><i><em style="width:${value??0}%"></em></i></div>`).join('')}</div></div>
 <div class="kpis"><div><b class="mono t-good">${score}</b><small>Rigwatch score</small></div><div><b class="mono">${d.vpk.toFixed(1)}</b><small>Perf per $1k</small></div><div><b class="mono t-amber">${over == null ? '—' : (over >= 0 ? '+' : '−') + money(Math.abs(over))}</b><small>vs buying parts</small></div></div>

@@ -38,12 +38,12 @@ function standardFooter() {
 <nav aria-label="More pages"><a href="/laptops/">Laptops</a>${shared.retailers ? '<a href="/retailers/">Retailers</a>' : ''}<a href="/boxing-day/">Boxing Day deals</a><a href="/cheaper-than-building/">Cheaper than building</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/calculators/">Calculators</a><a href="/budget/under-1500/">Under $1,500</a><a href="/budget/1500-2000/">$1,500–$2,000</a><a href="/budget/2000-3000/">$2,000–$3,000</a><a href="/budget/3000-4000/">$3,000–$4,000</a><a href="/gpu/rtx-5060/">RTX 5060 PCs</a><a href="/gpu/rtx-5070/">RTX 5070 PCs</a><a href="/games/">Gaming PCs by game</a><a href="/pcs-for-ai-models/">PCs for running AI models</a><a href="/guide/">Find me a PC</a><a href="/check/">Check a listing</a></nav></footer>`;
 }
 
-export function shell({ title, body, base, path = '/', description = 'Every new prebuilt gaming PC from Australian stores on eBay, scored on what you get for the money.', script = '/site.js', refreshedAt = null, ticker = '', bodyClass = '' }) {
+export function shell({ title, body, base, path = '/', description = 'Every new prebuilt gaming PC from Australian stores on eBay, scored on what you get for the money.', script = '/site.js', refreshedAt = null, ticker = '', bodyClass = '', noindex = false }) {
   const canonical = `${base.replace(/\/$/, '')}${path}`;
   const fresh = { ...nextCheck(refreshedAt), at: refreshedAt };
   const home = bodyClass.split(/\s+/).includes('is-home');
   const meta = `<!doctype html><html lang="en-AU" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)} | Rigwatch Deals</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(canonical)}">
+<title>${esc(title)} | Rigwatch Deals</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(canonical)}">${noindex ? '<meta name="robots" content="noindex">' : ''}
 <meta property="og:title" content="${esc(title)} | Rigwatch Deals"><meta property="og:description" content="${esc(description)}"><meta property="og:type" content="website"><meta name="theme-color" content="#06080b">
 <meta name="commission-factory-verification" content="fe9a944ae32b4d1f812ba58c92c50397"><link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/site.css?v=${BUILD}">
 <script>try{var t=JSON.parse(localStorage.getItem('rw-theme')||'null');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}document.addEventListener('error',function(e){var i=e.target;if(i&&i.tagName==='IMG'&&i.closest('.photo,.lb-ph,.ph,.sl-photo,.mpg-ph'))i.remove()},true)</script>

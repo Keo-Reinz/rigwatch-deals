@@ -3,7 +3,7 @@
 // each store PC is scored alongside the current eBay PCs, but never changes the eBay scores.
 // A store whose feed address isn't set is skipped quietly; a failing feed keeps its last good listings.
 import { normaliseItem } from './normalise.mjs';
-import { scoreDeals } from './scorer.mjs';
+import { scoreAlongside } from './scorer.mjs';
 import { updateHistory } from './history.mjs';
 import { readJson, writeJson } from './util.mjs';
 import { fetchStoreFeed, skipReason, feedItem, finishRetail } from './sources/store-feeds.mjs';
@@ -30,9 +30,7 @@ export function retailListings(rows, store, now = new Date()) {
 
 // Score store PCs against the eBay PCs of the same graphics card; only the store rows are returned.
 export function scoreRetail(retailItems, ebayItems, history, now, livePrices) {
-  if (!retailItems.length) return [];
-  const ebay = ebayItems.filter(i => !i.retail);
-  return scoreDeals([...ebay, ...retailItems], history, now, livePrices).filter(i => i.retail);
+  return scoreAlongside(retailItems, ebayItems, history, now, livePrices);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

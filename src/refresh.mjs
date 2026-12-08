@@ -1,6 +1,7 @@
 import { fetchEbayItems } from './sources/ebay.mjs';
 import { normaliseItems, normaliseItem } from './normalise.mjs';
-import { scoreDeals } from './scorer.mjs';
+import { scoreDeals, scoreAlongside } from './scorer.mjs';
+import { lowRatedListings, lowRatedSafe } from './low-rated.mjs';
 import { updateHistory } from './history.mjs';
 import { readJson, writeJson, siteConfig } from './util.mjs';
 import { fetchItemDetails } from './sources/item-details.mjs';
@@ -80,6 +81,13 @@ try {
   await writeJson('data/history.json', updateHistory(history, deals, now));
   await writeJson('data/deals.json', { refreshedAt: now.toISOString(), fixtureMode: !process.env.EBAY_CLIENT_ID || !process.env.EBAY_CLIENT_SECRET, failures: [], items: deals });
   console.log(`Refreshed ${deals.length} eligible deals.`);
+  // Lower-rated sellers: shown only when a visitor switches them on. A failure here never affects the main deals.
+  try {
+    const low = lowRatedListings(decorated, normal, now);
+    const scoredLow = scoreAlongside(low, deals, history, now, livePriceShape(priceData)).filter(lowRatedSafe);
+    await writeJson('data/lowrated.json', { refreshedAt: now.toISOString(), items: scoredLow });
+    console.log(`Lower-rated sellers: ${scoredLow.length} listings kept, ${low.length - scoredLow.length} left out by the safety floor.`);
+  } catch (error) { console.error(`Lower-rated listings skipped: ${error.message}`); }
 } catch (error) {
   if (!previous.items?.length) throw error;
   previous.failures = [...(previous.failures || []), { at: now.toISOString(), message: error.message }].slice(-20);

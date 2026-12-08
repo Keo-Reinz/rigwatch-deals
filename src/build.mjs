@@ -1,7 +1,9 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { normaliseItems } from './normalise.mjs';
-import { scoreDeals } from './scorer.mjs';
+import { scoreDeals, scoreAlongside } from './scorer.mjs';
+import { lowRatedSafe } from './low-rated.mjs';
+import { lowRatedFragment } from './home-deck.mjs';
 import { performanceBands } from './analysis/performance.mjs';
 import { readJson, root, siteConfig } from './util.mjs';
 import { compactDeals, compactExtras, deskSummary, hiddenLowRam } from './desk-data.mjs';
@@ -53,6 +55,12 @@ const extras = comingSoon ? [] : compactExtras(data.items, places);
 const used = comingSoon ? [] : compactDeals(data.items, places, 'used');
 // Store listings (affiliate product feeds) go on their own Retailers tab, scored against the eBay PCs. No listings, no tab.
 const storeConfig = (await readJson('config/stores.json')).stores;
+// Lower-rated sellers: hidden until a visitor switches them on after a warning. Scored on the same scale without
+// changing the main scores; never on the radar, picks, ticker or guide pages, and kept out of the sitemap and Google.
+const lowData = comingSoon ? null : await readJson(process.env.LOWRATED_FILE || 'data/lowrated.json').catch(() => null);
+const lowScored = lowData?.items?.length ? scoreAlongside(lowData.items.map(i => ({ ...i, lowRated: true })), data.items, historyForBuild, new Date(data.refreshedAt || Date.now()), livePrices).filter(lowRatedSafe) : [];
+const lowChecks = new Map(lowScored.map(i => [i.id, (i.checkThis || []).slice(0, 4)]));
+const lowRated = [...compactDeals(lowScored, places), ...compactDeals(lowScored, places, 'used'), ...compactExtras(lowScored, places)].map(d => ({ ...d, seller: 'Lower-rated seller', lr: 1, chk: lowChecks.get(d.id) || [] }));
 const retailData = comingSoon ? null : await readJson(process.env.RETAIL_FILE || 'data/retail.json').catch(() => null);
 const retailScored = retailData?.items?.length ? scoreRetail(retailData.items, data.items, historyForBuild, new Date(data.refreshedAt || Date.now()), livePrices) : [];
 const retail = [...compactDeals(retailScored, places), ...compactDeals(retailScored, places, 'laptop')].filter(d => d.url).map(d => ({ ...d, rt: d.seller }));
@@ -62,6 +70,7 @@ for (const d of [...deals, ...laptops]) {
   if (alt) d.alt = { t: alt.t.slice(0, 120), p: alt.p, sc: alt.sc, url: alt.url, rt: alt.rt, slug: alt.slug };
 }
 setTopBar({ retailers: retail.length > 0, refreshedAt: data.refreshedAt, ticker: comingSoon ? '' : tickerMarkup(deals, summary, Object.fromEntries(deals.map(d => [d.id, d]))) });
+summary.lowRated = lowRated.length;
 summary.extras = { used: used.length, nogpu: extras.filter(d => d.sec === 'nogpu').length, vague: extras.filter(d => d.sec === 'vague').length };
 const month = new Date(data.refreshedAt || Date.now()).toLocaleDateString('en-AU', { month: 'long', year: 'numeric', timeZone: 'Australia/Sydney' });
 tiers = Object.keys(summary.tiers);
@@ -90,6 +99,7 @@ await write('desk-laptops.json', JSON.stringify(laptops));
 // Used and refurbished PCs load separately, only when one of them is opened.
 await write('desk-used.json', JSON.stringify(used));
 if (retail.length) await write('desk-retail.json', JSON.stringify(retail));
+if (lowRated.length) { await write('desk-lowrated.json', JSON.stringify(lowRated)); await write('lowrated-cards.html', lowRatedFragment(lowRated)); }
 await write('index.html', comingSoon
   ? page('Australian gaming PC deals', '<h1>Australian gaming PC deals</h1><p>Live deals from Australian stores on eBay are being switched on. Check back soon.</p><p>In the meantime, try the <a href="/calculators/psu/">PSU wattage estimator</a> or the <a href="/calculators/monitor/">monitor pixel density calculator</a>.</p>', siteConfig.siteUrl, '/')
   : homeDesk(deals, summary, siteConfig.siteUrl, [...used, ...extras]));
@@ -125,6 +135,7 @@ if (retail.length) {
   await write('retailers/index.html', listDesk({ title: 'Gaming PCs from Australian retailers', heading: 'From Australian retailers', label: 'gaming PC from a retailer', source: 'Australian retailers', intro: `New gaming PCs and laptops straight from ${names}, scored on the same scale as the eBay PCs and checked every 30 minutes.`, list: retail, deals: retail, summary, base: siteConfig.siteUrl, path: '/retailers/' }));
   for (const d of retail) await write(`deal/${d.slug}/index.html`, dealDesk(d, retail, summary, siteConfig.siteUrl));
 }
+for (const d of lowRated) await write(`deal/${d.slug}/index.html`, dealDesk(d, lowRated, summary, siteConfig.siteUrl));
 for (const d of [...used, ...extras]) await write(`deal/${d.slug}/index.html`, dealDesk(d, deals, summary, siteConfig.siteUrl));
 const guideBody='<h1>Find me a PC</h1><p>Choose a budget, games or genres, and screen target. Get three picks with downsides.</p><label>Budget <input id="guide-budget" type="number" value="2500"></label><label>Resolution <select id="guide-resolution"><option>1080p</option><option selected>1440p</option><option>4K</option></select></label><label>Refresh rate <select id="guide-refresh"><option value="60">60</option><option value="144" selected>144</option><option value="240">240</option></select></label><label>Genre <select id="guide-genre"><option>Any</option><option>Action and adventure</option><option>Competitive shooters</option><option>Simulation and strategy</option><option>Role-playing games</option></select></label><button id="guide-submit">Show picks</button><div id="guide-picks"></div>';
 await fs.copyFile(path.join(root,'src/analysis/pc-guide.mjs'),path.join(output,'guide.js'));

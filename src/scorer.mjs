@@ -114,3 +114,12 @@ export function scoreDeals(items, history = [], now = new Date(), livePrices = {
 }
 
 export { median };
+
+// Extra listings (store feeds, lower-rated sellers) scored alongside the main PCs; only the extra rows come back,
+// so the main PCs' scores never change.
+export function scoreAlongside(extra, base, history = [], now = new Date(), livePrices = {}) {
+  if (!extra.length) return [];
+  const ids = new Set(extra.map(i => i.id));
+  const main = base.filter(i => !i.retail && !i.lowRated && !ids.has(i.id));
+  return scoreDeals([...main, ...extra], history, now, livePrices).filter(i => ids.has(i.id));
+}

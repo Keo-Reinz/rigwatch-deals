@@ -89,6 +89,34 @@ const secOf = c => c.dataset.sec || 'full';
 const gpuPick = $('#gpuPick'), readCatalog = v => { try { return JSON.parse(v || '[]'); } catch { return []; } };
 const catalogs = { full: readCatalog(gpuPick?.dataset.catalog), used: readCatalog(gpuPick?.dataset.catalogUsed) };
 const scored = () => state.sec === 'full' || state.sec === 'used';
+// Lower-rated sellers: off on every visit; switching on asks first. Slider choices are remembered in this browser.
+const LR_PCT = [98, 97, 95, 90, 85, 80, 0], LR_COUNT = [20, 10, 5, 1, 0];
+const lrSaved = get('rw-lowrated', {});
+const lr = { on: false, touched: false, pct: LR_PCT.includes(lrSaved.pct) ? lrSaved.pct : 90, count: LR_COUNT.includes(lrSaved.count) ? lrSaved.count : 5, loading: null };
+function lrPass(c) { return lr.on && +c.dataset.spct >= lr.pct && +c.dataset.scount >= lr.count; }
+function lrUi() {
+  const pctOut = $('#lrPctOut'); if (!pctOut) return;
+  const rule = $('#sellerRule'); if (rule) rule.textContent = lr.on ? `Lower-rated sellers are switched on (down to ${lr.pct ? lr.pct + '%' : 'any rating'}${lr.count ? ` from ${lr.count}+ ratings` : ''}); every other seller has 98%+ positive feedback from 20+ ratings.` : 'Every seller has 98%+ positive feedback from 20+ ratings.';
+  pctOut.textContent = lr.pct ? lr.pct + '%' : 'Any'; $('#lrCountOut').textContent = lr.count ? lr.count + '+' : 'Any';
+  $('#lrPct').value = String(LR_PCT.indexOf(lr.pct)); $('#lrCount').value = String(LR_COUNT.indexOf(lr.count));
+  $('#lrWarn').hidden = !(lr.pct < 90 || lr.count < 5);
+  const shown = cards.filter(c => c.dataset.lr && lrPass(c)).length, note = $('#lrNote');
+  note.hidden = !lr.on; note.textContent = lr.on ? `Showing ${shown} PC${shown === 1 ? '' : 's'} from lower-rated sellers, marked in amber. Pay only through eBay checkout.` : '';
+}
+function loadLowRated() {
+  return lr.loading ||= Promise.all([fetch('/lowrated-cards.html').then(r => r.ok ? r.text() : ''), fetch('/desk-lowrated.json').then(r => r.ok ? r.json() : []).catch(() => [])]).then(([html, list]) => {
+    const doc = new DOMParser().parseFromString(html, 'text/html'), grid = $('#deal-grid'), body = $('[data-catalog-table] tbody');
+    const tpl = doc.querySelector('#lrCards');
+    for (const c of tpl ? [...tpl.content.children] : []) { const node = document.importNode(c, true); grid.append(node); cards.push(node); }
+    for (const row of doc.querySelectorAll('#lrRows tr')) body?.append(document.importNode(row, true));
+    return loadDeals().then(() => { for (const d of list) { dealsById[d.id] = d; dealsBySlug[d.slug] = d; } });
+  }).catch(() => { lr.loading = null; toast('Lower-rated listings could not load. Try again.'); });
+}
+function lrSet(on) {
+  lr.on = on; lr.touched = true; state.limit = PAGE;
+  $('#lrSwitch')?.setAttribute('aria-checked', String(on)); const panel = $('#lrPanel'); if (panel) panel.hidden = !on;
+  if (on) loadLowRated().then(() => { apply(false); reveal(); }); else apply(false);
+}
 const catalogNow = () => catalogs[state.sec] || catalogs.full;
 const gpuSel = { brand: '', series: '', model: '' };
 (function selFromParam() {
@@ -162,6 +190,7 @@ function apply(push = true) {
     const distanceLabel = c.querySelector('.near-distance');
     if (distanceLabel) { distanceLabel.hidden = !nearby.location; distanceLabel.textContent = !nearby.location ? '' : distance == null ? (c.dataset.st || '') : `${c.dataset.llq === 'area' ? 'About ' : ''}${Math.round(distance)} km away${c.dataset.loc ? ' · ' + c.dataset.loc : ''}`; }
     if (secOf(c) !== state.sec) return false;
+    if (c.dataset.lr && !lrPass(c)) return false;
     if (nearby.state !== 'all' && c.dataset.st !== nearby.state) return false;
     if (nearby.location && (distance == null || (nearby.radius < 4000 && distance > nearby.radius))) return false;
     if (p < lo || p >= hi) return false;
@@ -191,9 +220,11 @@ function apply(push = true) {
   const missingCoords = cards.filter(c => !c.dataset.lat || !c.dataset.lon).length;
   const unknownNote = $('#unknownLocationNote'); if (unknownNote) { unknownNote.hidden = !nearby.location || nearby.radius >= 4000 || !missingCoords; unknownNote.textContent = `${missingCoords} PCs with no clear location aren't shown in radius searches.`; }
   const emptyNear = $('#nearEmpty'); if (emptyNear) { emptyNear.hidden = matched > 0 || !nearby.location || nearby.radius >= 4000; if (!emptyNear.hidden) { const savedRadius = nearby.radius, savedState = nearby.state; nearby.radius = 4000; nearby.state = 'all'; const candidates = cards.filter(c => c.dataset.distance && pass(c)); nearby.radius = savedRadius; nearby.state = savedState; const nearest = [...candidates].sort((a,b) => +a.dataset.distance - +b.dataset.distance)[0]; const next = RADII.find(r => r > nearby.radius && r < 4000); emptyNear.innerHTML = `No PCs within ${nearby.radius.toLocaleString('en-AU')} km match.${nearest ? ` Nearest match: ${Math.round(+nearest.dataset.distance)} km away in ${esc(nearest.dataset.loc || nearest.dataset.st)}.` : ''} ${next ? `<button type="button" data-widen="${next}">Widen to ${next.toLocaleString('en-AU')} km</button>` : ''}<button type="button" data-australia>All of Australia</button><button type="button" data-nearest-state>Try the nearest state</button>`; } }
-  const secCards = cards.filter(c => secOf(c) === state.sec);
+  const secCards = cards.filter(c => secOf(c) === state.sec && (!c.dataset.lr || lrPass(c)));
+  if (lr.touched) $$('[data-sec-tab]').forEach(b => { const n = b.querySelector('small'); if (n) n.textContent = cards.filter(c => secOf(c) === b.dataset.secTab && (!c.dataset.lr || lrPass(c))).length; });
+  lrUi();
   const stateCounts = Object.fromEntries(['NSW','VIC','QLD','WA','SA','TAS','ACT','NT'].map(st => [st, secCards.filter(c => c.dataset.st === st).length]));
-  const chips = $('#stateChips'); if (chips && chips.dataset.sec !== state.sec) chips.dataset.sec = state.sec, chips.innerHTML = `<button type="button" data-state="all">All states <small>${secCards.length}</small></button>${Object.entries(stateCounts).map(([st,n]) => `<button type="button" data-state="${st}">${st} <small>${n}</small></button>`).join('')}`;
+  const chipKey = `${state.sec}|${lr.on}|${lr.pct}|${lr.count}`, chips = $('#stateChips'); if (chips && chips.dataset.key !== chipKey) chips.dataset.key = chipKey, chips.innerHTML = `<button type="button" data-state="all">All states <small>${secCards.length}</small></button>${Object.entries(stateCounts).map(([st,n]) => `<button type="button" data-state="${st}">${st} <small>${n}</small></button>`).join('')}`;
   $$('[data-state]').forEach(b => { b.classList.toggle('on', b.dataset.state === nearby.state); b.setAttribute('aria-pressed', String(b.dataset.state === nearby.state)); });
   const moreLabel = $('.more-row small'); if (moreLabel) moreLabel.textContent = `${Math.min(state.limit, matched)} of ${matched} shown`;
   const moreBar = $('.more-bar i'); if (moreBar) moreBar.style.width = `${matched ? Math.min(state.limit, matched) / matched * 100 : 0}%`;
@@ -234,6 +265,11 @@ if (isHome) {
   $('#gpuModel')?.addEventListener('change', e => setGpu({ model: e.target.value }));
   $('#gpuClear')?.addEventListener('click', () => setGpu({ brand: '', series: '', model: '' }));
   renderPicker();
+  const lrDialog = $('#lrDialog');
+  $('#lrSwitch')?.addEventListener('click', () => { if (lr.on) lrSet(false); else if (lrDialog?.showModal) lrDialog.showModal(); else if (confirm('Show PCs from lower-rated sellers? Scams are more common among them. Pay only through eBay checkout.')) lrSet(true); });
+  lrDialog?.addEventListener('click', e => { if (e.target.closest('[data-lr-cancel]')) lrDialog.close(); else if (e.target.closest('[data-lr-confirm]')) { lrDialog.close(); lrSet(true); } });
+  const lrSlide = () => { lr.pct = LR_PCT[+$('#lrPct').value] ?? 90; lr.count = LR_COUNT[+$('#lrCount').value] ?? 5; set('rw-lowrated', { pct: lr.pct, count: lr.count }); state.limit = PAGE; apply(false); };
+  $('#lrPct')?.addEventListener('input', lrSlide); $('#lrCount')?.addEventListener('input', lrSlide);
   $('#secTabs')?.addEventListener('click', e => { const b = e.target.closest('[data-sec-tab]'); if (!b || b.dataset.secTab === state.sec) return; state.sec = b.dataset.secTab; state.limit = PAGE; if (state.sort !== 'nearest') state.sort = scored() ? 'score' : 'price'; if ($('#sort')) $('#sort').value = state.sort; nearby.state = 'all'; state.gpus = gpuSel.brand ? gpuNames() : []; renderPicker(); apply(); });
   query?.addEventListener('input', () => { state.q = query.value; if (query2) query2.value = query.value; state.limit = PAGE; apply(); });
   query2?.addEventListener('input', () => { state.q = query2.value; if (query) query.value = query2.value; state.limit = PAGE; apply(); });
@@ -314,7 +350,10 @@ window.rwOpenDeal = slug => openPanel(slug);
 let loadingAll = null;
 function loadAll() {
   return loadingAll ||= Promise.all([loadDeals(), loadUsed(), fetch('/desk-laptops.json').then(r => r.ok ? r.json() : []).catch(() => []), document.querySelector('a[href="/retailers/"]') ? fetch('/desk-retail.json').then(r => r.ok ? r.json() : []).catch(() => []) : []])
-    .then(([deals, used, laptops]) => { for (const d of laptops) { dealsById[d.id] = d; dealsBySlug[d.slug] = d; } return [...deals, ...used, ...laptops]; });
+    .then(([deals, used, laptops, retail]) => loadLowRatedData().then(low => { const more = [...laptops, ...retail, ...low]; for (const d of more) { dealsById[d.id] = d; dealsBySlug[d.slug] = d; } return [...deals, ...used, ...more]; }));
+}
+// Watched or compared PCs from lower-rated sellers still need their data on the watch list and compare pages.
+function loadLowRatedData() { return fetch('/desk-lowrated.json').then(r => r.ok ? r.json() : []).catch(() => []);
 }
 if ($('[data-shortlist]')) import('./shortlist.js').then(m => m.init({ watches, saveWatches: () => { set('rw-watch', watches); syncWatch(); }, sync: syncWatch, toast, loadAll, copy }));
 function closePanel() {

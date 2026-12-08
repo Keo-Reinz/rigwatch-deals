@@ -1184,7 +1184,7 @@ html[data-theme="light"] .gpu-pick select option{background:#fff}
 .cond-badge.cond-refurbished{color:#4cc9ff;background:rgba(76,201,255,.1);border-color:rgba(76,201,255,.35)}
 .cond-badge.cond-open-box{color:#a58bff;background:rgba(165,139,255,.1);border-color:rgba(165,139,255,.35)}
 .bd-main .cond-badge{align-self:flex-start}
-@media (min-width:721px){.sec-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:721px){.sec-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
 
 /* Radar | Map switch and the map of where PCs are sold */
 .rp-views{position:absolute;top:14px;right:18px;z-index:4;display:inline-flex;padding:3px;border:1px solid var(--line-2);border-radius:999px;background:var(--glass-hi,rgba(255,255,255,.04))}

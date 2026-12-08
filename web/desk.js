@@ -80,15 +80,28 @@ syncWatch();
 // Filters, sort, search
 const PAGE = 25;
 const params = new URLSearchParams(location.search);
-var state = { budget: params.get('budget') || 'any', gpus: (params.get('gpu') || '').split(',').filter(Boolean), toggles: new Set((params.get('only') || '').split(',').filter(Boolean)), sort: params.get('sort') === 'nearest' && !get('rw-loc', null) ? 'score' : params.get('sort') || (get('rw-loc', null) ? 'nearest' : 'score'), vram: +params.get('vram') || 0, sec: ['used', 'nogpu', 'vague'].includes(params.get('sec')) ? params.get('sec') : 'full', band: params.get('band') || 'any', view: 'cards', q: params.get('q') || '', limit: PAGE, only: null, onlySet: null };
-if (!['full', 'used'].includes(state.sec) && state.sort === 'score') state.sort = 'price'; // unscored tabs list cheapest first
+var state = { budget: params.get('budget') || 'any', gpus: (params.get('gpu') || '').split(',').filter(Boolean), toggles: new Set((params.get('only') || '').split(',').filter(Boolean)), sort: params.get('sort') === 'nearest' && !get('rw-loc', null) ? 'score' : params.get('sort') || (get('rw-loc', null) ? 'nearest' : 'score'), vram: +params.get('vram') || 0, sec: ['full', 'used', 'nogpu', 'vague'].includes(params.get('sec')) ? params.get('sec') : 'all', band: params.get('band') || 'any', view: 'cards', q: params.get('q') || '', limit: PAGE, only: null, onlySet: null };
+if (!['all', 'full', 'used'].includes(state.sec) && state.sort === 'score') state.sort = 'price'; // unscored tabs list cheapest first
 const query = $('#query'), query2 = $('#q2'); if (query) query.value = state.q; if (query2) query2.value = state.q; if ($('#price')) $('#price').value = state.budget; if ($('#sort')) $('#sort').value = state.sort; if ($('#vram')) $('#vram').value = String(state.vram);
 const cards = $$('#deal-grid [data-deal]');
 const secOf = c => c.dataset.sec || 'full';
+// "All PCs" (the default tab) shows every section: scored PCs first, best first, then unscored ones.
+const inSec = (c, sec = state.sec) => sec === 'all' || secOf(c) === sec;
 // Graphics picker: brand, then series, then model. Each step narrows the filter; models with no PCs stay listed.
 const gpuPick = $('#gpuPick'), readCatalog = v => { try { return JSON.parse(v || '[]'); } catch { return []; } };
 const catalogs = { full: readCatalog(gpuPick?.dataset.catalog), used: readCatalog(gpuPick?.dataset.catalogUsed) };
-const scored = () => state.sec === 'full' || state.sec === 'used';
+catalogs.all = (() => { // full and used catalogs merged, counts added
+  const brands = new Map();
+  for (const b of [...catalogs.full, ...catalogs.used]) {
+    const nb = brands.get(b.brand) || { brand: b.brand, n: 0, series: [] }; nb.n += b.n || 0; brands.set(b.brand, nb);
+    for (const s of b.series || []) {
+      let ns = nb.series.find(x => x.name === s.name); if (!ns) nb.series.push(ns = { name: s.name, n: 0, models: [] }); ns.n += s.n || 0;
+      for (const [m, n] of s.models || []) { const nm = ns.models.find(x => x[0] === m); if (nm) nm[1] = (nm[1] || 0) + (n || 0); else ns.models.push([m, n || 0]); }
+    }
+  }
+  return [...brands.values()];
+})();
+const scored = () => state.sec === 'all' || state.sec === 'full' || state.sec === 'used';
 // Lower-rated sellers: off on every visit; switching on asks first. Slider choices are remembered in this browser.
 const LR_PCT = [98, 97, 95, 90, 85, 80, 0], LR_COUNT = [20, 10, 5, 1, 0];
 const lrSaved = get('rw-lowrated', {});
@@ -146,7 +159,8 @@ function renderPicker() {
 function setGpu(next) { Object.assign(gpuSel, next); state.gpus = gpuNames(); state.limit = PAGE; renderPicker(); apply(); }
 state.gpus = gpuSel.brand ? gpuNames() : state.gpus;
 const SEC_TEXT = {
-  full: { head: n => `All <span id="allCount">${n}</span> PCs, <span class="dim">best first.</span>`, note: '' },
+  all: { head: n => `All <span id="allCount">${n}</span> PCs, <span class="dim">best first.</span>`, note: '' },
+  full: { head: n => `<span id="allCount">${n}</span> PCs with full specs, <span class="dim">best first.</span>`, note: '' },
   used: { head: n => `<span id="allCount">${n}</span> used and refurbished PCs, <span class="dim">best first.</span>`, note: 'From the same reliable sellers. Each one is scored against other used and refurbished PCs, not against new ones, so a used PC’s score tells you how it compares with what else is on the second-hand market. Check the condition and warranty on eBay before you buy.' },
   nogpu: { head: n => `<span id="allCount">${n}</span> PCs <span class="dim">without a graphics card.</span>`, note: 'From the same reliable sellers. These have graphics built into the processor, or come without a graphics card, so they aren’t scored or compared with the gaming PCs. Cheapest first.' },
   vague: { head: n => `<span id="allCount">${n}</span> PCs <span class="dim">with vague specs.</span>`, note: 'From the same reliable sellers, but the listing doesn’t name the graphics card or processor model, so we can’t score them. Ask the seller for the exact parts before you buy. Cheapest first.' }
@@ -189,7 +203,7 @@ function apply(push = true) {
     c.dataset.distance = distance == null ? '' : String(distance);
     const distanceLabel = c.querySelector('.near-distance');
     if (distanceLabel) { distanceLabel.hidden = !nearby.location; distanceLabel.textContent = !nearby.location ? '' : distance == null ? (c.dataset.st || '') : `${c.dataset.llq === 'area' ? 'About ' : ''}${Math.round(distance)} km away${c.dataset.loc ? ' · ' + c.dataset.loc : ''}`; }
-    if (secOf(c) !== state.sec) return false;
+    if (!inSec(c)) return false;
     if (c.dataset.lr && !lrPass(c)) return false;
     if (nearby.state !== 'all' && c.dataset.st !== nearby.state) return false;
     if (nearby.location && (distance == null || (nearby.radius < 4000 && distance > nearby.radius))) return false;
@@ -220,8 +234,8 @@ function apply(push = true) {
   const missingCoords = cards.filter(c => !c.dataset.lat || !c.dataset.lon).length;
   const unknownNote = $('#unknownLocationNote'); if (unknownNote) { unknownNote.hidden = !nearby.location || nearby.radius >= 4000 || !missingCoords; unknownNote.textContent = `${missingCoords} PCs with no clear location aren't shown in radius searches.`; }
   const emptyNear = $('#nearEmpty'); if (emptyNear) { emptyNear.hidden = matched > 0 || !nearby.location || nearby.radius >= 4000; if (!emptyNear.hidden) { const savedRadius = nearby.radius, savedState = nearby.state; nearby.radius = 4000; nearby.state = 'all'; const candidates = cards.filter(c => c.dataset.distance && pass(c)); nearby.radius = savedRadius; nearby.state = savedState; const nearest = [...candidates].sort((a,b) => +a.dataset.distance - +b.dataset.distance)[0]; const next = RADII.find(r => r > nearby.radius && r < 4000); emptyNear.innerHTML = `No PCs within ${nearby.radius.toLocaleString('en-AU')} km match.${nearest ? ` Nearest match: ${Math.round(+nearest.dataset.distance)} km away in ${esc(nearest.dataset.loc || nearest.dataset.st)}.` : ''} ${next ? `<button type="button" data-widen="${next}">Widen to ${next.toLocaleString('en-AU')} km</button>` : ''}<button type="button" data-australia>All of Australia</button><button type="button" data-nearest-state>Try the nearest state</button>`; } }
-  const secCards = cards.filter(c => secOf(c) === state.sec && (!c.dataset.lr || lrPass(c)));
-  if (lr.touched) $$('[data-sec-tab]').forEach(b => { const n = b.querySelector('small'); if (n) n.textContent = cards.filter(c => secOf(c) === b.dataset.secTab && (!c.dataset.lr || lrPass(c))).length; });
+  const secCards = cards.filter(c => inSec(c) && (!c.dataset.lr || lrPass(c)));
+  if (lr.touched) $$('[data-sec-tab]').forEach(b => { const n = b.querySelector('small'); if (n) n.textContent = cards.filter(c => inSec(c, b.dataset.secTab) && (!c.dataset.lr || lrPass(c))).length; });
   lrUi();
   const stateCounts = Object.fromEntries(['NSW','VIC','QLD','WA','SA','TAS','ACT','NT'].map(st => [st, secCards.filter(c => c.dataset.st === st).length]));
   const chipKey = `${state.sec}|${lr.on}|${lr.pct}|${lr.count}`, chips = $('#stateChips'); if (chips && chips.dataset.key !== chipKey) chips.dataset.key = chipKey, chips.innerHTML = `<button type="button" data-state="all">All states <small>${secCards.length}</small></button>${Object.entries(stateCounts).map(([st,n]) => `<button type="button" data-state="${st}">${st} <small>${n}</small></button>`).join('')}`;
@@ -242,7 +256,7 @@ function apply(push = true) {
   const hint = $('[data-empty-hint]'); if (hint) { let text = ''; if (!matched && scored() && gpuSel.model) { const s = catalogNow().find(x => x.brand === gpuSel.brand)?.series.find(x => x.name === gpuSel.series); const live = s?.models.filter(m => m[1] > 0).map(m => m[0]) || []; text = `No ${gpuSel.model} PCs are listed right now.${live.length ? ` In the same series: ${live.join(', ')}.` : ''}`; } hint.textContent = text; }
   $$('.r-dot').forEach(d => d.classList.toggle('is-dim', state.gpus.length > 0 && !state.gpus.includes(d.dataset.gpu)));
   $$('#bandSeg [data-band]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.band === state.band)));
-  if (push) { const u = new URL(location.href); for (const [k, v] of [['q', state.q], ['budget', state.budget === 'any' ? '' : state.budget], ['gpu', gpuSel.brand ? [gpuSel.brand, gpuSel.series, gpuSel.model].join('|').replace(/\|+$/, '') : ''], ['sec', state.sec === 'full' ? '' : state.sec], ['only', [...t].join(',')], ['band', state.band === 'any' ? '' : state.band], ['sort', state.sort === 'score' || state.sort === 'nearest' ? '' : state.sort], ['vram', state.vram ? String(state.vram) : ''], ['radius', nearby.radius === 50 ? '' : String(nearby.radius)], ['state', nearby.state === 'all' ? '' : nearby.state]]) v ? u.searchParams.set(k, v) : u.searchParams.delete(k); u.searchParams.delete('location'); u.searchParams.delete('postcode'); history.replaceState(history.state, '', u); }
+  if (push) { const u = new URL(location.href); for (const [k, v] of [['q', state.q], ['budget', state.budget === 'any' ? '' : state.budget], ['gpu', gpuSel.brand ? [gpuSel.brand, gpuSel.series, gpuSel.model].join('|').replace(/\|+$/, '') : ''], ['sec', state.sec === 'all' ? '' : state.sec], ['only', [...t].join(',')], ['band', state.band === 'any' ? '' : state.band], ['sort', state.sort === 'score' || state.sort === 'nearest' ? '' : state.sort], ['vram', state.vram ? String(state.vram) : ''], ['radius', nearby.radius === 50 ? '' : String(nearby.radius)], ['state', nearby.state === 'all' ? '' : nearby.state]]) v ? u.searchParams.set(k, v) : u.searchParams.delete(k); u.searchParams.delete('location'); u.searchParams.delete('postcode'); history.replaceState(history.state, '', u); }
   reveal();
 }
 if (isHome) {

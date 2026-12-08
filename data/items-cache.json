@@ -494402,6 +494402,768 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-08"
   },
+  "v1|920231045437|0": {
+    "itemId": "v1|920231045437|0",
+    "title": "KAMRUI P3 Mini PC Intel i5 12500H (Up to 4.5GHz) 24GB LPDDR5 512GB SSD WiFi6 BT5",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2T( not include)"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter, Built-in Bluetooth Adapter, 4K UHD, Dual WIFI, 6M Cache, 16GB DDR4 RAM"
+      },
+      {
+        "name": "Series",
+        "value": "P3"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "MPN",
+        "value": "P3"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Office, Workstation, Casual Computing, Industrial, Graphic Design, Engineering Coding, Gaming"
+      },
+      {
+        "name": "Item Length",
+        "value": "12.8 cm"
+      },
+      {
+        "name": "GPU",
+        "value": "Intel HD Graphics"
+      },
+      {
+        "name": "Item Height",
+        "value": "12.8cm"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Item Width",
+        "value": "4.13cm"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.8 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "kamrui"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "24GB"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB-C, USB 3.0, DisplayPort, RJ-45"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel i5-12500H"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "Colour",
+        "value": "Silver"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "RAM Size",
+        "value": "24 GB"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "P3"
+      },
+      {
+        "name": "UPC",
+        "value": "797495886812"
+      }
+    ],
+    "price": {
+      "value": "799.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/920231045437?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde83MAR2yGksMkqknIgJhVWK0LfegwxZykB2uEtq6%2FEV9C4kyicx5IlviEvaZBx%2FtBbD9ikIHgWaeEJg8tM7YBE3UP%2Bu2eHweLUr2QgT0snIUyDp8PG8fQz1ONpVDj8i%2F0gS4DOdR3iSw389k%2FA9z9Br2qz%2FMZLojs20Lw%2FUuzgt5oFiRlj%2BfhGZgSd4PQQiR9k%3D",
+    "itemCreationDate": "2026-12-08T07:32:49.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i5-12500H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-12500H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "nvme",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 4000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|920231045445|0": {
+    "itemId": "v1|920231045445|0",
+    "title": "KAMRUI Pinova P2 AI Mini PC Intel Core 3 304 12GB LPDDR5 256GB WiFi6 Win11 Pro",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      },
+      {
+        "name": "Brand",
+        "value": "KAMRUI"
+      },
+      {
+        "name": "Type",
+        "value": "All-in-One"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel core 3 304"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.30 GHz"
+      },
+      {
+        "name": "GPU",
+        "value": "Intel HD Graphics"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2T( not include)"
+      },
+      {
+        "name": "MPN",
+        "value": "789616135244"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter, Built-in Bluetooth Adapter, 4K UHD, Dual WIFI, VESA Mount, Ultra-Slim, Slim"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Graphic Design, Industrial, Office, Workstation, Gaming, Engineering Coding"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Series",
+        "value": "P2"
+      },
+      {
+        "name": "Model",
+        "value": "P2"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, TYPE-C, RJ45, Wi-Fi, Bluetooth, 3.5MM audio"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Item Height",
+        "value": "12.8cm"
+      },
+      {
+        "name": "Item Width",
+        "value": "12.8cm"
+      },
+      {
+        "name": "Item Length",
+        "value": "4.13cm"
+      }
+    ],
+    "price": {
+      "value": "459.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/920231045445?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8YUft4pw6b4JMO%2FnM8ciR9y0uUtwrLrXBDiERDjSmfHiybKSyDWzO0zOrOWrTYNAMmKp9IJwuvcn4afSnPp3JjlSi%2BthgoDbkPe5RVbpq9ZPxbrsIkgGeoNAFAwFOM%2B8p4ICRQ58YB%2B730hSHPnuVtjOBvgyBguUP4Vk9pxJBWeZhdnWxy4GmtXMex4tEQDbk%3D",
+    "itemCreationDate": "2026-12-08T07:32:49.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 7735HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 7735HS",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 4000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|960286400930|0": {
+    "itemId": "v1|960286400930|0",
+    "title": "Ryzen 5 5500 Gaming Desktop PC RTX 3050 6GB 16GB DDR4 240GB SSD 1TB HDD Win11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 5500"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1249.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960286400930?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8N%2BQsfoWk%2FBsxvEmY5EXPlW7GEMCeLqiwtg5vmOW74DnC8INjKVOPVSR42oAys4GWIBJ%2Bly2XAmSgiCYy8Bq0W5ZIuJENO5VDI61sB8cNMn%2BvbGm74QmJgHO6Hc6NQww5C%2FE%2FAfYAGXITlwONZJfKv0oLk7N%2FeRQLbXzuXk7QT0b6s7zRNNgIFrS0M2disR80%3D",
+    "itemCreationDate": "2026-12-08T07:02:20.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": null,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|257889996756|0": {
+    "itemId": "v1|257889996756|0",
+    "title": "Prebuild Gaming PC AMD Ryzen 7 9800X3D + NVIDIA GeForce RTX 5070 Ti + 32GB RAM",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Prebuild"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia GeForce RTX 5070 Ti"
+      }
+    ],
+    "price": {
+      "value": "4500.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257889996756",
+    "itemCreationDate": "2026-12-08T05:43:59.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Blacktown",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 9800x3d",
+        "name": "Ryzen 7 9800X3D",
+        "refName": "Ryzen 7 9800X3D",
+        "brand": "AMD",
+        "perf": 100,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 9800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": "Cooler Master",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B850",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "ATX",
+        "wifi": true,
+        "model": "Gigabyte B850 Aorus Elite Wifi 7 AM5 ATX Motherboard",
+        "name": "Gigabyte B850 Aorus Elite Wifi 7 AM5 ATX Motherboard",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "model": "Deepcool LE360 V2 360mm Liquid CPU Cooler",
+        "name": "Deepcool LE360 V2 360mm Liquid CPU Cooler",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
+  "v1|840189915781|0": {
+    "itemId": "v1|840189915781|0",
+    "title": "Mid-Level Gaming SFF Desktop Intel i5 128GB SSD 250GB HDD 16GB RAM 2GB Graphics ",
+    "condition": "Excellent - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Form Factor",
+        "value": "Small Form Factor (SFF)"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "128GB"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Brand",
+        "value": "Varied"
+      },
+      {
+        "name": "MPN",
+        "value": "MLDKT50013"
+      },
+      {
+        "name": "Manufacturer Part Number",
+        "value": "MLDKT50013"
+      }
+    ],
+    "price": {
+      "value": "599.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/840189915781",
+    "itemCreationDate": "2026-12-04T00:05:34.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Brookvale",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 128,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 250,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-08"
+  },
   "__groups": {
     "227598870364": {
       "items": [

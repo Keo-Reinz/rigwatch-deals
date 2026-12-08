@@ -42,9 +42,9 @@ export async function fetchEbayItems({ fixture = !process.env.EBAY_CLIENT_ID || 
   }
   // Trim in case a pasted key picked up a stray space or newline.
   const credentials = Buffer.from(`${process.env.EBAY_CLIENT_ID.trim()}:${process.env.EBAY_CLIENT_SECRET.trim()}`).toString('base64');
-  // Reserve up to 50 of the 150-call budget for per-item details.
-  // Desktop searches get up to 40 calls (about 27 used today), laptops 10; per-item details have their own cap.
-  const desktopMax = Math.max(0, Math.min(40, siteConfig.maxCallsPerRun - 50)), laptopMax = 10;
+  // Search budget per run: desktops up to 48 calls, laptops up to 15; per-item details have their own cap (40).
+  // With the token call that is at most 104 calls a run, under eBay's 5,000 a day even at 48 runs a day.
+  const desktopMax = Math.max(0, Math.min(48, siteConfig.maxCallsPerRun - 50)), laptopMax = 15;
   const budget = { used: 0, max: desktopMax + laptopMax, desktopMax, laptopMax };
   const tokenResponse = await request(`${API}/identity/v1/oauth2/token`, {
     Authorization: `Basic ${credentials}`, 'Content-Type': 'application/x-www-form-urlencoded'
@@ -59,7 +59,9 @@ export async function fetchEbayItems({ fixture = !process.env.EBAY_CLIENT_ID || 
   // (condition IDs 2000-3000; "for parts" is left out). Newest first keeps the pages stable while paging.
   const searches = [
     ...siteConfig.queries.map(q => ({ q, key: q, condition: 'conditions:{NEW}', price: '400..8000' })),
-    ...(siteConfig.usedQueries || []).map(q => ({ q, key: `${q} (used)`, condition: 'conditionIds:{2000|2010|2020|2030|2500|3000}', price: '300..8000' }))
+    ...(siteConfig.usedQueries || []).map(q => ({ q, key: `${q} (used)`, condition: 'conditionIds:{2000|2010|2020|2030|2500|3000}', price: '300..8000' })),
+    ...(siteConfig.moreQueries || []).map(q => ({ q, key: q, condition: 'conditions:{NEW}', price: '400..8000' })),
+    ...(siteConfig.moreUsedQueries || []).map(q => ({ q, key: `${q} (used)`, condition: 'conditionIds:{2000|2010|2020|2030|2500|3000}', price: '300..8000' }))
   ];
   for (const { q: query, key, condition, price } of searches) {
     // eBay serves at most 10,000 results per search.
@@ -80,11 +82,14 @@ export async function fetchEbayItems({ fixture = !process.env.EBAY_CLIENT_ID || 
     if (budget.used - laptopStart >= budget.laptopMax) break;
     const condition = used ? 'conditionIds:{2000|2010|2020|2030|2500|3000}' : 'conditions:{NEW}';
     const price = used ? '300..8000' : '400..8000';
-    const params = new URLSearchParams({ q: query, limit: '200', offset: '0', sort: 'newlyListed', filter: `price:[${price}],priceCurrency:AUD,${condition},buyingOptions:{FIXED_PRICE},itemLocationCountry:AU` });
-    params.set('category_ids', siteConfig.laptopCategoryId || '177');
-    const result = await request(`${API}/buy/browse/v1/item_summary/search?${params}`, headers, 0, { budget });
-    const page = result.itemSummaries || []; totals[`laptop:${query}${used ? " (used)" : ""}`] = result.total ?? page.length;
-    items.push(...page.map(item => ({ ...item, _rigwatchCategory: 'laptop', itemLocation: cleanItemLocation(item.itemLocation) })));
+    for (let offset = 0; offset < 1000 && budget.used - laptopStart < budget.laptopMax; offset += 200) {
+      const params = new URLSearchParams({ q: query, limit: '200', offset: String(offset), sort: 'newlyListed', filter: `price:[${price}],priceCurrency:AUD,${condition},buyingOptions:{FIXED_PRICE},itemLocationCountry:AU` });
+      params.set('category_ids', siteConfig.laptopCategoryId || '177');
+      const result = await request(`${API}/buy/browse/v1/item_summary/search?${params}`, headers, 0, { budget });
+      const page = result.itemSummaries || []; totals[`laptop:${query}${used ? " (used)" : ""}`] = result.total ?? page.length;
+      items.push(...page.map(item => ({ ...item, _rigwatchCategory: 'laptop', itemLocation: cleanItemLocation(item.itemLocation) })));
+      if (page.length < 200 || offset + 200 >= (result.total || 0)) break;
+    }
   }
   console.log(`eBay search totals: ${JSON.stringify(totals)}; desktop calls ${laptopStart}; laptop calls ${budget.used - laptopStart}`);
   // Keep the first copy of each listing: a desktop found by both searches stays a desktop.

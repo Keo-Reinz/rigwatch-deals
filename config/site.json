@@ -3,8 +3,8 @@
   "title": "Rigwatch Deals",
   "ebayMarketplace": "EBAY_AU",
   "categoryId": "179",
-  "maxCallsPerRun": 90,
-  "maxDetailCallsPerRun": 50,
+  "maxCallsPerRun": 98,
+  "maxDetailCallsPerRun": 40,
   "queries": [
     "gaming pc",
     "gaming desktop",
@@ -22,12 +22,27 @@
   ],
   "laptopCategoryId": "177",
   "laptopQueries": [
-    "gaming laptop",
-    "rtx laptop",
-    "gaming notebook"
+    "gaming",
+    "rtx",
+    "geforce",
+    "radeon"
   ],
   "laptopUsedQueries": [
-    "gaming laptop",
-    "rtx laptop"
+    "gaming",
+    "rtx"
+  ],
+  "moreQueries": [
+    "rx",
+    "arc",
+    "custom pc",
+    "prebuilt",
+    "pc build",
+    "esports pc",
+    "streaming pc"
+  ],
+  "moreUsedQueries": [
+    "rx",
+    "custom pc",
+    "geforce"
   ]
 }

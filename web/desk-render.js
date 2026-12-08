@@ -84,10 +84,10 @@ ${ring(score)}<span class="band-badge band-${esc(band.toLowerCase())}">${esc(ban
 <button class="icon-btn watch-btn" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this PC">${icon('star', 16)}</button>
 </div>
 <div class="card-body">
-<h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small>
+<div class="card-title"><h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small></div>
 <div class="price-row"><b class="price">${money(d.p)}</b>${under(d) ? `<span class="under">${under(d)} vs typical</span>` : '<span class="under is-flat">typical price</span>'}<span class="top-percent">TOP ${d.top}%</span></div>
-${diyLine(d)}
-${d.options ? `<p class="muted small option-line">Seller offers ${d.options.count} configurations. Scored as: ${esc(d.options.chosen)}</p>` : ''}
+${diyLine(d) || '<p class="diy-comparison is-empty" aria-hidden="true"></p>'}
+${d.options ? `<p class="muted small option-line">Seller offers ${d.options.count} configurations. Scored as: ${esc(d.options.chosen)}</p>` : '<p class="option-line is-empty" aria-hidden="true"></p>'}
 ${d.sec === 'laptop' ? '<span class="q-chip">Laptop · same graphics chip</span>' : `<span class="q-chip${weak ? ' is-weak' : ''}">${icon('shield', 12)}${d.statedParts ?? 0} of 8 parts stated${d.qs ? ` · ${esc(d.qs)}` : ''}</span>`}
 <div class="spec-lines">
 <div class="spec-line">${icon('gpu', 15, ` style="color:${colour}"`)}<span>${esc(d.g)}${d.vr ? ` <small>${d.vr} GB</small>` : ''}</span>${meter(d.gp, colour)}</div>

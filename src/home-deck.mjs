@@ -78,10 +78,10 @@ function card(d, index, maxVpk) {
       <button class="watch" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this PC">${icon('star', 15)}</button>
     </div>
     <div class="card-body">
-      <h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small>
+      <div class="card-title"><h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small></div>
       <div class="price-row"><b class="price">${money(d.p)}</b>${condBadge(d)}${underTag(d)}</div>
-      ${diyLine(d)}
-      ${d.rs?.[6] ? `<p class="reason">${esc(d.rs[6])}</p>` : ''}
+      ${diyLine(d) || '<p class="diy-comparison is-empty" aria-hidden="true"></p>'}
+      ${d.rs?.[6] ? `<p class="reason">${esc(d.rs[6])}</p>` : '<p class="reason is-empty" aria-hidden="true"></p>'}
       <span class="q-chip ${qualityClass}">${icon('shield', 12)}${esc(`${d.statedParts ?? 0} of 8 parts stated`)}${d.qs ? ` · ${esc(d.qs)}` : ''}</span>
       <div class="spec-lines">
         <div class="spec-line">${icon('gpu', 15, ` style="color:${gc}"`)}<span>${esc(d.g)}${d.vr ? `<small>${d.vr} GB</small>` : ''}</span>${meter(d.gp, gc)}</div>

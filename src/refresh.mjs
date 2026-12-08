@@ -52,6 +52,18 @@ try {
   const fetchedKept = detailResult.fetchedIds.filter(id => candidates.items.slice(0, candidates.kept).some(x => x.itemId === id)).length;
   console.log(`Details: fetched ${detailResult.fetched} (${detailResult.fetchedIds.filter(id => laptopRows.some(x => x.itemId === id)).length} laptops) and ${detailResult.fetchedGroups} option groups in ${detailResult.calls} calls (kept ${fetchedKept}, second chance ${detailResult.fetched - fetchedKept}); cache size ${Object.keys(prunedCache).length - 1}`);
   // Counts only (no listing or member data): why listings were left out.
+  // Counts only: which graphics the laptops we can't score name (or don't), so the laptop table can grow.
+  {
+    const chips = {};
+    const chipOf = text => (text.match(/\b(?:RTX|GTX|MX)\s*-?\s*[A-Z]?\d{3,4}\s*(?:Ti|Super)?|\bRX\s*\d{4}[MS]?\b|\bRadeon\s*(?:RX\s*)?\d{3,4}[MS]?\b|\bArc\s*[AB]?\d{3}[MV]?\b|\bIris\s*Xe\b|\bUHD\b|\bRTX\s*A\d{3,4}\b|\bQuadro\b/i)?.[0] || 'no graphics named').replace(/\s+/g, ' ').toUpperCase();
+    for (const item of decorated) {
+      const n = normaliseItem(item, now);
+      if (!n.excludeReasons.includes('laptop graphics not supported')) continue;
+      const text = `${item.title || ''} ${(item.itemSpecifics || []).map(s => `${s.name} ${s.value}`).join(' ')}`;
+      const chip = chipOf(text); chips[chip] = (chips[chip] || 0) + 1;
+    }
+    console.log(`Laptop graphics left out: ${JSON.stringify(Object.fromEntries(Object.entries(chips).sort((a, b) => b[1] - a[1]).slice(0, 40)))}`);
+  }
   const why = {};
   for (const item of decorated) for (const r of normaliseItem(item, now).excludeReasons) why[r] = (why[r] || 0) + 1;
   const sections = {}; for (const item of normal) sections[item.section] = (sections[item.section] || 0) + 1;

@@ -86,3 +86,21 @@ test('laptop memory and storage packed into the title are read', () => {
   assert.equal(b.specs.ram.gb, 16);
   assert.equal(b.specs.storageTotalGB, 1000);
 });
+
+test('laptop graphics are read in any common spelling, and workstation or built-in chips are not', async () => {
+  const { findLaptopGpu } = await import('../src/analysis/specs.mjs');
+  const name = t => findLaptopGpu(t)?.name || null;
+  assert.equal(name('ASUS TUF Gaming i7 RTX3050TI 16GB 512GB'), 'RTX 3050 Ti Laptop GPU');
+  assert.equal(name('MSI GF63 GeForce GTX 1650 Ti 8GB'), 'GTX 1650 Ti Laptop GPU');
+  assert.equal(name('Lenovo Legion GTX1660Ti 144Hz'), 'GTX 1660 Ti Laptop GPU');
+  assert.equal(name('Acer Nitro RTX 2050 15.6"'), 'RTX 2050 Laptop GPU');
+  assert.equal(name('ROG Strix RTX 3080 Ti 32GB'), 'RTX 3080 Ti Laptop GPU');
+  assert.equal(name('Gaming Laptop RTX 4070 Super 16GB'), 'RTX 4070 Laptop GPU');
+  assert.equal(name('Legion Pro RTX 5070 Ti 32GB'), 'RTX 5070 Ti Laptop GPU');
+  assert.equal(name('ASUS TUF Radeon RX 6800M'), 'RX 6800M');
+  assert.equal(name('Intel Arc A370M laptop'), 'Arc A370M');
+  assert.equal(name('Dell Precision RTX A2000 workstation'), null);
+  assert.equal(name('ThinkPad P1 RTX 2000 Ada'), null);
+  assert.equal(name('HP laptop Radeon 860M Ryzen AI'), null);
+  assert.equal(findLaptopGpu('RTX 3050 Ti laptop').key, 'laptop:rtx 3050 ti laptop gpu');
+});

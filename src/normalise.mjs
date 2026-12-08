@@ -52,7 +52,10 @@ export function ebayLink(value) {
 }
 
 export function normaliseItem(item, now = new Date()) {
-  const facts = item.facts || extractListingFacts({ title: item.title || '', localizedAspects: item.itemSpecifics || [], description: '' });
+  // Title and item specifics are re-read every time (so parser fixes reach cached listings); facts saved from an
+  // earlier read of the description fill in on top, and win where both have a value.
+  const fromSpecifics = extractListingFacts({ title: item.title || '', localizedAspects: item.itemSpecifics || [], description: '' });
+  const facts = item.facts ? { ...fromSpecifics, ...Object.fromEntries(Object.entries(item.facts).filter(([, v]) => v != null)) } : fromSpecifics;
   const parsed = parseSpecs({ ...item, facts });
   const title = item.title || '';
   const details = `${title} ${(item.itemSpecifics || []).map(s => `${s.name} ${s.value}`).join(' ')}`;

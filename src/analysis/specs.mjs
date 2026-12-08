@@ -56,6 +56,8 @@ function integratedGpu(line, allowGeneric = false) {
 }
 
 /** Finds the first included GPU mentioned in a title, part row or summary. */
+const BARE_CONTEXT = /^\s*(?:gpu|graphics(?: card| processing type| chipset)?|video card|chipset\/gpu model)\s*:|\b(?:gpu|graphics card|video card|vram|geforce|nvidia|radeon|asus|msi|gigabyte|zotac|evga|palit|gainward|galax|pny|inno3d|colorful|sapphire|xfx|powercolor|asrock)\b/i;
+const BARE_BLOCK = /\b(?:optiplex|elitedesk|prodesk|thinkcentre|thinkpad|vostro|precision|latitude|inspiron|mc\d{4}|model)\b|\$\s?\d|\b\d{4}\s?(?:mhz|mah|rpm|w|watts?|fps|mm)\b/i;
 export function findGpu(text, variantUnconfirmed = false) {
   const t = ' ' + clean(String(text ?? '').replace(/\be\.\s*g\./gi, 'for example')) + ' ';
   const candidates = [];
@@ -81,6 +83,16 @@ export function findGpu(text, variantUnconfirmed = false) {
     push(key, m.index, m.index + m[0].length);
   }
   for (const m of t.matchAll(/\b(?:Intel\s+)?Arc\s+(?:(?:Pro|Graphics)\s+)?([AB]\d{3})\b/gi)) push(`arc ${m[1].toLowerCase()}`, m.index, m.index + m[0].length);
+  // Sellers often write the card without its brand ("GPU: 3090ti", "Asus water cooled 3090ti"). A bare model number only
+  // counts next to graphics words or a graphics card maker, and never in office PC names ("OptiPlex 3090").
+  if (!candidates.length && BARE_CONTEXT.test(t) && !BARE_BLOCK.test(t)) {
+    for (const m of t.matchAll(/(?<![\w.-])(\d{4})\s?(Ti|Super|XTX|XT|GRE)?(?![\w.])/gi)) {
+      const n = m[1], suffix = (m[2] || '').toLowerCase();
+      const keys = /^(xtx|xt|gre)$/.test(suffix) ? [`rx ${n} ${suffix}`] : [`rtx ${n}${suffix ? ' ' + suffix : ''}`, `gtx ${n}${suffix ? ' ' + suffix : ''}`];
+      const key = keys.find(k => GPUS[k]);
+      if (key) push(key, m.index, m.index + m[0].length);
+    }
+  }
   if (!candidates.length) return null;
   // Prefer the first mention (titles lead with the real GPU).
   const best = candidates.sort((a, b) => a.index - b.index)[0];
@@ -190,8 +202,10 @@ export function findRam(text, componentLine) {
       if (c && Number(c[1]) >= 4 && Number(c[1]) <= 256) return { gb: Number(c[1]), type: type?.[1].toUpperCase() ?? null, speed: Number(speed) || null, sticks: Number(kit?.[1]) * Number(kit?.[2]) === Number(c[1]) ? Number(kit[1]) : null };
     }
     // "32GB RAM" / "32GB Memory" without type
-    const m2 = s.match(/\b(\d{1,3})\s?GB\s+(?:of\s+)?(?:RAM|memory|system memory)\b/i);
-    if (m2) return { gb: Number(m2[1]), type: /DDR5/i.test(s) ? 'DDR5' : /DDR4/i.test(s) ? 'DDR4' : null, speed: null, sticks: null };
+    // Also "RAM Size: 32 GB" (item specifics) and "32GB Dominator RGB RAM" (up to three words between).
+    const m2 = s.match(/^(?:ram(?:\s+size)?|memory|system memory|installed ram)\s*:\s*(\d{1,3})\s?GB\b/i)
+      || (!/\b(?:vram|gddr\d|graphics)\b/i.test(s) && s.match(/\b(\d{1,3})\s?GB\s+(?:of\s+)?(?:[A-Za-z]+\s+){0,3}?(?:RAM|memory|system memory)\b/i));
+    if (m2 && Number(m2[1]) >= 4 && Number(m2[1]) <= 256) return { gb: Number(m2[1]), type: /DDR5/i.test(s) ? 'DDR5' : /DDR4/i.test(s) ? 'DDR4' : null, speed: null, sticks: null };
   }
   return null;
 }

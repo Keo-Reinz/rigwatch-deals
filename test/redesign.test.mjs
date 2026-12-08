@@ -115,7 +115,7 @@ test('v6 home build includes compact deal data and server-rendered sections and 
   assert.match(html, /Deal radar/);
   assert.match(html, /aria-label="Deal radar\./);
   const desk = JSON.parse(await fs.readFile('dist/desk.json', 'utf8'));
-  assert.ok(desk.length > 0 && Buffer.byteLength(JSON.stringify(desk)) < 1600 * 1024); // all three tabs; Cloudflare serves it compressed (about a sixth of this)
+  assert.ok(desk.length > 0 && Buffer.byteLength(JSON.stringify(desk)) / desk.length < 3 * 1024); // grows with the number of listings, so cap each PC; Cloudflare serves it compressed
   assert.ok(desk.every(d => d.slug && Array.isArray(d.q) && Array.isArray(d.games) && Array.isArray(d.hist)));
   assert.ok(desk.every(d => !d.img || d.img.startsWith('https://i.ebayimg.com/')));
   assert.match(html, /Full breakdown/);

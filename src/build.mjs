@@ -9,6 +9,7 @@ import { readJson, root, siteConfig } from './util.mjs';
 import { compactDeals, compactExtras, deskSummary, hiddenLowRam } from './desk-data.mjs';
 import { homeDesk, dealDesk, listDesk, boxingDayDesk, checkPage, shortlistPage } from './desk-page.mjs';
 import { mapPage } from './map-page.mjs';
+import { historyEvents, historyPage } from './history-page.mjs';
 import { setTopBar, BUILD } from './shell.mjs';
 import { scoreRetail } from './refresh-retail.mjs';
 import { ticker as tickerMarkup } from './desk-page.mjs';
@@ -79,7 +80,7 @@ await write('site.css', css);
 for (const asset of ['favicon.png','apple-touch-icon.png']) await fs.copyFile(path.join(root,'web/assets',asset),path.join(output,asset));
 await fs.mkdir(path.join(output,'assets'),{recursive:true}); await fs.copyFile(path.join(root,'web/assets/logo.svg'),path.join(output,'assets/logo.svg'));
 for (const asset of ['no-photo-desktop.webp','no-photo-desktop-sm.webp','no-photo-laptop.webp','no-photo-laptop-sm.webp']) await fs.copyFile(path.join(root,'web/assets',asset),path.join(output,'assets',asset));
-for (const asset of ['site.js','desk.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','bg-shader.js','shortlist.js','au-map.js','map-page.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
+for (const asset of ['site.js','desk.js','history-page.js','history-render.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','bg-shader.js','shortlist.js','au-map.js','map-page.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
 await fs.cp(path.join(root, 'web/vendor'), path.join(output, 'vendor'), { recursive: true });
 await fs.cp(path.join(root, 'src/analysis'), path.join(output, 'analysis'), { recursive: true, filter: async source => (await fs.stat(source)).isDirectory() || source.endsWith('.mjs') });
 // compact-deal.mjs (used by the listing check in the browser) imports ../locate.mjs.
@@ -146,8 +147,16 @@ await write('watchlist/index.html', shortlistPage('watch', siteConfig.siteUrl, s
 await write('compare/index.html', shortlistPage('compare', siteConfig.siteUrl, summary));
 await write('check/index.html', checkPage(siteConfig.siteUrl));
 if (!comingSoon) await write('map/index.html', mapPage({ deals, extras, used, laptops, summary, base: siteConfig.siteUrl }));
+// Listing history: the week's changes from the saved price history. Links only for PCs still listed.
+if (!comingSoon) {
+  const events = historyEvents(historyForBuild, new Date(data.refreshedAt || Date.now()));
+  const live = Object.fromEntries([...deals, ...used, ...extras, ...laptops].map(d => [d.id, d.slug]));
+  const liveUsed = Object.fromEntries(events.filter(e => live[e[2]]).map(e => [e[2], live[e[2]]]));
+  await write('history/index.html', historyPage({ events, live: liveUsed, base: siteConfig.siteUrl, summary }));
+  await write('history-events.json', JSON.stringify({ events, live: liveUsed }));
+}
 await write('404.html', notFoundPage(siteConfig.siteUrl));
-const urls = ['/', ...(comingSoon ? [] : ['/boxing-day/','/cheaper-than-building/']), '/calculators/', '/calculators/psu/', '/calculators/monitor/', '/about/', '/privacy/','/guide/','/watchlist/','/compare/','/check/', ...(comingSoon ? [] : ['/map/']), ...(retail.length ? ['/retailers/'] : []), ...tiers.map(t => `/gpu/${encodeURIComponent(t.toLowerCase().replaceAll(' ', '-'))}/`), ...gamePageUrls(gamePages), AI_PAGE_URL, ...(comingSoon ? [] : bands.map(b => `/budget/${b[0]}/`)),...laptops.map(d=>`/deal/${d.slug}/`), ...(comingSoon ? [] : ['/laptops/','/laptops/under-1500/','/laptops/1500-2500/','/laptops/2500-plus/', ...[...new Set(laptops.map(d=>d.g))].filter(g=>laptops.filter(d=>d.g===g).length>=5).map(g=>`/laptops/${encodeURIComponent(g.toLowerCase().replaceAll(' ','-'))}/`)]), ...deals.map(d=>`/deal/${d.slug}/`)];
+const urls = ['/', ...(comingSoon ? [] : ['/boxing-day/','/cheaper-than-building/']), '/calculators/', '/calculators/psu/', '/calculators/monitor/', '/about/', '/privacy/','/guide/','/history/','/watchlist/','/compare/','/check/', ...(comingSoon ? [] : ['/map/']), ...(retail.length ? ['/retailers/'] : []), ...tiers.map(t => `/gpu/${encodeURIComponent(t.toLowerCase().replaceAll(' ', '-'))}/`), ...gamePageUrls(gamePages), AI_PAGE_URL, ...(comingSoon ? [] : bands.map(b => `/budget/${b[0]}/`)),...laptops.map(d=>`/deal/${d.slug}/`), ...(comingSoon ? [] : ['/laptops/','/laptops/under-1500/','/laptops/1500-2500/','/laptops/2500-plus/', ...[...new Set(laptops.map(d=>d.g))].filter(g=>laptops.filter(d=>d.g===g).length>=5).map(g=>`/laptops/${encodeURIComponent(g.toLowerCase().replaceAll(' ','-'))}/`)]), ...deals.map(d=>`/deal/${d.slug}/`)];
 await write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(url => `<url><loc>${siteConfig.siteUrl}${url}</loc></url>`).join('')}</urlset>\n`);
 // Google Search Console ownership file. Keep it, or the site loses verification.
 await write('google3d719f88d22f606e.html', 'google-site-verification: google3d719f88d22f606e.html');

@@ -9,6 +9,43 @@ const GPU_PATTERNS = [
 ];
 const amount = item => Number(item.price?.value || item.price || 0);
 
+// Laptop titles often write memory and storage as "16GB/512GB", "16GB 1TB", "32GB LPDDR5" or a bare "32GB".
+// Used only when the normal parser found nothing. A size straight after a graphics chip ("RTX 5070 Ti 12GB") is graphics memory.
+const RAM_SIZES = new Set([8, 12, 16, 24, 32, 48, 64, 96, 128]);
+const toGb = (n, unit) => Math.round(Number(n) * (/t/i.test(unit) ? 1000 : 1));
+export function laptopMemory(text = '') {
+  const t = String(text).replace(/ /g, ' ');
+  let ram = null, storage = null;
+  const afterGpu = index => /(?:RTX|GTX|RX|Arc)\s*\d{3,4}\s*(?:Ti|XT|Super|S)?\s*(?:Laptop\s*GPU\s*)?,?\s*$/i.test(t.slice(Math.max(0, index - 26), index));
+  // "16GB/512GB", "16GB 1TB": memory then storage. Straight after a graphics chip, only a size above 16 GB can be memory.
+  for (const pair of t.matchAll(/(?<![\w.])(\d{1,3})\s*GB\s*(?:RAM\s*)?(?:[/|+,]\s*|\s+)(\d{3,4}\s*GB|\d(?:\.\d)?\s*TB)\b/gi)) {
+    if (!RAM_SIZES.has(+pair[1])) continue;
+    ram = +pair[1]; const m = pair[2].match(/([\d.]+)\s*(GB|TB)/i); storage = toGb(m[1], m[2]); break;
+  }
+  if (!ram) {
+    const stated = t.match(/\bRAM\s*(?:Size\s*:?|:)\s*(\d{1,3})\s*GB\b/i) || t.match(/\b(\d{1,3})\s*GB\s*(?:LP)?DDR\d/i) || t.match(/\b(?:LP)?DDR\d[xX]?\s*(\d{1,3})\s*GB\b/i) || t.match(/\b(\d{1,3})\s*GB\s*(?:RAM|memory)\b/i);
+    if (stated && RAM_SIZES.has(+stated[1])) ram = +stated[1];
+  }
+  if (!ram) {
+    for (const m of t.matchAll(/(?<![\w.])(\d{1,3})\s*GB\b(?!\s*(?:GDDR|VRAM|graphics|video))/gi)) {
+      if (RAM_SIZES.has(+m[1]) && (!afterGpu(m.index) || +m[1] > 16)) { ram = +m[1]; break; }
+    }
+  }
+  if (!storage) {
+    const cap = t.match(/\b(?:SSD|Storage|Hard\s*Drive)\s*Capacity\s*:?\s*(\d+(?:\.\d)?)\s*(GB|TB)\b/i) || t.match(/\b(\d(?:\.\d)?)\s*(TB)\b/i) || t.match(/\b(256|512|1000|2000|4000)\s*(GB)\b/i);
+    if (cap) storage = toGb(cap[1], cap[2]);
+  }
+  return { ram, storage };
+}
+
+// Fill a laptop's memory and storage from laptopMemory() only where the normal parser found none.
+function laptopFill(parsed, details) {
+  const lm = laptopMemory(details), out = {};
+  if (!parsed.ram?.gb && lm.ram) out.ram = { gb: lm.ram };
+  if (!parsed.storage?.length && lm.storage) { out.storage = [{ gb: lm.storage, kind: /nvme|m.2/i.test(details) ? 'nvme' : 'ssd', interface: null }]; out.storageTotalGB = lm.storage; }
+  return out;
+}
+
 export function normaliseItem(item, now = new Date()) {
   const facts = item.facts || extractListingFacts({ title: item.title || '', localizedAspects: item.itemSpecifics || [], description: '' });
   const parsed = parseSpecs({ ...item, facts });
@@ -17,6 +54,8 @@ export function normaliseItem(item, now = new Date()) {
   // Some sellers list desktops in eBay's laptop category ("G5 Intel i5 14600K GeForce RTX 5060 Gaming PC"): treat those as desktops.
   const desktopTitle = /\b(?:gaming\s*(?:pc|computer|desktop)|desktop|tower|mini\s*pc|pc\s*case|all[-\s]?in[-\s]?one)\b/i.test(title) && !/\b(?:laptop|notebook)\b/i.test(title);
   const isLaptop = item._rigwatchCategory === 'laptop' && !desktopTitle;
+  // Laptop titles often pack memory and storage together ("16GB/512GB"): fill those the spec parser missed.
+  if (isLaptop) Object.assign(parsed, laptopFill(parsed, details));
   const laptopGpu = isLaptop ? findLaptopGpu(details) : null;
   const namedGpu = parsed.gpu?.name || GPU_PATTERNS.find(([, pattern]) => pattern.test(details))?.[0] || null;
   // "Integrated graphics", "UHD", "Radeon 780M" and the like are built into the processor: not a graphics card.

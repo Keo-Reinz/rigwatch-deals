@@ -75,3 +75,14 @@ test('a desktop listed in the laptop category is treated as a desktop', () => {
   const lap = normaliseItem({ ...base, _rigwatchCategory: 'laptop' }, new Date());
   assert.equal(lap.section, 'laptop');
 });
+
+test('laptop memory and storage packed into the title are read', () => {
+  const base = { ...laptopFixture.itemSummaries[0], itemSpecifics: [] };
+  const a = normaliseItem({ ...base, itemId: 'pack-1', title: 'Gigabyte GAMING A16 3VH 16" Ryzen 7 16GB/512GB RTX 5060 Gaming Laptop' });
+  assert.equal(a.excluded, false);
+  assert.equal(a.specs.ram.gb, 16);
+  assert.equal(a.specs.storageTotalGB, 512);
+  const b = normaliseItem({ ...base, itemId: 'pack-2', title: 'ASUS TUF Gaming Laptop RTX 4060 8GB 16GB DDR5 1TB SSD' });
+  assert.equal(b.specs.ram.gb, 16);
+  assert.equal(b.specs.storageTotalGB, 1000);
+});

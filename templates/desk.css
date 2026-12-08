@@ -1313,3 +1313,15 @@ html[data-theme="light"] .gpu-pick select option{background:#fff}
 .top .search input{display:block;height:38px;font-size:13.5px}
 .top .search svg{top:50%;transform:translateY(-50%)}
 .top .search kbd{top:50%;transform:translateY(-50%);line-height:18px}
+
+/* The PC panel opens above the sticky top bar, so its title, close button and tabs are never hidden behind it */
+.dw{z-index:300}
+/* Home Radar | Map widget: the map sits inside the frame, clear of its corners and controls */
+.radar-panel.is-map .map-stage{width:min(calc(100% - 40px),600px);margin:22px auto 20px}
+.radar-panel .m-hint{display:none}
+/* The section rail only shows where the side margin can hold it, so it never sits on top of content */
+@media (max-width:1560px){.rail{display:none}}
+/* PC panel tabs stay pinned right under the panel header; on phones they come first and the header stays compact */
+.bd-drawer .bd-body .bd-tabs{top:var(--bd-top-h,64px)}
+.bd-titles{min-width:0;flex:1}
+@media (max-width:760px){.bd-body .bd-tabs{order:-1}.bd-top [data-bd-title]{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:15px;line-height:1.3}.bd-top [data-bd-seller]{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}}

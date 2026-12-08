@@ -142,7 +142,7 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView, fill } = {}) 
     const phase = `animation-delay:-${Math.round(performance.now() % 2600)}ms`; // the pulse carries on instead of restarting
     for (const [name, lo, la] of CITIES) {
       const [x, y] = toScreen(px(lo), py(la)); pos.push([px(lo), py(la)]);
-      html += `<g class="m-city" transform="translate(${x} ${y}) scale(${k})"><circle r="2.5"/><text x="6" y="3.5">${esc(name)}</text></g>`;
+      html += `<g class="m-city" transform="translate(${x} ${y}) scale(${k})"><circle r="2.5"/><text ${lo > 150 ? 'x="-6" text-anchor="end"' : 'x="6"'} y="3.5">${esc(name)}</text></g>`;
     }
     for (const [st, [lo, la]] of Object.entries(LABELS)) {
       const [x, y] = toScreen(px(lo), py(la)); pos.push([px(lo), py(la)]);

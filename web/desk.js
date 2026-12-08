@@ -282,6 +282,12 @@ function renderPanel() {
   $('[data-bd-seller]').textContent = `${d.seller} · eBay Australia${d.sellerCount ? ` · ${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings` : ''}`; $('[data-bd-title]').textContent = d.t; $('[data-bd-page]').href = `/deal/${d.slug}/`;
   $('[data-bd-body]').innerHTML = breakdown(d, { byId: dealsById }, { mode: 'panel', tab });
   syncWatch(); reveal();
+  pinTabs(); requestAnimationFrame(pinTabs);
+}
+// The section tabs stick just under the panel header, whatever height the header wraps to.
+function pinTabs() {
+  const top = document.querySelector('.bd-top'), h = top?.offsetHeight;
+  if (h) top.closest('.bd-drawer')?.style.setProperty('--bd-top-h', h + 'px');
 }
 async function openPanel(slug, t = 'overview', fromHash = false) {
   if (!backdrop) return false;

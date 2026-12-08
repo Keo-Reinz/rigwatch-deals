@@ -1541,6 +1541,15 @@ body:not(.is-map-page){background:transparent}
 .lr-switch[aria-checked="true"] .sw{background:rgba(255,181,71,.25);border-color:var(--amber)}
 .lr-switch[aria-checked="true"] .sw i{transform:translateX(14px);background:var(--amber)}
 .lr-switch:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+/* A breathing amber glow on the switch's outer rim and on the toggle itself; brighter and steadier once switched on. */
+.lr-switch{border-color:rgba(255,181,71,.38);animation:lrGlow 2.8s ease-in-out infinite}
+.lr-switch .sw{border-color:rgba(255,181,71,.55);animation:lrGlowSw 2.8s ease-in-out infinite}
+.lr-switch[aria-checked="true"]{animation-name:lrGlowOn}
+.lr-switch[aria-checked="true"] .sw{animation-name:lrGlowSwOn}
+@keyframes lrGlow{0%,100%{box-shadow:0 0 0 0 rgba(255,181,71,0),0 0 6px rgba(255,181,71,.12)}50%{box-shadow:0 0 0 1px rgba(255,181,71,.5),0 0 22px rgba(255,181,71,.48)}}
+@keyframes lrGlowSw{0%,100%{box-shadow:0 0 3px rgba(255,181,71,.2)}50%{box-shadow:0 0 11px rgba(255,200,90,.75)}}
+@keyframes lrGlowOn{0%,100%{box-shadow:0 0 0 1px rgba(255,181,71,.35),0 0 14px rgba(255,181,71,.3)}50%{box-shadow:0 0 0 1px rgba(255,181,71,.6),0 0 24px rgba(255,181,71,.5)}}
+@keyframes lrGlowSwOn{0%,100%{box-shadow:0 0 6px rgba(255,181,71,.45)}50%{box-shadow:0 0 14px rgba(255,200,90,.8)}}
 .lr-panel{display:grid;grid-template-columns:repeat(2,minmax(150px,1fr));gap:10px 18px;width:min(460px,100%);padding:12px 14px;border:1px solid rgba(255,181,71,.35);border-radius:12px;background:var(--panel)}
 .lr-panel[hidden]{display:none}
 .lr-panel label{display:flex;flex-direction:column;gap:6px;font-size:12.5px;color:var(--text-2)}

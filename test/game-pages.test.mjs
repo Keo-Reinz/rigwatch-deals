@@ -57,5 +57,5 @@ test('sitemap URL list includes the hub, each game page and emitted variants', (
   assert.ok(urls.includes('/games/'));
   for (const game of GAME_REQS) assert.ok(urls.includes(`/games/${gameSlug(game.name)}/`));
   const sitemap = fs.readFileSync('dist/sitemap.xml', 'utf8');
-  for (const url of urls) assert.ok(sitemap.includes(`https://rigwatch-deals.pages.dev${url}`) || sitemap.includes(`${url}</loc>`), `sitemap contains ${url}`);
+  for (const url of urls) assert.ok(sitemap.includes(`https://rigwatchdeals.com.au${url}`) || sitemap.includes(`${url}</loc>`), `sitemap contains ${url}`);
 });

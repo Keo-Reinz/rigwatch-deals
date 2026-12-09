@@ -10,7 +10,7 @@ const client = await ebayBrowseClient({ maxCalls: 20 });
 const seen = new Map();
 for (const q of queries) {
   for (const extra of [{}, { category_ids: '179' }]) {
-    const params = new URLSearchParams({ q, limit: '200', ...extra, filter: 'price:[300..10000],priceCurrency:AUD,itemLocationCountry:AU' });
+    const params = new URLSearchParams({ q, limit: '200', ...extra, filter: 'price:[300..40000],priceCurrency:AUD,itemLocationCountry:AU' });
     const res = await client.search(params);
     const items = res.itemSummaries || [];
     console.log(`Search "${q}"${extra.category_ids ? ' in category 179' : ' in all categories'}: ${res.total ?? 0} total, ${items.length} read`);

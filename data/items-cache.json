@@ -486043,7 +486043,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
   },
   "v1|306015554459|0": {
     "itemId": "v1|306015554459|0",
@@ -540032,7 +540032,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
   },
   "v1|135681553754|0": {
     "itemId": "v1|135681553754|0",
@@ -551271,7 +551271,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
   },
   "v1|352606558764|0": {
     "itemId": "v1|352606558764|0",
@@ -608190,6 +608190,3727 @@
         "source": "specifics",
         "activated": null,
         "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|168914800627|0": {
+    "itemId": "v1|168914800627|0",
+    "title": "MSI 15\" Full Hd RTX5050 i5-13420H 32Gb Ram 1Tb Ssd ",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i5 13th Gen."
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "1570.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/168914800627",
+    "itemCreationDate": "2026-12-09T05:19:55.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Inala",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-13420H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-13420H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|880163631171|0": {
+    "itemId": "v1|880163631171|0",
+    "title": "gaming pc 5600x 32gb d4 1tb m2 1tb ssd  5700xt 8gb 700w psu",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "DeepCool"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.00GHz or more"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "1518.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/880163631171",
+    "itemCreationDate": "2026-11-30T00:16:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Springvale",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 5700 xt",
+        "name": "RX 5700 XT",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 23,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR4",
+        "speed": 3600,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 700,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "title"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "model": "msi pro b550m pro new",
+        "name": "msi pro b550m pro new",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "air",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "case": {
+        "value": "deepcool cg560 new",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|366156413066|0": {
+    "itemId": "v1|366156413066|0",
+    "title": "HP CU0Q9PT Z2 SFF G1i Intel U9-285 32GB DDR5 1TB SSD nVidia RTX 1000 Windows 11",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "MPN",
+        "value": "CU0Q9PT"
+      }
+    ],
+    "price": {
+      "value": "5279.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/366156413066",
+    "itemCreationDate": "2026-01-28T07:07:04.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Homebush West",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "core ultra 9 285k",
+        "name": "Core Ultra 9 285",
+        "refName": "Core Ultra 9 285K",
+        "brand": "Intel",
+        "perf": 84,
+        "cores": 24,
+        "socket": "LGA1851",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core Ultra 9 285",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|206757129455|0": {
+    "itemId": "v1|206757129455|0",
+    "title": "custom built gaming pc",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "MPN",
+        "value": "GIGABYTE"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Item Length",
+        "value": "40 cm"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Release Year",
+        "value": "2023"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Item Height",
+        "value": "45 cm"
+      },
+      {
+        "name": "FCC ID",
+        "value": "ABC123"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1.2 GB"
+      },
+      {
+        "name": "Item Width",
+        "value": "20 cm"
+      },
+      {
+        "name": "Screen Size",
+        "value": "27 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.00GHz or more"
+      },
+      {
+        "name": "Brand",
+        "value": "GIGABYTE"
+      },
+      {
+        "name": "Series",
+        "value": "GIGABYTE"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Z690"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Model",
+        "value": "GIGABYTE GeForce RTX"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, DisplayPort"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1830.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/206757129455?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BnVucgZEe--ysrydvwcaYqpPUHZtjJwfob%2BomyX4jb7Zxx17yzffA9eJ8usm1Hjf9pIRTLvOdRDfv%2FgRaDgql7XZx7aM47oEPUYG89J2zWqFM4zNJWwquUDsJy4o0I5T3Hu9Het6MbKYZ%2BPGPSQA8ykmv7zqfhgvRIv%2BT2GmbxDKX8wvCP1mCNGZoBvNRq%2FhM%3D",
+    "itemCreationDate": "2026-12-09T05:49:27.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "gold coast",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3080",
+        "name": "RTX 3080",
+        "brand": "NVIDIA",
+        "vram": 10,
+        "perf": 48,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-11700KF",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-11700KF",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": null,
+        "brand": "Gigabyte",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "Z690",
+        "socket": "LGA1700",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "case": {
+        "value": "Corsair Crystal Series 680X RGB ATX High Airflow S",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|405891452378|0": {
+    "itemId": "v1|405891452378|0",
+    "title": "used gaming desktop pc",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 2600"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "MSI GeForce RTX 2060 Gaming Z 6GB"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/405891452378",
+    "itemCreationDate": "2025-05-23T13:44:39.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Barnsley",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2060",
+        "name": "RTX 2060",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 19,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR4",
+        "speed": 3200,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 700,
+        "rating": "Bronze",
+        "brand": "Kolink",
+        "budgetBrand": true,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B450",
+        "socket": "AM4",
+        "tier": 1,
+        "formFactor": null,
+        "wifi": false,
+        "model": "ASUS Prime B450 Plus Motherboard",
+        "name": "ASUS Prime B450 Plus Motherboard",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "stock",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|405839966882|0": {
+    "itemId": "v1|405839966882|0",
+    "title": "Dell G5 5000 Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Dell"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Model",
+        "value": "Dell G5"
+      },
+      {
+        "name": "Series",
+        "value": "Dell G"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/405839966882",
+    "itemCreationDate": "2025-05-06T02:31:12.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Surfers Paradise",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|356621409066|0": {
+    "itemId": "v1|356621409066|0",
+    "title": "Prebuilt Pc ram 16gb, i5, ASROCK Graphic Card",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "UMKLOGIX"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming|Graphic Design|Workstation"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/356621409066?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2B5R3lEX6UslMJB8%2FtJXTIY%2FCevkObJ84QsMbYm42G%2FwUVmaQwBmetBSHIOQMmNmMXKR4bhKnVwEUg7WHFnY2u3fQ6OUwaWC3iVT%2Fj5MqMwUq69qBWzc0X7%2Fe9Hgh2E8W0jFw0ieNr1EFDU8KVsXMi%2F5%2B%2BLWb6%2Bf7oMwM9AjYMh7sV%2FTxr8VkXNBid5UiUFBng%3D",
+    "itemCreationDate": "2025-03-01T03:44:43.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Jimboomba",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|405552591904|0": {
+    "itemId": "v1|405552591904|0",
+    "title": "Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "X570 Aorus Elite wifi"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 3600 6 core processor with wraith stealth cooler"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1.25 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 2070 SUPER"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/405552591904",
+    "itemCreationDate": "2025-02-16T10:36:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Barwon Heads",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2070 super",
+        "name": "RTX 2070 Super",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 27,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "motherboard": {
+        "chipset": "X570",
+        "socket": "AM4",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": true,
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "stock",
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|335807219259|0": {
+    "itemId": "v1|335807219259|0",
+    "title": "Custom Built Gaming Desktop PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/335807219259",
+    "itemCreationDate": "2025-02-10T23:52:46.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Lismore",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060",
+        "name": "RTX 3060",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 25,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR4",
+        "speed": 3200,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 800,
+        "rating": "Gold",
+        "brand": "MSI",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "mag",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "model": "Cooler Master MasterLiquid 360L CORE ARGB Liquid CPU Coo",
+        "name": "Cooler Master MasterLiquid 360L CORE ARGB Liquid CPU Coo",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 480,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "MSI MAG Vampiric 100..- Motherboard: Biostar B550M",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|365200889303|0": {
+    "itemId": "v1|365200889303|0",
+    "title": "Gaming Computer ",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "NVIDIA"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/365200889303?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FSy3FATjBia%2Bf7H2%2FtOcfeTIJkpsLM2%2BNt7gZatQSDEFTQIC3Ssev9oc90sFbREM42ROj9aX3kFniGbgG8LA9rieIDCjN7f8IRftZ2JB0wOaxgO7TU4F9mdquQACYEVnViDRoyO1gS9KUx82cEhmqu8F8sdFt9d8tQTAZKGSEWFW4anXdJVpRZ8rljSdW20SY%3D",
+    "itemCreationDate": "2024-10-28T07:02:53.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Nunawading",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1080 ti",
+        "name": "GTX 1080 Ti",
+        "brand": "NVIDIA",
+        "vram": 11,
+        "perf": 26,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 250,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|335384263234|0": {
+    "itemId": "v1|335384263234|0",
+    "title": "Rog 3060ti rtx custom computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "rog"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3060 Ti"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/335384263234",
+    "itemCreationDate": "2024-05-08T10:15:10.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Bradbury",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060 ti",
+        "name": "RTX 3060 Ti",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 33,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|296116851784|0": {
+    "itemId": "v1|296116851784|0",
+    "title": "Prebuilt Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/296116851784",
+    "itemCreationDate": "2023-12-19T10:01:59.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Gordon",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060",
+        "name": "RTX 3060",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 25,
+        "approximate": false,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "model": "Corsair liquid CPU Cooler AIO",
+        "name": "Corsair liquid CPU Cooler AIO",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|235278124165|0": {
+    "itemId": "v1|235278124165|0",
+    "title": "Cheap beast gaming computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i5 10th Gen."
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 2080 Ti"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.10 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "msi z490-a pro"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64 GB"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 3.0, HDMI, Micro-USB, Micro-HDMI, Mini-USB, USB 1.0/1.1, USB 2.0, USB 3.1, USB-C, VGA, DisplayPort, USB-A, USB 3.2"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10 Pro for Workstation"
+      },
+      {
+        "name": "Features",
+        "value": "Dust Shield, Liquid Cooling, Optical Drive, Optane Memory, Virtual Reality Ready"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/235278124165",
+    "itemCreationDate": "2023-10-31T22:22:19.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Sydney",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2080 ti",
+        "name": "RTX 2080 Ti",
+        "brand": "NVIDIA",
+        "vram": 11,
+        "perf": 36,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-10600KF",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-10600KF",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "specifics"
+      },
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|335002124308|0": {
+    "itemId": "v1|335002124308|0",
+    "title": "Gaming Pc",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1660 Ti"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.30 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS ROG Strix GA15"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter, Built-in Bluetooth Adapter"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/335002124308",
+    "itemCreationDate": "2023-08-24T18:57:43.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Toowoomba",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 ti",
+        "name": "GTX 1660 Ti",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|165977034456|0": {
+    "itemId": "v1|165977034456|0",
+    "title": "Predator Gaming Pc, 2060 Graphic Card.",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Predator"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 11th Gen."
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 2060"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/165977034456",
+    "itemCreationDate": "2023-03-11T03:33:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Minto",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2060",
+        "name": "RTX 2060",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 19,
+        "approximate": false,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|394045243048|0": {
+    "itemId": "v1|394045243048|0",
+    "title": "Gaming Desktop Computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/394045243048",
+    "itemCreationDate": "2022-04-25T08:49:18.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Blackburn",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i5-8400",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-8400",
+        "unknown": true,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": null,
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "rmx",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|234284383178|0": {
+    "itemId": "v1|234284383178|0",
+    "title": "AMD 1600X Gaming used desktop pc ",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "X370"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Model",
+        "value": "ASROCK GAMING X"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/234284383178",
+    "itemCreationDate": "2021-11-13T07:17:57.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Prahran",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 580",
+        "name": "RX 580",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 10,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "X370",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "case": {
+        "value": "Corsair 780T full tower case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|315029970212|0": {
+    "itemId": "v1|315029970212|0",
+    "title": "Desktop Pc 1660 Super GTX",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 3700X"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, DisplayPort, VGA"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10 Home"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "250 GB"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter, Built-in Bluetooth Adapter, RGB Lighting"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1660 SUPER"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/315029970212",
+    "itemCreationDate": "2023-12-14T04:21:31.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Armidale",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 super",
+        "name": "GTX 1660 Super",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|356685376789|0": {
+    "itemId": "v1|356685376789|0",
+    "title": "Artic Case Gaming Desktop PC| 16 DDR4 RAM 3600MHZ | 1660 GTX TI 6 GB | 1 TB SSD",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "RAM Size",
+        "value": "6 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3600 MHz"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI"
+      }
+    ],
+    "price": {
+      "value": "1050.69",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/356685376789?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FgDkhYO2wBoEJPHPrQw5c8vmDLGxdLjbjxFAwlP1NNdQzsMF9jaI45XZosBgOfdsW1MNTG%2FfPItzGlVDbfGIDbqh2NgMX8IMpDQOL9yfO6H1mvyx8YzADKivFX1IZFa%2BIaCJ3NDL8pG2q45ix9MmTez7bvcAd9Piq1wb6Hiy32thbfsDOr2cro732X9k4npj4%3D",
+    "itemCreationDate": "2025-03-19T03:58:40.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Bairnsdale",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 ti",
+        "name": "GTX 1660 Ti",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 6,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|295253502799|0": {
+    "itemId": "v1|295253502799|0",
+    "title": "Custom built gaming pc i7, NVIDIA GeForce graphics card, 16gb ram,1TB hard drive",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Brand",
+        "value": "NVIDIA"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 11th Gen."
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "1049.66",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/295253502799",
+    "itemCreationDate": "2022-10-04T06:07:38.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Brunswick West",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1060",
+        "name": "GTX 1060",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 10,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|840204684175|0": {
+    "itemId": "v1|840204684175|0",
+    "title": "Acer Predator 15.6\" Gaming Laptop i7 16GB 512GB RTX3060 Excellent Refurbished",
+    "condition": "Excellent - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Colour",
+        "value": "Abyss Black"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "FHD (1920 x 1080)"
+      },
+      {
+        "name": "Model",
+        "value": "PH315-54-75BJ (NH.QC2SA.006)"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Processor",
+        "value": "11th Gen Intel Core i7-11800H"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6-inch"
+      },
+      {
+        "name": "Series",
+        "value": "Predator Helios 300"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD"
+      }
+    ],
+    "price": {
+      "value": "1399.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/840204684175",
+    "itemCreationDate": "2026-12-09T04:04:05.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Auburn",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060",
+        "name": "RTX 3060",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 25,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-11800H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-11800H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|840201755521|0": {
+    "itemId": "v1|840201755521|0",
+    "title": "Acer Nitro V 15.6\" Gaming Laptop i7 16GB 512GB RTX2050 W11 Excellent Refurbished",
+    "condition": "Excellent - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "FHD (1920 x 1080)"
+      },
+      {
+        "name": "Model",
+        "value": "ANV15-51-75VW (NH.QNASA.002)"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Processor",
+        "value": "13th Gen Intel Core i7-13620H"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6-inch"
+      },
+      {
+        "name": "Series",
+        "value": "Nitro V 15"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD"
+      },
+      {
+        "name": "UPC",
+        "value": "4711121680458"
+      }
+    ],
+    "price": {
+      "value": "1419.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/840201755521",
+    "itemCreationDate": "2026-12-08T04:29:56.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Auburn",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13620H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13620H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|840201728666|0": {
+    "itemId": "v1|840201728666|0",
+    "title": "Acer Nitro 5 15.6\" Gaming Laptop i5 8GB 512GB RTX3060 W11H Excellent Refurbished",
+    "condition": "Excellent - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "Full HD (FHD 1920 x 1080)"
+      },
+      {
+        "name": "Model",
+        "value": "AN515-57 (NH.QEUSA.007)"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Processor",
+        "value": "11th Gen Intel Core i5-11400H"
+      },
+      {
+        "name": "RAM Size",
+        "value": "8GB DDR4 3200 MHz"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6-inch"
+      },
+      {
+        "name": "Series",
+        "value": "Nitro 5"
+      },
+      {
+        "name": "Storage Type",
+        "value": "M.2 PCIe NVMe SSD"
+      }
+    ],
+    "price": {
+      "value": "1149.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/840201728666",
+    "itemCreationDate": "2026-12-08T04:06:30.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Auburn",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060",
+        "name": "RTX 3060",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 25,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-11400H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-11400H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 8,
+        "type": "DDR4",
+        "speed": 3200,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|178273891243|0": {
+    "itemId": "v1|178273891243|0",
+    "title": "ASUS TUF Gaming A15 15.6\" Ryzen 7 16GB/512GB RTX 3050 Gaming Laptop Win11 Home B",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "SKU",
+        "value": "50017"
+      },
+      {
+        "name": "MPN",
+        "value": "FA506NCG-HN319W"
+      },
+      {
+        "name": "Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Battery",
+        "value": "48WHrs"
+      },
+      {
+        "name": "Bluetooth",
+        "value": "Bluetooth, Ver 5.3"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "CPU Generation",
+        "value": "AMD Ryzen 8000 Series"
+      },
+      {
+        "name": "Dedicated GPU",
+        "value": "Dedicated Graphics, RTX 3050 Laptop GPU"
+      },
+      {
+        "name": "Designed For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Display Output",
+        "value": "HDMI Out, USB-C Out"
+      },
+      {
+        "name": "Keyboard Backlight",
+        "value": "RGB Backlight"
+      },
+      {
+        "name": "LAN Speed",
+        "value": "1Gb, LAN"
+      },
+      {
+        "name": "Max. Resolution",
+        "value": "FHD"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Panel",
+        "value": "IPS"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "RAM Upgradability",
+        "value": "Upgradable"
+      },
+      {
+        "name": "Refresh Rate",
+        "value": "144Hz"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Storage Capacity",
+        "value": "512GB"
+      },
+      {
+        "name": "Storage Upgradability",
+        "value": "Upgradable"
+      },
+      {
+        "name": "USB-A Ports",
+        "value": "3"
+      },
+      {
+        "name": "USB-C Ports",
+        "value": "1"
+      },
+      {
+        "name": "VRAM Size",
+        "value": "4GB"
+      },
+      {
+        "name": "WiFi Standard",
+        "value": "Wi-Fi 6"
+      },
+      {
+        "name": "Wireless Radio",
+        "value": "No LTE"
+      },
+      {
+        "name": "Type",
+        "value": "Laptops"
+      },
+      {
+        "name": "Model",
+        "value": "FA506NCG-HN319W"
+      }
+    ],
+    "price": {
+      "value": "1399.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/178273891243",
+    "itemCreationDate": "2026-07-01T23:18:16.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Mount Gravatt",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 8000",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 8000",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|178271475192|0": {
+    "itemId": "v1|178271475192|0",
+    "title": "ASUS ROG Strix G16 16\" Ryzen 9 32GB/1TB RTX 5080 Gaming Laptop Win11 Home Black",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "SKU",
+        "value": "50002"
+      },
+      {
+        "name": "MPN",
+        "value": "G614PW-RV005W"
+      },
+      {
+        "name": "Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Battery",
+        "value": "90Whrs"
+      },
+      {
+        "name": "Bluetooth",
+        "value": "Bluetooth, Ver 5.4"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "CPU Generation",
+        "value": "AMD Ryzen 8000 Series"
+      },
+      {
+        "name": "Dedicated GPU",
+        "value": "Dedicated Graphics, RTX 5080 Laptop GPU"
+      },
+      {
+        "name": "Designed For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Display Output",
+        "value": "HDMI Out, USB-C Out"
+      },
+      {
+        "name": "Keyboard Backlight",
+        "value": "White LED"
+      },
+      {
+        "name": "LAN Speed",
+        "value": "1Gb, LAN"
+      },
+      {
+        "name": "Max. Resolution",
+        "value": "FHD+"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Panel",
+        "value": "IPS"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 9"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "RAM Upgradability",
+        "value": "RAM Upgradable Via Swap"
+      },
+      {
+        "name": "Refresh Rate",
+        "value": "165Hz"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Storage Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "Storage Upgradability",
+        "value": "Upgradable"
+      },
+      {
+        "name": "USB-A Ports",
+        "value": "2"
+      },
+      {
+        "name": "USB-C Ports",
+        "value": "2"
+      },
+      {
+        "name": "VRAM Size",
+        "value": "16GB"
+      },
+      {
+        "name": "WiFi Standard",
+        "value": "Wi-Fi 6E"
+      },
+      {
+        "name": "Wireless Radio",
+        "value": "No LTE"
+      },
+      {
+        "name": "Type",
+        "value": "Laptops"
+      },
+      {
+        "name": "Model",
+        "value": "G614PW-RV005W"
+      }
+    ],
+    "price": {
+      "value": "4799.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/178271475192",
+    "itemCreationDate": "2026-07-01T04:29:07.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Mount Gravatt",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 8000",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 8000",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|128241540493|0": {
+    "itemId": "v1|128241540493|0",
+    "title": "+++ ACER NITRO V15 Gaming Laptop, i7 2.40Ghz, GRTX4500, 16GB Ram, 1TB SDD +++",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "i7 13620H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "RTX 4050"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.40 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Series",
+        "value": "Nitro"
+      },
+      {
+        "name": "Model",
+        "value": "NITRO V15"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "10/100 LAN Card, Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, Wi-Fi"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1039.26",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128241540493",
+    "itemCreationDate": "2026-12-09T06:53:42.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Alice Springs",
+      "stateOrProvince": "NT",
+      "postalCode": "0***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13620H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13620H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|820309504152|0": {
+    "itemId": "v1|820309504152|0",
+    "title": "Alienware Gaming Notebook/Laptop White with Backlit Keyboard",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-10750H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "17.3 in"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 2080"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Alienware"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "Alienware M17 R3"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "1450.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/820309504152",
+    "itemCreationDate": "2026-11-03T05:30:41.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Glen Waverley",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2080",
+        "name": "RTX 2080",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 29,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-10750H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-10750H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|800189233441|0": {
+    "itemId": "v1|800189233441|0",
+    "title": "Gaming Laptop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "intel i7-13620H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.40 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "victus"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Webcam, Bluetooth, Wi-Fi"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1400.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/800189233441",
+    "itemCreationDate": "2026-06-16T09:50:15.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Guildford",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13620H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13620H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|235667077359|0": {
+    "itemId": "v1|235667077359|0",
+    "title": "aorus x3 v3 gaming laptop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 Extreme 5th Gen."
+      },
+      {
+        "name": "Screen Size",
+        "value": "13.9 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "nvidia gefore 970M"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.50 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "AORUS"
+      },
+      {
+        "name": "Series",
+        "value": "AORUS"
+      },
+      {
+        "name": "Type",
+        "value": "gaming laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2015"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "3200x1800"
+      },
+      {
+        "name": "Model",
+        "value": "x3 v3"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 7 Professional"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Webcam, Built-in Microphone, Multi-Touch Trackpad, Backlit Keyboard, Bluetooth, Wi-Fi"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1362.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/235667077359",
+    "itemCreationDate": "2024-07-25T05:34:45.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "South Lake",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|313460690568|0": {
+    "itemId": "v1|313460690568|0",
+    "title": "Gaming laptop i7 8th Dell",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Dell"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Model",
+        "value": "Dell G5 15"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.7 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 8th Gen."
+      }
+    ],
+    "price": {
+      "value": "1362.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/313460690568",
+    "itemCreationDate": "2021-03-19T07:56:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Wodonga",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|128083925745|0": {
+    "itemId": "v1|128083925745|0",
+    "title": "lenovo legion laptop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i9 12th Gen"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3070 Ti"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "166 MHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2022"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1600"
+      },
+      {
+        "name": "Model",
+        "value": "Legion Y9000P"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Wi-Fi, Bluetooth, 5G"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1362.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128083925745",
+    "itemCreationDate": "2026-09-17T08:09:11.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Burwood East",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3070 ti",
+        "name": "RTX 3070 Ti",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 42,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|227653399818|0": {
+    "itemId": "v1|227653399818|0",
+    "title": "Gigabyte Gaming A16 16\" 165Hz Laptop.",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel i7-1195G7"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "MPN",
+        "value": "CVHI3AU894SH"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA® GeForce RTX™ 5060 Laptop GPU 8GB GDDR7"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.90 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "GIGABYTE"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "3840 x 2160"
+      },
+      {
+        "name": "Model",
+        "value": "Gigabyte"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1321.10",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227653399818",
+    "itemCreationDate": "2026-12-09T01:46:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "AUCTION"
+    ],
+    "itemLocation": {
+      "city": "Camden South",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 5060 Laptop GPU",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": null,
+        "mobile": true,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13620H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13620H",
+        "unknown": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|364904843648|0": {
+    "itemId": "v1|364904843648|0",
+    "title": "Lenovo LOQ 15IRH8 Gaming Laptop",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i5 12th Gen."
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.24 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Grey"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "6 Months"
+      },
+      {
+        "name": "Model",
+        "value": "LOQ 15IRH8"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1299.34",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/364904843648",
+    "itemCreationDate": "2024-05-21T09:05:10.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Doncaster East",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-12450H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-12450H",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 8,
+        "type": "DDR5",
+        "speed": 4800,
+        "sticks": 1,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 6,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|147385123124|0": {
+    "itemId": "v1|147385123124|0",
+    "title": "Custom Gaming Laptop",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel i9-13900H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "17.3 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "NVIDIA RTX 4060 8GB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Casual Computing, Graphic Design, Workstation, Parts"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA RTX 4060 8GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.40 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "6 Months"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB-C, HDMI"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Bluetooth, Built-in Webcam, Wi-Fi"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      }
+    ],
+    "price": {
+      "value": "1258.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/147385123124",
+    "itemCreationDate": "2026-06-19T07:00:59.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Launceston",
+      "stateOrProvince": "TAS",
+      "postalCode": "7***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i9-13900H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i9-13900H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 6,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
       }
     },
     "factsVersion": 2,

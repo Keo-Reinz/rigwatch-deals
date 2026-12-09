@@ -5,6 +5,11 @@ on:
       queries:
         description: Search words, comma separated
         default: 3090 pc
+      mode:
+        description: trace (follow search words) or coverage (count what eBay holds)
+        type: choice
+        options: [trace, coverage]
+        default: trace
 permissions:
   contents: read
 jobs:
@@ -20,6 +25,8 @@ jobs:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
           QUERIES: ${{ inputs.queries }}
+          MODE: ${{ inputs.mode }}
         run: |
+          if [ "$MODE" = coverage ]; then node scripts/coverage-probe.mjs; exit; fi
           IFS=',' read -ra Q <<< "$QUERIES"
           node scripts/trace-search.mjs "${Q[@]}"

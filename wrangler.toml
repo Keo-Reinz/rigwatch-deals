@@ -1,0 +1,6 @@
+# Cloudflare Pages settings for `wrangler pages deploy`. This file is the source of truth for the project's
+# Functions settings. The click counter's Analytics Engine binding waits in docs/wrangler.analytics.toml until
+# Analytics Engine is enabled in the Cloudflare dashboard (see docs/click-counter.md).
+name = "rigwatch-deals"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"

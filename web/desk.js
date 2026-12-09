@@ -1,6 +1,7 @@
 // Deal desk behaviour. Everything stays in this browser (localStorage); no network calls except /desk.json.
 import { parseCommand } from './smart-search.js';
 import { breakdown, money, esc } from './desk-render.js';
+import { leaderboard, marketPulse } from './boards.js';
 import { compareIds, toggleCompare } from './compare-ui.js';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -125,10 +126,19 @@ function loadLowRated() {
     return loadDeals().then(() => { for (const d of list) { dealsById[d.id] = d; dealsBySlug[d.slug] = d; } });
   }).catch(() => { lr.loading = null; toast('Lower-rated listings could not load. Try again.'); });
 }
+// Section 3 boards follow the lower-rated switch: the same PCs the catalogue shows (new PCs with full specs).
+function refreshBoards() {
+  const lb = $('#lb'), mp = $('#mp'); if (!lb || !mp) return;
+  loadDeals().then(() => {
+    const list = Object.values(dealsById).filter(d => !d.sec && !d.rt && (!d.lr || (lr.on && +d.sellerPct >= lr.pct && +d.sellerCount >= lr.count)));
+    const top = lb.scrollTop; lb.innerHTML = leaderboard(list); lb.scrollTop = top;
+    const keep = $('.mp-scroll', mp)?.scrollTop || 0; mp.innerHTML = marketPulse(list); const sc = $('.mp-scroll', mp); if (sc) sc.scrollTop = keep;
+  }).catch(() => {});
+}
 function lrSet(on) {
   lr.on = on; lr.touched = true; state.limit = PAGE;
   $('#lrSwitch')?.setAttribute('aria-checked', String(on)); const panel = $('#lrPanel'); if (panel) panel.hidden = !on;
-  if (on) loadLowRated().then(() => { apply(false); reveal(); }); else apply(false);
+  if (on) loadLowRated().then(() => { apply(false); reveal(); refreshBoards(); }); else { apply(false); refreshBoards(); }
 }
 const catalogNow = () => catalogs[state.sec] || catalogs.full;
 const gpuSel = { brand: '', series: '', model: '' };
@@ -290,7 +300,7 @@ if (isHome) {
   const lrDialog = $('#lrDialog');
   $('#lrSwitch')?.addEventListener('click', () => { if (lr.on) lrSet(false); else if (lrDialog?.showModal) lrDialog.showModal(); else if (confirm('Show PCs from lower-rated sellers? Scams are more common among them. Pay only through eBay checkout.')) lrSet(true); });
   lrDialog?.addEventListener('click', e => { if (e.target.closest('[data-lr-cancel]')) lrDialog.close(); else if (e.target.closest('[data-lr-confirm]')) { lrDialog.close(); lrSet(true); } });
-  const lrSlide = () => { lr.pct = LR_PCT[+$('#lrPct').value] ?? 90; lr.count = LR_COUNT[+$('#lrCount').value] ?? 5; set('rw-lowrated', { pct: lr.pct, count: lr.count }); state.limit = PAGE; apply(false); };
+  const lrSlide = () => { lr.pct = LR_PCT[+$('#lrPct').value] ?? 90; lr.count = LR_COUNT[+$('#lrCount').value] ?? 5; set('rw-lowrated', { pct: lr.pct, count: lr.count }); state.limit = PAGE; apply(false); if (lr.on) refreshBoards(); };
   $('#lrPct')?.addEventListener('input', lrSlide); $('#lrCount')?.addEventListener('input', lrSlide);
   $('#secTabs')?.addEventListener('click', e => { const b = e.target.closest('[data-sec-tab]'); if (!b || b.dataset.secTab === state.sec) return; state.sec = b.dataset.secTab; state.limit = PAGE; if (state.sort !== 'nearest') state.sort = scored() ? 'score' : 'price'; if ($('#sort')) $('#sort').value = state.sort; nearby.state = 'all'; state.gpus = gpuSel.brand ? gpuNames() : []; renderPicker(); apply(); });
   query?.addEventListener('input', () => { state.q = query.value; if (query2) query2.value = query.value; state.limit = PAGE; apply(); });

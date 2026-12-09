@@ -83,7 +83,7 @@ await write('site.css', css);
 for (const asset of ['favicon.png','apple-touch-icon.png']) await fs.copyFile(path.join(root,'web/assets',asset),path.join(output,asset));
 await fs.mkdir(path.join(output,'assets'),{recursive:true}); await fs.copyFile(path.join(root,'web/assets/logo.svg'),path.join(output,'assets/logo.svg'));
 for (const asset of ['no-photo-desktop.webp','no-photo-desktop-sm.webp','no-photo-laptop.webp','no-photo-laptop-sm.webp']) await fs.copyFile(path.join(root,'web/assets',asset),path.join(output,'assets',asset));
-for (const asset of ['site.js','clicks.js','desk.js','history-page.js','history-render.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','bg-shader.js','shortlist.js','au-map.js','map-page.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
+for (const asset of ['site.js','clicks.js','boards.js','desk.js','history-page.js','history-render.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','bg-shader.js','shortlist.js','au-map.js','map-page.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
 await fs.cp(path.join(root, 'web/vendor'), path.join(output, 'vendor'), { recursive: true });
 await fs.cp(path.join(root, 'src/analysis'), path.join(output, 'analysis'), { recursive: true, filter: async source => (await fs.stat(source)).isDirectory() || source.endsWith('.mjs') });
 // compact-deal.mjs (used by the listing check in the browser) imports ../locate.mjs.

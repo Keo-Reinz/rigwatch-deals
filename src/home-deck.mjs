@@ -1,6 +1,7 @@
 import { topHeader } from './shell.mjs';
 import { esc, money, icon, gpuColour, dealHref, photo, condBadge, diyLine } from '../web/desk-render.js';
 import { GPUS } from './analysis/parts-data.mjs';
+import { leaderboard, marketPulse } from '../web/boards.js';
 
 const REL = 'sponsored nofollow noopener';
 const PARTS = [
@@ -111,40 +112,6 @@ export function card(d, index, maxVpk) {
 function meter(value, colour) {
   const count = Math.max(0, Math.min(5, Math.ceil((+value || 0) / 20)));
   return `<span class="meter" style="--c:${colour}" aria-label="${count} of 5">${[0, 1, 2, 3, 4].map(i => `<i class="${i < count ? 'on' : ''}"></i>`).join('')}</span>`;
-}
-
-function leaderboard(deals) {
-  const list = deals.filter(d => score(d) >= 75 && d.vpk).sort((a, b) => b.vpk - a.vpk).slice(0, 8);
-  const max = list[0]?.vpk || 1;
-  return list.map((d, i) => `<div class="lb-row" data-open="${esc(d.slug)}" style="--c:${gpuColour(d.g)}">
-    <span class="lb-rank">${String(i + 1).padStart(2, '0')}</span>
-    <span class="lb-ph">${d.img && (String(d.img).startsWith('https://i.ebayimg.com/') || (d.rt && String(d.img).startsWith('https://'))) ? `<img src="${esc(d.img)}" alt="${esc(d.t)}" width="46" height="38" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : `<img src="/assets/no-photo-${d.sec === 'laptop' ? 'laptop' : 'desktop'}-sm.webp" alt="" width="46" height="38" loading="lazy" decoding="async">`}</span>
-    <div class="lb-t"><p>${esc(d.t)}</p><div class="lb-bar"><i style="--w:${(d.vpk / max * 100).toFixed(1)}%;--dl:${(i * .08).toFixed(2)}s"></i></div></div>
-    <div class="lb-v"><b>${(+d.vpk).toFixed(1)}</b><span>${money(d.p)} · <span class="gpu-tag" style="--c:${gpuColour(d.g)}">${esc(d.g.replace(/^RTX /, ''))}</span></span></div>
-  </div>`).join('');
-}
-
-function marketPulse(deals) {
-  const all = new Map();
-  for (const d of deals) { if (!all.has(d.g)) all.set(d.g, []); all.get(d.g).push(d); }
-  const q = (ps, p) => ps[Math.min(ps.length - 1, Math.max(0, Math.round((ps.length - 1) * p)))];
-  // Most-listed graphics cards, shown cheapest first. The bar covers the middle 80% of prices so one odd listing can't stretch it.
-  const groups = [...all.entries()].filter(([, xs]) => xs.length >= 3).map(([g, xs]) => {
-    const ps = xs.map(d => d.p).sort((x, y) => x - y);
-    return { g, lo: ps[0], p10: q(ps, .1), p90: q(ps, .9), med: median(ps), n: ps.length, c: gpuColour(g) };
-  }).sort((x, y) => y.n - x.n).slice(0, 8).sort((x, y) => x.med - y.med);
-  if (!groups.length) return '<p class="sub">Not enough listings in each graphics card group to show a range.</p>';
-  const step = 500;
-  const lo = Math.floor(Math.min(...groups.map(g => g.lo)) / step) * step;
-  const hi = Math.ceil(Math.max(...groups.map(g => g.p90)) / step) * step;
-  const pos = v => hi === lo ? 50 : Math.min(100, Math.max(0, (v - lo) / (hi - lo) * 100));
-  const ticks = [0, 1, 2, 3, 4].map(i => lo + (hi - lo) * i / 4);
-  const k = v => v >= 1000 ? `$${(v / 1000).toFixed(v % 1000 ? 1 : 0)}k` : money(v);
-  return groups.map(g => `<div class="mp-row" style="--c:${g.c}">
-    <span class="gpu-tag" style="--c:${g.c}">${esc(g.g)}</span>
-    <div class="mp-track" title="${esc(g.g)}: most PCs ${money(g.p10)} to ${money(g.p90)}, typical ${money(g.med)}"><span class="mp-range" style="left:${pos(g.p10).toFixed(2)}%;width:${Math.max(1.5, pos(g.p90) - pos(g.p10)).toFixed(2)}%"></span><span class="mp-med" style="left:${pos(g.med).toFixed(2)}%"></span><span class="mp-low" style="left:${pos(g.lo).toFixed(2)}%"></span></div>
-    <div class="mp-v"><b>${money(g.lo)}</b>${g.n} PCs · typical ${k(g.med)}</div>
-  </div>`).join('') + `<div class="mp-row mp-axis" aria-hidden="true"><span></span><div class="mp-ticks">${ticks.map(t => `<span style="left:${pos(t)}%">${k(t)}</span>`).join('')}</div><span></span></div>`;
 }
 
 function dialMarkup(d) {
@@ -383,7 +350,7 @@ ${topHeader({ refreshedAt: summary.refreshedAt, ticker, home: true })}
   <div class="more-row" id="moreRow"><button type="button" class="btn" data-more>Show more PCs</button><div class="more-bar"><i></i></div><small>${Math.min(PAGE, ordered.length)} of ${ordered.length} shown</small></div>
 </section>
 <section id="board" class="wrap sec"><div class="sec-head"><div><div class="kicker reveal">03 <em>/ Speed for the money</em></div><h2 class="h2 reveal">Most frames <span class="dim">per dollar.</span></h2><p class="sub reveal">Our speed estimate for each PC, divided by its price. Then what every graphics card is going for today.</p></div></div>
-  <div class="board-grid"><div class="panel reveal" id="lbPanel"><div class="panel-h"><b>Value leaderboard</b><span>speed per $1,000</span></div><div id="lb">${lead}</div></div>
+  <div class="board-grid"><div class="panel reveal" id="lbPanel"><div class="panel-h"><b>Value leaderboard</b><span>speed per $1,000</span></div><div id="lb" class="board-scroll" data-lenis-prevent tabindex="0" aria-label="Value leaderboard, top 20">${lead}</div></div>
     <div class="panel reveal" id="mpPanel"><div class="panel-h"><b>Market pulse</b><span>price range by graphics card</span></div><div id="mp">${pulse}</div><div class="mp-key"><span><i style="width:18px;height:6px;border-radius:4px;background:rgba(148,178,210,.3)"></i>where most PCs sit</span><span><i style="width:2px;height:12px;background:#edf3f8"></i>typical</span><span><i style="width:9px;height:9px;border-radius:50%;background:var(--accent)"></i>cheapest</span></div></div>
   </div>
 </section>

@@ -51,3 +51,14 @@ test('low budgets point to used PCs when few new ones exist', () => {
   assert.match(lines.join(' '), /Best used PC under \$1,000/);
   assert.match(lines.join(' '), /most good-value PCs are used/);
 });
+
+test('section 3 boards: every card in release order and up to 20 ranked PCs', async () => {
+  const { marketPulse, leaderboard, GPU_RELEASES } = await import('../web/boards.js');
+  const pcs = Array.from({ length: 30 }, (_, n) => ({ id: 'p' + n, slug: 'p' + n, t: 'PC ' + n, g: n % 2 ? 'RTX 5060' : 'RTX 3060', p: 1500 + n * 10, sc: 80, vpk: 30 - n / 2 }));
+  const html = marketPulse(pcs), tags = [...html.matchAll(/gpu-tag[^>]*>([^<]+)</g)].map(m => m[1]);
+  assert.deepEqual(tags, GPU_RELEASES.map(([g]) => g));
+  assert.ok(tags.indexOf('RTX 5060') < tags.indexOf('RTX 3060'));
+  assert.match(html, /RTX 4090<\/span>\s*<div class="mp-track"[^>]*><\/div>\s*<div class="mp-v"><b>–<\/b>no listings/);
+  assert.equal((leaderboard(pcs).match(/class="lb-row/g) || []).length, 20);
+  assert.match(leaderboard([{ ...pcs[0], lr: 1 }]), /is-lowrated[\s\S]*Lower-rated/);
+});

@@ -633758,6 +633758,739 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-09"
   },
+  "v1|306791983386|0": {
+    "itemId": "v1|306791983386|0",
+    "title": "Lenovo ThinkPad T1g Gen 8 Ultra 9 285H 16in Touch 3.2K 64GB RAM 1TB RTX 5070 8GB",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Features",
+        "value": "Touchscreen"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Notebook"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX™ 5070 8GB"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "21TD0018AU"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64GB+"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "3200x2000"
+      },
+      {
+        "name": "Model",
+        "value": "ThinkPad T1g Gen 8"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 9 285H"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.4GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16in"
+      },
+      {
+        "name": "Series",
+        "value": "ThinkPad"
+      },
+      {
+        "name": "UPC",
+        "value": "199273182565"
+      }
+    ],
+    "price": {
+      "value": "8581.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/306791983386?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9qiuGKLAZVfa%2BmF3QIIaieqOp%2BxR%2FUhQKGtXTGPJihlnE5f5WpRpJURDUJFtDTeh%2FZDhGQPOuFnm6OvuhTVSg06o9f8mEzL9NtsARgUYN4agPdlHv0aGC7xikINE%2FCcR3rwFrl1tHPCLqt8EcJ9xeMvzYsBIqoUofkmmsEVG15yx6%2FR3OTTmr1lgY%2BQ%2Bm6VaY%3D",
+    "itemCreationDate": "2026-02-26T17:47:19.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 285H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 285H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|205761213575|0": {
+    "itemId": "v1|205761213575|0",
+    "title": "Custom AMDRyzen 5",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS ROG"
+      }
+    ],
+    "price": {
+      "value": "1570.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/205761213575",
+    "itemCreationDate": "2025-10-03T04:12:56.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Doonside",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3080 ti",
+        "name": "RTX 3080 Ti",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 53,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR4",
+        "speed": 1330,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "case": {
+        "value": "Antec case Windows 11 preinstaled",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|256354944650|0": {
+    "itemId": "v1|256354944650|0",
+    "title": "BNB PC Racing  Simulator  AM4 Watercooled Ryzen 7, top of the range Gaming PC",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AM4 Ryzen 7"
+      },
+      {
+        "name": "Screen Size",
+        "value": "CPU Only"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "CCS_CBPCGM1"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3080"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.8 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom, Whitebox"
+      },
+      {
+        "name": "Series",
+        "value": "Custom Built"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "AM4"
+      },
+      {
+        "name": "Release Year",
+        "value": "2021"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS ROG"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, Micro-USB, USB 3.0, USB 3.1, USB-C, VGA"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Dust Shield, Liquid Cooling"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "3 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "9840.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/256354944650?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9gkztW4CKX7oOs1KmNbBNJsPuizyDOQJK4wnZrNWV28mCdSFowThyci%2FlHa0zFHmIjTKUH0My6elv9LhlZhamHAQMSbK%2BkNwYW3XjaAm8fscFeRIkRW%2ByC%2FhsF%2FQEjvkhqvrc1K6IaQyNdSbpXI7RG2Q8DZK8FSEWkgF%2FDXPf37tVaJDKee1D3bAk7Ty5IIMo%3D",
+    "itemCreationDate": "2023-12-26T01:54:24.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Mitchell Park",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3080",
+        "name": "RTX 3080",
+        "brand": "NVIDIA",
+        "vram": 10,
+        "perf": 48,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 7 5800x",
+        "name": "Ryzen 7 5800X",
+        "refName": "Ryzen 7 5800X",
+        "brand": "AMD",
+        "perf": 59,
+        "cores": 8,
+        "socket": "AM4",
+        "tdp": 105,
+        "approximate": false,
+        "label": "Ryzen 7 5800X",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 1200,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "X570",
+        "socket": "AM4",
+        "tier": 3,
+        "formFactor": "ATX",
+        "wifi": false,
+        "model": "Asrock AM4 ATX X570 TAICHI DDR4 Motherboard",
+        "name": "Asrock AM4 ATX X570 TAICHI DDR4 Motherboard",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|257096260062|0": {
+    "itemId": "v1|257096260062|0",
+    "title": "Custom Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "15210.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257096260062",
+    "itemCreationDate": "2025-09-06T14:24:12.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Redbank Plains",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4090",
+        "name": "RTX 4090",
+        "brand": "NVIDIA",
+        "vram": 24,
+        "perf": 100,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": "ryzen 9 7950x3d",
+        "name": "Ryzen 9 7950X3D",
+        "refName": "Ryzen 9 7950X3D",
+        "brand": "AMD",
+        "perf": 89,
+        "cores": 16,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 9 7950X3D",
+        "source": "description"
+      },
+      "psu": {
+        "watts": 1300,
+        "rating": "Titanium",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "dark power",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "X670E",
+        "socket": "AM5",
+        "tier": 3,
+        "formFactor": "ATX",
+        "wifi": true,
+        "model": "MSI MPG X670E Carbon WiFi AM5 ATX Desktop Motherboar",
+        "name": "MSI MPG X670E Carbon WiFi AM5 ATX Desktop Motherboar",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 4000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 8000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|373652296555|0": {
+    "itemId": "v1|373652296555|0",
+    "title": "Gaming computer BUILT TO YOUR NEEDS",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Custom, Whitebox"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "13666.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/373652296555",
+    "itemCreationDate": "2021-07-17T06:32:20.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Altona North",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|198673214862|0": {
+    "itemId": "v1|198673214862|0",
+    "title": "AMD PC Gamer Desktop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Size Type",
+        "value": "Regular"
+      }
+    ],
+    "price": {
+      "value": "769.61",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198673214862",
+    "itemCreationDate": "2026-09-28T14:28:09.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sylvania Waters",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|198856326564|0": {
+    "itemId": "v1|198856326564|0",
+    "title": "(SELLING FAST) 4070 Super 12GB 7800X3D 6400MHZ DDR5 32GB RAM 3TB SAMSUNG SSD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "7800X3D"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Graphic Design, Casual Computing, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4070 SUPER"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.20 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "NZXT"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "Custom"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "3TB"
+      },
+      {
+        "name": "Features",
+        "value": "Dust Shield, RGB Lighting, Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "4499.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198856326564",
+    "itemCreationDate": "2026-12-09T12:48:37.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Brighton",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4070 super",
+        "name": "RTX 4070 Super",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 58,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 7 7800x3d",
+        "name": "Ryzen 7 7800X3D",
+        "refName": "Ryzen 7 7800X3D",
+        "brand": "AMD",
+        "perf": 88,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 7800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 12,
+        "type": "DDR5",
+        "speed": 6400,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": null,
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "rme",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": true,
+        "model": "MSI B650 Gaming Plus Wifi 300AUD",
+        "name": "MSI B650 Gaming Plus Wifi 300AUD",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "model": "Deepcool 720LT 360mm AIO white 200AUD",
+        "name": "Deepcool 720LT 360mm AIO white 200AUD",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 3000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
   "__groups": {
     "227598870364": {
       "items": [

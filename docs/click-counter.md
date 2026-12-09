@@ -6,7 +6,7 @@ The owner agreed to count presses of "go to the seller" links, with nothing stor
   `{p: page kind, i: eBay item number, h: seller host}` to `/api/click` with `navigator.sendBeacon`. The link itself
   is untouched, so the affiliate link and eBay's own tracking work as before.
 - `functions/api/click.js` cleans those three values and writes one data point to Workers Analytics Engine
-  (binding `CLICKS`, dataset `rigwatch_clicks`, set in `wrangler.toml`). It stores no IP address, cookie or user
+  (binding `CLICKS`, dataset `rigwatch_clicks`). **Not active yet:** Cloudflare refuses the binding until the owner enables Analytics Engine in the dashboard; then move `docs/wrangler.analytics.toml` to the repo root as `wrangler.toml`. It stores no IP address, cookie or user
   agent. Without the binding it does nothing. Analytics Engine keeps data for about three months.
 - `scripts/click-report.mjs` and `.github/workflows/clicks.yml` (weekly, or run by hand) print totals by day, page
   kind and item. They need the Cloudflare token to have **Account Analytics: Read** (owner step in OWNER-TODO).

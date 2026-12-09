@@ -1,4 +1,4 @@
-# Cloudflare Pages settings for `wrangler pages deploy`. The only binding is the anonymous click counter
+# Move this file back to the repo root as wrangler.toml once Workers Analytics Engine is enabled in the Cloudflare dashboard (deploys fail before that). The only binding is the anonymous click counter
 # (functions/api/click.js), which writes to Workers Analytics Engine. See docs/click-counter.md.
 name = "rigwatch-deals"
 pages_build_output_dir = "dist"

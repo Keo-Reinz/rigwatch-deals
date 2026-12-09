@@ -5,21 +5,6 @@
   "categoryId": "179",
   "maxCallsPerRun": 98,
   "maxDetailCallsPerRun": 34,
-  "queries": [
-    "gaming pc",
-    "gaming desktop",
-    "gaming computer",
-    "rtx",
-    "radeon",
-    "gtx",
-    "geforce"
-  ],
-  "usedQueries": [
-    "gaming",
-    "rtx",
-    "gtx",
-    "radeon"
-  ],
   "laptopCategoryId": "177",
   "laptopQueries": [
     "gaming",
@@ -30,19 +15,5 @@
   "laptopUsedQueries": [
     "gaming",
     "rtx"
-  ],
-  "moreQueries": [
-    "rx",
-    "arc",
-    "custom pc",
-    "prebuilt",
-    "pc build",
-    "esports pc",
-    "streaming pc"
-  ],
-  "moreUsedQueries": [
-    "rx",
-    "custom pc",
-    "geforce"
   ]
 }

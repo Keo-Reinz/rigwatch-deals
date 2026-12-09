@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import { normaliseItems } from '../src/normalise.mjs';
+import { normaliseItems, normaliseItem } from '../src/normalise.mjs';
 import { gpuVerdict, cityLists, underAdvice, nearCity, CITY_MIN } from '../src/collection-pages.mjs';
 
 const fixture = JSON.parse(await fs.readFile('fixtures/ebay-search.json', 'utf8'));
@@ -61,4 +61,15 @@ test('section 3 boards: every card in release order and up to 20 ranked PCs', as
   assert.match(html, /RTX 4090<\/span>\s*<div class="mp-track"[^>]*><\/div>\s*<div class="mp-v"><b>–<\/b>no listings/);
   assert.equal((leaderboard(pcs).match(/class="lb-row/g) || []).length, 20);
   assert.match(leaderboard([{ ...pcs[0], lr: 1 }]), /is-lowrated[\s\S]*Lower-rated/);
+});
+
+test('whole-category sweep keeps gaming PCs at any price and leaves office PCs out', () => {
+  const now = new Date('2026-12-10T00:00:00Z');
+  const base = { itemId: 'v1|1|0', price: { value: '18500', currency: 'AUD' }, condition: 'Used', conditionId: '3000', seller: { username: 'x', feedbackPercentage: '100', feedbackScore: 102 }, itemLocation: { country: 'AU', city: 'Cairns', stateOrProvince: 'QLD' }, _rigwatchCategory: 'desktop', _wide: true };
+  const top = normaliseItem({ ...base, title: 'High end Custom Built gaming PC 96gb ram, astral 5090 OC Ryzen7 9850X3D' }, now);
+  assert.deepEqual(top.excludeReasons, []);
+  const office = normaliseItem({ ...base, itemId: 'v1|2|0', price: { value: '450', currency: 'AUD' }, title: 'HP ProDesk 600 G6 Intel i5-10500 16GB 512GB SSD Windows 11' }, now);
+  assert.ok(office.excludeReasons.includes('not a gaming PC'));
+  const office2 = normaliseItem({ ...base, itemId: 'v1|3|0', _wide: undefined, price: { value: '450', currency: 'AUD' }, title: 'HP ProDesk 600 G6 Intel i5-10500 16GB 512GB SSD Windows 11' }, now);
+  assert.ok(!office2.excludeReasons.includes('not a gaming PC'));
 });

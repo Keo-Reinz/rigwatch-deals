@@ -137,7 +137,10 @@ export function normaliseItem(item, now = new Date()) {
   // Network storage boxes and retro machines (Windows 98/XP era) aren't gaming PCs; nor are AMD A-series or FX chips.
   if (/\bNAS\b|\b\d-Bay\b|\bretro\s+gaming\b|\bwindows\s*(?:9[58]|xp|me)\b/i.test(title)) reasons.push('excluded title');
   if (/\bA(?:4|6|8|10|12)[\s-]\d{4}[A-Z]?\b|\bFX[\s-]?\d{4}\b/i.test(title)) reasons.push('old CPU');
-  if (amount(item) < (preOwned ? 300 : 400) || amount(item) > 8000) reasons.push('outside price range');
+  if (amount(item) < (preOwned ? 300 : 400) || amount(item) > 40000) reasons.push('outside price range');
+  // Listings found only by the whole-category sweep: keep the ones that look like gaming PCs (a graphics card, or a
+  // gaming word in the title or item specifics) and leave office and business desktops out.
+  if (item._wide && !isLaptop && !gpu && !WIDE_GAMING.test(details)) reasons.push('not a gaming PC');
   if (oldCpu) reasons.push('old CPU');
   // Seller rule: 98% positive feedback from at least 20 ratings. "Established seller" is kept for 100+ ratings.
   if (!store && !(percentage >= 98 && feedbackCount >= 20)) reasons.push('seller below threshold');
@@ -157,6 +160,8 @@ export function normaliseItem(item, now = new Date()) {
     drops: false, score: 0
   };
 }
+
+const WIDE_GAMING = /\b(?:gaming|gamer|rtx|gtx|geforce|radeon\s*rx|rx\s*-?\d{3,4}|arc\s*[ab]\d{3}|custom(?:\s*built)?|prebuilt|pc\s*build|esports|streaming|x3d|rgb)\b/i;
 
 export function normaliseItems(items, now) {
   // Drop exact repeats: the same listing, or the same title at the same price listed several times.

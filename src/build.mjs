@@ -13,6 +13,8 @@ import { historyEvents, historyPage } from './history-page.mjs';
 import { setTopBar, BUILD } from './shell.mjs';
 import { scoreRetail } from './refresh-retail.mjs';
 import { ticker as tickerMarkup } from './desk-page.mjs';
+import { money } from '../web/desk-render.js';
+import { UNDER, MIN_LISTINGS, underSlug, cityLists, usedSection, browseLinks, underIntro, underAdvice, cityIntro, cityAdvice, gpuVerdict, adviceHtml, cityHub } from './collection-pages.mjs';
 import { page, homePage, gpuPage, budgetPage, calculators, aboutPage, privacyPage, notFoundPage, dealCard, dealSlug, esc } from './render.mjs';
 import { buildGamePages, gamePageUrls, gamesHub } from './game-pages.mjs';
 import { aiModelsPage, AI_PAGE_URL } from './ai-pages.mjs';
@@ -107,12 +109,33 @@ if (lowRated.length) { await write('desk-lowrated.json', JSON.stringify(lowRated
 await write('index.html', comingSoon
   ? page('Australian gaming PC deals', '<h1>Australian gaming PC deals</h1><p>Live deals from Australian stores on eBay are being switched on. Check back soon.</p><p>In the meantime, try the <a href="/calculators/psu/">PSU wattage estimator</a> or the <a href="/calculators/monitor/">monitor pixel density calculator</a>.</p>', siteConfig.siteUrl, '/')
   : homeDesk(deals, summary, siteConfig.siteUrl, [...used, ...extras]));
-for (const gpu of tiers) { const slug = encodeURIComponent(gpu.toLowerCase().replaceAll(' ', '-')); await write(`gpu/${slug}/index.html`, listDesk({ title: `Best ${gpu} gaming PC deals in Australia (${month})`, heading: `Best ${gpu} gaming PCs in Australia`, label: `${gpu} gaming PC`, intro: `Every new ${gpu} prebuilt from Australian stores on eBay, scored on gaming performance per dollar and checked every 30 minutes.`, list: deals.filter(d => d.g === gpu), deals, summary, base: siteConfig.siteUrl, path: `/gpu/${slug}/` })); }
+for (const gpu of tiers) { const slug = encodeURIComponent(gpu.toLowerCase().replaceAll(' ', '-')); const verdict = gpuVerdict(gpu, deals, used); await write(`gpu/${slug}/index.html`, listDesk({ top: verdict?.html || '', extraFaq: verdict?.faq || [], title: `Best ${gpu} gaming PC deals in Australia (${month})`, heading: `Best ${gpu} gaming PCs in Australia`, label: `${gpu} gaming PC`, intro: `Every new ${gpu} prebuilt from Australian stores on eBay, scored on gaming performance per dollar and checked every 30 minutes.`, list: deals.filter(d => d.g === gpu), deals, summary, base: siteConfig.siteUrl, path: `/gpu/${slug}/` })); }
 const gamePages = buildGamePages({ deals, summary, base: siteConfig.siteUrl });
 await write('games/index.html', gamesHub({ deals, summary, base: siteConfig.siteUrl }));
 for (const gamePage of gamePages) await write(gamePage.file, gamePage.html);
 await write('pcs-for-ai-models/index.html', aiModelsPage({ deals, summary, base: siteConfig.siteUrl }));
 if (!comingSoon) for (const [slug, label, low, high] of bands) { const phrase = label.startsWith('Under') ? label.toLowerCase().replace('under', 'under') : label.endsWith('+') ? `over ${label.slice(0, -1)}` : `from ${label.replace('–', ' to ')}`; await write(`budget/${slug}/index.html`, listDesk({ title: `Best gaming PC ${phrase} in Australia (${month})`, heading: `Best gaming PCs ${phrase}`, label: `gaming PC ${phrase}`, intro: `New prebuilt gaming PCs ${phrase} from Australian stores on eBay, best value first, checked every 30 minutes.`, list: deals.filter(d => d.p >= low && d.p < high), deals, summary, base: siteConfig.siteUrl, path: `/budget/${slug}/` })); }
+// "Under $X" budget pages and city pages. Each exists only with enough live listings (see collection-pages.mjs).
+const underPages = comingSoon ? [] : UNDER.filter(max => deals.filter(d => d.p < max).length + used.filter(d => d.p < max).length >= MIN_LISTINGS);
+const cities = comingSoon ? [] : cityLists(deals, used);
+for (const max of underPages) {
+  const fresh = deals.filter(d => d.p < max), usedHere = used.filter(d => d.p < max), path = `/budget/${underSlug(max)}/`, label = `under ${money(max)}`;
+  const lines = underAdvice(max, fresh, usedHere);
+  await write(`budget/${underSlug(max)}/index.html`, listDesk({ title: `Best gaming PC ${label} in Australia (${month})`, heading: `Best gaming PCs ${label}`, label: `gaming PC ${label}`,
+    intro: underIntro(max, fresh, usedHere), list: fresh, deals, summary, base: siteConfig.siteUrl, path, noGuide: true,
+    countLabel: `${fresh.length} new · ${usedHere.length} used`, top: adviceHtml(`Gaming PCs ${label}: what to expect`, lines),
+    extraFaq: [[`Can you get a good gaming PC ${label} in Australia?`, lines.join(' ')]],
+    after: usedSection(usedHere, `Used and refurbished PCs ${label}`, 'Scored only against other used PCs, so these scores are not comparable with new PCs.') + browseLinks({ under: underPages, cities, current: path }) }));
+}
+for (const c of cities) {
+  const path = `/city/${c.slug}/`, place = c.name.replace(/^the /, ''), lines = cityAdvice(c);
+  await write(`city/${c.slug}/index.html`, listDesk({ title: `Gaming PCs for sale in ${place} (${month})`, heading: `Gaming PCs near ${place}`, label: `gaming PC near ${place}`,
+    intro: cityIntro(c), list: c.fresh, deals, summary, base: siteConfig.siteUrl, path, noGuide: true,
+    countLabel: `${c.fresh.length} new · ${c.used.length} used · within 50 km`, top: adviceHtml(`Buying a gaming PC in ${place}`, lines),
+    extraFaq: [[`Where can I buy a gaming PC in ${place}?`, lines.join(' ')]],
+    after: usedSection(c.used, `Used and refurbished PCs near ${place}`, 'Scored only against other used PCs. Used PCs are good for local pickup, so you can see the PC running first.') + browseLinks({ under: underPages, cities, current: path }) }));
+}
+if (cities.length) await write('city/index.html', page('Gaming PCs by city', cityHub(cities), siteConfig.siteUrl, '/city/', 'Gaming PCs from Australian eBay sellers near Sydney, Melbourne, Brisbane and other cities, updated every 30 minutes.'));
 if (!comingSoon) {
   const laptopChips = [...new Set(laptops.map(d => d.g))];
   await write('laptops/index.html', listDesk({ title: 'Gaming laptop deals in Australia', heading: 'Gaming laptops', label: 'gaming laptop', intro: 'Gaming laptops scored on performance per dollar and compared only with laptops using the same graphics chip.', list: laptops, deals: laptops, summary, base: siteConfig.siteUrl, path: '/laptops/' }));
@@ -157,7 +180,7 @@ if (!comingSoon) {
   await write('history-events.json', JSON.stringify({ events, live: liveUsed }));
 }
 await write('404.html', notFoundPage(siteConfig.siteUrl));
-const urls = ['/', ...(comingSoon ? [] : ['/boxing-day/','/cheaper-than-building/']), '/calculators/', '/calculators/psu/', '/calculators/monitor/', '/about/', '/privacy/','/guide/','/history/','/watchlist/','/compare/','/check/', ...(comingSoon ? [] : ['/map/']), ...(retail.length ? ['/retailers/'] : []), ...tiers.map(t => `/gpu/${encodeURIComponent(t.toLowerCase().replaceAll(' ', '-'))}/`), ...gamePageUrls(gamePages), AI_PAGE_URL, ...(comingSoon ? [] : bands.map(b => `/budget/${b[0]}/`)),...laptops.map(d=>`/deal/${d.slug}/`), ...(comingSoon ? [] : ['/laptops/','/laptops/under-1500/','/laptops/1500-2500/','/laptops/2500-plus/', ...[...new Set(laptops.map(d=>d.g))].filter(g=>laptops.filter(d=>d.g===g).length>=5).map(g=>`/laptops/${encodeURIComponent(g.toLowerCase().replaceAll(' ','-'))}/`)]), ...deals.map(d=>`/deal/${d.slug}/`)];
+const urls = ['/', ...(comingSoon ? [] : ['/boxing-day/','/cheaper-than-building/']), '/calculators/', '/calculators/psu/', '/calculators/monitor/', '/about/', '/privacy/','/guide/','/history/','/watchlist/','/compare/','/check/', ...(comingSoon ? [] : ['/map/']), ...(retail.length ? ['/retailers/'] : []), ...tiers.map(t => `/gpu/${encodeURIComponent(t.toLowerCase().replaceAll(' ', '-'))}/`), ...gamePageUrls(gamePages), AI_PAGE_URL, ...(comingSoon ? [] : bands.map(b => `/budget/${b[0]}/`)), ...underPages.map(max => `/budget/${underSlug(max)}/`), ...(cities.length ? ['/city/', ...cities.map(c => `/city/${c.slug}/`)] : []),...laptops.map(d=>`/deal/${d.slug}/`), ...(comingSoon ? [] : ['/laptops/','/laptops/under-1500/','/laptops/1500-2500/','/laptops/2500-plus/', ...[...new Set(laptops.map(d=>d.g))].filter(g=>laptops.filter(d=>d.g===g).length>=5).map(g=>`/laptops/${encodeURIComponent(g.toLowerCase().replaceAll(' ','-'))}/`)]), ...deals.map(d=>`/deal/${d.slug}/`)];
 await write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(url => `<url><loc>${siteConfig.siteUrl}${url}</loc></url>`).join('')}</urlset>\n`);
 // Google Search Console ownership file. Keep it, or the site loses verification.
 await write('google3d719f88d22f606e.html', 'google-site-verification: google3d719f88d22f606e.html');
@@ -211,7 +234,9 @@ await write('llms.txt', [
   '## Main pages',
   '',
   `- [Today's best-value gaming PCs](${siteConfig.siteUrl}/): all tracked PCs, sortable by score, price and saving`,
-  `- [Gaming PCs by graphics card](${siteConfig.siteUrl}/gpu/rtx-5070/): one page per card, e.g. RTX 5070`,
+  `- [Gaming PCs by graphics card](${siteConfig.siteUrl}/gpu/rtx-5070/): one page per card, e.g. RTX 5070, each with a fair-price verdict`,
+  `- [Gaming PCs under $1,000](${siteConfig.siteUrl}/budget/under-1000/): new and used, with pages for other budgets`,
+  `- [Gaming PCs by city](${siteConfig.siteUrl}/city/): sellers near Sydney, Melbourne, Brisbane and other cities`,
   `- [Gaming laptops](${siteConfig.siteUrl}/laptops/)`,
   `- [Cheaper than building it yourself](${siteConfig.siteUrl}/cheaper-than-building/): PCs priced below their parts`,
   `- [Check a listing](${siteConfig.siteUrl}/check/): paste an eBay PC listing to see its value and weak spots`,

@@ -29,7 +29,7 @@ export function dealDesk(d, deals, summary, base) {
   const byId = Object.fromEntries(deals.map(x => [x.id, x]));
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> / ${d.rt ? '<a href="/retailers/">Australian retailers</a>' : d.lr ? '<a href="/#all">Lower-rated sellers</a>' : d.sec === 'laptop' ? '<a href="/laptops/">Gaming laptops</a>' : d.sec ? `<a href="/?sec=${d.sec}#all">${d.sec === 'nogpu' ? 'PCs without a graphics card' : d.sec === 'used' ? 'Used and refurbished PCs' : 'PCs with vague specs'}</a>` : `<a href="/gpu/${gpuSlug(d.g)}/">${esc(d.g)} PCs</a>`}</nav>
 <article class="deal-file panel" style="--acc:${gpuColour(d.g)}"><p class="eyebrow">${icon(d.known ? 'store' : 'tag', 13)} ${esc(d.seller)} · ${d.rt ? 'Australian retailer' : 'eBay Australia'}</p><h1>${esc(d.t)}</h1>${breakdown(d, { byId }, { mode: 'static' })}</article>${buyBar(d)}${panelShell()}`;
-  return shell({ title: d.t, body, base, path: dealHref(d), noindex: !!d.lr, description: d.lr ? `${d.t}: ${money(d.p)} from a lower-rated eBay seller. Check the seller carefully and pay only through eBay checkout.` : d.sec && d.sec !== 'used' ? `${d.t}: ${money(d.p)} from a reliable Australian eBay seller. ${d.sec === 'nogpu' ? 'No graphics card included.' : 'The listing doesn’t name every main part.'}` : `${d.t}: ${money(d.p)}, deal score ${d.sc}/100. ${d.sec === 'laptop' ? 'Laptop specifications and comparison with the same graphics chip.' : `What you get, what the parts would cost and how it compares with other ${d.g} PCs in Australia.`}`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-deal' });
+  return shell({ title: d.t, body, base, path: dealHref(d), noindex: !!d.lr, description: d.lr ? `${d.t}: ${money(d.p)} from a lower-rated eBay seller. Check the seller carefully and pay only through eBay checkout.` : d.sec && d.sec !== 'used' ? `${d.t}: ${money(d.p)} from a reliable Australian eBay seller. ${d.sec === 'nogpu' ? 'No graphics card included.' : 'The listing doesn’t name every main part.'}` : `${d.t}: ${money(d.p)}, Rigwatch Score ${d.rs?.[0] ?? d.sc}/100. ${d.sec === 'laptop' ? 'Laptop specifications and comparison with the same graphics chip.' : `What you get, what the parts would cost and how it compares with other ${d.g} PCs in Australia.`}`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-deal' });
 }
 
 const monthOf = iso => new Date(iso || Date.now()).toLocaleDateString('en-AU', { month: 'long', year: 'numeric', timeZone: 'Australia/Sydney' });
@@ -39,20 +39,22 @@ const absUrl = (base, path) => `${base.replace(/\/$/, '')}${path}`;
 const jsonLd = obj => `<script type="application/ld+json">${JSON.stringify(obj).replaceAll('<', '\\u003c')}</script>`;
 
 // A short, data-driven buying verdict plus FAQ for a list page. Every number comes from the current listings.
+// The number in each card's ring: the Rigwatch Score, or the value score when a PC has none.
+const rscore = d => d.rs?.[0] ?? d.sc ?? 0;
 function guide(list, label, summary, base, extraFaq = [], source = 'on eBay Australia') {
   if (!list.length) return { html: '', faq: [] };
-  const byScore = [...list].sort((a, b) => b.sc - a.sc || a.p - b.p), top = byScore[0];
+  const byScore = [...list].sort((a, b) => rscore(b) - rscore(a) || a.p - b.p), top = byScore[0];
   const lap = list.every(d => d.sec === 'laptop'), noun = lap ? 'laptop' : 'PC', chip = g => lap ? String(g).replace(/ Laptop GPU$/, '') : g;
-  const worth = list.filter(d => d.sc >= 70).sort((a, b) => a.p - b.p)[0] || [...list].sort((a, b) => a.p - b.p)[0];
+  const worth = list.filter(d => rscore(d) >= 70).sort((a, b) => a.p - b.p)[0] || [...list].sort((a, b) => a.p - b.p)[0];
   const counts = {}; for (const d of list) counts[d.g] = (counts[d.g] || 0) + 1;
   const common = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([g, n]) => `${g} (${n})`).join(', ');
   const game = name => top.games.find(g => g[0] === name);
   const cp = game('Cyberpunk 2077'), fn = game('Fortnite');
   const gaps = list.filter(d => d.diy).map(d => d.p - d.diy), gap = gaps.length ? Math.round(gaps.reduce((a, b) => a + b, 0) / gaps.length) : null;
-  const topLine = `Right now the best value ${label} ${source} is the ${top.t} at ${money(top.p)}. It scores ${top.sc}/100 for gaming performance per dollar${top.med && top.p < top.med ? `, and it costs ${money(top.med - top.p)} less than the typical ${chip(top.g)} ${noun}` : ''}.`;
+  const topLine = `Right now the best value ${label} ${source} is the ${top.t} at ${money(top.p)}. It has a Rigwatch Score of ${rscore(top)}/100${top.med && top.p < top.med ? `, and it costs ${money(top.med - top.p)} less than the typical ${chip(top.g)} ${noun}` : ''}.`;
   const paras = [topLine,
-    worth && worth.id !== top.id ? `The cheapest one that still scores well is the ${worth.t} at ${money(worth.p)} (score ${worth.sc}).` : '',
-    `Across ${list.length} ${noun}${list.length === 1 ? '' : 's'} the middle price is ${money(median(list.map(d => d.p)))}. The most common graphics ${lap ? 'chips' : 'cards'} are ${common}.`,
+    worth && worth.id !== top.id ? `The cheapest one that still scores well is the ${worth.t} at ${money(worth.p)} (Rigwatch Score ${rscore(worth)}).` : '',
+    `Across ${list.length} ${noun}${list.length === 1 ? '' : 's'} the middle price is ${money(median(list.map(d => d.p)))}.${Object.keys(counts).length > 1 ? ` The most common graphics ${lap ? 'chips' : 'cards'} are ${common}.` : ''}`,
     cp || fn ? `With the top pick, expect roughly ${[cp ? `${cp[1]} FPS in Cyberpunk 2077 at 1080p` : '', fn ? `${fn[2]} FPS in Fortnite at 1440p` : ''].filter(Boolean).join(' and ')} (rough estimates at high settings).` : ''
   ].filter(Boolean);
   const faq = [
@@ -64,7 +66,7 @@ function guide(list, label, summary, base, extraFaq = [], source = 'on eBay Aust
   ];
   const html = `<section class="panel guide" style="--acc:#3df5a7"><p class="eyebrow">${icon('trophy', 13)} Our verdict · ${esc(monthOf(summary.refreshedAt))}</p>${paras.map(p => `<p>${esc(p)}</p>`).join('')}
 <div class="guide-cols"><div><h2>Check before you buy</h2><ul class="signs-list">${lap ? '<li class="good">At least 16 GB of memory.</li><li class="good">A 1 TB solid-state drive, or room to add a second drive.</li><li class="warn">The maximum graphics power (TGP) is stated: the same chip runs faster at higher power.</li><li class="warn">For used laptops: battery health and condition notes.</li>' : '<li class="good">At least 16 GB of memory. We hide PCs with less.</li><li class="good">A 1 TB solid-state drive, or room in the budget to add one.</li><li class="warn">The power supply brand and wattage are named in the listing.</li><li class="warn">The warranty length is stated.</li>'}</ul></div>
-<div><h2>Top pick</h2><a class="row-link" href="${dealHref(top)}" data-open="${esc(top.slug)}"><span class="ellip">${esc(top.t)}</span><span class="muted small">score ${top.sc}</span><b class="mono t-good">${money(top.p)}</b></a>${worth && worth.id !== top.id ? `<h2>Cheapest worth a look</h2><a class="row-link" href="${dealHref(worth)}" data-open="${esc(worth.slug)}"><span class="ellip">${esc(worth.t)}</span><span class="muted small">score ${worth.sc}</span><b class="mono">${money(worth.p)}</b></a>` : ''}</div></div></section>`;
+<div><h2>Top pick</h2><a class="row-link" href="${dealHref(top)}" data-open="${esc(top.slug)}"><span class="ellip">${esc(top.t)}</span><span class="muted small">score ${rscore(top)}</span><b class="mono t-good">${money(top.p)}</b></a>${worth && worth.id !== top.id ? `<h2>Cheapest worth a look</h2><a class="row-link" href="${dealHref(worth)}" data-open="${esc(worth.slug)}"><span class="ellip">${esc(worth.t)}</span><span class="muted small">score ${rscore(worth)}</span><b class="mono">${money(worth.p)}</b></a>` : ''}</div></div></section>`;
   return { html, faq };
 }
 const faqHtml = faq => faq.length ? `<section class="panel faq" style="--acc:#a58bff"><p class="eyebrow">${icon('chat', 13)} Questions</p>${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>` : '';
@@ -73,13 +75,13 @@ const schema = (list, faq, base, title) => jsonLd({ '@context': 'https://schema.
   ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])
 ] });
 
-export function listDesk({ title, intro, list, deals, summary, base, path, label = 'gaming PC', heading, sortBySavings = false, source = 'eBay Australia' }) {
-  const ordered = [...list].sort(sortBySavings ? (a, b) => (a.vsDiy ?? Infinity) - (b.vsDiy ?? Infinity) : (a, b) => b.sc - a.sc || a.p - b.p);
-  const g = guide(ordered, label, summary, base, [], source === 'eBay Australia' ? 'on eBay Australia' : `from ${source}`);
+export function listDesk({ title, intro, list, deals, summary, base, path, label = 'gaming PC', heading, sortBySavings = false, source = 'eBay Australia', top = '', after = '', extraFaq = [], countLabel = '', noGuide = false }) {
+  const ordered = [...list].sort(sortBySavings ? (a, b) => (a.vsDiy ?? Infinity) - (b.vsDiy ?? Infinity) : (a, b) => rscore(b) - rscore(a) || a.p - b.p);
+  const g = noGuide ? { html: '', faq: extraFaq } : guide(ordered, label, summary, base, extraFaq, source === 'eBay Australia' ? 'on eBay Australia' : `from ${source}`);
   const laptopControls = path.startsWith('/laptops/') ? `<section class="panel laptop-filters"><label>Graphics chip <select data-laptop-filter="gpu"><option value="">Any chip</option>${[...new Set(list.map(d=>d.g))].map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>Price up to <select data-laptop-filter="price"><option value="">Any price</option><option value="1500">$1,500</option><option value="2500">$2,500</option></select></label><label>Screen size <select data-laptop-filter="screen"><option value="">Any size</option><option value="15">15 inch or smaller</option><option value="16">16 inch or larger</option></select></label><label>Condition <select data-laptop-filter="condition"><option value="">New and used</option><option value="new">New</option><option value="used">Used or refurbished</option></select></label></section>` : '';
-  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a></nav><section class="title-row"><div><p class="eyebrow live"><i></i>${ordered.length} ${path.startsWith('/laptops/') ? 'laptop' : 'PC'}${ordered.length === 1 ? '' : 's'} · ${esc(source)} · updated every 30 minutes</p><h1>${esc(heading || title)}</h1></div><p class="muted">${esc(intro)}</p></section>
-${g.html}${laptopControls}<section class="deals is-list" aria-label="Deals"><div class="grid" id="deal-grid">${ordered.map((d, i) => deckCard(d, i, Math.max(1, ...ordered.map(x => +x.vpk || 0)))).join('') || '<p class="muted">No PCs here right now. Deals are checked every 30 minutes.</p>'}</div>
-${ordered.length > PAGE ? `<div class="more-row list-more" data-list-more data-page="${PAGE}"><button type="button" class="btn" data-list-more-btn>Show ${PAGE} more</button><small data-list-count>${PAGE} of ${ordered.length} shown</small></div>` : ''}</section>${faqHtml(g.faq)}${ordered.length ? schema(ordered, g.faq, base, title) : ''}${panelShell()}`;
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a></nav><section class="title-row"><div><p class="eyebrow live"><i></i>${countLabel || `${ordered.length} ${path.startsWith('/laptops/') ? 'laptop' : 'PC'}${ordered.length === 1 ? '' : 's'}`} · ${esc(source)} · updated every 30 minutes</p><h1>${esc(heading || title)}</h1></div><p class="muted">${esc(intro)}</p></section>
+${top}${g.html}${laptopControls}${!ordered.length && after ? '' : `<section class="deals is-list" aria-label="Deals"><div class="grid" id="deal-grid">${ordered.map((d, i) => deckCard(d, i, Math.max(1, ...ordered.map(x => +x.vpk || 0)))).join('') || '<p class="muted">No PCs here right now. Deals are checked every 30 minutes.</p>'}</div>
+${ordered.length > PAGE ? `<div class="more-row list-more" data-list-more data-page="${PAGE}"><button type="button" class="btn" data-list-more-btn>Show ${PAGE} more</button><small data-list-count>${PAGE} of ${ordered.length} shown</small></div>` : ''}</section>`}${after}${faqHtml(g.faq)}${ordered.length ? schema(ordered, g.faq, base, title) : ''}${panelShell()}`;
   return shell({ title, body, base, path, description: intro, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
 }
 

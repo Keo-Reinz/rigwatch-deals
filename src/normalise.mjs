@@ -127,6 +127,11 @@ export function normaliseItem(item, now = new Date()) {
   if (/panel\s*pc|all.?in.?one|\bAIO\b|ProOne|Surface\s+Studio|\biMac\b|industrial|embedded/i.test(title)) reasons.push('excluded title');
   // Graphics card upgrade add-ons sold against a store's own builds aren't PCs.
   if (/graphics?\s+card\s+upgrade|\bupgrade\s+for\s+(?:our|your)\b|\bsystem\s+add\s/i.test(title)) reasons.push('excluded title');
+  // Loose parts (a graphics card, memory, a motherboard, a case or a drive on its own) aren't PCs. A title that
+  // names a processor, Windows or a PC is kept even when it also lists the card's memory type.
+  const partTitle = /\bGDDR\d|\bgraphics\s+card\b|\bvideo\s+card\b|\bgpu\s+upgrade\b|\bmotherboard\b|\bL?RDIMM\b|\bserver\s+memory\b|\bopen\s+air\s+case\b|\bATX\s+case\b|^\W*(?:intel|samsung|crucial|wd|seagate|kingston)?\s*[\d.]+\s*TB\s+(?:NVMe\s+)?SSD\W*$/i;
+  const wholePc = /\bryzen\b|\bcore\s*(?:i?\d|ultra)\b|\bi[3579][-\s]?\d{3,5}|\bi[3579]\b|\bultra\s*[579]\b|\bxeon\b|\bR[579][-\s]?\d{4}|\b\d{4,5}(?:KF|K|F|X3D|X)\b|\bwindows\b|\bwin\s?1[01]\b|\bW11\b|\bdesktop\b|\bPC\b|\bcomputer\b|\btower\b|\blaptop\b/i;
+  if (partTitle.test(title) && !wholePc.test(title)) reasons.push('loose part');
   // Low-power chips (Intel N-series, Celeron, Pentium, Athlon) are office machines however they're titled.
   if (/\b(?:N(?:95|97|100|150|200|250|300|305|355)|Celeron|Pentium|Athlon)\b/i.test(details)) reasons.push('low-power CPU');
   // Network storage boxes and retro machines (Windows 98/XP era) aren't gaming PCs; nor are AMD A-series or FX chips.

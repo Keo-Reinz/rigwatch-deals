@@ -1,0 +1,53 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import { normaliseItems } from '../src/normalise.mjs';
+import { gpuVerdict, cityLists, underAdvice, nearCity, CITY_MIN } from '../src/collection-pages.mjs';
+
+const fixture = JSON.parse(await fs.readFile('fixtures/ebay-search.json', 'utf8'));
+
+test('loose parts are dropped but whole PCs that name the card memory are kept', () => {
+  const base = fixture.itemSummaries[0];
+  const titles = {
+    part: 'GIGABYTE GeForce RTX 4070 Ti SUPER AERO OC 16GB GDDR6X White',
+    upgrade: 'GPU Upgrade to GeForce RTX 3060 12G',
+    memory: '*Brand New* Cisco UCS-MR-X16G1RS-H 16GB DDR4-2666 PC4-21300 1Rx4 RDIMM UCS M5',
+    pc: 'Gaming PC i5-14400F RTX 5060 8GB GDDR7 16GB DDR5 1TB NVMe SSD Windows 11'
+  };
+  const kept = normaliseItems(Object.entries(titles).map(([k, title]) => ({ ...base, itemId: 'v1|' + k + '|0', title })), new Date(fixture.checkedAt));
+  assert.deepEqual(kept.map(i => i.title), [titles.pc]);
+});
+
+const deal = (id, g, p, extra = {}) => ({ id, slug: id, t: `PC ${id}`, g, p, sc: 50, gp: { 'RTX 5060': 40, 'RTX 5070': 55, 'RTX 5080': 75 }[g], hist: [p + 100, p], ll: [-33.9, 151.2], llq: 'town', loc: 'Maroubra, NSW', ...extra });
+
+test('graphics card verdict gives the typical and fair price, the trend and nearby cards', () => {
+  const deals = [
+    ...[1800, 1900, 2000, 2100].map((p, n) => deal('a' + n, 'RTX 5060', p)),
+    ...[2600, 2800, 3000, 3200, 3400].map((p, n) => deal('b' + n, 'RTX 5070', p)),
+    ...[4200, 4400, 4600].map((p, n) => deal('c' + n, 'RTX 5080', p))
+  ];
+  const v = gpuVerdict('RTX 5070', deals, [deal('u1', 'RTX 5070', 2000, { sec: 'used' })]);
+  assert.match(v.html, /Typical price: \$3,000 across 5 new RTX 5070 PCs/);
+  assert.match(v.html, /Most sell for \$2,800 to \$3,200/);
+  assert.match(v.html, /Price trend: down/);
+  assert.match(v.html, /RTX 5060<\/a> PCs are about 27% slower and typically cost \$1,000 less/);
+  assert.match(v.html, /RTX 5080<\/a> PCs are about 36% faster/);
+  assert.match(v.html, /1 used or refurbished RTX 5070 PC from \$2,000/);
+  assert.match(v.faq[0][0], /fair price for an RTX 5070/);
+});
+
+test('city pages need enough nearby listings and ignore state-only locations', () => {
+  const sydney = Array.from({ length: CITY_MIN }, (_, n) => deal('s' + n, 'RTX 5060', 2000));
+  const vague = deal('v', 'RTX 5060', 2000, { llq: 'area' });
+  assert.equal(nearCity([vague], [-33.87, 151.21]).length, 0);
+  const cities = cityLists(sydney.slice(0, CITY_MIN - 1), []);
+  assert.equal(cities.length, 0);
+  const ok = cityLists(sydney, []);
+  assert.deepEqual(ok.map(c => c.slug), ['sydney']);
+});
+
+test('low budgets point to used PCs when few new ones exist', () => {
+  const lines = underAdvice(1000, [deal('n', 'RTX 5060', 950)], [deal('u', 'RTX 5060', 800, { sec: 'used' })]);
+  assert.match(lines.join(' '), /Best used PC under \$1,000/);
+  assert.match(lines.join(' '), /most good-value PCs are used/);
+});

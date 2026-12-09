@@ -1609,3 +1609,15 @@ body:not(.is-map-page){background:transparent}
 .hx-empty{padding:16px;color:var(--text-3)}
 .hx-note{margin-top:12px;font-size:13px}
 @media (max-width:720px){.hx-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.hx-row{grid-template-columns:1fr auto;gap:4px 10px}.hx-row time{grid-column:1}.hx-tag{grid-column:2;grid-row:1;justify-self:end}.hx-title{grid-column:1/-1}.hx-price{grid-column:1/-1;text-align:left}.hx-search,.hx-search input{width:100%;min-width:0}}
+
+/* Sticky buy bar on listing pages (phones only) */
+.buy-bar{display:none}
+@media (max-width:720px){
+  .buy-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(6,8,11,.94);border-top:1px solid rgba(255,255,255,.1);backdrop-filter:blur(10px)}
+  .buy-bar-price{display:flex;flex-direction:column;line-height:1.1}
+  .buy-bar-price b{font-size:20px}
+  .buy-bar-price small{font-size:12px;opacity:.7}
+  .buy-bar .btn{white-space:nowrap}
+  main:has(.buy-bar){padding-bottom:84px}
+  [data-theme="light"] .buy-bar{background:rgba(255,255,255,.95);border-top-color:rgba(0,0,0,.1)}
+}

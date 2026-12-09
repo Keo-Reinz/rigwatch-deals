@@ -34,7 +34,7 @@ ${topHeader({ refreshedAt: fresh.at, ticker })}`;
 }
 
 function standardFooter() {
-  return `<footer class="site-footer wrap"><div><p><b>Affiliate disclosure:</b> We may earn a commission when you buy through links on this site, at no extra cost to you. It never changes a score.</p><p>No accounts, cookies, analytics or trackers. Your watch list, compare list and theme stay in your browser. Listing photos load from eBay${shared.retailers ? ' and the retailers' : ''}.</p></div>
+  return `<footer class="site-footer wrap"><div><p><b>Affiliate disclosure:</b> We may earn a commission when you buy through links on this site, at no extra cost to you. It never changes a score.</p><p>No accounts, cookies or trackers. We only count presses of each listing's seller button, with nothing about you. Your watch list, compare list and theme stay in your browser. Listing photos load from eBay${shared.retailers ? ' and the retailers' : ''}.</p></div>
 <nav aria-label="More pages"><a href="/laptops/">Laptops</a>${shared.retailers ? '<a href="/retailers/">Retailers</a>' : ''}<a href="/boxing-day/">Boxing Day deals</a><a href="/cheaper-than-building/">Cheaper than building</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/calculators/">Calculators</a><a href="/budget/under-1500/">Under $1,500</a><a href="/budget/1500-2000/">$1,500–$2,000</a><a href="/budget/2000-3000/">$2,000–$3,000</a><a href="/budget/3000-4000/">$3,000–$4,000</a><a href="/gpu/rtx-5060/">RTX 5060 PCs</a><a href="/gpu/rtx-5070/">RTX 5070 PCs</a><a href="/games/">Gaming PCs by game</a><a href="/pcs-for-ai-models/">PCs for running AI models</a><a href="/guide/">Find me a PC</a><a href="/check/">Check a listing</a></nav></footer>`;
 }
 
@@ -45,7 +45,7 @@ export function shell({ title, body, base, path = '/', description = 'Every new 
   const meta = `<!doctype html><html lang="en-AU" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} | Rigwatch Deals</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(canonical)}">${noindex ? '<meta name="robots" content="noindex">' : ''}
 <meta property="og:title" content="${esc(title)} | Rigwatch Deals"><meta property="og:description" content="${esc(description)}"><meta property="og:type" content="website"><meta name="theme-color" content="#06080b">
-<meta name="commission-factory-verification" content="fe9a944ae32b4d1f812ba58c92c50397"><link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/site.css?v=${BUILD}">
+<meta name="commission-factory-verification" content="fe9a944ae32b4d1f812ba58c92c50397"><link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/site.css?v=${BUILD}"><script src="/clicks.js?v=${BUILD}" defer></script>
 <script>try{var t=JSON.parse(localStorage.getItem('rw-theme')||'null');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}document.addEventListener('error',function(e){var i=e.target;if(i&&i.tagName==='IMG'&&i.closest('.photo,.lb-ph,.ph,.sl-photo,.mpg-ph'))i.remove()},true)</script>
 </head><body class="${esc(bodyClass)}">${sprite()}<a class="skip" href="#main">Skip to deals</a>`;
   if (home) {

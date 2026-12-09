@@ -17,10 +17,18 @@ export function homeDesk(deals, summary, base, extras = []) {
   return shell({ title: 'Australian gaming PC deals, scored', body, base, path: '/', script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-home' });
 }
 
+// On phones the seller button sits far down the page, so a slim bar keeps price and button in reach.
+const BUY_REL = 'sponsored nofollow noopener';
+function buyBar(d) {
+  if (!d.url) return '';
+  const where = d.rt ? 'View at ' + esc(d.rt) : 'View on eBay';
+  return `<div class="buy-bar" role="region" aria-label="Buy"><span class="buy-bar-price"><b>${money(d.p)}</b>${(d.rs?.[0] ?? d.sc) ? `<small>Rigwatch Score ${d.rs?.[0] ?? d.sc}/100</small>` : ''}</span><a class="btn btn-primary" href="${esc(d.url)}" target="_blank" rel="${BUY_REL}">${where} ${icon('out', 14)}</a></div>`;
+}
+
 export function dealDesk(d, deals, summary, base) {
   const byId = Object.fromEntries(deals.map(x => [x.id, x]));
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> / ${d.rt ? '<a href="/retailers/">Australian retailers</a>' : d.lr ? '<a href="/#all">Lower-rated sellers</a>' : d.sec === 'laptop' ? '<a href="/laptops/">Gaming laptops</a>' : d.sec ? `<a href="/?sec=${d.sec}#all">${d.sec === 'nogpu' ? 'PCs without a graphics card' : d.sec === 'used' ? 'Used and refurbished PCs' : 'PCs with vague specs'}</a>` : `<a href="/gpu/${gpuSlug(d.g)}/">${esc(d.g)} PCs</a>`}</nav>
-<article class="deal-file panel" style="--acc:${gpuColour(d.g)}"><p class="eyebrow">${icon(d.known ? 'store' : 'tag', 13)} ${esc(d.seller)} · ${d.rt ? 'Australian retailer' : 'eBay Australia'}</p><h1>${esc(d.t)}</h1>${breakdown(d, { byId }, { mode: 'static' })}</article>${panelShell()}`;
+<article class="deal-file panel" style="--acc:${gpuColour(d.g)}"><p class="eyebrow">${icon(d.known ? 'store' : 'tag', 13)} ${esc(d.seller)} · ${d.rt ? 'Australian retailer' : 'eBay Australia'}</p><h1>${esc(d.t)}</h1>${breakdown(d, { byId }, { mode: 'static' })}</article>${buyBar(d)}${panelShell()}`;
   return shell({ title: d.t, body, base, path: dealHref(d), noindex: !!d.lr, description: d.lr ? `${d.t}: ${money(d.p)} from a lower-rated eBay seller. Check the seller carefully and pay only through eBay checkout.` : d.sec && d.sec !== 'used' ? `${d.t}: ${money(d.p)} from a reliable Australian eBay seller. ${d.sec === 'nogpu' ? 'No graphics card included.' : 'The listing doesn’t name every main part.'}` : `${d.t}: ${money(d.p)}, deal score ${d.sc}/100. ${d.sec === 'laptop' ? 'Laptop specifications and comparison with the same graphics chip.' : `What you get, what the parts would cost and how it compares with other ${d.g} PCs in Australia.`}`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-deal' });
 }
 

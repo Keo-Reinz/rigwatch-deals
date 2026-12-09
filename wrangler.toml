@@ -1,0 +1,9 @@
+# Cloudflare Pages settings for `wrangler pages deploy`. The only binding is the anonymous click counter
+# (functions/api/click.js), which writes to Workers Analytics Engine. See docs/click-counter.md.
+name = "rigwatch-deals"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+[[analytics_engine_datasets]]
+binding = "CLICKS"
+dataset = "rigwatch_clicks"

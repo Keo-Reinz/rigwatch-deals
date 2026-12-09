@@ -81,7 +81,7 @@ await write('site.css', css);
 for (const asset of ['favicon.png','apple-touch-icon.png']) await fs.copyFile(path.join(root,'web/assets',asset),path.join(output,asset));
 await fs.mkdir(path.join(output,'assets'),{recursive:true}); await fs.copyFile(path.join(root,'web/assets/logo.svg'),path.join(output,'assets/logo.svg'));
 for (const asset of ['no-photo-desktop.webp','no-photo-desktop-sm.webp','no-photo-laptop.webp','no-photo-laptop-sm.webp']) await fs.copyFile(path.join(root,'web/assets',asset),path.join(output,'assets',asset));
-for (const asset of ['site.js','desk.js','history-page.js','history-render.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','bg-shader.js','shortlist.js','au-map.js','map-page.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
+for (const asset of ['site.js','clicks.js','desk.js','history-page.js','history-render.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','bg-shader.js','shortlist.js','au-map.js','map-page.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
 await fs.cp(path.join(root, 'web/vendor'), path.join(output, 'vendor'), { recursive: true });
 await fs.cp(path.join(root, 'src/analysis'), path.join(output, 'analysis'), { recursive: true, filter: async source => (await fs.stat(source)).isDirectory() || source.endsWith('.mjs') });
 // compact-deal.mjs (used by the listing check in the browser) imports ../locate.mjs.
@@ -131,7 +131,7 @@ await write('calculators/index.html', page('Calculators', '<h1>PC calculators</h
 await write('calculators/psu/index.html', page('PSU calculator', calculators.psu, siteConfig.siteUrl, '/calculators/psu/', "Estimate the power supply wattage a gaming PC needs from its processor and graphics card."));
 await write('calculators/monitor/index.html', page('Monitor calculator', calculators.monitor, siteConfig.siteUrl, '/calculators/monitor/', "Work out a monitor’s pixel density from its resolution and screen size."));
 await write('about/index.html', page('About Rigwatch Deals', aboutPage, siteConfig.siteUrl, '/about/', "Who runs Rigwatch Deals, where the listings come from and how each gaming PC is scored."));
-await write('privacy/index.html', page('Privacy', privacyPage, siteConfig.siteUrl, '/privacy/', "Rigwatch Deals uses no accounts, cookies or analytics. What stays in your browser and what eBay sees."));
+await write('privacy/index.html', page('Privacy', privacyPage, siteConfig.siteUrl, '/privacy/', "Rigwatch Deals uses no accounts, cookies or trackers. The one thing we count, what stays in your browser, and what eBay sees."));
 for (const d of [...deals, ...laptops]) await write(`deal/${d.slug}/index.html`, dealDesk(d, deals, summary, siteConfig.siteUrl));
 // Pages for the other two tabs exist so links and shares work, but stay out of the sitemap.
 if (retail.length) {
@@ -201,5 +201,23 @@ await write('3004f542c5c98759bed8e4eb653cf207.txt', '3004f542c5c98759bed8e4eb653
     ''
   ].join('\n'));
 }
+await write('llms.txt', [
+  '# Rigwatch Deals',
+  '',
+  '> Independent Australian tracker for gaming PCs and gaming laptops listed on eBay Australia. Every 30 minutes it reads each listing, works out its parts (graphics card, processor, memory, storage, power supply) and gives a value score from 0 to 100 for what you get for the money, and compares the price with buying the parts yourself. It flags weak spots and risky listings.',
+  '',
+  'Prices and availability change quickly; every page shows when it was last checked. Links to sellers are affiliate links.',
+  '',
+  '## Main pages',
+  '',
+  `- [Today's best-value gaming PCs](${siteConfig.siteUrl}/): all tracked PCs, sortable by score, price and saving`,
+  `- [Gaming PCs by graphics card](${siteConfig.siteUrl}/gpu/rtx-5070/): one page per card, e.g. RTX 5070`,
+  `- [Gaming laptops](${siteConfig.siteUrl}/laptops/)`,
+  `- [Cheaper than building it yourself](${siteConfig.siteUrl}/cheaper-than-building/): PCs priced below their parts`,
+  `- [Check a listing](${siteConfig.siteUrl}/check/): paste an eBay PC listing to see its value and weak spots`,
+  `- [Price history](${siteConfig.siteUrl}/history/): new listings, price drops and removals`,
+  `- [How scoring works](${siteConfig.siteUrl}/about/)`,
+  '',
+].join('\n'));
 await write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${siteConfig.siteUrl}/sitemap.xml\n`);
 console.log(`Built ${urls.length + 1} pages to dist/ from ${data.items.length} deals (${deals.length} full specs, ${used.length} used or refurbished, ${summary.extras.nogpu} without a graphics card, ${summary.extras.vague} with vague specs).`);

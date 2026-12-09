@@ -42,7 +42,8 @@ test('deal cards disclose affiliate rel and key pages include required copy', ()
   const card = dealCard({ title:'Test PC', price:999, gpu:'RTX 5060', seller:'seller', url:'https://www.ebay.com.au/itm/FAKE', checkedAt:new Date().toISOString() });
   assert.match(card, /rel="sponsored nofollow noopener"/);
   assert.match(aboutPage, /Affiliate disclosure/);
-  assert.match(privacyPage, /does not use cookies/);
+  assert.match(privacyPage, /no accounts, cookies/);
+  assert.match(privacyPage, /We store no IP address/);
   assert.match(calculators.psu, /wattage/);
   assert.match(calculators.monitor, /PPI/);
 });

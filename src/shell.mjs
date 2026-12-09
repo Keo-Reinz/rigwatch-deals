@@ -43,9 +43,9 @@ export function shell({ title, body, base, path = '/', description = 'Every new 
   const fresh = { ...nextCheck(refreshedAt), at: refreshedAt };
   const home = bodyClass.split(/\s+/).includes('is-home');
   const meta = `<!doctype html><html lang="en-AU" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)} | Rigwatch Deals</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(canonical)}">${noindex ? '<meta name="robots" content="noindex">' : ''}
+<title>${esc(title)} | Rigwatch Deals</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(canonical)}">${(refreshedAt || shared.refreshedAt) ? `<meta name="rw-at" content="${esc(refreshedAt || shared.refreshedAt)}">` : ''}${noindex ? '<meta name="robots" content="noindex">' : ''}
 <meta property="og:title" content="${esc(title)} | Rigwatch Deals"><meta property="og:description" content="${esc(description)}"><meta property="og:type" content="website"><meta name="theme-color" content="#06080b">
-<meta name="commission-factory-verification" content="fe9a944ae32b4d1f812ba58c92c50397"><link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/site.css?v=${BUILD}"><script src="/clicks.js?v=${BUILD}" defer></script>
+<meta name="commission-factory-verification" content="fe9a944ae32b4d1f812ba58c92c50397"><link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/site.css?v=${BUILD}"><script src="/clicks.js?v=${BUILD}" defer></script><script type="module" src="/live.js?v=${BUILD}"></script>
 <script>try{var t=JSON.parse(localStorage.getItem('rw-theme')||'null');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}document.addEventListener('error',function(e){var i=e.target;if(i&&i.tagName==='IMG'&&i.closest('.photo,.lb-ph,.ph,.sl-photo,.mpg-ph'))i.remove()},true)</script>
 </head><body class="${esc(bodyClass)}">${sprite()}<a class="skip" href="#main">Skip to deals</a>`;
   if (home) {

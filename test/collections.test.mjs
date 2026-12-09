@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import { normaliseItems, normaliseItem } from '../src/normalise.mjs';
+import { liveEvents } from '../src/history-page.mjs';
 import { gpuVerdict, cityLists, underAdvice, nearCity, CITY_MIN } from '../src/collection-pages.mjs';
 
 const fixture = JSON.parse(await fs.readFile('fixtures/ebay-search.json', 'utf8'));
@@ -74,4 +75,18 @@ test('whole-category sweep keeps gaming PCs at any price and leaves office PCs o
   assert.ok(!office2.excludeReasons.includes('not a gaming PC'));
   for (const title of ['MSI EdgeMesa N AI+ NVIDIA RTX Spark N1X AI Supercomputer', '128GB DDR5 ECC RAM 1TB SSD NVIDIA RTX A1000 8GB VRAM Xeon w3-2423', 'HP BV2R4PT Z2 TWR G1i , U9-285K, 64GB, 1TB SSD, RTX 4000 Ada 20GB'])
     assert.ok(normaliseItem({ ...base, title }, now).excludeReasons.includes('workstation'), title);
+});
+
+test('live notices data: recent changes only, with slug, score and photo for live PCs', () => {
+  const since = '2026-12-10T00:00:00.000Z';
+  const events = [
+    ['n', '2026-12-10T01:00:00.000Z', 'v1|111|0', 'New PC', 'RTX 5070', null, 2000],
+    ['r', '2026-12-10T01:00:00.000Z', 'v1|222|0', 'Gone PC', 'RTX 5060', 1500, null],
+    ['d', '2026-12-09T20:00:00.000Z', 'v1|111|0', 'Old drop', 'RTX 5070', 2100, 2000],
+    ['b', '2026-12-10T01:00:00.000Z', '', '40 listings added', '', null, null],
+    ['n', '2026-12-10T01:00:00.000Z', 'v1|333|0', 'Never shown', 'RTX 5070', null, 900]];
+  const byId = new Map([['v1|111|0', { slug: '111', rs: [91], img: 'https://i.ebayimg.com/x.jpg' }]]);
+  assert.deepEqual(liveEvents(events, byId, since), [
+    ['n', '2026-12-10T01:00:00.000Z', 'v1|111|0', 'New PC', 'RTX 5070', null, 2000, '111', true, 91, 'https://i.ebayimg.com/x.jpg'],
+    ['r', '2026-12-10T01:00:00.000Z', 'v1|222|0', 'Gone PC', 'RTX 5060', 1500, null, '222', false, null, null]]);
 });

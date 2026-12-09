@@ -39,6 +39,17 @@ export function historyEvents(history, now = new Date(), days = 7, max = 3000) {
   return events.filter(e => e[1] >= since).sort((a, b) => b[1].localeCompare(a[1])).slice(0, max);
 }
 
+// Recent events for the live notices: [type, date, id, title, gpu, oldPrice, newPrice, slug, live, score, photo].
+// Bulk rows (search changes) are left out; so are listings that were never shown on the site.
+export function liveEvents(events, byId, since) {
+  return events.filter(e => e[1] >= since && e[0] !== 'b' && e[2]).map(e => {
+    const d = byId.get(e[2]);
+    if (!d && e[0] !== 'r') return null;
+    return [e[0], e[1], e[2], String(e[3] || '').slice(0, 90), e[4] || '', e[5], e[6], d?.slug || slugOf(e[2]), !!d, d ? (d.rs?.[0] ?? (d.sc || null)) : null, d?.img || null];
+  }).filter(Boolean).slice(0, 150);
+}
+const slugOf = id => String(id).replace(/^v1\|/, '').replace(/\|0$/, '').replace(/[^A-Za-z0-9]+/g, '-'); // same as render.mjs dealSlug
+
 export function historyPage({ events, live, base, summary = {} }) {
   const dayAgo = new Date(Date.now() - DAY).toISOString();
   const recent = events.filter(e => e[1] >= dayAgo), count = t => recent.filter(e => e[0] === t).length;

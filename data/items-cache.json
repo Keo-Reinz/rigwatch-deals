@@ -131929,7 +131929,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-09"
   },
   "v1|900098632345|0": {
     "itemId": "v1|900098632345|0",
@@ -155864,7 +155864,7 @@
       ]
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-09"
   },
   "v1|128067953849|0": {
     "itemId": "v1|128067953849|0",
@@ -159121,7 +159121,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-09"
   },
   "v1|178317371611|477820740680": {
     "itemId": "v1|178317371611|477820740680",
@@ -162985,7 +162985,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-09"
   },
   "v1|206330612203|507042179351": {
     "itemId": "v1|206330612203|507042179351",
@@ -167179,7 +167179,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-09"
   },
   "v1|377138799499|0": {
     "itemId": "v1|377138799499|0",
@@ -168455,7 +168455,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-09"
   },
   "v1|287245433470|0": {
     "itemId": "v1|287245433470|0",
@@ -177829,7 +177829,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-09"
   },
   "v1|366297100946|0": {
     "itemId": "v1|366297100946|0",
@@ -178038,7 +178038,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-09"
   },
   "v1|377046370368|0": {
     "itemId": "v1|377046370368|0",
@@ -431461,7 +431461,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-09"
   },
   "v1|137449946913|0": {
     "itemId": "v1|137449946913|0",
@@ -437403,7 +437403,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-09"
   },
   "v1|137138847305|0": {
     "itemId": "v1|137138847305|0",
@@ -438719,7 +438719,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-09"
   },
   "v1|317399729862|0": {
     "itemId": "v1|317399729862|0",
@@ -625505,6 +625505,4720 @@
         "source": "specifics",
         "activated": null,
         "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|366755430692|0": {
+    "itemId": "v1|366755430692|0",
+    "title": "HP OMEN 45L Gaming Desktop Ultra 7 265K 32GB 2TB HDD+2TB SSD RTX 5080",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "OMEN"
+      },
+      {
+        "name": "MPN",
+        "value": "B87Q2PA"
+      },
+      {
+        "name": "Title",
+        "value": "OMEN by HP 45L Gaming Desktop PC GT22-3004a - With"
+      },
+      {
+        "name": "Sku",
+        "value": "B87Q2PA"
+      },
+      {
+        "name": "Product type",
+        "value": "Desktops"
+      },
+      {
+        "name": "Family brand",
+        "value": "OMEN"
+      },
+      {
+        "name": "Recommended Usage",
+        "value": "Gaming"
+      },
+      {
+        "name": "Product design",
+        "value": "Textured finish"
+      },
+      {
+        "name": "Type",
+        "value": "microATX"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "PROCESSOR GENERATION",
+        "value": "Intel Core Ultra 7 processor"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Intel Core Ultra 7 265K (up to 5.5 GHz with Intel"
+      },
+      {
+        "name": "Neural Processing Unit",
+        "value": "Intel AI Boost (13 NPU TOPS)"
+      },
+      {
+        "name": "Processor Frequency Technology",
+        "value": "Intel Turbo Boost Technology"
+      },
+      {
+        "name": "Chipset",
+        "value": "Intel Z890"
+      },
+      {
+        "name": "Processor footnote",
+        "value": "[6] Multi-core is designed to improve performance"
+      },
+      {
+        "name": "System Coolers",
+        "value": "360 mm RGB liquid cooler"
+      },
+      {
+        "name": "System Fans",
+        "value": "3 x 120 mm aRGB front fans"
+      },
+      {
+        "name": "Memory slots",
+        "value": "4 DIMM"
+      },
+      {
+        "name": "Memory, maximum",
+        "value": "Supports up to 128 GB max system memory"
+      },
+      {
+        "name": "Memory Note",
+        "value": "Transfer rates up to 6000 MT/s."
+      },
+      {
+        "name": "Memory layout",
+        "value": "2 x 16 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB 7200 rpm SATA HDD"
+      },
+      {
+        "name": "Hard drive (2nd)",
+        "value": "2 TB PCIe Gen4 NVMe M.2 SSD"
+      },
+      {
+        "name": "Cloud service",
+        "value": "100 GB Dropbox storage for 3 months"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5080 (16 GB GDDR7 dedicated)"
+      },
+      {
+        "name": "Touchscreen",
+        "value": "No"
+      },
+      {
+        "name": "Audio features",
+        "value": "5.1 surround sound; Omen Audio Control Support DTS"
+      },
+      {
+        "name": "Network interface",
+        "value": "Realtek RTL8125BGH-CG 10/100/1000/2500 GbE NIC"
+      },
+      {
+        "name": "Wireless",
+        "value": "Intel Wi-Fi 6E AX211 (2x2) and Bluetooth 5.3 wirel"
+      },
+      {
+        "name": "Wireless technology footnote",
+        "value": "[11] Wi-Fi supporting gigabit speeds is achievable"
+      },
+      {
+        "name": "I/O Port location",
+        "value": "Top"
+      },
+      {
+        "name": "Ports",
+        "value": "2 USB Type-A 5Gbps signaling rate (HP Sleep and Ch"
+      },
+      {
+        "name": "External I/O ports footnote",
+        "value": "[19] For best results with HP Sleep and Charge, us"
+      },
+      {
+        "name": "Expansion slots",
+        "value": "1 PCIe x16; 1 PCIe x4; 3 M.2 (2 PCIe x4 for SSD, 1"
+      },
+      {
+        "name": "Video connectors",
+        "value": "1 HDMI 2.1b;3 DisplayPort 2.1b"
+      },
+      {
+        "name": "HDMI -out",
+        "value": "1"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Without Screen"
+      },
+      {
+        "name": "RAM Size",
+        "value": "Kingston FURY 32 GB DDR5-6000 MT/s XMP RGB Heatsin"
+      }
+    ],
+    "price": {
+      "value": "9799.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/366755430692?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BSONuh3VdnN4uIZMLSgp2X9gAabvDBAwZasgbO2NN9JEnru3PULijrnm4vxiV551CnejXl%2BhtnoCfpD4YgX%2BfCx58m8vVeVmTgel7F%2Bnk1aUYy7Z2kqDkyf%2BuRyTiffa28PbVLOiTB5kyBwAnQG2cJ94zeWuVqTKa0HaOT8h6vIiO%2BPwxL6ufIWzrduEI7RQo%3D",
+    "itemCreationDate": "2026-10-23T13:06:09.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Eastern Creek",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 7 265k",
+        "name": "Core Ultra 7 265K",
+        "refName": "Core Ultra 7 265K",
+        "brand": "Intel",
+        "perf": 81,
+        "cores": 20,
+        "socket": "LGA1851",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core Ultra 7 265K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": 6000,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "motherboard": {
+        "chipset": "Z890",
+        "socket": "LGA1851",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|366395613391|0": {
+    "itemId": "v1|366395613391|0",
+    "title": "HyperX OMEN 35L Gaming Desktop Intel Ultra 7 270K 32GB 2TB SSD RTX 5080",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "HyperX OMEN"
+      },
+      {
+        "name": "MPN",
+        "value": "D70TRPA"
+      },
+      {
+        "name": "Title",
+        "value": "HyperX OMEN 35L Gaming Desktop PC GT18-0000a - Wit"
+      },
+      {
+        "name": "Sku",
+        "value": "D70TRPA"
+      },
+      {
+        "name": "Product type",
+        "value": "Desktops"
+      },
+      {
+        "name": "Family brand",
+        "value": "HyperX OMEN"
+      },
+      {
+        "name": "Recommended Usage",
+        "value": "Gaming"
+      },
+      {
+        "name": "Product design",
+        "value": "Textured finish"
+      },
+      {
+        "name": "Type",
+        "value": "microATX"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "PROCESSOR GENERATION",
+        "value": "Intel Core Ultra 7 processor"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Intel Core Ultra 7 270K Plus (up to 5.4 GHz with I"
+      },
+      {
+        "name": "Neural Processing Unit",
+        "value": "Intel AI Boost (13 NPU TOPS)"
+      },
+      {
+        "name": "Processor Frequency Technology",
+        "value": "Intel Turbo Boost Technology"
+      },
+      {
+        "name": "Chipset",
+        "value": "Intel Z890"
+      },
+      {
+        "name": "Processor footnote",
+        "value": "[6] Multi-core is designed to improve performance"
+      },
+      {
+        "name": "Memory slots",
+        "value": "4 DIMM"
+      },
+      {
+        "name": "Memory Note",
+        "value": "Transfer rates up to 6000 MT/s."
+      },
+      {
+        "name": "Memory layout",
+        "value": "2 x 16 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB PCIe Gen4 NVMe M.2 SSD"
+      },
+      {
+        "name": "Cloud service",
+        "value": "100 GB Dropbox storage for 3 months"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5080 (16 GB GDDR7 dedicated)"
+      },
+      {
+        "name": "Audio features",
+        "value": "Omen Audio Control Support DTS:X Ultra; 5.1 Channe"
+      },
+      {
+        "name": "Network interface",
+        "value": "Realtek RTL8125BGH-CG 10/100/1000/2500 GbE NIC"
+      },
+      {
+        "name": "Wireless",
+        "value": "Realtek Wi-Fi 7 (2x2) and Bluetooth 6.0 wireless c"
+      },
+      {
+        "name": "Wireless technology footnote",
+        "value": "[12] Wireless access point and Internet service re"
+      },
+      {
+        "name": "I/O Port location",
+        "value": "Top"
+      },
+      {
+        "name": "Ports",
+        "value": "1 USB Type-C 10Gbps signaling rate (HP Sleep and C"
+      },
+      {
+        "name": "External I/O ports footnote",
+        "value": "[19] NOTE: Please make sure the USB Charging mode"
+      },
+      {
+        "name": "Expansion slots",
+        "value": "3 M.2 (2 for SSD, 1 for WLAN); 1 PCIe Gen4 x4; 1 P"
+      },
+      {
+        "name": "Video connectors",
+        "value": "1 HDMI 2.1b;3 DisplayPort 2.1b"
+      },
+      {
+        "name": "HDMI -out",
+        "value": "1"
+      },
+      {
+        "name": "Thunderbolt 4 ports",
+        "value": "1"
+      },
+      {
+        "name": "Power supply type",
+        "value": "1000 W 80 Plus Gold certified ATX 3.1 fully modula"
+      },
+      {
+        "name": "ENERGY STAR certified",
+        "value": "ENERGY STAR certified"
+      },
+      {
+        "name": "Security management",
+        "value": "Kensington Security lock slot; Padlock"
+      },
+      {
+        "name": "Software - Productivity & finance",
+        "value": "1 month trial for new Microsoft 365 customers"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Without Screen"
+      },
+      {
+        "name": "RAM Size",
+        "value": "Kingston FURY 32 GB DDR5-6000 MT/s XMP RGB Heatsin"
+      }
+    ],
+    "price": {
+      "value": "9399.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/366395613391",
+    "itemCreationDate": "2026-05-08T04:30:18.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Eastern Creek",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 7 270k plus",
+        "name": "Core Ultra 7 270K",
+        "refName": "Core Ultra 7 270K Plus",
+        "brand": "Intel",
+        "perf": 83,
+        "cores": 24,
+        "socket": "LGA1851",
+        "tdp": 125,
+        "approximate": true,
+        "label": "Core Ultra 7 270K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": 6000,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 1000,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": true,
+        "source": "specifics"
+      },
+      "motherboard": {
+        "chipset": "Z890",
+        "socket": "LGA1851",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|366393706405|0": {
+    "itemId": "v1|366393706405|0",
+    "title": "HyperX OMEN 35L Gaming Desktop Intel Ultra 7 270K 32GB 1TB SSD RTX 5070Ti",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "HyperX OMEN"
+      },
+      {
+        "name": "MPN",
+        "value": "D89SPPA"
+      },
+      {
+        "name": "Title",
+        "value": "HyperX OMEN 35L Gaming Desktop PC GT18-0005a - Wit"
+      },
+      {
+        "name": "Sku",
+        "value": "D89SPPA"
+      },
+      {
+        "name": "Product type",
+        "value": "Desktops"
+      },
+      {
+        "name": "Family brand",
+        "value": "HyperX OMEN"
+      },
+      {
+        "name": "Recommended Usage",
+        "value": "Gaming"
+      },
+      {
+        "name": "Product design",
+        "value": "Textured finish"
+      },
+      {
+        "name": "Type",
+        "value": "microATX"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "PROCESSOR GENERATION",
+        "value": "Intel Core Ultra 7 processor"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Intel Core Ultra 7 270K Plus (up to 5.4 GHz with I"
+      },
+      {
+        "name": "Neural Processing Unit",
+        "value": "Intel AI Boost (13 NPU TOPS)"
+      },
+      {
+        "name": "Processor Frequency Technology",
+        "value": "Intel Turbo Boost Technology"
+      },
+      {
+        "name": "Chipset",
+        "value": "Intel Z890"
+      },
+      {
+        "name": "Processor footnote",
+        "value": "[6] Multi-core is designed to improve performance"
+      },
+      {
+        "name": "Memory slots",
+        "value": "4 DIMM"
+      },
+      {
+        "name": "Memory Note",
+        "value": "Transfer rates up to 6000 MT/s."
+      },
+      {
+        "name": "Memory layout",
+        "value": "2 x 16 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB PCIe Gen4 NVMe M.2 SSD"
+      },
+      {
+        "name": "Cloud service",
+        "value": "100 GB Dropbox storage for 3 months"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5070 Ti (16 GB GDDR7 dedicated)"
+      },
+      {
+        "name": "Audio features",
+        "value": "Omen Audio Control Support DTS:X Ultra; 5.1 Channe"
+      },
+      {
+        "name": "Network interface",
+        "value": "Realtek RTL8125BGH-CG 10/100/1000/2500 GbE NIC"
+      },
+      {
+        "name": "Wireless",
+        "value": "Realtek Wi-Fi 7 (2x2) and Bluetooth 6.0 wireless c"
+      },
+      {
+        "name": "Wireless technology footnote",
+        "value": "[12] Wireless access point and Internet service re"
+      },
+      {
+        "name": "I/O Port location",
+        "value": "Top"
+      },
+      {
+        "name": "Ports",
+        "value": "1 USB Type-C 10Gbps signaling rate (HP Sleep and C"
+      },
+      {
+        "name": "External I/O ports footnote",
+        "value": "[19] NOTE: Please make sure the USB Charging mode"
+      },
+      {
+        "name": "Expansion slots",
+        "value": "3 M.2 (2 for SSD, 1 for WLAN); 1 PCIe Gen4 x4; 1 P"
+      },
+      {
+        "name": "Video connectors",
+        "value": "1 HDMI 2.1b;3 DisplayPort 2.1b"
+      },
+      {
+        "name": "HDMI -out",
+        "value": "1"
+      },
+      {
+        "name": "Thunderbolt 4 ports",
+        "value": "1"
+      },
+      {
+        "name": "Power supply type",
+        "value": "850 W 80 Plus Gold certified ATX 3.1 fully modular"
+      },
+      {
+        "name": "ENERGY STAR certified",
+        "value": "ENERGY STAR certified"
+      },
+      {
+        "name": "Security management",
+        "value": "Kensington Security lock slot; Padlock"
+      },
+      {
+        "name": "Software - Productivity & finance",
+        "value": "1 month trial for new Microsoft 365 customers"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Without Screen"
+      },
+      {
+        "name": "RAM Size",
+        "value": "Kingston FURY 32 GB DDR5-6000 MT/s XMP RGB Heatsin"
+      }
+    ],
+    "price": {
+      "value": "8199.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/366393706405",
+    "itemCreationDate": "2026-05-07T07:46:25.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Eastern Creek",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 7 270k plus",
+        "name": "Core Ultra 7 270K",
+        "refName": "Core Ultra 7 270K Plus",
+        "brand": "Intel",
+        "perf": 83,
+        "cores": 24,
+        "socket": "LGA1851",
+        "tdp": 125,
+        "approximate": true,
+        "label": "Core Ultra 7 270K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": 6000,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": true,
+        "source": "specifics"
+      },
+      "motherboard": {
+        "chipset": "Z890",
+        "socket": "LGA1851",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|286903714365|0": {
+    "itemId": "v1|286903714365|0",
+    "title": "Brand New MSI MEG Vision X Gaming Desktop Ultra 9 128GB/6TB RTX5080",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Ultra"
+      },
+      {
+        "name": "Series",
+        "value": "MSI MEG"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "6 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "11060.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/286903714365",
+    "itemCreationDate": "2025-10-28T22:17:00.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Red hill",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 9 285k",
+        "name": "Core Ultra 9 285K",
+        "refName": "Core Ultra 9 285K",
+        "brand": "Intel",
+        "perf": 84,
+        "cores": 24,
+        "socket": "LGA1851",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core Ultra 9 285K",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 128,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|960290913200|0": {
+    "itemId": "v1|960290913200|0",
+    "title": "Ryzen 5 5500 GAMING DESKTOP PC 1080 8GB 16GB DDR4 240GB SSD 1TB HDD Win11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 5500"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1080"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1150.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960290913200?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8y50blsEbiIwLDxvuXYeXpwfwIVkI415q%2BCfWcZftaHZb9ugMYZjXA1PxFh%2FR%2FZSKoX%2FDB0ut7JQk221PYJNPPb6Muq6yea8odnPGlNu75khQxr6r0O4eIEBSw1tZrIWkWOg156F6ON5%2FtiVFvhjlnL7pWcqhCMNX6u06dNLDZw4iAyEyLsvJNJ%2FWb3QLpUbk%3D",
+    "itemCreationDate": "2026-12-09T12:33:27.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1080",
+        "name": "GTX 1080",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 19,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|880192175358|0": {
+    "itemId": "v1|880192175358|0",
+    "title": "gaming pc am5 7600x b650m rtx4070 750w gold psu 1tb m2 nvme air cooled",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, DisplayPort, USB 3.0, USB 2.0, RJ-45"
+      },
+      {
+        "name": "MPN",
+        "value": "GEFORCE RTX"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "2922.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/880192175358",
+    "itemCreationDate": "2026-12-09T12:18:00.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Springvale",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4070",
+        "name": "RTX 4070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 51,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 7600x",
+        "name": "Ryzen 5 7600X",
+        "refName": "Ryzen 5 7600X",
+        "brand": "AMD",
+        "perf": 72,
+        "cores": 6,
+        "socket": "AM5",
+        "tdp": 105,
+        "approximate": false,
+        "label": "Ryzen 5 7600X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": 4800,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "title"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "source": "title"
+      },
+      "cooler": {
+        "type": "air",
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|960290846975|0": {
+    "itemId": "v1|960290846975|0",
+    "title": "Ryzen 5 5500 GAMING DESKTOP PC GTX 1080 8GB 16GB DDR4 240GB SSD 1TB HDD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 5500"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1080"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1100.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960290846975?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BbdzQQFYA2mcvvaKe2WV3tWLZEs32eSdGlfa4841scbBEdh5P5PQndd6COM0huzsNSnUOitleq11FKTA9P9tD%2FtvaIIBgyPaGh%2FU%2BVUCZ3T5kZqL2SgDwsrkPH%2FgIMp4MiXcBxFKldC43fpXGu4oD9IYQCR%2FPOprJ%2BCXmHMQRN3wKUxWm1g6tgwK6ajRiXTAo%3D",
+    "itemCreationDate": "2026-12-09T11:59:20.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1080",
+        "name": "GTX 1080",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 19,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|880191793827|0": {
+    "itemId": "v1|880191793827|0",
+    "title": "ASUS ROG Strix RTX 4090 24GB Ryzen 9 7950X3D PC 64GB DDR5 X670E 1600W Noctua PSU",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 9 7950X3D"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "ROG CROSSHAIR X670E HERO"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4090"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Beige"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Full Tower"
+      },
+      {
+        "name": "Series",
+        "value": "Republic of Gamers"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "ASUS ROG Crosshair X670E Hero"
+      },
+      {
+        "name": "Model",
+        "value": "Custom"
+      },
+      {
+        "name": "Connectivity",
+        "value": "DisplayPort, HDMI, USB-C, USB 3.0, USB 2.0"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter"
+      }
+    ],
+    "price": {
+      "value": "9910.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/880191793827",
+    "itemCreationDate": "2026-12-09T08:50:41.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Coffs Harbour",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4090",
+        "name": "RTX 4090",
+        "brand": "NVIDIA",
+        "vram": 24,
+        "perf": 100,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 9 7950x3d",
+        "name": "Ryzen 9 7950X3D",
+        "refName": "Ryzen 9 7950X3D",
+        "brand": "AMD",
+        "perf": 89,
+        "cores": 16,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 9 7950X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 1600,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "rog strix",
+        "source": "title"
+      },
+      "motherboard": {
+        "chipset": "X670E",
+        "socket": "AM5",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "model": "ASUS ROG Strix RTX 4090 24GB Ryzen 9 7950X3D PC 64GB",
+        "name": "ASUS ROG Strix RTX 4090 24GB Ryzen 9 7950X3D PC 64GB",
+        "source": "title"
+      },
+      "cooler": {
+        "type": "air",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|820435971707|0": {
+    "itemId": "v1|820435971707|0",
+    "title": "High end Custom Built gaming PC 96gb ram, astral 5090 OC Ryzen7 9850X3D",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Chipset Manufacturer",
+        "value": "NVIDIA"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD RYZEN 7 9850X3D"
+      },
+      {
+        "name": "Screen Size",
+        "value": "no screen"
+      },
+      {
+        "name": "RAM Size",
+        "value": "96 gb"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Graphic Design, Industrial, Office, Engineering Coding, Casual Computing"
+      },
+      {
+        "name": "Memory Type",
+        "value": "GDDR7"
+      },
+      {
+        "name": "GPU",
+        "value": "ROG ASTRAL RTX 5090 OC"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.70 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "custom"
+      },
+      {
+        "name": "Connectors",
+        "value": "DisplayPort, HDMI"
+      },
+      {
+        "name": "Series",
+        "value": "custom"
+      },
+      {
+        "name": "Form Factor",
+        "value": "mid tower"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Desktop"
+      },
+      {
+        "name": "Memory Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Model",
+        "value": "custom"
+      },
+      {
+        "name": "Connectivity",
+        "value": "DisplayPort, HDMI, RJ-45, Micro-USB, Micro-HDMI, Mini-USB, USB 1.0/1.1, USB 3.0, USB 2.0, USB 3.1, USB-C, Mini DisplayPort, USB 3.2, USB-A"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, Multiple Monitor Support, G-SYNC/FreeSync Compatible"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "6 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Cooling Component Included",
+        "value": "Fan with Heatsink"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "Chipset/GPU Model",
+        "value": "ROG ASTRAL RTX 5090 OC EDITION"
+      }
+    ],
+    "price": {
+      "value": "18500.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/820435971707?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde94OOI5Ifx%2FpERRk6VNZuk43g9W33FYiuScNiTxFQpNf0nmfDHu5jIbEaDM5APrvkcCWqxIANTNNqxFJIK5A5wi7mnIgw8059FaRXbLZK%2BAD95fqRfEobTgqS3PTeo1QwR6aFzZQ22nu2T5PTQMf%2BF3wBTwcEwjXaEFxY2HHTF0XGPP0jG6%2BMLqmPzsAuh8OmM%3D",
+    "itemCreationDate": "2026-12-04T15:28:00.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Cairns",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5090",
+        "name": "RTX 5090",
+        "brand": "NVIDIA",
+        "vram": 32,
+        "perf": 128,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 7 9850x3d",
+        "name": "Ryzen 7 9850X3D",
+        "refName": "Ryzen 7 9850X3D",
+        "brand": "AMD",
+        "perf": 102,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": true,
+        "label": "Ryzen 7 9850X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 96,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 1500,
+        "rating": null,
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "hxi",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "X870E",
+        "socket": "AM5",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "model": "ASUS - ROG CROSSHAIR X870E EXTREME",
+        "name": "ASUS - ROG CROSSHAIR X870E EXTREME",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "model": "Corsair iCUE LINK TITAN 360 RX LCD AIO Black 360mm",
+        "name": "Corsair iCUE LINK TITAN 360 RX LCD AIO Black 360mm",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "case": {
+        "value": "Corsair AIR 5400 LX-R RGB LINK Mid Tower",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|366856477785|0": {
+    "itemId": "v1|366856477785|0",
+    "title": "MSI EDGEMESA N AI+ X-031AU EdgeMesa N AI+ NVIDIA RTX Spark N1X AI Supercomputer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "16221.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/366856477785",
+    "itemCreationDate": "2026-12-03T10:24:46.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sydney",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 128,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 4000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 4000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 5,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|198838161906|0": {
+    "itemId": "v1|198838161906|0",
+    "title": "Asus ProArt P16 H7606WW 16in 4k OLED 120Hz Touch Ryzen AI 9 HX 370 RTX 5080 2TB",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "MPN",
+        "value": "H7606WW-SE009X"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "199291280892"
+      }
+    ],
+    "price": {
+      "value": "10307.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198838161906",
+    "itemCreationDate": "2026-12-01T18:21:46.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 370,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "hx",
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|117548659891|0": {
+    "itemId": "v1|117548659891|0",
+    "title": "MSI EdgeMesa N AI+ NVIDIA RTX Spark N1X AI Supercomputer - 128GB / 4TB SSD / ...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "MPN",
+        "value": "EdgeMesa-N-AI-X-031AU"
+      },
+      {
+        "name": "Type",
+        "value": "Not supplied"
+      },
+      {
+        "name": "UPC",
+        "value": "4711377496735"
+      }
+    ],
+    "price": {
+      "value": "20069.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117548659891",
+    "itemCreationDate": "2026-11-29T09:01:30.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i5-12500T",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-12500T",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 4000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|137961384241|0": {
+    "itemId": "v1|137961384241|0",
+    "title": "RTX 5080 Ryzen9 9900X X870 64GB DDR5 T710 2TB G5 Lian Li O11 Gaming+W/station PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 9"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Engineering Coding, Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Item Length",
+        "value": "44.8 cm (depth)"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5080"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.40 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom, Whitebox"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mid tower"
+      },
+      {
+        "name": "Series",
+        "value": "Custom-built"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Gigabyte X870 AORUS Stealth"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Item Height",
+        "value": "44.6 cm"
+      },
+      {
+        "name": "Model",
+        "value": "Lian Li O11 Vision Compact"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, USB-C, DisplayPort, RJ-45, USB 3.2, USB4, Gigabit Ethernet"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Dust Shield, Liquid Cooling, RGB Lighting, Virtual Reality Ready, Dual LCD Displays"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "Item Width",
+        "value": "28.8 cm"
+      }
+    ],
+    "price": {
+      "value": "8250.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/137961384241?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde99lRcAgQif7%2FCPsVTpB5z2Z%2FA9FI%2FYHFMQEk6mewBwLK--MdfF0aquM5QOxdzRbpOfxQ0wHxganyccW5Bsk1fi%2Fdae3aKMZcj%2BfSpvp92tGNJCYlTxZNmB9J85rMfgCySmjyaCW%2F2s4fWrJsS7H7WQoW3Fsf7yhbu1cUpV5GN2tK%2BIrLbDwl%2BY0adsEj26YEs%3D",
+    "itemCreationDate": "2026-11-25T09:41:55.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Kurunjang",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 9 9900x",
+        "name": "Ryzen 9 9900X",
+        "refName": "Ryzen 9 9900X",
+        "brand": "AMD",
+        "perf": 80,
+        "cores": 12,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 9 9900X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 1200,
+        "rating": "Platinum",
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "hxi",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "X870",
+        "socket": "AM5",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "source": "title"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 5,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      },
+      "case": {
+        "value": "Lian Li O11 Vision Compact Dual-Chamber Mid Tower",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|257867432317|0": {
+    "itemId": "v1|257867432317|0",
+    "title": "MSI EdgeMesa N AI+ NVIDIA RTX Spark N1X AI Supercomputer – 128GB / 4TB SSD /",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Type",
+        "value": "Mini PCs & NUCs"
+      }
+    ],
+    "price": {
+      "value": "17569.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257867432317",
+    "itemCreationDate": "2026-11-23T11:32:38.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Adelaide",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 128,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 4000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 4000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 5,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|227621954955|0": {
+    "itemId": "v1|227621954955|0",
+    "title": "Asus ProArt GR1X-BG0066AN Desktop And Agent Computer, RTX Spark N1X With...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "Model",
+        "value": "GR1X-BG0066AN"
+      },
+      {
+        "name": "Processor",
+        "value": "NVIDIA RTX Spark N1X with 6144-core GPU and 20-core CPU"
+      },
+      {
+        "name": "MPN",
+        "value": "GR1X-BG0066AN"
+      }
+    ],
+    "price": {
+      "value": "14810.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227621954955",
+    "itemCreationDate": "2026-11-19T16:37:00.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 128,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|227621150177|0": {
+    "itemId": "v1|227621150177|0",
+    "title": "Asus ProArt GR1X Compact Ai Supercomputer NVIDIA RTX Spark N1X 6144-core GPU...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "Model",
+        "value": "GR1X-BG0064AN"
+      },
+      {
+        "name": "Processor",
+        "value": "NVIDIA RTX Spark N1X with 6144-core GPU and 20-core CPU"
+      },
+      {
+        "name": "MPN",
+        "value": "GR1X-BG0064AN"
+      }
+    ],
+    "price": {
+      "value": "9734.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227621150177",
+    "itemCreationDate": "2026-11-19T03:30:36.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|227621150068|0": {
+    "itemId": "v1|227621150068|0",
+    "title": "MSI EdgeMesa N AI+ Compact Ai Supercomputer Desktop, RTX Spark N1x, 128GB...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Model",
+        "value": "EdgeMesa N AI+ X-031AU"
+      },
+      {
+        "name": "Processor",
+        "value": "NVIDIA GB10 Grace Blackwell"
+      },
+      {
+        "name": "MPN",
+        "value": "EdgeMesa N AI+ X-031AU"
+      },
+      {
+        "name": "UPC",
+        "value": "04711377496735"
+      }
+    ],
+    "price": {
+      "value": "16214.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227621150068",
+    "itemCreationDate": "2026-11-19T03:30:20.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 128,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 4000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 4000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 5,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|860154423086|0": {
+    "itemId": "v1|860154423086|0",
+    "title": "#35 Custom Time Machine XP (2002) (Tower & Content) Retro Blaster",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Athlon XP2000+ 1.66GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "1GB PC400-266 Ram"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Office, Casual Computing"
+      },
+      {
+        "name": "Item Length",
+        "value": "42.cm Estimate Only"
+      },
+      {
+        "name": "GPU",
+        "value": "Nvidia GF MX2 T210 32Mb AGP3"
+      },
+      {
+        "name": "Colour",
+        "value": "Semi-Vintage"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Custom Tower"
+      },
+      {
+        "name": "Series",
+        "value": "AMD XP Series"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "ASUS M2A0VM VIA"
+      },
+      {
+        "name": "Release Year",
+        "value": "2002"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "14 day from arrival"
+      },
+      {
+        "name": "Item Height",
+        "value": "32cm Estimate Only"
+      },
+      {
+        "name": "Model",
+        "value": "Retro Blaster #35"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows XP"
+      },
+      {
+        "name": "Features",
+        "value": "Rustic Computer"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "40GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "IDE"
+      },
+      {
+        "name": "Item Width",
+        "value": "19cm Estimate Only"
+      }
+    ],
+    "price": {
+      "value": "490.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/860154423086",
+    "itemCreationDate": "2026-11-18T09:04:59.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Donnybrook",
+      "stateOrProvince": "WA",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "psu": {
+        "watts": 400,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|860154407467|0": {
+    "itemId": "v1|860154407467|0",
+    "title": "#32 Interwood i7 Custom Wooden (2013) (Tower & Content) Retro Blaster",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "i7-2600 3.4GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16Gb DDR3 1333"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Office, Casual Computing"
+      },
+      {
+        "name": "Item Length",
+        "value": "42.cm Estimate Only"
+      },
+      {
+        "name": "GPU",
+        "value": "Intel HD 530 GFX (512)"
+      },
+      {
+        "name": "Colour",
+        "value": "Semi-Modern"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "HP DQ77SW"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "DQ77SW"
+      },
+      {
+        "name": "Release Year",
+        "value": "2013"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "14 day from arrival"
+      },
+      {
+        "name": "Item Height",
+        "value": "32cm Estimate Only"
+      },
+      {
+        "name": "Model",
+        "value": "Retro Blaster #32"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Features",
+        "value": "Rustic Computer"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "Sata"
+      },
+      {
+        "name": "Item Width",
+        "value": "19cm Estimate Only"
+      }
+    ],
+    "price": {
+      "value": "590.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/860154407467",
+    "itemCreationDate": "2026-11-18T08:59:06.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Donnybrook",
+      "stateOrProvince": "WA",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-2600",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-2600",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 300,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": "sata",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|860154316563|0": {
+    "itemId": "v1|860154316563|0",
+    "title": "#75 AMD Splitwood Custom Wooden (2015) (Tower & Content) Retro Blaster",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD A4-7300 3.8GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "8GB DDR3 1333"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Office, Casual Computing"
+      },
+      {
+        "name": "Item Length",
+        "value": "42.cm Estimate Only"
+      },
+      {
+        "name": "GPU",
+        "value": "ATI Radeon 8470D Graphics Onboard"
+      },
+      {
+        "name": "Colour",
+        "value": "Semi-Modern"
+      },
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Custom Tower"
+      },
+      {
+        "name": "Series",
+        "value": "A4 Series"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "ASUS A88XM-A"
+      },
+      {
+        "name": "Release Year",
+        "value": "2014"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "14 day from arrival"
+      },
+      {
+        "name": "Item Height",
+        "value": "32cm Estimate Only"
+      },
+      {
+        "name": "Model",
+        "value": "Dell CDM"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Features",
+        "value": "Rustic Computer"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "500GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "Sata"
+      },
+      {
+        "name": "Item Width",
+        "value": "19cm Estimate Only"
+      }
+    ],
+    "price": {
+      "value": "390.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/860154316563",
+    "itemCreationDate": "2026-11-18T08:16:39.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Donnybrook",
+      "stateOrProvince": "WA",
+      "postalCode": "6***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 8,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 300,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": "sata",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|257891660386|0": {
+    "itemId": "v1|257891660386|0",
+    "title": "Gigabyte Aorus 7 SB Gaming Laptop, 17.3\", 1TB SSD, Intel Core i7, GTX 1660 Ti",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-10750H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "17.3 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1660 Ti"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "GIGABYTE"
+      },
+      {
+        "name": "Series",
+        "value": "AORUS"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "Aorus 7 SB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, Wi-Fi"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD"
+      }
+    ],
+    "price": {
+      "value": "799.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257891660386",
+    "itemCreationDate": "2026-12-09T13:57:15.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "AUCTION"
+    ],
+    "itemLocation": {
+      "city": "Sutherland",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 ti",
+        "name": "GTX 1660 Ti",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-10750H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-10750H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|117518110472|0": {
+    "itemId": "v1|117518110472|0",
+    "title": "HP OMEN MAX 16 Gaming Laptop (C81QWPA) - Core Ultra 9, RTX 5080, 32GB RAM, 1T...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "MPN",
+        "value": "C81QWPA"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not supplied"
+      },
+      {
+        "name": "UPC",
+        "value": "199642265622"
+      }
+    ],
+    "price": {
+      "value": "8969.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117518110472",
+    "itemCreationDate": "2026-11-12T20:13:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-1355U",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-1355U",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|298618052993|0": {
+    "itemId": "v1|298618052993|0",
+    "title": " OMEN MAX Gaming Laptop 16\" 2.5K OLED Ultra 9 290HX 64 GB 1TB SSD RTX5090",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Wireless",
+        "value": "Intel Wi-Fi 7 BE200 (2x2) and Bluetooth 5.4 wirele"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Memory",
+        "value": "32 GB DDR5-6400 MT/s (2 x 16 GB)"
+      },
+      {
+        "name": "Pointing device",
+        "value": "HP Imagepad"
+      },
+      {
+        "name": "Processor Frequency Technology",
+        "value": "Intel Turbo Boost Technology"
+      },
+      {
+        "name": "Number of User-accessible Memory layout",
+        "value": "2 x 16 GB"
+      },
+      {
+        "name": "Display Response Time",
+        "value": "0,2"
+      },
+      {
+        "name": "HDMI out - version",
+        "value": "2.1"
+      },
+      {
+        "name": "Thunderbolt 4 ports",
+        "value": "2"
+      },
+      {
+        "name": "MPN",
+        "value": "D91K0PA"
+      },
+      {
+        "name": "Flicker-free",
+        "value": "Yes"
+      },
+      {
+        "name": "Aspect ratio",
+        "value": "16:10"
+      },
+      {
+        "name": "PROCESSOR GENERATION",
+        "value": "Intel Core Ultra 9 processor"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5090 (24 GB GDDR7 dedicated)"
+      },
+      {
+        "name": "Bezel",
+        "value": "Micro-edge"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Audio features",
+        "value": "DTS:X Ultra; Dual speakers; HP Audio Boost; HyperX"
+      },
+      {
+        "name": "USB Type-A",
+        "value": "2"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB PCIe Gen5 NVMe M.2 SSD"
+      },
+      {
+        "name": "Sensors",
+        "value": "IR thermal sensor"
+      },
+      {
+        "name": "Touchscreen",
+        "value": "No"
+      },
+      {
+        "name": "Display type",
+        "value": "UWVA"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16\" diagonal, 2.5K (2560 x 1600), OLED, up to 240"
+      },
+      {
+        "name": "Product type",
+        "value": "Laptops"
+      },
+      {
+        "name": "Keyboard",
+        "value": "Full-size, per key RGB backlit, shadow black keybo"
+      },
+      {
+        "name": "Title",
+        "value": "HyperX OMEN MAX 16 inch Gaming Laptop PC 16-ah1013"
+      },
+      {
+        "name": "Ports",
+        "value": "2 USB Type-A 10Gbps signaling rate; 1 AC smart pin"
+      },
+      {
+        "name": "Product design",
+        "value": "Sandblasted finish cover and base, matte paint key"
+      },
+      {
+        "name": "Recommended Usage",
+        "value": "Gaming"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Intel Core 9 Ultra 9 275HX"
+      },
+      {
+        "name": "Neural Processing Unit",
+        "value": "Intel AI Boost (13 NPU TOPS)"
+      },
+      {
+        "name": "Brand",
+        "value": "HyperX OMEN MAX"
+      },
+      {
+        "name": "HDMI -out",
+        "value": "1"
+      },
+      {
+        "name": "Series",
+        "value": "HyperX OMEN MAX"
+      },
+      {
+        "name": "Cloud service",
+        "value": "100 GB Dropbox storage for 3 months"
+      },
+      {
+        "name": "Type",
+        "value": "Standard Laptop"
+      },
+      {
+        "name": "Wireless technology footnote",
+        "value": "[12] Wireless access point and Internet service re"
+      },
+      {
+        "name": "Sku",
+        "value": "D91K0PA"
+      },
+      {
+        "name": "Display resolution",
+        "value": "2.5K"
+      },
+      {
+        "name": "Screen to body ratio",
+        "value": "89%"
+      }
+    ],
+    "price": {
+      "value": "8709.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/298618052993",
+    "itemCreationDate": "2026-08-26T12:59:12.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Fairfield",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5090",
+        "name": "RTX 5090",
+        "brand": "NVIDIA",
+        "vram": 32,
+        "perf": 128,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 290HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 290HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": 6400,
+        "sticks": 2,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 5,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|198519059196|0": {
+    "itemId": "v1|198519059196|0",
+    "title": "Infinity 16in WQXGA 300Hz U9-275HX RTX 5090 1TB SSD 32GB RAM W11H Gaming Laptop",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Infinity"
+      },
+      {
+        "name": "MPN",
+        "value": "Y16-U9R9BW-999"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "728238776992"
+      }
+    ],
+    "price": {
+      "value": "8291.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198519059196",
+    "itemCreationDate": "2026-07-23T18:23:31.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5090",
+        "name": "RTX 5090",
+        "brand": "NVIDIA",
+        "vram": 32,
+        "perf": 128,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 420,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|366395675104|0": {
+    "itemId": "v1|366395675104|0",
+    "title": "HyperX OMEN MAX Gaming Laptop 16\" 2.5K OLED AMD AI 9 HX475 32B 1TB SSD RTX5080",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "OMEN"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16\" diagonal, 2.5K (2560 x 1600), OLED, up to 240"
+      },
+      {
+        "name": "MPN",
+        "value": "D91K4PA"
+      },
+      {
+        "name": "Title",
+        "value": "HyperX OMEN MAX 16 inch Gaming Laptop PC 16-ak1000"
+      },
+      {
+        "name": "Sku",
+        "value": "D91K4PA"
+      },
+      {
+        "name": "Product type",
+        "value": "Laptops"
+      },
+      {
+        "name": "Family brand",
+        "value": "OMEN"
+      },
+      {
+        "name": "Recommended Usage",
+        "value": "Gaming"
+      },
+      {
+        "name": "Product design",
+        "value": "Sandblasted and paint finish"
+      },
+      {
+        "name": "Type",
+        "value": "Standard Laptop"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "PROCESSOR GENERATION",
+        "value": "AMD Ryzen AI 9 processor"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "AMD Ryzen AI 9 HX 475 (up to 5.2 GHz max boost clo"
+      },
+      {
+        "name": "Neural Processing Unit",
+        "value": "AMD Ryzen AI (60 NPU TOPS)"
+      },
+      {
+        "name": "Memory",
+        "value": "32 GB DDR5-5600 MT/s (2 x 16 GB)"
+      },
+      {
+        "name": "Number of User-accessible Memory layout",
+        "value": "2 x 16 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB PCIe Gen5 NVMe M.2 SSD"
+      },
+      {
+        "name": "Cloud service",
+        "value": "100 GB Dropbox storage for 3 months"
+      },
+      {
+        "name": "Aspect ratio",
+        "value": "16:10"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5080 Laptop GPU (16 GB GDDR7 de"
+      },
+      {
+        "name": "Display type",
+        "value": "UWVA"
+      },
+      {
+        "name": "Display Response Time",
+        "value": "0.2"
+      },
+      {
+        "name": "Display resolution",
+        "value": "2.5K"
+      },
+      {
+        "name": "Touchscreen",
+        "value": "No"
+      },
+      {
+        "name": "Bezel",
+        "value": "Micro-edge"
+      },
+      {
+        "name": "Flicker-free",
+        "value": "Yes"
+      },
+      {
+        "name": "Screen to body ratio",
+        "value": "89%"
+      },
+      {
+        "name": "Audio features",
+        "value": "DTS:X Ultra; Dual speakers; HP Audio Boost; HyperX"
+      },
+      {
+        "name": "Sensors",
+        "value": "IR thermal sensor"
+      },
+      {
+        "name": "Pointing device",
+        "value": "HP Imagepad"
+      },
+      {
+        "name": "Keyboard",
+        "value": "Full-size, per key RGB backlit, shadow black keybo"
+      },
+      {
+        "name": "Wireless",
+        "value": "MediaTek Wi-Fi 7 MT7925 (2x2) and Bluetooth 6.0 wi"
+      },
+      {
+        "name": "Wireless technology footnote",
+        "value": "[12] Wireless access point and Internet service re"
+      },
+      {
+        "name": "Ports",
+        "value": "2 USB Type-A 10Gbps signaling rate; 1 AC smart pin"
+      },
+      {
+        "name": "HDMI out - version",
+        "value": "2.1"
+      },
+      {
+        "name": "HDMI -out",
+        "value": "1"
+      },
+      {
+        "name": "USB Type-A",
+        "value": "2"
+      },
+      {
+        "name": "Features",
+        "value": "HP True Vision 1080p FHD IR camerawith temporal no"
+      },
+      {
+        "name": "Power supply type",
+        "value": "420 W AC GaN power adapter"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "8799.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/366395675104",
+    "itemCreationDate": "2026-05-08T05:19:11.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Eastern Creek",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": 5600,
+        "sticks": 2,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 420,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 5,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|366351873551|0": {
+    "itemId": "v1|366351873551|0",
+    "title": "HP Omen Gaming Laptop 14\" 3K OLED Intel Ultra 9 285H 64GB 1TB SSD RTX 5070",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "OMEN"
+      },
+      {
+        "name": "Screen Size",
+        "value": "14\" diagonal, 3K (2880 x 1800), OLED, 48-120 Hz, 0"
+      },
+      {
+        "name": "MPN",
+        "value": "C81RQPA"
+      },
+      {
+        "name": "Title",
+        "value": "OMEN Transcend 14 inch Gaming Laptop 14-fb1041TX,"
+      },
+      {
+        "name": "Sku",
+        "value": "C81RQPA"
+      },
+      {
+        "name": "Product type",
+        "value": "Laptops"
+      },
+      {
+        "name": "Family brand",
+        "value": "OMEN"
+      },
+      {
+        "name": "Recommended Usage",
+        "value": "Creators, Gaming"
+      },
+      {
+        "name": "Product design",
+        "value": "Sandblasted anodized finish"
+      },
+      {
+        "name": "Type",
+        "value": "Standard Laptop"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "PROCESSOR GENERATION",
+        "value": "Intel Core Ultra 9 processor"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Intel Core Ultra 9 285H (up to 5.4 GHz with Intel"
+      },
+      {
+        "name": "Neural Processing Unit",
+        "value": "Intel AI Boost (13 NPU TOPS)"
+      },
+      {
+        "name": "Processor Frequency Technology",
+        "value": "Intel Turbo Boost Technology"
+      },
+      {
+        "name": "Memory",
+        "value": "64 GB LPDDR5x-8533 MT/s (onboard)"
+      },
+      {
+        "name": "Memory layout",
+        "value": "onboard"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB PCIe Gen4 NVMe TLC M.2 SSD"
+      },
+      {
+        "name": "Cloud service",
+        "value": "25 GB Dropbox storage for 12 months"
+      },
+      {
+        "name": "Aspect ratio",
+        "value": "16:10"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5070 Laptop GPU (8 GB GDDR7 ded"
+      },
+      {
+        "name": "Display type",
+        "value": "UWVA"
+      },
+      {
+        "name": "Display Response Time",
+        "value": "0.2"
+      },
+      {
+        "name": "Display resolution",
+        "value": "3K"
+      },
+      {
+        "name": "Touchscreen",
+        "value": "No"
+      },
+      {
+        "name": "Bezel",
+        "value": "Micro-edge"
+      },
+      {
+        "name": "Flicker-free",
+        "value": "Yes"
+      },
+      {
+        "name": "Screen to body ratio",
+        "value": "83.73%"
+      },
+      {
+        "name": "Audio features",
+        "value": "DTS:X Ultra; Dual speakers; HP Audio Boost; HyperX"
+      },
+      {
+        "name": "Sensors",
+        "value": "IR thermal sensor"
+      },
+      {
+        "name": "Pointing device",
+        "value": "HP Imagepad"
+      },
+      {
+        "name": "Keyboard",
+        "value": "Full-size, 4-zone RGB backlit, shadow black keyboa"
+      },
+      {
+        "name": "Wireless",
+        "value": "Intel Wi-Fi 6E AX211 (2x2) and Bluetooth 5.3 wirel"
+      },
+      {
+        "name": "Wireless technology footnote",
+        "value": "[11] Wi-Fi 6E is designed to support gigabit data"
+      },
+      {
+        "name": "Ports",
+        "value": "2 USB Type-A 10Gbps signaling rate; 1 HDMI 2.1; 1"
+      },
+      {
+        "name": "HDMI out - version",
+        "value": "2.1"
+      },
+      {
+        "name": "HDMI -out",
+        "value": "1"
+      },
+      {
+        "name": "Thunderbolt 4 ports",
+        "value": "1"
+      },
+      {
+        "name": "USB Type-A",
+        "value": "2"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "8199.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/366351873551",
+    "itemCreationDate": "2026-04-17T05:52:07.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Eastern Creek",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 285H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 285H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|227632527898|0": {
+    "itemId": "v1|227632527898|0",
+    "title": "Microsoft Surface Laptop Ultra 15\" Wi-Fi, RTX Spark N1X 20-Core, 128GB RAM,...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Microsoft"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.0 Inch"
+      },
+      {
+        "name": "MPN",
+        "value": "EP2-56916"
+      },
+      {
+        "name": "Model",
+        "value": "EP2-56916"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "128 GB"
+      }
+    ],
+    "price": {
+      "value": "10588.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227632527898",
+    "itemCreationDate": "2026-11-26T00:30:33.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 128,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|128197382954|0": {
+    "itemId": "v1|128197382954|0",
+    "title": "MSI Raider Series Gaming Notebook 16' QHD Intel Core Ultra 9 290HX DDR5 16GBx...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "MPN",
+        "value": "Raider-16-Max-HX-B2WJ-400AU"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "UPC",
+        "value": "4711377478847"
+      }
+    ],
+    "price": {
+      "value": "10339.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128197382954",
+    "itemCreationDate": "2026-11-16T01:33:13.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5090",
+        "name": "RTX 5090",
+        "brand": "NVIDIA",
+        "vram": 32,
+        "perf": 128,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 290HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 290HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|128197382906|0": {
+    "itemId": "v1|128197382906|0",
+    "title": "MSI Raider Series Gaming Notebook 16' QHD Intel Core Ultra 9 290HX DDR5 16GBx...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "MPN",
+        "value": "Raider-16-Max-HX-B2WI-403AU"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "UPC",
+        "value": "4711377479011"
+      }
+    ],
+    "price": {
+      "value": "8979.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128197382906",
+    "itemCreationDate": "2026-11-16T01:33:06.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 290HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 290HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|117523777785|0": {
+    "itemId": "v1|117523777785|0",
+    "title": "MSI Raider Series Gaming Notebook 16' QHD Intel Core Ultra 9 290HX DDR5 16GBx...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "MPN",
+        "value": "Raider-16-Max-HX-B2WI-014AU"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "UPC",
+        "value": "4711377431378"
+      }
+    ],
+    "price": {
+      "value": "8979.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117523777785",
+    "itemCreationDate": "2026-11-16T01:32:51.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 290HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 290HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|128191266109|0": {
+    "itemId": "v1|128191266109|0",
+    "title": "MSI Prestige N16 Flip AI+ 16\" 2.8K OLED Touch Laptop (C1XMT-060AU) - RTX Spar...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "MPN",
+        "value": "PRESTIGE-N16-FLIP-AI-C1XMT-060AU"
+      },
+      {
+        "name": "Processor",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "UPC",
+        "value": "4711377482653"
+      }
+    ],
+    "price": {
+      "value": "9009.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128191266109",
+    "itemCreationDate": "2026-11-12T20:13:49.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-1355U",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-1355U",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|366803304597|0": {
+    "itemId": "v1|366803304597|0",
+    "title": "HyperX OMENMAX Gaming Laptop 16\" 2.5K OLED Ultra 9 290HX 32GB 1TBSSDRTX5090",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "OMEN"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16\" diagonal, 2.5K (2560 x 1600), OLED, up to 240"
+      },
+      {
+        "name": "MPN",
+        "value": "D91K0PA"
+      },
+      {
+        "name": "Title",
+        "value": "HyperX OMEN MAX 16 inch Gaming Laptop PC 16-ah1013"
+      },
+      {
+        "name": "Sku",
+        "value": "D91K0PA"
+      },
+      {
+        "name": "Product type",
+        "value": "Laptops"
+      },
+      {
+        "name": "Family brand",
+        "value": "OMEN"
+      },
+      {
+        "name": "Recommended Usage",
+        "value": "Gaming"
+      },
+      {
+        "name": "Product design",
+        "value": "Sandblasted finish cover and base, matte paint key"
+      },
+      {
+        "name": "Type",
+        "value": "Standard Laptop"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "PROCESSOR GENERATION",
+        "value": "Intel Core Ultra 9 processor"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "Intel Core Ultra 9 290HX Plus (up to 5.5 GHz with"
+      },
+      {
+        "name": "Neural Processing Unit",
+        "value": "Intel AI Boost (13 NPU TOPS)"
+      },
+      {
+        "name": "Processor Frequency Technology",
+        "value": "Intel Turbo Boost Technology"
+      },
+      {
+        "name": "Memory",
+        "value": "32 GB DDR5-6400 MT/s (2 x 16 GB)"
+      },
+      {
+        "name": "Number of User-accessible Memory layout",
+        "value": "2 x 16 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB PCIe Gen5 NVMe M.2 SSD"
+      },
+      {
+        "name": "Cloud service",
+        "value": "100 GB Dropbox storage for 3 months"
+      },
+      {
+        "name": "Aspect ratio",
+        "value": "16:10"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5090 (24 GB GDDR7 dedicated)"
+      },
+      {
+        "name": "Display type",
+        "value": "UWVA"
+      },
+      {
+        "name": "Display Response Time",
+        "value": "0,2"
+      },
+      {
+        "name": "Display resolution",
+        "value": "2.5K"
+      },
+      {
+        "name": "Touchscreen",
+        "value": "No"
+      },
+      {
+        "name": "Bezel",
+        "value": "Micro-edge"
+      },
+      {
+        "name": "Flicker-free",
+        "value": "Yes"
+      },
+      {
+        "name": "Screen to body ratio",
+        "value": "89%"
+      },
+      {
+        "name": "Audio features",
+        "value": "DTS:X Ultra; Dual speakers; HP Audio Boost; HyperX"
+      },
+      {
+        "name": "Sensors",
+        "value": "IR thermal sensor"
+      },
+      {
+        "name": "Pointing device",
+        "value": "HP Imagepad"
+      },
+      {
+        "name": "Keyboard",
+        "value": "Full-size, per key RGB backlit, shadow black keybo"
+      },
+      {
+        "name": "Wireless",
+        "value": "Intel Wi-Fi 7 BE200 (2x2) and Bluetooth 5.4 wirele"
+      },
+      {
+        "name": "Wireless technology footnote",
+        "value": "[12] Wireless access point and Internet service re"
+      },
+      {
+        "name": "Ports",
+        "value": "2 USB Type-A 10Gbps signaling rate; 1 AC smart pin"
+      },
+      {
+        "name": "HDMI out - version",
+        "value": "2.1"
+      },
+      {
+        "name": "HDMI -out",
+        "value": "1"
+      },
+      {
+        "name": "Thunderbolt 4 ports",
+        "value": "2"
+      },
+      {
+        "name": "USB Type-A",
+        "value": "2"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "10499.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/366803304597?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9w3KfZ7a%2Fdkbwxt2FyAlLVgG17a3TTNAOkGz%2BefxqfClS%2Fve2JCmwqm3V2WmYePK%2BKKVPRqfWbNxiZbF7DMG0L75%2FBUpq8EUH3mezqa90A%2B7ODKNSfvfDMkmMmEGqt7IXdYGyPu%2F16lN%2FKovAXH%2FFx8guGxvADaeKon3eq7hmANjKO0WF85QwnJ2GP4PjAqlo%3D",
+    "itemCreationDate": "2026-11-12T03:31:35.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Eastern Creek",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5090",
+        "name": "RTX 5090",
+        "brand": "NVIDIA",
+        "vram": 32,
+        "perf": 128,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 290HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 290HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": 6400,
+        "sticks": 2,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 5,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|198787027246|0": {
+    "itemId": "v1|198787027246|0",
+    "title": "MSI Raider Series Gaming Notebook 16' QHD Intel® Core™ Ultra 9 290HX DDR5 16GBx2",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      }
+    ],
+    "price": {
+      "value": "8871.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198787027246?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9NeyWZFgYKgZbxpDFBwa3pXNWmngJMH%2FXTC%2BgliK0SvDhgmHwEU%2BS2YPRw2K%2Fjiykh4mD0lchPv%2BVf6L6OOQhA1iixb6g%2B3Dt3QiBoMwKrRMrmR67mttMgtDZw8fKBRcZyr0hoc7tXh8Fms3%2BiXd8InSHHpQv4kM484TsUESeOhoim0LHsRfC%2BfbBnqmv5Fg8%3D",
+    "itemCreationDate": "2026-11-11T05:38:51.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Marrickville",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 290HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 290HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "dram": "dram",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-09"
+  },
+  "v1|227607168617|0": {
+    "itemId": "v1|227607168617|0",
+    "title": "ASUS ProArt P16 16\" 3K OLED Touch 0.2ms 120Hz  Laptop, RTX Spark N1X, 64GB...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16.0 Inch"
+      },
+      {
+        "name": "MPN",
+        "value": "H7607BA-SR396X-CTO-8T"
+      },
+      {
+        "name": "Model",
+        "value": "H7607BA-SR396X-CTO-8T"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "8TB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      }
+    ],
+    "price": {
+      "value": "11894.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227607168617",
+    "itemCreationDate": "2026-11-10T06:24:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 8000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 8000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        },
+        {
+          "gb": 8000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "description"
       }
     },
     "factsVersion": 2,

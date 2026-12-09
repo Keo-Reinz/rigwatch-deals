@@ -48,7 +48,7 @@ export function historyPage({ events, live, base, summary = {} }) {
   const filters = [['', 'Everything', events.length], ['n', 'New listings', all('n')], ['d', 'Price drops', all('d')], ['u', 'Price rises', all('u')], ['r', 'No longer listed', all('r')]]
     .map(([t, label, n]) => `<button type="button" data-hx-filter="${t}" aria-pressed="${t === '' ? 'true' : 'false'}">${label} <small>${n}</small></button>`).join('');
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a></nav>
-<section class="title-row"><div><p class="eyebrow">${icon('clock', 13)} Updated every 30 minutes</p><h1>Listing history</h1></div><p class="muted">Every change we’ve seen on eBay Australia over the past week: new gaming PCs and laptops, price drops and rises, and listings that stopped appearing. “No longer listed” usually means sold or ended, but it can also mean the listing changed and no longer passes our checks.</p></section>
+<section class="title-row"><div><p class="eyebrow">${icon('clock', 13)} Updated every 45 minutes</p><h1>Listing history</h1></div><p class="muted">Every change we’ve seen on eBay Australia over the past week: new gaming PCs and laptops, price drops and rises, and listings that stopped appearing. “No longer listed” usually means sold or ended, but it can also mean the listing changed and no longer passes our checks.</p></section>
 <section class="hx" id="history"><h2 class="sr-only">Last 24 hours</h2><div class="hx-tiles">${tiles}</div>
 <div class="hx-tools"><div class="hx-filters" role="group" aria-label="Show">${filters}</div><label class="hx-search"><span class="sr-only">Search the history</span><input id="hxQuery" type="search" placeholder="Search titles, e.g. 4070 or Lenovo" autocomplete="off"></label></div>
 <ol class="hx-list" id="hxList">${events.slice(0, 60).map(e => historyRow(e, live[e[2]] || '')).join('')}</ol>
@@ -56,5 +56,5 @@ export function historyPage({ events, live, base, summary = {} }) {
 <div class="more-row"><button type="button" class="btn" id="hxMore"${events.length > 60 ? '' : ' hidden'}>Show more</button></div>
 <p class="muted hx-note">Prices include delivery. Lower-rated sellers and Australian retailers aren’t included. Older history is kept for each PC on its own page.</p></section>
 <script type="module" src="/history-page.js"></script>${panelShell()}`;
-  return shell({ title: 'Gaming PC listing history', body, base, path: '/history/', description: 'New gaming PC listings, price drops, price rises and sold or ended listings on eBay Australia over the past week, updated every 30 minutes.', script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list is-history' });
+  return shell({ title: 'Gaming PC listing history', body, base, path: '/history/', description: 'New gaming PC listings, price drops, price rises and sold or ended listings on eBay Australia over the past week, updated every 45 minutes.', script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list is-history' });
 }

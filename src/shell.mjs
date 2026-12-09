@@ -3,8 +3,8 @@ import { esc, icon, sprite } from '../web/desk-render.js';
 
 export const BUILD = Date.now().toString(36);
 const nextCheck = refreshedAt => refreshedAt
-  ? { text: 'Checked recently', sub: 'checked every 30 minutes' }
-  : { text: 'Deals are checked every 30 minutes', sub: '' };
+  ? { text: 'Checked recently', sub: 'checked every 45 minutes' }
+  : { text: 'Deals are checked every 45 minutes', sub: '' };
 
 /** The top bar on every page (the home page's design). On the home page its links jump within the page. */
 // The build shares the latest check time and the newest-listings ticker, so every page's top bar shows them.
@@ -18,7 +18,7 @@ export function topHeader({ refreshedAt = null, ticker = '', home = false } = {}
   return `<header class="top" id="top"><div class="hdr">
   <a class="brand" href="/" aria-label="Rigwatch Deals home"><span class="brand-mark">R</span>Rigwatch <b>Deals</b></a>
   <form class="search" id="search" action="/#all" role="search"><label class="sr-only" for="query">Search PCs</label>${icon('search', 16)}<input id="query" type="search" name="q" autocomplete="off" placeholder="Try 5070 under 3500 or x3d 32gb" aria-label="Search PCs"><kbd>/</kbd></form>
-  <div class="status"><span class="pulse"></span><span><b>Checked ${esc(checked)}</b><small>next check within 30 minutes</small></span></div>
+  <div class="status"><span class="pulse"></span><span><b>Checked ${esc(checked)}</b><small>next check within 45 minutes</small></span></div>
   <nav class="nav site-nav" id="site-nav" aria-label="Main navigation">
     <a class="btn btn-accent" href="${to('all')}">Find a PC</a><a href="/laptops/">Laptops</a>${shared.retailers ? '<a href="/retailers/">Retailers</a>' : ''}<a href="${to('score')}">How we score</a><a href="/map/">Map</a><a href="/history/">History</a><a href="/check/">Check a listing</a>
     <a href="/compare/">Compare <span class="count" id="compare-count">0</span></a><a href="/watchlist/">Watch list <span class="count" id="watch-count">0</span></a>

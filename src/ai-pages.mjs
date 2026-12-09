@@ -46,5 +46,5 @@ ${sections}
 <section class="panel faq game-faq"><p class="eyebrow">Questions</p>${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>
 ${jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })}`;
   return shell({ title: `Best PCs for running AI models in Australia (${month})`, body, base, path: AI_PAGE_URL,
-    description: `Gaming PCs on eBay Australia grouped by graphics memory for running AI models locally. ${g16[0] ? `16 GB from ${money(g16[0].p)}.` : ''} Updated every 30 minutes.`, refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
+    description: `Gaming PCs on eBay Australia grouped by graphics memory for running AI models locally. ${g16[0] ? `16 GB from ${money(g16[0].p)}.` : ''} Updated every 45 minutes.`, refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
 }

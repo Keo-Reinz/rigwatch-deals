@@ -59,7 +59,7 @@ const budgetOrder = href => { const m = href.match(/under-(\d+)|(\d+)-(?:\d+|plu
 // Text for an "under $X" page. The first paragraph answers the question directly.
 export function underIntro(max, fresh, used) {
   const parts = [];
-  parts.push(fresh.length ? `${fresh.length} new gaming PC${fresh.length === 1 ? '' : 's'} under ${money(max)} from Australian sellers on eBay${used.length ? `, plus ${used.length} used or refurbished` : ''}. Best value first, checked every 30 minutes.` : `No new gaming PCs are listed under ${money(max)} right now, so this page shows ${used.length} used and refurbished PCs instead, checked every 30 minutes.`);
+  parts.push(fresh.length ? `${fresh.length} new gaming PC${fresh.length === 1 ? '' : 's'} under ${money(max)} from Australian sellers on eBay${used.length ? `, plus ${used.length} used or refurbished` : ''}. Best value first, checked every 45 minutes.` : `No new gaming PCs are listed under ${money(max)} right now, so this page shows ${used.length} used and refurbished PCs instead, checked every 45 minutes.`);
   return parts.join(' ');
 }
 
@@ -79,7 +79,7 @@ export function underAdvice(max, fresh, used) {
 }
 
 export function cityIntro(c) {
-  return `Gaming PCs from sellers based within ${RADIUS_KM} km of ${plain(c.name)}: ${c.fresh.length} new${c.used.length ? ` and ${c.used.length} used or refurbished` : ''}. A nearby seller usually means faster delivery, and some offer local pickup (check the listing). Checked every 30 minutes.`;
+  return `Gaming PCs from sellers based within ${RADIUS_KM} km of ${plain(c.name)}: ${c.fresh.length} new${c.used.length ? ` and ${c.used.length} used or refurbished` : ''}. A nearby seller usually means faster delivery, and some offer local pickup (check the listing). Checked every 45 minutes.`;
 }
 
 export function cityAdvice(c) {

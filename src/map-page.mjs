@@ -15,7 +15,7 @@ export function mapPage({ deals = [], extras = [], used = [], laptops = [], summ
   <div class="map-stage mpg-map" id="mpMap" aria-label="Map"></div>
   <button type="button" class="mpg-chip" id="mpFiltersBtn" aria-controls="mpSide" aria-expanded="false">Filters</button>
   <aside class="mpg-side mpg-float" id="mpSide" aria-label="Map filters">
-    <header class="mpg-head"><h1>Gaming PCs and laptops for sale near you</h1><p>${placed} of ${all.length} PCs and laptops on the map, in ${suburbs} suburbs. Updated every 30 minutes.</p><button type="button" class="mpg-x" id="mpSideClose" aria-label="Close filters">×</button></header>
+    <header class="mpg-head"><h1>Gaming PCs and laptops for sale near you</h1><p>${placed} of ${all.length} PCs and laptops on the map, in ${suburbs} suburbs. Updated every 45 minutes.</p><button type="button" class="mpg-x" id="mpSideClose" aria-label="Close filters">×</button></header>
     <form class="mpg-go" id="mpGoForm" autocomplete="off"><label for="mpGo">Go to a suburb or postcode</label><div class="mpg-go-row"><input id="mpGo" type="search" list="mpPlaces" placeholder="e.g. Parramatta or 4000"><button type="submit">Go</button></div><datalist id="mpPlaces"></datalist>
       <button type="button" class="mpg-near" id="mpNear">Use my location</button><small id="mpGoStatus" aria-live="polite">Your location stays in your browser.</small></form>
     <fieldset class="mpg-secs"><legend>Show</legend>${secs.map(([v, label, n]) => `<button type="button" data-sec="${v}" aria-pressed="${v === '' ? 'true' : 'false'}">${esc(label)}<b>${n}</b></button>`).join('')}</fieldset>

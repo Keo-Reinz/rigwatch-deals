@@ -90,3 +90,22 @@ test('live notices data: recent changes only, with slug, score and photo for liv
     ['n', '2026-12-10T01:00:00.000Z', 'v1|111|0', 'New PC', 'RTX 5070', null, 2000, '111', true, 91, 'https://i.ebayimg.com/x.jpg'],
     ['r', '2026-12-10T01:00:00.000Z', 'v1|222|0', 'Gone PC', 'RTX 5060', 1500, null, '222', false, null, null]]);
 });
+
+test('Telegram button stays hidden until a t.me link is set', async () => {
+  const { setTopBar, telegramButton } = await import('../src/shell.mjs');
+  setTopBar({});
+  assert.equal(telegramButton(), '');
+  setTopBar({ telegram: 'https://example.com/x' });
+  assert.equal(telegramButton(), '');
+  setTopBar({ telegram: 'https://t.me/rigwatchdeals' });
+  assert.match(telegramButton('tg-foot'), /href="https:\/\/t\.me\/rigwatchdeals".*Get deal alerts on Telegram/);
+  setTopBar({});
+});
+
+test('home page Boxing Day line shows only from 1 December to 7 January', async () => {
+  const { boxingLine } = await import('../src/home-deck.mjs');
+  assert.match(boxingLine('2026-12-10T00:00:00Z'), /boxing-day/);
+  assert.match(boxingLine('2027-01-05T00:00:00Z'), /check a sale price/);
+  assert.equal(boxingLine('2026-11-20T00:00:00Z'), '');
+  assert.equal(boxingLine('2027-01-20T00:00:00Z'), '');
+});

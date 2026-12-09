@@ -1,7 +1,14 @@
-import { topHeader } from './shell.mjs';
+import { topHeader, telegramButton } from './shell.mjs';
 import { esc, money, icon, gpuColour, dealHref, photo, condBadge, diyLine } from '../web/desk-render.js';
 import { GPUS } from './analysis/parts-data.mjs';
 import { leaderboard, marketPulse } from '../web/boards.js';
+
+// From 1 December to 7 January the hero points Boxing Day shoppers to the sale-price pages.
+export function boxingLine(at) {
+  const d = new Date(at || Date.now()), m = d.getUTCMonth(), day = d.getUTCDate();
+  if (!(m === 11 || (m === 0 && day <= 7))) return '';
+  return `<p class="bd-line"><b>Boxing Day:</b> is that sale price actually good? <a href="/boxing-day/">See the best-value PCs</a> or <a href="/check/">check a sale price</a>.</p>`;
+}
 
 const REL = 'sponsored nofollow noopener';
 const PARTS = [
@@ -323,7 +330,7 @@ ${topHeader({ refreshedAt: summary.refreshedAt, ticker, home: true })}
   <span class="eyebrow"><span class="pulse"></span> Live <span class="sep">/</span> eBay Australia <span class="sep">/</span> <span id="eyeCount">${ordered.length + extras.length}</span> PCs</span>
   <h1 class="h1"><span class="ln"><span>Every gaming PC</span></span><span class="ln"><span>on eBay Australia,</span></span><span class="ln"><span class="hl" id="hl">scored.</span></span></h1>
   <p class="lede">We check <b>every reliable Australian seller every 45 minutes</b>, price every part, and score each PC out of 100 against everything else for sale. The good ones sit near the centre of the radar.</p>
-  <div class="ctas"><a class="btn btn-accent magnet" href="#picks">See today's best deals</a><a class="btn magnet" href="#score">How the score works</a><a class="btn magnet" href="/laptops/">Gaming laptops</a></div>
+  <div class="ctas"><a class="btn btn-accent magnet" href="#picks">See today's best deals</a><a class="btn magnet" href="#score">How the score works</a><a class="btn magnet" href="/laptops/">Gaming laptops</a></div>${boxingLine(summary.refreshedAt)}
   <div class="stats" id="stats">${stats}</div>
 </div><div class="radar-wrap"><div class="radar-panel" id="radarPanel">
   <div class="rp-head"><div class="rp-row"><b id="radarTitle">Deal radar</b><div class="rp-views" role="tablist" aria-label="Radar or map"><button type="button" role="tab" aria-selected="true" data-view="radar">Radar</button><button type="button" role="tab" aria-selected="false" data-view="map">Map</button></div></div>
@@ -357,6 +364,6 @@ ${topHeader({ refreshedAt: summary.refreshedAt, ticker, home: true })}
 <section id="score" class="score-sec"><div class="wrap"><div class="kicker reveal">04 <em>/ The Rigwatch Score</em></div><h2 class="h2 reveal">One number. <span class="dim">Four honest parts.</span></h2><p class="sub reveal">Scroll to watch today's top PC get scored. Every PC gets the same four checks, weighted by how much they matter to what you pay.</p></div><div class="wrap">${story}</div></section>
 ${panelShell()}
 </main>
-<footer class="foot"><div class="wrap"><div class="foot-in"><div><p><b>Affiliate disclosure:</b> We may earn a commission when you buy through links on this site, at no extra cost to you. It never changes a score.</p><p>No accounts, cookies or trackers. We only count presses of each listing's seller button, with nothing about you. Your watch list, compare list and theme stay in your browser. Listing photos load from eBay.</p><p class="mono" style="font-size:11.5px">Live deal data checked ${checked}.</p></div><nav aria-label="More pages"><a href="/boxing-day/">Boxing Day deals</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/calculators/">Calculators</a><a href="/budget/under-1500/">Under $1,500</a><a href="/budget/1500-2000/">$1,500–$2,000</a><a href="/budget/2000-3000/">$2,000–$3,000</a><a href="/gpu/rtx-5060/">RTX 5060 PCs</a><a href="/gpu/rtx-5070/">RTX 5070 PCs</a><a href="/games/">Gaming PCs by game</a><a href="/pcs-for-ai-models/">PCs for running AI models</a><a href="/laptops/">Gaming laptops</a><a href="/guide/">Find me a PC</a><a href="/check/">Check a listing</a></nav></div><div class="big-word" aria-hidden="true"><span id="bigWord">RIGWATCH</span></div></div></footer>
+<footer class="foot"><div class="wrap"><div class="foot-in"><div><p><b>Affiliate disclosure:</b> We may earn a commission when you buy through links on this site, at no extra cost to you. It never changes a score.</p><p>No accounts, cookies or trackers. We only count presses of each listing's seller button, with nothing about you. Your watch list, compare list and theme stay in your browser. Listing photos load from eBay.</p><p class="mono" style="font-size:11.5px">Live deal data checked ${checked}.</p></div>${telegramButton('tg-foot')}<nav aria-label="More pages"><a href="/boxing-day/">Boxing Day deals</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/calculators/">Calculators</a><a href="/budget/under-1500/">Under $1,500</a><a href="/budget/1500-2000/">$1,500–$2,000</a><a href="/budget/2000-3000/">$2,000–$3,000</a><a href="/gpu/rtx-5060/">RTX 5060 PCs</a><a href="/gpu/rtx-5070/">RTX 5070 PCs</a><a href="/games/">Gaming PCs by game</a><a href="/pcs-for-ai-models/">PCs for running AI models</a><a href="/laptops/">Gaming laptops</a><a href="/guide/">Find me a PC</a><a href="/check/">Check a listing</a></nav></div><div class="big-word" aria-hidden="true"><span id="bigWord">RIGWATCH</span></div></div></footer>
 <a class="jump" id="jump" href="#all"><span id="jumpTxt">Jump to all PCs</span><b id="jumpN">${ordered.length}</b></a>`;
 }

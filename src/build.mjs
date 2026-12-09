@@ -73,7 +73,7 @@ for (const d of [...deals, ...laptops]) {
   const alt = retail.filter(r => r.g === d.g && (r.sec === 'laptop') === (d.sec === 'laptop') && Math.abs(r.p - d.p) <= d.p * 0.25).sort((a, b) => b.sc - a.sc || a.p - b.p)[0];
   if (alt) d.alt = { t: alt.t.slice(0, 120), p: alt.p, sc: alt.sc, url: alt.url, rt: alt.rt, slug: alt.slug };
 }
-setTopBar({ retailers: retail.length > 0, refreshedAt: data.refreshedAt, ticker: comingSoon ? '' : tickerMarkup(deals, summary, Object.fromEntries(deals.map(d => [d.id, d]))) });
+setTopBar({ telegram: siteConfig.telegramUrl || '', retailers: retail.length > 0, refreshedAt: data.refreshedAt, ticker: comingSoon ? '' : tickerMarkup(deals, summary, Object.fromEntries(deals.map(d => [d.id, d]))) });
 summary.lowRated = lowRated.length;
 summary.laptops = laptops.length;
 summary.extras = { used: used.length, nogpu: extras.filter(d => d.sec === 'nogpu').length, vague: extras.filter(d => d.sec === 'vague').length };

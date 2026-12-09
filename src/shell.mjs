@@ -8,8 +8,10 @@ const nextCheck = refreshedAt => refreshedAt
 
 /** The top bar on every page (the home page's design). On the home page its links jump within the page. */
 // The build shares the latest check time and the newest-listings ticker, so every page's top bar shows them.
-const shared = { refreshedAt: null, ticker: '' };
-export const setTopBar = ({ refreshedAt = null, ticker = '', retailers = false } = {}) => Object.assign(shared, { refreshedAt, ticker, retailers });
+const shared = { refreshedAt: null, ticker: '', telegram: '' };
+export const setTopBar = ({ refreshedAt = null, ticker = '', retailers = false, telegram = '' } = {}) => Object.assign(shared, { refreshedAt, ticker, retailers, telegram });
+// Deal alerts on Telegram. Hidden until config/site.json has a telegramUrl (an https://t.me/ link).
+export const telegramButton = (where = '') => /^https:\/\/t\.me\/[A-Za-z0-9_]+\/?$/.test(shared.telegram || '') ? `<a class="btn tg-btn${where ? ' ' + where : ''}" href="${esc(shared.telegram)}" target="_blank" rel="noopener">Get deal alerts on Telegram</a>` : '';
 
 export function topHeader({ refreshedAt = null, ticker = '', home = false } = {}) {
   refreshedAt ||= shared.refreshedAt; ticker ||= shared.ticker;
@@ -35,7 +37,7 @@ ${topHeader({ refreshedAt: fresh.at, ticker })}`;
 
 function standardFooter() {
   return `<footer class="site-footer wrap"><div><p><b>Affiliate disclosure:</b> We may earn a commission when you buy through links on this site, at no extra cost to you. It never changes a score.</p><p>No accounts, cookies or trackers. We only count presses of each listing's seller button, with nothing about you. Your watch list, compare list and theme stay in your browser. Listing photos load from eBay${shared.retailers ? ' and the retailers' : ''}.</p></div>
-<nav aria-label="More pages"><a href="/laptops/">Laptops</a>${shared.retailers ? '<a href="/retailers/">Retailers</a>' : ''}<a href="/boxing-day/">Boxing Day deals</a><a href="/cheaper-than-building/">Cheaper than building</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/calculators/">Calculators</a><a href="/budget/under-1000/">Under $1,000</a><a href="/budget/under-1500/">Under $1,500</a><a href="/budget/1500-2000/">$1,500–$2,000</a><a href="/budget/2000-3000/">$2,000–$3,000</a><a href="/budget/3000-4000/">$3,000–$4,000</a><a href="/gpu/rtx-5060/">RTX 5060 PCs</a><a href="/gpu/rtx-5070/">RTX 5070 PCs</a><a href="/city/">By city</a><a href="/games/">Gaming PCs by game</a><a href="/pcs-for-ai-models/">PCs for running AI models</a><a href="/guide/">Find me a PC</a><a href="/check/">Check a listing</a></nav></footer>`;
+<nav aria-label="More pages"><a href="/laptops/">Laptops</a>${shared.retailers ? '<a href="/retailers/">Retailers</a>' : ''}<a href="/boxing-day/">Boxing Day deals</a><a href="/cheaper-than-building/">Cheaper than building</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/calculators/">Calculators</a><a href="/budget/under-1000/">Under $1,000</a><a href="/budget/under-1500/">Under $1,500</a><a href="/budget/1500-2000/">$1,500–$2,000</a><a href="/budget/2000-3000/">$2,000–$3,000</a><a href="/budget/3000-4000/">$3,000–$4,000</a><a href="/gpu/rtx-5060/">RTX 5060 PCs</a><a href="/gpu/rtx-5070/">RTX 5070 PCs</a><a href="/city/">By city</a><a href="/games/">Gaming PCs by game</a><a href="/pcs-for-ai-models/">PCs for running AI models</a><a href="/guide/">Find me a PC</a><a href="/check/">Check a listing</a></nav>${telegramButton('tg-foot')}</footer>`;
 }
 
 export function shell({ title, body, base, path = '/', description = 'Every new prebuilt gaming PC from Australian stores on eBay, scored on what you get for the money.', script = '/site.js', refreshedAt = null, ticker = '', bodyClass = '', noindex = false }) {

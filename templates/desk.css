@@ -1109,6 +1109,15 @@ html:not(.js) .vpk .bar i{transform:none}
 .bd-count span{display:block;margin-top:4px;font-size:12px;color:var(--text-3)}
 .bd-track td a{color:var(--text)}.bd-track th:not(:first-child),.bd-track td:not(:first-child){text-align:right}
 @media (max-width:760px){.bd-count{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bd-check{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.bd-check h2{margin:4px 0 6px}.bd-check .muted{margin:0;max-width:640px}.bd-check .btn{flex:none}
+@media (max-width:640px){.bd-check{flex-direction:column;align-items:stretch}}
+.bd-line{margin:16px 0 0;font-size:14px;color:var(--text-2)}
+.bd-line a{color:var(--accent,#3df5a7);text-decoration:underline;text-underline-offset:3px}
+/* Telegram deal alerts: rendered only once config/site.json has telegramUrl. */
+.tg-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.tg-btn.tg-panel{display:flex;width:fit-content;margin:0 auto}
+.tg-btn.tg-foot{margin:14px 0}
 :root[data-theme="light"] .hdr{background:rgba(250,252,254,.82)}
 :root[data-theme="light"] .top.scrolled .hdr{background:rgba(250,252,254,.96)}
 :root[data-theme="light"] .menu-btn{color:var(--text);background:var(--panel);border-color:var(--line-2)}

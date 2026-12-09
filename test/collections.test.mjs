@@ -72,4 +72,6 @@ test('whole-category sweep keeps gaming PCs at any price and leaves office PCs o
   assert.ok(office.excludeReasons.includes('not a gaming PC'));
   const office2 = normaliseItem({ ...base, itemId: 'v1|3|0', _wide: undefined, price: { value: '450', currency: 'AUD' }, title: 'HP ProDesk 600 G6 Intel i5-10500 16GB 512GB SSD Windows 11' }, now);
   assert.ok(!office2.excludeReasons.includes('not a gaming PC'));
+  for (const title of ['MSI EdgeMesa N AI+ NVIDIA RTX Spark N1X AI Supercomputer', '128GB DDR5 ECC RAM 1TB SSD NVIDIA RTX A1000 8GB VRAM Xeon w3-2423', 'HP BV2R4PT Z2 TWR G1i , U9-285K, 64GB, 1TB SSD, RTX 4000 Ada 20GB'])
+    assert.ok(normaliseItem({ ...base, title }, now).excludeReasons.includes('workstation'), title);
 });

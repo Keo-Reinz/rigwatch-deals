@@ -112,6 +112,8 @@ export function normaliseItem(item, now = new Date()) {
   if (!isLaptop && /\b\d{3,4}HX(?:3D)?\b|\bNUC\b|\bRNUC|\bZBOX\b/i.test(title)) reasons.push('laptop parts');
   // Business workstations (HP Z, Pro Tower, Altos and similar) aren't gaming PCs and skew the "similar PCs" prices.
   if (/\bHP\s*Z\d|\bZ\d\s*G\d|\bZ\d\s*Tower|Pro\s*Tower|EliteDesk|\bDell\s*Pro\b|OptiPlex|Precision|ThinkStation|ThinkCentre|\bAltos\b|BrainSphere|Workstation/i.test(title)) reasons.push('workstation');
+  // Professional and AI boxes: workstation cards (RTX A1000, RTX 4000 Ada, RTX PRO), RTX Spark machines, Xeon W and ECC builds.
+  else if (/\bRTX\s*A\d{3,4}\b|\bRTX\s*\d{4}\s*Ada\b|\bRTX\s*PRO\b|\bRTX\s*Spark\b|\bN1X\b|AI\s*Supercomputer|\bDGX\b|\bZ\d\s*TWR\b|\bXeon\s*w\d|\bECC\b|\bLenovo\s*P\d\b/i.test(title)) reasons.push('workstation');
   if (/pre.?order/i.test(title) && !/\b20\d{2}-\d{2}-\d{2}\b/.test(title)) reasons.push('pre-order date missing');
   // Three catalogue sections, all from reliable sellers: full specs (scored and promoted), no graphics card
   // (built-in graphics or "bring your own card") and vague specs (graphics or processor model not named).

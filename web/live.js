@@ -81,11 +81,20 @@ async function check() {
     const res = await fetch(`/live.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) return;
     const data = await res.json();
+    pruneCompare(data.ev || []);
     if (!data.at || !seenAt || data.at <= seenAt) { if (!seenAt && data.at) remember(data.at); return; }
     const events = (data.ev || []).filter(e => e[1] > seenAt);
     remember(data.at);
     for (const n of noticesFor(events, { slug: pageSlug, watch: get('rw-watch', {}) })) notify(n);
   } catch { /* offline or mid-deploy: try again next time */ }
+}
+// A PC that's no longer listed leaves the compare list, so the Compare count in the top bar stays right.
+function pruneCompare(events) {
+  const gone = new Set(events.filter(e => e[0] === 'r' && !e[8]).map(e => e[2]));
+  const ids = get('rw-compare', []); if (!Array.isArray(ids) || !ids.some(id => gone.has(id))) return;
+  const keep = ids.filter(id => !gone.has(id));
+  try { localStorage.setItem('rw-compare', JSON.stringify(keep)); } catch {}
+  const c = document.getElementById('compare-count'); if (c) c.textContent = keep.length;
 }
 function remember(at) { seenAt = at; try { sessionStorage.setItem('rw-live-seen', at); } catch {} }
 

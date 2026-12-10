@@ -18,6 +18,8 @@ export async function init(c) {
   root.innerHTML = '<p class="muted sl-loading">Loading the latest prices…</p>';
   try { all = await ctx.loadAll(); } catch { root.innerHTML = '<p class="muted">Live deal data is unavailable right now. Try again in a minute.</p>'; return; }
   byId = Object.fromEntries(all.map(d => [d.id, d])); bySlug = Object.fromEntries(all.map(d => [d.slug, d]));
+  const stale = compareIds().filter(id => !byId[id]);
+  if (stale.length) { localStorage.setItem('rw-compare', JSON.stringify(compareIds().filter(id => byId[id]))); ctx.sync(); if (root.dataset.shortlist === 'compare') ctx.toast(`Removed ${stale.length} PC${stale.length === 1 ? '' : 's'} that ${stale.length === 1 ? 'is' : 'are'} no longer listed`); }
   const page = root.dataset.shortlist;
   const render = page === 'watch' ? () => renderWatch(root) : () => renderCompare(root);
   // Re-draw after the shared watch and compare buttons (handled in desk.js) change the saved lists.
@@ -68,7 +70,7 @@ function renderWatch(root) {
   root.innerHTML = `<div class="sl-stats">${stat(live.length, live.length === 1 ? 'PC watched' : 'PCs watched')}${stat(dropped.length ? money(saved) : '$0', dropped.length ? `in price drops across ${dropped.length} PC${dropped.length === 1 ? '' : 's'}` : 'in price drops so far', dropped.length ? 'is-good' : '')}${stat(hits.length, hits.length === 1 ? 'at or under your target' : 'at or under your targets', hits.length ? 'is-good' : '')}${stat(ended.length, ended.length === 1 ? 'listing ended' : 'listings ended', ended.length ? 'is-warn' : '')}</div>
 <div class="sl-toolbar"><label>Sort <select data-sl-sort><option value="change">Biggest price drop</option><option value="price">Cheapest</option><option value="score">Best score</option><option value="newest">Recently added</option></select></label><p class="muted small">Prices are checked every 45 minutes. Set a target price and the Watch list count turns green when a PC reaches it.</p><button class="btn btn-ghost" type="button" data-sl-export title="Download every PC on your watch list, including ones no longer listed, as a spreadsheet file">${icon('out', 13)} Save my history</button></div>
 <div class="sl-list">${live.map(watchRow).join('')}</div>
-${ended.length ? `<section class="panel sl-ended" style="--acc:#ffb547"><p class="eyebrow">${icon('clock', 13)} No longer listed · kept in this browser until you remove them</p>${ended.map(endedRow).join('')}</section>` : ''}`;
+${ended.length ? `<section class="sl-ended" aria-label="No longer listed"><div class="sl-ended-h"><h2>No longer listed</h2><p class="muted small">Kept in this browser until you remove them.</p></div>${ended.map(endedRow).join('')}</section>` : ''}`;
   $('[data-sl-sort]', root).value = watchSort;
   $('[data-sl-sort]', root).onchange = e => { watchSort = e.target.value; renderWatch(root); };
   root.querySelectorAll('[data-target]').forEach(input => {
@@ -80,23 +82,29 @@ ${ended.length ? `<section class="panel sl-ended" style="--acc:#ffb547"><p class
 }
 function watchRow({ id, w, d, change }) {
   const hit = w.target > 0 && d.p <= w.target, gap = w.target > 0 && !hit ? d.p - w.target : 0;
-  const changeChip = !w.price ? '<span class="sl-chip">Saved before prices were recorded</span>' : change < 0 ? `<span class="sl-chip is-down">▼ ${money(-change)} since you saved it</span>` : change > 0 ? `<span class="sl-chip is-up">▲ ${money(change)} since you saved it</span>` : '<span class="sl-chip">No change since you saved it</span>';
-  const low = d.low && d.low < d.p ? `<small class="muted">Lowest we've seen: ${money(d.low)}</small>` : d.low ? '<small class="muted">This is the lowest price we\'ve seen</small>' : '';
+  const changeCell = !w.price ? '<span class="sl-chip">Not recorded</span>' : change < 0 ? `<span class="sl-chip is-down">▼ ${money(-change)}</span>` : change > 0 ? `<span class="sl-chip is-up">▲ ${money(change)}</span>` : '<span class="sl-chip">No change</span>';
+  const pts = (d.hist || []).filter(n => n > 0), moved = new Set(pts).size > 1;
+  const low = d.low && d.low < d.p ? money(d.low) : 'This price';
+  const specs = [d.g && `${d.g}${d.vr ? ` ${d.vr} GB` : ''}`, d.c, d.ram, d.sec === 'laptop' && d.screenInches ? `${d.screenInches}″ screen` : d.storage].filter(Boolean);
   return `<article class="sl-row${hit ? ' is-hit' : ''}" data-deal data-id="${esc(id)}" data-price="${d.p}" style="--gpu:${gpuColour(d.g)}">
-<a class="sl-photo" href="${dealHref(d)}" data-open="${esc(d.slug)}" tabindex="-1" aria-hidden="true">${photo(d, 240, 170)}</a>
-<div class="sl-main"><p class="eyebrow">${esc(specLine(d))}</p><h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3>
-<div class="sl-price"><b class="mono">${money(d.p)}</b>${changeChip}${w.price ? `<small class="muted">Saved ${esc(day(w.date))} at ${money(w.price)}</small>` : ''}</div>
-<div class="sl-trend">${spark(d.hist)}${low}</div>
-<div class="sl-target"><label>${icon('bell', 14)}Target price <span class="sl-input"><span>$</span><input type="number" inputmode="numeric" min="1" step="10" placeholder="${Math.round(d.p * .9 / 10) * 10}" value="${w.target || ''}" data-target="${esc(id)}" aria-label="Target price for ${esc(d.t)}"></span></label>${hit ? `<span class="sl-hit">${icon('check', 14)}At or under your target</span>` : gap > 0 ? `<span class="muted small">${money(gap)} to go</span>` : ''}</div></div>
-<div class="sl-side">${ring(scoreOf(d), 58)}<span class="band-badge band-${esc(bandOf(d).toLowerCase())}">${esc(bandOf(d) || 'Unrated')}</span>
-<div class="sl-actions"><a class="btn btn-ghost" href="${dealHref(d)}" data-open="${esc(d.slug)}">Breakdown</a><a class="btn btn-accent" href="${esc(d.url)}" target="_blank" rel="${REL}">${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'} ${icon('out', 13)}</a>
-<button class="btn btn-ghost" type="button" data-compare="${esc(id)}" aria-pressed="false"><span data-compare-label>Compare</span></button><button class="btn btn-ghost sl-remove" type="button" data-watch="${esc(id)}" aria-pressed="true" aria-label="Stop watching ${esc(d.t)}">${icon('x', 13)}<span>Remove</span></button></div></div>
+<a class="sl-photo" href="${dealHref(d)}" data-open="${esc(d.slug)}" tabindex="-1" aria-hidden="true">${photo(d, 320, 240)}<span class="sl-photo-score">${ring(scoreOf(d), 50)}</span></a>
+<div class="sl-main">
+<div class="sl-title"><h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3>${bandOf(d) ? `<span class="band-badge band-${esc(bandOf(d).toLowerCase())}">${esc(bandOf(d))}</span>` : ''}</div>
+${specs.length ? `<ul class="sl-specs">${specs.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+<dl class="sl-prices"><div class="is-now"><dt>Price now</dt><dd class="mono">${money(d.p)}</dd></div><div><dt>When you saved it</dt><dd>${w.price ? `<span class="mono">${money(w.price)}</span><small>${esc(day(w.date))}</small>` : '<span class="muted">Not recorded</span>'}</dd></div><div><dt>Change</dt><dd>${changeCell}</dd></div><div><dt>Lowest we've seen</dt><dd>${moved ? spark(pts, 70, 22) : ''}<span class="mono">${low}</span></dd></div></dl>
+<div class="sl-foot"><label class="sl-target">${icon('bell', 14)}Alert me at <span class="sl-input"><span>$</span><input type="number" inputmode="numeric" min="1" step="10" placeholder="${Math.round(d.p * .9 / 10) * 10}" value="${w.target || ''}" data-target="${esc(id)}" aria-label="Target price for ${esc(d.t)}"></span></label>${hit ? `<span class="sl-hit">${icon('check', 14)} At or under your target</span>` : gap > 0 ? `<span class="muted small">${money(gap)} to go</span>` : '<span class="muted small">The Watch list count turns green when it gets there.</span>'}</div>
+</div>
+<div class="sl-actions"><a class="btn btn-accent" href="${esc(d.url)}" target="_blank" rel="${REL}">${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'} ${icon('out', 13)}</a><a class="btn btn-ghost" href="${dealHref(d)}" data-open="${esc(d.slug)}">Full breakdown</a><button class="btn btn-ghost" type="button" data-compare="${esc(id)}" aria-pressed="false"><span data-compare-label>Compare</span></button><button class="sl-remove" type="button" data-watch="${esc(id)}" aria-pressed="true" aria-label="Stop watching ${esc(d.t)}">${icon('x', 13)} Stop watching</button></div>
 </article>`;
 }
 function endedRow({ id, w }) {
-  const alts = w.g ? similar(w.g, w.price, new Set([id])) : [];
-  const last = w.last?.p ?? w.price, page = soldById?.[id]?.slug, spec = [w.g, w.last?.c, w.last?.ram, w.last?.storage].filter(Boolean).join(' · ');
-  return `<div class="sl-ended-row"><div><b>${page ? `<a href="/deal/${esc(page)}/">${esc(w.t || 'A PC you watched')}</a>` : esc(w.t || 'A PC you watched')}</b>${spec ? `<p class="muted small">${esc(spec)}</p>` : ''}<p class="muted small">${last ? `Last seen at ${money(last)}` : 'Listing ended'}${w.last?.sc != null ? ` · score ${w.last.sc}` : ''}${w.gone ? ` · no longer listed since ${esc(day(w.gone))}` : ''}. Sold or removed by the seller.</p>${alts.length ? `<p class="eyebrow">Similar ${esc(w.g)} PCs right now</p>${alts.map(miniRow).join('')}` : ''}</div><button class="btn btn-ghost" type="button" data-forget="${esc(id)}">Remove</button></div>`;
+  const alts = w.g ? similar(w.g, w.last?.p ?? w.price, new Set([id])) : [];
+  const last = w.last?.p ?? w.price, page = soldById?.[id]?.slug, spec = [w.g, w.last?.c, w.last?.ram, w.last?.storage].filter(Boolean);
+  const title = esc(w.t || 'A PC you watched');
+  return `<article class="sl-gone">
+<div class="sl-gone-head"><div><span class="sl-chip is-warn">${icon('clock', 12)} No longer listed${w.gone ? ` since ${esc(day(w.gone))}` : ''}</span><h3>${page ? `<a href="/deal/${esc(page)}/">${title}</a>` : title}</h3>${spec.length ? `<ul class="sl-specs">${spec.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p class="muted small">${last ? `Last seen at <b class="mono">${money(last)}</b>` : 'Listing ended'}${w.last?.sc != null ? ` · score ${w.last.sc}` : ''}. Sold, or ended by the seller.</p></div><button class="sl-remove" type="button" data-forget="${esc(id)}">${icon('x', 13)} Remove</button></div>
+${alts.length ? `<p class="sl-alts-h">Similar ${esc(w.g)} PCs for sale now</p><div class="sl-alts">${alts.map(d => `<a class="sl-alt" href="${dealHref(d)}" data-open="${esc(d.slug)}"><span class="sl-alt-t">${esc(d.t)}</span><span class="sl-alt-m"><b class="mono">${money(d.p)}</b><small>score ${scoreOf(d)}</small></span></a>`).join('')}</div>` : ''}
+</article>`;
 }
 
 // "Save my history": a spreadsheet (CSV) of every watched PC, made and downloaded in this browser. Nothing is sent anywhere.
@@ -163,12 +171,13 @@ function renderCompare(root) {
     wireAdder(root, list); ctx.sync(); return;
   }
   const rows = rowsFor(list), cols = list.length + (list.length < 3 && !viewingShared ? 1 : 0);
-  const head = list.map(d => `<th scope="col" class="sl-col" style="--gpu:${gpuColour(d.g)}"><a class="sl-col-photo" href="${dealHref(d)}" data-open="${esc(d.slug)}" tabindex="-1" aria-hidden="true">${photo(d, 240, 160)}</a><a class="sl-col-title" href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a><div class="sl-col-act"><a class="btn btn-accent" href="${esc(d.url)}" target="_blank" rel="${REL}">eBay ${icon('out', 12)}</a>${viewingShared ? '' : `<button class="icon-btn" type="button" data-compare="${esc(d.id)}" aria-label="Remove ${esc(d.t)} from compare">${icon('x', 14)}</button>`}</div></th>`).join('') + (cols > list.length ? `<th scope="col" class="sl-col is-add">${adder(list)}</th>` : '');
+  const pick = list.length > 1 ? [...list].sort((a, b) => scoreOf(b) - scoreOf(a) || a.p - b.p)[0] : null;
+  const head = list.map(d => `<th scope="col" class="sl-col${d === pick ? ' is-pick' : ''}" style="--gpu:${gpuColour(d.g)}">${d === pick ? '<span class="sl-pick">Best value</span>' : ''}<a class="sl-col-photo" href="${dealHref(d)}" data-open="${esc(d.slug)}" tabindex="-1" aria-hidden="true">${photo(d, 320, 220)}<span class="sl-photo-score">${ring(scoreOf(d), 44)}</span></a><a class="sl-col-title" href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a><p class="sl-col-price"><b class="mono">${money(d.p)}</b><small>${esc(d.g || '')}</small></p><div class="sl-col-act"><a class="btn btn-accent" href="${esc(d.url)}" target="_blank" rel="${REL}">${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'} ${icon('out', 12)}</a>${viewingShared ? '' : `<button class="icon-btn" type="button" data-compare="${esc(d.id)}" aria-label="Remove ${esc(d.t)} from compare" title="Remove from compare">${icon('x', 14)}</button>`}</div></th>`).join('') + (cols > list.length ? `<th scope="col" class="sl-col is-add">${adder(list)}</th>` : '');
   const body = rows.map(([label, cell, rank]) => {
     if (!cell) return `<tr class="sl-group"><th colspan="${cols + 1}">${esc(label)}</th></tr>`;
     const values = rank ? list.map(rank) : [], valid = values.filter(v => v != null);
     const top = valid.length > 1 && new Set(valid).size > 1 ? Math.max(...valid) : null;
-    return `<tr><th scope="row">${esc(label)}</th>${list.map((d, i) => `<td class="${top != null && values[i] === top ? 'is-best' : ''}">${cell(d)}${top != null && values[i] === top ? '<span class="sl-best">Best</span>' : ''}</td>`).join('')}${cols > list.length ? '<td></td>' : ''}</tr>`;
+    return `<tr><th scope="row">${esc(label)}</th>${list.map((d, i) => `<td class="${[top != null && values[i] === top ? 'is-best' : '', d === pick ? 'is-pick' : ''].join(' ').trim()}">${cell(d)}${top != null && values[i] === top ? '<span class="sl-best">✓ Best</span>' : ''}</td>`).join('')}${cols > list.length ? '<td></td>' : ''}</tr>`;
   }).join('');
   root.innerHTML = `${viewingShared ? `<div class="panel sl-shared" style="--acc:#4cc9ff"><p>${icon('link', 14)} Someone shared this comparison with you.</p><button class="btn btn-accent" type="button" data-keep>Save to my compare list</button></div>` : ''}${verdict(list)}
 <div class="sl-toolbar"><p class="muted small">${list.length} of 3 PCs. "Best" marks the strongest value in each row.</p><div class="sl-tools">${list.length > 1 ? `<button class="btn btn-ghost" type="button" data-share-compare>${icon('link', 14)}Share this comparison</button>` : ''}${viewingShared ? '' : '<button class="btn btn-ghost" type="button" data-clear>Clear all</button>'}</div></div>

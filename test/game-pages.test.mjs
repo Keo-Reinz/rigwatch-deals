@@ -40,7 +40,7 @@ test('cards are drawn only from the appropriate game check tier and never includ
 
 test('FAQ JSON-LD parses and budget variants require at least three qualifying PCs', () => {
   const page = pages.find(p => p.url === '/games/apex-legends/');
-  const json = page.html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)?.[1];
+  const json = [...page.html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(m => m[1]).find(s => s.includes('FAQPage'));
   assert.ok(json);
   const schema = JSON.parse(json);
   assert.equal(schema['@type'], 'FAQPage');

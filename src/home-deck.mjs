@@ -12,9 +12,9 @@ export function boxingLine(at) {
 
 const REL = 'sponsored nofollow noopener';
 const PARTS = [
-  { key: 'Market', i: 2, w: 40, c: '#3df5a7', what: 'Price against similar PCs' },
-  { key: 'Speed', i: 3, w: 30, c: '#4cc9ff', what: 'Speed for every $1,000' },
-  { key: 'Parts', i: 4, w: 20, c: '#a58bff', what: 'Price against its parts' },
+  { key: 'Market', i: 2, w: 30, c: '#3df5a7', what: 'Price against similar PCs' },
+  { key: 'Speed', i: 3, w: 35, c: '#4cc9ff', what: 'Speed for every $1,000' },
+  { key: 'Parts', i: 4, w: 25, c: '#a58bff', what: 'Price against its parts' },
   { key: 'Build', i: 5, w: 10, c: '#ffb547', what: 'Weak spots in the build' },
 ];
 const score = d => d.rs?.[0] ?? d.sc ?? 0;
@@ -154,9 +154,9 @@ function scoreStory(d, deals) {
   const markups = deals.filter(x => x.diy > 0).map(x => x.p / x.diy - 1);
   const typicalMarkup = Math.round(median(markups) * 100);
   const texts = [
-    `It's <b>${money(Math.abs(gap))} ${gap >= 0 ? 'under' : 'over'}</b> the typical ${esc(d.g)} PC today, out of ${peers.length} for sale. Worth up to 40 points.`,
-    `Our speed estimate per $1,000 is <b>${(+d.vpk || 0).toFixed(1)}</b>, against ${medSpeed.toFixed(1)} for a typical PC. Worth up to 30 points.`,
-    `Bought separately, the parts come to <b>${money(diy)}</b>. Most eBay prebuilts cost about ${typicalMarkup}% more than their parts. Worth up to 20 points.`,
+    `It's <b>${money(Math.abs(gap))} ${gap >= 0 ? 'under' : 'over'}</b> the typical ${esc(d.g)} PC today, out of ${peers.length} for sale. Worth up to 30 points.`,
+    `Our speed estimate per $1,000 is <b>${(+d.vpk || 0).toFixed(1)}</b>, against ${medSpeed.toFixed(1)} for a typical PC. Worth up to 35 points.`,
+    `Bought separately, the parts come to <b>${money(diy)}</b>. Most eBay prebuilts cost about ${typicalMarkup}% more than their parts. Worth up to 25 points.`,
     `We read the listing for weak spots like a small drive or an unnamed power supply. Worth up to 10 points.`,
   ];
   const viz = [market, speed, stack, checks];

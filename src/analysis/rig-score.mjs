@@ -2,13 +2,14 @@
 // Fixed anchors mean a PC's score only moves when its own price or the market changes, not when another listing ends.
 // Anchors were calibrated on 164 live PCs (6 Dec 2026) so roughly the top 10% are Excellent and the top 25–30% Good or better.
 
+const RAW_EXCELLENT = 68;
 const clamp = x => Math.max(0, Math.min(100, x));
 const scale = (x, lo, hi) => clamp((x - lo) / (hi - lo) * 100);
 
 export const RIG_SCORE_PARTS = [
-  { key: 'market', label: 'Price vs similar PCs', weight: 40 },
-  { key: 'speed', label: 'Speed per dollar', weight: 30 },
-  { key: 'parts', label: 'Price vs buying the parts', weight: 20 },
+  { key: 'market', label: 'Price vs similar PCs', weight: 30 },
+  { key: 'speed', label: 'Speed per dollar', weight: 35 },
+  { key: 'parts', label: 'Price vs buying the parts', weight: 25 },
   { key: 'build', label: 'Build quality', weight: 10 }
 ];
 
@@ -23,14 +24,16 @@ const money = n => `$${Math.round(Math.abs(n)).toLocaleString('en-AU')}`;
 export function rigScore({ price, typical = 0, peers = 0, valuePer1k = 0, partsTotal = null, partsShare = 0, coreStated = false, weakSpots = null, gpu = '' }) {
   if (!(price > 0) || !(valuePer1k > 0)) return null;
   const parts = {
-    market: typical > 0 && peers >= 3 ? Math.round(scale(1 - price / typical, -0.45, 0.22)) : null,
-    speed: Math.round(scale(valuePer1k, 5, 16.5)),
-    parts: partsTotal > 0 && partsShare >= 0.6 && coreStated ? Math.round(scale(1 - price / partsTotal, -1.25, -0.3) * partsShare) : null,
+    market: typical > 0 && peers >= 3 ? Math.round(scale(1 - price / typical, -0.45, 0.40)) : null,
+    speed: Math.round(scale(valuePer1k, 6, 24)),
+    parts: partsTotal > 0 && partsShare >= 0.6 && coreStated ? Math.round(scale(1 - price / partsTotal, -1.0, 0.15) * partsShare) : null,
     build: weakSpots == null ? 50 : weakSpots === 0 ? 90 : weakSpots === 1 ? 60 : 30
   };
   const used = RIG_SCORE_PARTS.filter(p => parts[p.key] != null);
   const weight = used.reduce((s, p) => s + p.weight, 0);
-  const score = Math.round(used.reduce((s, p) => s + parts[p.key] * p.weight, 0) / weight);
+  const raw = used.reduce((s, p) => s + parts[p.key] * p.weight, 0) / weight;
+  // Fixed conversion (calibrated 11 Dec 2026 on 195 PCs): the top ~10% land at 90 or more, and the top keeps its spread.
+  const score = Math.round(raw <= RAW_EXCELLENT ? raw * 90 / RAW_EXCELLENT : 90 + (raw - RAW_EXCELLENT) * 10 / (100 - RAW_EXCELLENT));
   return { score, band: rigBand(score), parts, reason: rigReason({ price, typical, peers, valuePer1k, gpu, parts, partsTotal, partsShare, coreStated }) };
 }
 

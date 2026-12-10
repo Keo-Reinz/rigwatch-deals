@@ -52,3 +52,25 @@ Bands: **90+ Excellent buy · 75–89 Good deal · 60–74 Fair · under 60 Skip
   - Result on live data: 13 Excellent, 29 Good, 29 Fair, 93 Skip. Seven of the old top ten stay in the new top ten.
 - It's included in `desk.json` as `rs: [score, band, market, speed, parts, build, reason]`. The visible score stays the old one until the redesign switches to it, together with the "How we score" explainer.
 - Note: eBay prebuilts cost a median 66% more than their parts. That's why "price vs parts" uses a market-relative scale instead of "under parts cost = 100".
+
+## Recalibration (11 Dec 2026)
+
+Three of the four parts reached full marks too early, so the top of the list was crowded with near-identical scores:
+speed per dollar was full at 16.5 per $1,000 (36 of 195 PCs, 18%, were capped), and price against parts and against
+similar PCs also capped at ordinary deals. A PC with 31.5 speed per $1,000 and $727 under its parts scored below one with
+20.6 and $460 over, because only "cheap for its own graphics card" still separated them.
+
+Changes (`src/analysis/rig-score.mjs`):
+
+| Part | Weight (was) | Full marks at (was) | Zero at (was) |
+| --- | --- | --- | --- |
+| Price vs similar PCs | 30 (40) | 40% under typical (22%) | 45% over (same) |
+| Speed per dollar | 35 (30) | 24 per $1,000 (16.5) | 6 (5) |
+| Price vs parts | 25 (20) | 15% under parts cost (30% over) | 100% over (125% over) |
+| Build quality | 10 | unchanged | unchanged |
+
+The weighted total then goes through a fixed conversion: a raw 68 becomes 90 (the top ~10%), lower values scale linearly
+to 0, higher ones to 100. Bands (90 Excellent, 75 Good, 60 Fair) and the Telegram threshold of 90 keep their meaning.
+On 195 live PCs: Excellent 28 to 21, 95+ from 8 to 5, and the top ten spread from 98–94 with many ties to 98–92 with
+the fastest-for-the-money PCs that cost less than their parts moving up (an RX 9070 XT PC at $2,299 went from 93 to 97;
+an HP OMEN $1,014 over its parts went from 95 out of the top ten).

@@ -11,9 +11,9 @@ const GPU_COLOURS = { 'RTX 5050': '#4cc9ff', 'RTX 5060': '#3df5a7', 'RTX 5060 Ti
 const SPARE = ['#7dd3fc', '#c4b5fd', '#fda4af', '#fcd34d', '#86efac', '#f0abfc'];
 const BAND = { Excellent: '#3df5a7', Good: '#4cc9ff', Fair: '#ffb547', Skip: '#6d7d90' };
 const PARTS = [
-  { key: 'Market', i: 2, w: 40, c: '#3df5a7', what: 'Price against similar PCs' },
-  { key: 'Speed', i: 3, w: 30, c: '#4cc9ff', what: 'Speed for every $1,000' },
-  { key: 'Parts', i: 4, w: 20, c: '#a58bff', what: 'Price against its parts' },
+  { key: 'Market', i: 2, w: 30, c: '#3df5a7', what: 'Price against similar PCs' },
+  { key: 'Speed', i: 3, w: 35, c: '#4cc9ff', what: 'Speed for every $1,000' },
+  { key: 'Parts', i: 4, w: 25, c: '#a58bff', what: 'Price against its parts' },
   { key: 'Build', i: 5, w: 10, c: '#ffb547', what: 'Weak spots in the build' },
 ];
 const score = d => d.rs ? +d.rs[0] : +d.sc || 0;

@@ -109,3 +109,30 @@ test('home page Boxing Day line shows only from 1 December to 7 January', async 
   assert.equal(boxingLine('2026-11-20T00:00:00Z'), '');
   assert.equal(boxingLine('2027-01-20T00:00:00Z'), '');
 });
+
+test('sold archive records vanished PCs, ignores mass removals and keeps 30 days', async () => {
+  const { updateSold, closestLive, SOLD_BULK } = await import('../src/sold.mjs');
+  const pc = (id, g, p) => ({ id: `v1|${id}|0`, slug: String(id), t: `PC ${id}`, g, p, sc: 80 });
+  const t0 = new Date('2026-12-10T00:00:00Z'), t1 = new Date('2026-12-10T00:45:00Z');
+  const a = updateSold({}, [pc(1, 'RTX 5070', 2000), pc(2, 'RTX 5070', 2100)], t0);
+  const b = updateSold(a, [pc(2, 'RTX 5070', 2100)], t1);
+  assert.deepEqual(b.sold.map(s => s.slug), ['1']);
+  assert.equal(b.sold[0].gone, t1.toISOString());
+  const relisted = updateSold(b, [pc(1, 'RTX 5070', 2000), pc(2, 'RTX 5070', 2100)], new Date('2026-12-10T01:30:00Z'));
+  assert.equal(relisted.sold.length, 0);
+  const old = updateSold(b, [pc(2, 'RTX 5070', 2100)], new Date('2027-01-12T00:00:00Z'));
+  assert.equal(old.sold.length, 0);
+  const many = Array.from({ length: SOLD_BULK + 1 }, (_, i) => pc(100 + i, 'RTX 5060', 1500));
+  const bulk = updateSold(updateSold({}, many, t0), [], t1);
+  assert.equal(bulk.sold.length, 0); assert.equal(bulk.skipped, SOLD_BULK + 1);
+  const near = closestLive({ id: 'x', g: 'RTX 5070', p: 2000 }, [pc(3, 'RTX 5070', 2600), pc(4, 'RTX 5070', 2050), pc(5, 'RTX 5060', 1900)]);
+  assert.deepEqual(near.map(d => d.slug), ['4', '3', '5']);
+});
+
+test('price history keeps first, changed and last rows only, for 30 days', async () => {
+  const { updateHistory } = await import('../src/history.mjs');
+  const row = (date, price) => ({ id: 'a', price, totalPrice: price, title: 'PC', gpu: 'RTX 5070', date });
+  const hist = [row('2026-11-01T00:00:00Z', 900), row('2026-12-01T00:00:00Z', 1000), row('2026-12-02T00:00:00Z', 1000), row('2026-12-03T00:00:00Z', 950), row('2026-12-04T00:00:00Z', 950)];
+  const out = updateHistory(hist, [{ id: 'a', price: 950, title: 'PC', gpu: 'RTX 5070' }], new Date('2026-12-05T00:00:00Z'));
+  assert.deepEqual(out.map(r => [r.date.slice(0, 10), r.price]), [['2026-12-01', 1000], ['2026-12-03', 950], ['2026-12-05', 950]]);
+});

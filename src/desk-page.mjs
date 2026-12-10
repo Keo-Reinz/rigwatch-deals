@@ -121,6 +121,18 @@ ${faqHtml(g.faq)}${schema(ordered, g.faq, base, title)}${panelShell()}`;
   return shell({ title, body, base, path: '/boxing-day/', description: `Boxing Day ${year} gaming PC deals in Australia: which sale prices are actually good. The best-value PCs, typical prices by graphics card, and a free sale price check.`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
 }
 
+// A PC that's no longer listed: what it was, and the closest PCs still for sale. Kept out of Google; deleted after 30 days.
+export function soldDesk(s, matches, summary, base, gpuPages = new Set()) {
+  const when = new Date(s.gone).toLocaleDateString('en-AU', { day: 'numeric', month: 'long', timeZone: 'Australia/Sydney' });
+  const noun = s.sec === 'laptop' ? 'laptop' : 'PC';
+  const specs = [['Graphics', s.g ? `${s.g}${s.vr ? ` ${s.vr} GB` : ''}` : ''], ['Processor', s.c], ['Memory', s.ram], ['Storage', s.storage]].filter(r => r[1]);
+  const facts = [`Last seen at <b>${money(s.p)}</b>`, s.sc != null ? `Rigwatch Score <b>${s.sc}/100</b>${s.band ? ` (${esc(s.band)})` : ''}` : '', s.med ? `typical ${esc(s.g)} ${noun} then: ${money(s.med)}` : '', s.diy ? `parts about ${money(s.diy)}` : ''].filter(Boolean);
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a>${gpuPages.has(s.g) && s.sec !== 'laptop' ? ` / <a href="/gpu/${gpuSlug(s.g)}/">${esc(s.g)} PCs</a>` : ''}</nav>
+<article class="panel sold-file" style="--acc:#ffb547"><p class="eyebrow">${icon('clock', 13)} No longer listed · since ${esc(when)}</p><h1>${esc(s.t)}</h1><p class="muted">This ${noun} stopped appearing on eBay Australia around ${esc(when)}. It was sold, the seller ended the listing, or it no longer meets our checks. ${facts.join(' · ')}.</p>${specs.length ? `<dl class="sold-specs">${specs.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}</article>
+<section class="deals is-list" aria-label="Closest PCs for sale"><h2 class="pane-h">${matches.length ? `Closest ${noun}s for sale right now` : `No similar ${noun}s for sale right now`}</h2>${matches.length ? `<div class="grid" id="deal-grid">${matches.map(card).join('')}</div>` : ''}<a class="btn more" href="${s.sec === 'laptop' ? '/laptops/' : gpuPages.has(s.g) ? `/gpu/${gpuSlug(s.g)}/` : '/#all'}">${s.sec === 'laptop' ? 'See all gaming laptops' : gpuPages.has(s.g) ? `See all ${esc(s.g)} PCs` : 'See all PCs'}</a></section>${panelShell()}`;
+  return shell({ title: `No longer listed: ${s.t}`, body, base, path: `/deal/${s.slug}/`, noindex: true, description: `This ${noun} is no longer listed. See the closest ${noun}s for sale in Australia right now.`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
+}
+
 // Watch list and compare: the page is a frame, and web/shortlist.js fills it from this browser's saved lists.
 export function shortlistPage(kind, base, summary = {}) {
   const watch = kind === 'watch';

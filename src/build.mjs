@@ -7,7 +7,8 @@ import { lowRatedFragment } from './home-deck.mjs';
 import { performanceBands } from './analysis/performance.mjs';
 import { readJson, root, siteConfig } from './util.mjs';
 import { compactDeals, compactExtras, deskSummary, hiddenLowRam } from './desk-data.mjs';
-import { homeDesk, dealDesk, listDesk, boxingDayDesk, checkPage, shortlistPage } from './desk-page.mjs';
+import { homeDesk, dealDesk, listDesk, boxingDayDesk, checkPage, shortlistPage, soldDesk } from './desk-page.mjs';
+import { updateSold, closestLive } from './sold.mjs';
 import { mapPage } from './map-page.mjs';
 import { historyEvents, historyPage, liveEvents } from './history-page.mjs';
 import { setTopBar, BUILD } from './shell.mjs';
@@ -164,6 +165,21 @@ if (retail.length) {
 }
 for (const d of lowRated) await write(`deal/${d.slug}/index.html`, dealDesk(d, lowRated, summary, siteConfig.siteUrl));
 for (const d of [...used, ...extras]) await write(`deal/${d.slug}/index.html`, dealDesk(d, deals, summary, siteConfig.siteUrl));
+// Sold archive (src/sold.mjs): PCs no longer listed keep a "no longer listed" page with the closest live PCs for 30 days.
+// Only the public build (each refresh) saves it; a rebuild of the same refresh changes nothing.
+const soldPrev = await readJson('data/sold.json').catch(() => ({}));
+const refreshedIso = new Date(data.refreshedAt || Date.now()).toISOString();
+if (!soldPrev.live && !comingSoon) {
+  // First run: start from the listings our price history saw disappear in the last 30 days.
+  soldPrev.live = {}; soldPrev.sold = historyEvents(historyForBuild, new Date(refreshedIso), 30, 100000).filter(e => e[0] === 'r' && e[2]).map(e => ({ id: e[2], slug: dealSlug(e[2]), t: String(e[3] || '').slice(0, 140), g: e[4] || '', p: e[5], gone: e[1] }));
+}
+const soldNow = comingSoon ? { sold: [] } : soldPrev.at === refreshedIso ? soldPrev : updateSold(soldPrev, [...deals, ...used, ...extras, ...laptops], new Date(refreshedIso));
+if (publicBuild && !comingSoon && soldNow !== soldPrev) await fs.writeFile(path.join(root, 'data/sold.json'), JSON.stringify(soldNow));
+if (soldNow.skipped) console.log(`Sold archive: ${soldNow.skipped} listings vanished at once, treated as a search change, not sales.`);
+const takenSlugs = new Set([...deals, ...laptops, ...retail, ...lowRated, ...used, ...extras].map(d => d.slug));
+const soldPages = soldNow.sold.filter(x => x.slug && !takenSlugs.has(x.slug));
+for (const x of soldPages) await write(`deal/${x.slug}/index.html`, soldDesk(x, closestLive(x, [...deals, ...used, ...laptops]), summary, siteConfig.siteUrl, new Set(tiers)));
+await write('sold.json', JSON.stringify(soldPages.map(x => ({ id: x.id, slug: x.slug, t: x.t, g: x.g, p: x.p, sc: x.sc ?? null, gone: x.gone }))));
 const guideBody='<h1>Find me a PC</h1><p>Choose a budget, games or genres, and screen target. Get three picks with downsides.</p><label>Budget <input id="guide-budget" type="number" value="2500"></label><label>Resolution <select id="guide-resolution"><option>1080p</option><option selected>1440p</option><option>4K</option></select></label><label>Refresh rate <select id="guide-refresh"><option value="60">60</option><option value="144" selected>144</option><option value="240">240</option></select></label><label>Genre <select id="guide-genre"><option>Any</option><option>Action and adventure</option><option>Competitive shooters</option><option>Simulation and strategy</option><option>Role-playing games</option></select></label><button id="guide-submit">Show picks</button><div id="guide-picks"></div>';
 await fs.copyFile(path.join(root,'src/analysis/pc-guide.mjs'),path.join(output,'guide.js'));
 await write('guide/index.html',page('Find me a PC',guideBody,siteConfig.siteUrl,'/guide/', "Answer a few questions about games, budget and size, and get matching gaming PCs from eBay Australia."));
@@ -184,7 +200,7 @@ if (!comingSoon) {
   await write('live.json', JSON.stringify({ at: data.refreshedAt || null, ev: liveEvents(events, byId, recentSince) }));
 }
 await write('404.html', notFoundPage(siteConfig.siteUrl));
-const urls = ['/', ...(comingSoon ? [] : ['/boxing-day/','/cheaper-than-building/']), '/calculators/', '/calculators/psu/', '/calculators/monitor/', '/about/', '/privacy/','/guide/','/history/','/watchlist/','/compare/','/check/', ...(comingSoon ? [] : ['/map/']), ...(retail.length ? ['/retailers/'] : []), ...tiers.map(t => `/gpu/${encodeURIComponent(t.toLowerCase().replaceAll(' ', '-'))}/`), ...gamePageUrls(gamePages), AI_PAGE_URL, ...(comingSoon ? [] : bands.map(b => `/budget/${b[0]}/`)), ...underPages.map(max => `/budget/${underSlug(max)}/`), ...(cities.length ? ['/city/', ...cities.map(c => `/city/${c.slug}/`)] : []),...laptops.map(d=>`/deal/${d.slug}/`), ...(comingSoon ? [] : ['/laptops/','/laptops/under-1500/','/laptops/1500-2500/','/laptops/2500-plus/', ...[...new Set(laptops.map(d=>d.g))].filter(g=>laptops.filter(d=>d.g===g).length>=5).map(g=>`/laptops/${encodeURIComponent(g.toLowerCase().replaceAll(' ','-'))}/`)]), ...deals.map(d=>`/deal/${d.slug}/`)];
+const urls = ['/', ...(comingSoon ? [] : ['/boxing-day/','/cheaper-than-building/']), '/calculators/', '/calculators/psu/', '/calculators/monitor/', '/about/', '/privacy/','/guide/','/history/','/watchlist/','/compare/','/check/', ...(comingSoon ? [] : ['/map/']), ...(retail.length ? ['/retailers/'] : []), ...tiers.map(t => `/gpu/${encodeURIComponent(t.toLowerCase().replaceAll(' ', '-'))}/`), ...gamePageUrls(gamePages), AI_PAGE_URL, ...(comingSoon ? [] : bands.map(b => `/budget/${b[0]}/`)), ...underPages.map(max => `/budget/${underSlug(max)}/`), ...(cities.length ? ['/city/', ...cities.map(c => `/city/${c.slug}/`)] : []), ...(comingSoon ? [] : ['/laptops/','/laptops/under-1500/','/laptops/1500-2500/','/laptops/2500-plus/', ...[...new Set(laptops.map(d=>d.g))].filter(g=>laptops.filter(d=>d.g===g).length>=5).map(g=>`/laptops/${encodeURIComponent(g.toLowerCase().replaceAll(' ','-'))}/`)])];
 await write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(url => `<url><loc>${siteConfig.siteUrl}${url}</loc></url>`).join('')}</urlset>\n`);
 // Google Search Console ownership file. Keep it, or the site loses verification.
 await write('google3d719f88d22f606e.html', 'google-site-verification: google3d719f88d22f606e.html');

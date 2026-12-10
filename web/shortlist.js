@@ -8,7 +8,9 @@ const day = iso => { const d = new Date(iso); return Number.isNaN(+d) ? '' : d.t
 const num = s => { const m = String(s ?? '').replace(/,/g, '').match(/\d+(\.\d+)?/); return m ? +m[0] : null; };
 const sameKind = (a, b) => (a.sec || 'full') === (b.sec || 'full') || (a.sec !== 'laptop' && b.sec !== 'laptop' && a.sec !== 'used' && b.sec !== 'used');
 
-let ctx, all = [], byId = {}, bySlug = {};
+let ctx, all = [], byId = {}, bySlug = {}, soldById = null;
+// Our sold archive (last 30 days): when each watched PC stopped appearing, and whether its "no longer listed" page still exists.
+const loadSold = () => soldById ? Promise.resolve(soldById) : fetch('/sold.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : []).catch(() => []).then(list => (soldById = Object.fromEntries((list || []).map(x => [x.id, x]))));
 
 export async function init(c) {
   ctx = c;
@@ -52,20 +54,27 @@ function renderWatch(root) {
   }
   const live = [], ended = [];
   for (const [id, w] of entries) { const d = byId[id]; if (d) live.push({ id, w, d, change: w.price ? d.p - w.price : 0 }); else ended.push({ id, w }); }
+  // This browser keeps its own copy of every watched PC, so a sold one stays in the history here with no time limit.
+  let changed = false;
+  for (const { w, d } of live) { const last = { p: d.p, c: d.c || '', ram: d.ram || '', storage: d.storage || '', sc: scoreOf(d), seen: new Date().toISOString() }; if (!w.last || w.last.p !== last.p || !w.t) changed = true; Object.assign(w, { t: d.t.slice(0, 140), g: d.g || '', slug: d.slug, last }); delete w.gone; }
+  if (ended.length && !soldById) { loadSold().then(() => renderWatch(root)); }
+  if (soldById) for (const { id, w } of ended) if (!w.gone) { w.gone = soldById?.[id]?.gone || new Date().toISOString(); changed = true; }
+  if (changed) ctx.saveWatches();
   const sorters = { change: (a, b) => a.change - b.change, price: (a, b) => a.d.p - b.d.p, score: (a, b) => scoreOf(b.d) - scoreOf(a.d), newest: (a, b) => String(b.w.date).localeCompare(String(a.w.date)) };
   live.sort(sorters[watchSort] || sorters.change);
   const dropped = live.filter(x => x.change < 0), saved = dropped.reduce((s, x) => s - x.change, 0);
   const hits = live.filter(x => x.w.target > 0 && x.d.p <= x.w.target);
   const stat = (n, label, cls = '') => `<div class="sl-stat ${cls}"><b>${n}</b><span>${label}</span></div>`;
   root.innerHTML = `<div class="sl-stats">${stat(live.length, live.length === 1 ? 'PC watched' : 'PCs watched')}${stat(dropped.length ? money(saved) : '$0', dropped.length ? `in price drops across ${dropped.length} PC${dropped.length === 1 ? '' : 's'}` : 'in price drops so far', dropped.length ? 'is-good' : '')}${stat(hits.length, hits.length === 1 ? 'at or under your target' : 'at or under your targets', hits.length ? 'is-good' : '')}${stat(ended.length, ended.length === 1 ? 'listing ended' : 'listings ended', ended.length ? 'is-warn' : '')}</div>
-<div class="sl-toolbar"><label>Sort <select data-sl-sort><option value="change">Biggest price drop</option><option value="price">Cheapest</option><option value="score">Best score</option><option value="newest">Recently added</option></select></label><p class="muted small">Prices are checked every 45 minutes. Set a target price and the Watch list count turns green when a PC reaches it.</p></div>
+<div class="sl-toolbar"><label>Sort <select data-sl-sort><option value="change">Biggest price drop</option><option value="price">Cheapest</option><option value="score">Best score</option><option value="newest">Recently added</option></select></label><p class="muted small">Prices are checked every 45 minutes. Set a target price and the Watch list count turns green when a PC reaches it.</p><button class="btn btn-ghost" type="button" data-sl-export title="Download every PC on your watch list, including ones no longer listed, as a spreadsheet file">${icon('out', 13)} Save my history</button></div>
 <div class="sl-list">${live.map(watchRow).join('')}</div>
-${ended.length ? `<section class="panel sl-ended" style="--acc:#ffb547"><p class="eyebrow">${icon('clock', 13)} No longer listed</p>${ended.map(endedRow).join('')}</section>` : ''}`;
+${ended.length ? `<section class="panel sl-ended" style="--acc:#ffb547"><p class="eyebrow">${icon('clock', 13)} No longer listed · kept in this browser until you remove them</p>${ended.map(endedRow).join('')}</section>` : ''}`;
   $('[data-sl-sort]', root).value = watchSort;
   $('[data-sl-sort]', root).onchange = e => { watchSort = e.target.value; renderWatch(root); };
   root.querySelectorAll('[data-target]').forEach(input => {
     input.onchange = () => { const w = ctx.watches[input.dataset.target]; if (!w) return; const v = Math.round(+input.value); if (v > 0) w.target = v; else delete w.target; ctx.saveWatches(); ctx.toast(v > 0 ? `Target set: ${money(v)}` : 'Target removed'); renderWatch(root); };
   });
+  $('[data-sl-export]', root).onclick = () => { exportHistory(live, ended); ctx.toast('Saved your watch list history'); };
   root.querySelectorAll('[data-forget]').forEach(b => { b.onclick = () => { delete ctx.watches[b.dataset.forget]; ctx.saveWatches(); renderWatch(root); }; });
   ctx.sync();
 }
@@ -86,7 +95,20 @@ function watchRow({ id, w, d, change }) {
 }
 function endedRow({ id, w }) {
   const alts = w.g ? similar(w.g, w.price, new Set([id])) : [];
-  return `<div class="sl-ended-row"><div><b>${esc(w.t || 'A PC you watched')}</b><p class="muted small">${w.price ? `Last seen at ${money(w.price)}` : 'Listing ended'}${w.g ? ` · ${esc(w.g)}` : ''}. Sold or removed by the seller.</p>${alts.length ? `<p class="eyebrow">Similar ${esc(w.g)} PCs right now</p>${alts.map(miniRow).join('')}` : ''}</div><button class="btn btn-ghost" type="button" data-forget="${esc(id)}">Remove</button></div>`;
+  const last = w.last?.p ?? w.price, page = soldById?.[id]?.slug, spec = [w.g, w.last?.c, w.last?.ram, w.last?.storage].filter(Boolean).join(' · ');
+  return `<div class="sl-ended-row"><div><b>${page ? `<a href="/deal/${esc(page)}/">${esc(w.t || 'A PC you watched')}</a>` : esc(w.t || 'A PC you watched')}</b>${spec ? `<p class="muted small">${esc(spec)}</p>` : ''}<p class="muted small">${last ? `Last seen at ${money(last)}` : 'Listing ended'}${w.last?.sc != null ? ` · score ${w.last.sc}` : ''}${w.gone ? ` · no longer listed since ${esc(day(w.gone))}` : ''}. Sold or removed by the seller.</p>${alts.length ? `<p class="eyebrow">Similar ${esc(w.g)} PCs right now</p>${alts.map(miniRow).join('')}` : ''}</div><button class="btn btn-ghost" type="button" data-forget="${esc(id)}">Remove</button></div>`;
+}
+
+// "Save my history": a spreadsheet (CSV) of every watched PC, made and downloaded in this browser. Nothing is sent anywhere.
+function exportHistory(live, ended) {
+  const cell = v => { const s = v == null ? '' : String(v); return /[",\n]/.test(s) || /^[=+\-@]/.test(s) ? '"' + (/^[=+\-@]/.test(s) ? "'" : '') + s.replace(/"/g, '""') + '"' : s; };
+  const date = iso => iso ? new Date(iso).toLocaleDateString('en-CA') : '';
+  const rows = [['Status', 'Title', 'Graphics card', 'Processor', 'Memory', 'Storage', 'Price when saved', 'Latest price', 'Rigwatch Score', 'Target price', 'Saved on', 'No longer listed since', 'Rigwatch page']];
+  for (const { id, w, d } of live) rows.push(['For sale', d.t, d.g, d.c, d.ram, d.storage, w.price, d.p, scoreOf(d), w.target, date(w.date), '', location.origin + dealHref(d)]);
+  for (const { id, w } of ended) rows.push(['No longer listed', w.t, w.g, w.last?.c, w.last?.ram, w.last?.storage, w.price, w.last?.p ?? w.price, w.last?.sc, w.target, date(w.date), date(w.gone), soldById?.[id]?.slug ? location.origin + '/deal/' + soldById[id].slug + '/' : '']);
+  const blob = new Blob(['\ufeff' + rows.map(r => r.map(cell).join(',')).join('\r\n')], { type: 'text/csv;charset=utf-8' });
+  const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `rigwatch-watch-list-${new Date().toLocaleDateString('en-CA')}.csv` });
+  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 
 // ---------- compare ----------

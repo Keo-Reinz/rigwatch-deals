@@ -1,12 +1,13 @@
 // Traffic report from Cloudflare's own server records (no tracking scripts or cookies on the site).
 // Needs CF_ANALYTICS_TOKEN (read-only: Zone Analytics, Zone Read, Account Analytics).
 // --check prints only whether each query works, never the numbers, because this repository's run logs are public.
-// Without --check it writes the report to the file given by --out (default traffic-report.md).
+// Without --check it writes the report encrypted with config/traffic-public-key.pem to reports/traffic-<date>.enc,
+// so only the owner's private key (kept outside the repository) can read it. Read it with scripts/read-traffic.mjs.
 import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
 
 const token = process.env.CF_ANALYTICS_TOKEN, domain = 'rigwatchdeals.com.au';
 const check = process.argv.includes('--check');
-const out = process.argv[process.argv.indexOf('--out') + 1] && process.argv.includes('--out') ? process.argv[process.argv.indexOf('--out') + 1] : 'traffic-report.md';
 const DAY = 86400000;
 const iso = d => d.toISOString().slice(0, 10);
 
@@ -29,7 +30,6 @@ async function main() {
   await step('daily totals (30 days)', async () => (await cf('/graphql', { query: `{ viewer { zones(filter: {zoneTag: "${zoneTag}"}) { httpRequests1dGroups(limit: 31, orderBy: [date_ASC], filter: {date_geq: "${since30}", date_leq: "${today}"}) { dimensions { date } sum { requests pageViews countryMap { clientCountryName requests } } uniq { uniques } } } } }` })).viewer.zones[0].httpRequests1dGroups);
   const since1 = new Date(now - DAY).toISOString();
   await step('top pages (24 hours)', async () => (await cf('/graphql', { query: `{ viewer { zones(filter: {zoneTag: "${zoneTag}"}) { httpRequestsAdaptiveGroups(limit: 25, orderBy: [count_DESC], filter: {datetime_geq: "${since1}", edgeResponseContentTypeName: "html", requestSource: "eyeball"}) { count dimensions { clientRequestPath } } } } }` })).viewer.zones[0].httpRequestsAdaptiveGroups);
-  await step('referring sites (24 hours)', async () => (await cf('/graphql', { query: `{ viewer { zones(filter: {zoneTag: "${zoneTag}"}) { httpRequestsAdaptiveGroups(limit: 15, orderBy: [count_DESC], filter: {datetime_geq: "${since1}", edgeResponseContentTypeName: "html", requestSource: "eyeball"}) { count dimensions { clientRefererHost } } } } }` })).viewer.zones[0].httpRequestsAdaptiveGroups);
   if (check) return;
 
   const days = results['daily totals (30 days)'] || [];
@@ -43,8 +43,13 @@ async function main() {
     '## Daily (30 days)', '', '| Date | Visitors | Page views |', '|---|---|---|', ...days.map(d => `| ${d.dimensions.date} | ${d.uniq.uniques} | ${d.sum.pageViews} |`), '',
     '## Countries (last 7 days, requests)', '', ...Object.entries(countries).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([c, n]) => `- ${c}: ${n}`), '',
     '## Top pages (last 24 hours, human visitors)', '', ...(results['top pages (24 hours)'] || []).map(r => `- ${r.dimensions.clientRequestPath}: ${r.count}`), '',
-    '## Referring sites (last 24 hours)', '', ...(results['referring sites (24 hours)'] || []).map(r => `- ${r.dimensions.clientRefererHost || '(direct or hidden)'}: ${r.count}`), ''];
-  await fs.writeFile(out, lines.join('\n'));
-  console.log(`Wrote ${out}`);
+    'Where visitors come from (referring sites) is not available on Cloudflare\'s free plan; Search Console shows Google searches.', ''];
+  const publicKey = await fs.readFile('config/traffic-public-key.pem', 'utf8');
+  const key = crypto.randomBytes(32), iv = crypto.randomBytes(12), cipher = crypto.createCipheriv('aes-256-gcm', key, iv);
+  const data = Buffer.concat([cipher.update(lines.join('\n'), 'utf8'), cipher.final()]);
+  const box = { v: 1, key: crypto.publicEncrypt({ key: publicKey, oaepHash: 'sha256' }, key).toString('base64'), iv: iv.toString('base64'), tag: cipher.getAuthTag().toString('base64'), data: data.toString('base64') };
+  await fs.mkdir('reports', { recursive: true });
+  await fs.writeFile(`reports/traffic-${today}.enc`, JSON.stringify(box));
+  console.log(`Wrote reports/traffic-${today}.enc (encrypted)`);
 }
 main().catch(e => { console.error(`Traffic report failed: ${e.message}`); process.exitCode = 1; });

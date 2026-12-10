@@ -1,19 +1,46 @@
-name: Traffic check
-# Checks the read-only Cloudflare analytics token works. Prints only ok or failed for each query, never the numbers,
-# because run logs in this public repository are visible to anyone.
+name: Weekly traffic report
+# Reads visitors and page views from Cloudflare with a read-only token and saves the report ENCRYPTED with
+# config/traffic-public-key.pem (reports/traffic-<date>.enc). Logs print only ok or failed, never numbers,
+# because run logs in this public repository are visible to anyone. Read a report with scripts/read-traffic.mjs.
 on:
+  schedule:
+    - cron: '0 22 * * 0' # Monday 9 am Sydney (summer time)
   workflow_dispatch:
+concurrency:
+  group: refresh
+  cancel-in-progress: false
 permissions:
-  contents: read
+  contents: write
 jobs:
-  check:
+  report:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 24
-      - name: Check Cloudflare analytics access
+      - name: Build the encrypted report
         env:
           CF_ANALYTICS_TOKEN: ${{ secrets.CF_ANALYTICS_TOKEN }}
-        run: node scripts/traffic-report.mjs --check
+        run: node scripts/traffic-report.mjs
+      - name: Commit the encrypted report
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add reports/
+          if git diff --cached --quiet; then echo 'No report.'; exit 0; fi
+          for attempt in 1 2 3; do
+            git stash push --quiet -- reports/
+            git pull --rebase --quiet origin main
+            git stash pop --quiet
+            git add reports/
+            last=$(git log -50 --format=%s | grep -oE '^[0-9]{3}' | sort -n | tail -1)
+            printf -v number '%03d' "$(( 10#${last:-0} + 1 ))"
+            git commit --quiet -m "${number} Weekly traffic report (encrypted)"
+            if git push --quiet origin HEAD:main; then echo "Pushed ${number}."; exit 0; fi
+            git reset --soft HEAD~1
+            sleep $(( attempt * 5 ))
+          done
+          exit 1

@@ -150,14 +150,28 @@ function rowsFor(list) {
     ['Seller', d => `${esc(d.seller || 'eBay seller')}${d.sellerCount ? `<small class="muted">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : ''}${d.loc ? `<small class="muted">${esc(d.loc)}</small>` : ''}`, null]
   ];
 }
+// Best value: the highest Rigwatch Score, but scores within 2 points are a tie, settled by gaming speed per dollar.
+export function bestPick(list) {
+  if (list.length < 2) return null;
+  const top = Math.max(...list.map(scoreOf));
+  return list.filter(d => scoreOf(d) >= top - 2).sort((a, b) => (b.vpk || 0) - (a.vpk || 0) || a.p - b.p)[0];
+}
+function pickReason(best, list) {
+  const tie = list.some(d => d !== best && Math.abs(scoreOf(d) - scoreOf(best)) <= 2);
+  const bits = [];
+  const slowest = [...list].filter(d => d !== best).sort((a, b) => (a.vpk || 0) - (b.vpk || 0))[0];
+  const more = slowest?.vpk ? Math.round(((best.vpk || 0) / slowest.vpk - 1) * 100) : 0;
+  if (more >= 5) bits.push(`${more}% more gaming speed per dollar than the weakest pick here`);
+  if (best.vsDiy != null && best.vsDiy < 0) bits.push(`${money(-best.vsDiy)} less than buying its parts`);
+  if (tie) bits.push('the scores are within 2 points, so speed per dollar decides');
+  return bits.length ? `, ${bits.join('; ')}` : '';
+}
 function verdict(list) {
   if (list.length < 2) return '';
-  const best = [...list].sort((a, b) => scoreOf(b) - scoreOf(a) || a.p - b.p)[0];
-  const others = list.filter(d => d !== best), worst = [...others].sort((a, b) => (a.vpk || 0) - (b.vpk || 0))[0];
-  const more = worst?.vpk ? Math.round(((best.vpk || 0) / worst.vpk - 1) * 100) : 0;
+  const best = bestPick(list);
   const fastest = [...list].sort((a, b) => (b.gp || 0) - (a.gp || 0))[0], cheapest = [...list].sort((a, b) => a.p - b.p)[0];
   const name = d => `<a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t.length > 70 ? d.t.slice(0, 68) + '…' : d.t)}</a>`;
-  const lines = [`<li><b>Best value:</b> ${name(best)}, score ${scoreOf(best)}${more >= 5 ? `, with ${more}% more gaming speed per dollar than the weakest pick here` : ''}.</li>`];
+  const lines = [`<li><b>Best value:</b> ${name(best)}, score ${scoreOf(best)}${pickReason(best, list)}.</li>`];
   if (fastest !== best) lines.push(`<li><b>Fastest graphics:</b> ${name(fastest)} (${esc(fastest.g)}), for ${money(fastest.p - best.p)} ${fastest.p >= best.p ? 'more' : 'less'} than the best value pick.</li>`);
   if (cheapest !== best && cheapest !== fastest) lines.push(`<li><b>Cheapest:</b> ${name(cheapest)} at ${money(cheapest.p)}.</li>`);
   return `<section class="panel sl-verdict" style="--acc:#3df5a7"><p class="eyebrow">${icon('trophy', 13)} Our pick</p><ul>${lines.join('')}</ul></section>`;
@@ -171,7 +185,7 @@ function renderCompare(root) {
     wireAdder(root, list); ctx.sync(); return;
   }
   const rows = rowsFor(list), cols = list.length + (list.length < 3 && !viewingShared ? 1 : 0);
-  const pick = list.length > 1 ? [...list].sort((a, b) => scoreOf(b) - scoreOf(a) || a.p - b.p)[0] : null;
+  const pick = bestPick(list);
   const head = list.map(d => `<th scope="col" class="sl-col${d === pick ? ' is-pick' : ''}" style="--gpu:${gpuColour(d.g)}">${d === pick ? '<span class="sl-pick">Best value</span>' : ''}<a class="sl-col-photo" href="${dealHref(d)}" data-open="${esc(d.slug)}" tabindex="-1" aria-hidden="true">${photo(d, 320, 220)}<span class="sl-photo-score">${ring(scoreOf(d), 44)}</span></a><a class="sl-col-title" href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a><p class="sl-col-price"><b class="mono">${money(d.p)}</b><small>${esc(d.g || '')}</small></p><div class="sl-col-act"><a class="btn btn-accent" href="${esc(d.url)}" target="_blank" rel="${REL}">${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'} ${icon('out', 12)}</a>${viewingShared ? '' : `<button class="icon-btn" type="button" data-compare="${esc(d.id)}" aria-label="Remove ${esc(d.t)} from compare" title="Remove from compare">${icon('x', 14)}</button>`}</div></th>`).join('') + (cols > list.length ? `<th scope="col" class="sl-col is-add">${adder(list)}</th>` : '');
   const body = rows.map(([label, cell, rank]) => {
     if (!cell) return `<tr class="sl-group"><th colspan="${cols + 1}">${esc(label)}</th></tr>`;

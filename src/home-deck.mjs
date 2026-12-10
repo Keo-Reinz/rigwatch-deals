@@ -1,6 +1,7 @@
 import { topHeader, telegramButton } from './shell.mjs';
 import { esc, money, icon, gpuColour, dealHref, photo, condBadge, diyLine } from '../web/desk-render.js';
 import { GPUS } from './analysis/parts-data.mjs';
+import { RAW_EXCELLENT } from './analysis/rig-score.mjs';
 import { leaderboard, marketPulse } from '../web/boards.js';
 
 // From 1 December to 7 January the hero points Boxing Day shoppers to the sale-price pages.
@@ -148,7 +149,8 @@ function scoreStory(d, deals) {
   const speeds = deals.map(x => +x.vpk || 0).filter(Boolean).sort((a, b) => a - b), medSpeed = median(speeds), max = Math.max(...speeds, 1);
   const speed = `<div class="hbars">${[['This PC', d.vpk || 0, '#4cc9ff'], ['Typical PC', medSpeed, '#6d7d90'], ['Best today', max, '#a7b4c2']].map(([label, v, c]) => `<div><span>${label}</span><i style="width:${(v / max * 100).toFixed(1)}%;--c:${c}"></i><b>${(+v).toFixed(1)}</b></div>`).join('')}</div>`;
   const parts = (d.parts || []).filter(p => p[2] > 0), diy = d.diy || parts.reduce((s, p) => s + p[2], 0);
-  const stack = `<div class="stack">${parts.map((p, k) => `<i title="${esc(p[0])} ${money(p[2])}" style="flex:${p[2]};--o:${(1 - k / Math.max(1, parts.length)).toFixed(2)}"></i>`).join('')}<i style="flex:${Math.max(0, d.p - diy)};background:rgba(255,255,255,.1);--o:1"></i></div><div class="stack-legend"><span>Parts <b>${money(diy)}</b></span><span>Seller's price <b>${money(d.p)}</b> (${diy ? `${d.p >= diy ? '+' : ''}${Math.round((d.p / diy - 1) * 100)}%` : 'not available'})</span></div>`;
+  const partsCounted = d.rs?.[4] != null;
+  const stack = !partsCounted ? `<p class="muted step-skip">${diy ? `We priced the parts it names at ${money(diy)}, but the listing doesn't state enough of them to compare fairly.` : "The listing doesn't name enough parts for us to price them."} This check isn't counted, and the other three make up the score.</p>` : `<div class="stack">${parts.map((p, k) => `<i title="${esc(p[0])} ${money(p[2])}" style="flex:${p[2]};--o:${(1 - k / Math.max(1, parts.length)).toFixed(2)}"></i>`).join('')}<i style="flex:${Math.max(0, d.p - diy)};background:rgba(255,255,255,.1);--o:1"></i></div><div class="stack-legend"><span>Parts <b>${money(diy)}</b></span><span>Seller's price <b>${money(d.p)}</b> (${diy ? `${d.p >= diy ? '+' : ''}${Math.round((d.p / diy - 1) * 100)}%` : 'not available'})</span></div>`;
   const checks = `<div class="checks">${(d.q || []).slice(0, 9).map(x => `<span class="${esc(x[1])}"><i></i>${esc(x[0])}</span>`).join('')}</div>`;
   const gap = (d.med || d.p) - d.p;
   const markups = deals.filter(x => x.diy > 0).map(x => x.p / x.diy - 1);
@@ -156,15 +158,19 @@ function scoreStory(d, deals) {
   const texts = [
     `It's <b>${money(Math.abs(gap))} ${gap >= 0 ? 'under' : 'over'}</b> the typical ${esc(d.g)} PC today, out of ${peers.length} for sale. Worth up to 30 points.`,
     `Our speed estimate per $1,000 is <b>${(+d.vpk || 0).toFixed(1)}</b>, against ${medSpeed.toFixed(1)} for a typical PC. Worth up to 35 points.`,
-    `Bought separately, the parts come to <b>${money(diy)}</b>. Most eBay prebuilts cost about ${typicalMarkup}% more than their parts. Worth up to 25 points.`,
+    partsCounted ? `Bought separately, the parts come to <b>${money(diy)}</b>. Most eBay prebuilts cost about ${typicalMarkup}% more than their parts. Worth up to 25 points.` : `We compare the price with what its parts would cost new. Most eBay prebuilts cost about ${typicalMarkup}% more than their parts. Worth up to 25 points.`,
     `We read the listing for weak spots like a small drive or an unnamed power supply. Worth up to 10 points.`,
   ];
   const viz = [market, speed, stack, checks];
+  const earned = PARTS.map(p => { const v = partsScore(d, p); return v == null ? null : Math.round(v * p.w / 100); });
+  const got = earned.reduce((s, v) => s + (v ?? 0), 0), counted = PARTS.reduce((s, p, k) => s + (earned[k] == null ? 0 : p.w), 0);
+  const pct = counted ? Math.round(got / counted * 100) : 0;
+  const sumLine = counted ? `<p class="score-sum">Adds up to <b>${got} of ${counted}</b> points${counted < 100 ? ' (checks we could not run are left out)' : ''}, which is ${pct}%. We scale that so ${RAW_EXCELLENT}% equals 90, the start of Excellent, which gives this PC <b>${score(d)}</b>.</p>` : '';
   const stepHtml = PARTS.map((p, k) => {
-    const value = partsScore(d, p);
-    return `<div class="step" data-k="${k}" style="--c:${p.c}"><div class="step-h"><span class="n">0${k + 1}</span><h3>${p.what}</h3><span class="w">${p.w} pts</span><span class="v" data-v="${value ?? '—'}">${value ?? '—'}</span></div><p>${texts[k].replace(/<b>/g, '<b style="color:var(--text)">')}</p><div class="step-viz">${viz[k]}</div></div>`;
+    const value = earned[k];
+    return `<div class="step" data-k="${k}" style="--c:${p.c}"><div class="step-h"><span class="n">0${k + 1}</span><h3>${p.what}</h3><span class="w">${value == null ? 'not counted' : `of ${p.w}`}</span><span class="v" data-v="${value ?? '—'}">${value ?? '—'}</span></div><p>${texts[k].replace(/<b>/g, '<b style="color:var(--text)">')}</p><div class="step-viz">${viz[k]}</div></div>`;
   }).join('');
-  return `<div class="score-stage" id="scoreStage"><div class="dial-box"><div class="dial" id="bigDial">${dialMarkup(d)}</div><div class="dial-deal"><p>${esc(d.t)}</p><b>${money(d.p)}</b> <span class="gpu-tag" style="--c:${gpuColour(d.g)}">${esc(d.g)}</span></div></div><div><div class="steps" id="steps">${stepHtml}</div><div class="bands"><span style="--c:var(--accent)"><i></i>90+ Excellent</span><span style="--c:var(--cyan)"><i></i>75+ Good</span><span style="--c:var(--amber)"><i></i>60+ Fair</span><span style="--c:#6d7d90"><i></i>Below 60 Skip</span></div></div></div>`;
+  return `<div class="score-stage" id="scoreStage"><div class="dial-box"><div class="dial" id="bigDial">${dialMarkup(d)}</div><div class="dial-deal"><p>${esc(d.t)}</p><b>${money(d.p)}</b> <span class="gpu-tag" style="--c:${gpuColour(d.g)}">${esc(d.g)}</span></div></div><div><div class="steps" id="steps">${stepHtml}</div>${sumLine}<div class="bands"><span style="--c:var(--accent)"><i></i>90+ Excellent</span><span style="--c:var(--cyan)"><i></i>75+ Good</span><span style="--c:var(--amber)"><i></i>60+ Fair</span><span style="--c:#6d7d90"><i></i>Below 60 Skip</span></div></div></div>`;
 }
 
 function targetLock(d, index, total) {

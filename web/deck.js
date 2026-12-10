@@ -286,7 +286,8 @@ function dialParts(root, d, fills) {
     if (value != null && totalWeight) sum += value * p.w / totalWeight * fill;
   });
   const complete = fills.every(fill => fill >= 1), number = $('.dn', root), label = $('.db', root);
-  if (number) number.textContent = complete ? score(d) : String(Math.round(sum));
+  const scaled = sum <= 68 ? sum * 90 / 68 : 90 + (sum - 68) * 10 / 32; // same scaling as the score itself (RAW_EXCELLENT = 68)
+  if (number) number.textContent = complete ? score(d) : String(Math.min(score(d), Math.round(scaled)));
   if (label) { label.textContent = complete ? band(d) : 'Scoring…'; label.style.color = complete ? bandC(d) : ''; }
 }
 

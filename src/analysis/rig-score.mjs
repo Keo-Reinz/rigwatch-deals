@@ -2,7 +2,7 @@
 // Fixed anchors mean a PC's score only moves when its own price or the market changes, not when another listing ends.
 // Anchors were calibrated on 164 live PCs (6 Dec 2026) so roughly the top 10% are Excellent and the top 25–30% Good or better.
 
-const RAW_EXCELLENT = 68;
+export const RAW_EXCELLENT = 68;
 const clamp = x => Math.max(0, Math.min(100, x));
 const scale = (x, lo, hi) => clamp((x - lo) / (hi - lo) * 100);
 

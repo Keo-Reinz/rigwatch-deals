@@ -1765,3 +1765,5 @@ body:not(.is-map-page){background:transparent}
   .sl-photo-score{display:block}
   .sl-title{flex-direction:row}
 }
+
+.score-sum{margin:14px 2px 0;font-size:13px;line-height:1.5;color:var(--text-3)}.score-sum b{color:var(--text)}.step-skip{margin:4px 0 0;font-size:13px}

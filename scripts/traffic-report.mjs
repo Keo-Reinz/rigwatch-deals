@@ -9,6 +9,8 @@ import crypto from 'node:crypto';
 const token = process.env.CF_ANALYTICS_TOKEN, domain = 'rigwatchdeals.com.au';
 const check = process.argv.includes('--check');
 const DAY = 86400000;
+// Automated probes for secrets and admin pages (a static site has none); left out of the top pages.
+const SCANNER = /(^|\/)\.|\.(php|env|bak|old|sql|ya?ml|ini|log)$|wp-|\/(admin|phpmyadmin|cgi-bin|vendor)\b|favicon|robots\.txt/i;
 const iso = d => d.toISOString().slice(0, 10);
 
 async function cf(path, body) {
@@ -30,6 +32,7 @@ async function main() {
   await step('daily totals (30 days)', async () => (await cf('/graphql', { query: `{ viewer { zones(filter: {zoneTag: "${zoneTag}"}) { httpRequests1dGroups(limit: 31, orderBy: [date_ASC], filter: {date_geq: "${since30}", date_leq: "${today}"}) { dimensions { date } sum { requests pageViews countryMap { clientCountryName requests } } uniq { uniques } } } } }` })).viewer.zones[0].httpRequests1dGroups);
   const since1 = new Date(now - DAY).toISOString();
   await step('top pages (24 hours)', async () => (await cf('/graphql', { query: `{ viewer { zones(filter: {zoneTag: "${zoneTag}"}) { httpRequestsAdaptiveGroups(limit: 25, orderBy: [count_DESC], filter: {datetime_geq: "${since1}", edgeResponseContentTypeName: "html", requestSource: "eyeball"}) { count dimensions { clientRequestPath } } } } }` })).viewer.zones[0].httpRequestsAdaptiveGroups);
+  await step('Australian page views (24 hours)', async () => (await cf('/graphql', { query: `{ viewer { zones(filter: {zoneTag: "${zoneTag}"}) { httpRequestsAdaptiveGroups(limit: 10, orderBy: [count_DESC], filter: {datetime_geq: "${since1}", edgeResponseContentTypeName: "html", requestSource: "eyeball", edgeResponseStatus: 200}) { count dimensions { clientCountryName } } } } }` })).viewer.zones[0].httpRequestsAdaptiveGroups);
   if (check) return;
 
   const days = results['daily totals (30 days)'] || [];
@@ -41,8 +44,9 @@ async function main() {
     `| Unique visitors (daily, summed) | ${sum(last7, d => d.uniq.uniques)} | ${sum(prev7, d => d.uniq.uniques)} |`,
     `| Page views | ${sum(last7, d => d.sum.pageViews)} | ${sum(prev7, d => d.sum.pageViews)} |`, '',
     '## Daily (30 days)', '', '| Date | Visitors | Page views |', '|---|---|---|', ...days.map(d => `| ${d.dimensions.date} | ${d.uniq.uniques} | ${d.sum.pageViews} |`), '',
-    '## Countries (last 7 days, requests)', '', ...Object.entries(countries).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([c, n]) => `- ${c}: ${n}`), '',
-    '## Top pages (last 24 hours, human visitors)', '', ...(results['top pages (24 hours)'] || []).map(r => `- ${r.dimensions.clientRequestPath}: ${r.count}`), '',
+    '## Real page views by country (last 24 hours, pages that loaded)', '', ...(results['Australian page views (24 hours)'] || []).map(r => `- ${r.dimensions.clientCountryName}: ${r.count}`), '',
+    '## All requests by country (last 7 days, includes bots)', '', ...Object.entries(countries).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([c, n]) => `- ${c}: ${n}`), '',
+    '## Top pages (last 24 hours, human visitors)', '', ...(results['top pages (24 hours)'] || []).filter(r => !SCANNER.test(r.dimensions.clientRequestPath)).map(r => `- ${r.dimensions.clientRequestPath}: ${r.count}`), '',
     'Where visitors come from (referring sites) is not available on Cloudflare\'s free plan; Search Console shows Google searches.', ''];
   const publicKey = await fs.readFile('config/traffic-public-key.pem', 'utf8');
   const key = crypto.randomBytes(32), iv = crypto.randomBytes(12), cipher = crypto.createCipheriv('aes-256-gcm', key, iv);

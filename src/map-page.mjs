@@ -29,5 +29,5 @@ export function mapPage({ deals = [], extras = [], used = [], laptops = [], summ
 <script type="module" src="/map-page.js"></script>
 ${panelShell()}`;
   return shell({ title: 'Map of gaming PCs and laptops for sale in Australia', body, base, path: '/map/', script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list is-map-page',
-    description: `See ${all.length} gaming PCs and laptops for sale across Australia on one map, from reliable eBay sellers. Zoom into your suburb, filter by graphics card and price, and open any PC for a full breakdown.` });
+    description: `${all.length} gaming PCs and laptops for sale across Australia on one map. Zoom into your suburb and filter by graphics card and price.` });
 }

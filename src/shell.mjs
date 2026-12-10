@@ -40,13 +40,36 @@ function standardFooter() {
 <nav aria-label="More pages"><a href="/laptops/">Laptops</a>${shared.retailers ? '<a href="/retailers/">Retailers</a>' : ''}<a href="/boxing-day/">Boxing Day deals</a><a href="/cheaper-than-building/">Cheaper than building</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/calculators/">Calculators</a><a href="/budget/under-1000/">Under $1,000</a><a href="/budget/under-1500/">Under $1,500</a><a href="/budget/1500-2000/">$1,500–$2,000</a><a href="/budget/2000-3000/">$2,000–$3,000</a><a href="/budget/3000-4000/">$3,000–$4,000</a><a href="/gpu/rtx-5060/">RTX 5060 PCs</a><a href="/gpu/rtx-5070/">RTX 5070 PCs</a><a href="/city/">By city</a><a href="/games/">Gaming PCs by game</a><a href="/pcs-for-ai-models/">PCs for running AI models</a><a href="/guide/">Find me a PC</a><a href="/check/">Check a listing</a></nav>${telegramButton('tg-foot')}</footer>`;
 }
 
+// Google shows about 60 characters of a title; the brand goes last and is left off when it would be cut.
+export function pageTitle(title) {
+  const branded = `${title} | Rigwatch Deals`;
+  return title.includes('Rigwatch Deals') ? title : branded.length <= 60 ? branded : title;
+}
+
+const unescapeHtml = s => s.replace(/<[^>]+>/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
+
+// BreadcrumbList structured data built from the page's visible <nav class="crumbs">, so the two never disagree.
+export function breadcrumbLd(body, base, canonical) {
+  const nav = String(body || '').match(/<nav class="crumbs"[^>]*>([\s\S]*?)<\/nav>/);
+  if (!nav) return '';
+  const root = base.replace(/\/$/, '');
+  const items = [...nav[1].matchAll(/<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].map(m => ({ name: unescapeHtml(m[2]), url: m[1].startsWith('http') ? m[1] : root + m[1] }));
+  const tail = unescapeHtml(nav[1].replace(/^[\s\S]*<\/a>/, '')).replace(/^[\s›/]+/, '');
+  if (tail) items.push({ name: tail, url: canonical });
+  if (items.length < 2) return '';
+  const data = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: it.url })) };
+  return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
+}
+
 export function shell({ title, body, base, path = '/', description = 'Every new prebuilt gaming PC from Australian stores on eBay, scored on what you get for the money.', script = '/site.js', refreshedAt = null, ticker = '', bodyClass = '', noindex = false }) {
   const canonical = `${base.replace(/\/$/, '')}${path}`;
+  const fullTitle = pageTitle(title);
+  const crumbsLd = breadcrumbLd(body, base, canonical);
   const fresh = { ...nextCheck(refreshedAt), at: refreshedAt };
   const home = bodyClass.split(/\s+/).includes('is-home');
   const meta = `<!doctype html><html lang="en-AU" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)} | Rigwatch Deals</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(canonical)}">${(refreshedAt || shared.refreshedAt) ? `<meta name="rw-at" content="${esc(refreshedAt || shared.refreshedAt)}">` : ''}${noindex ? '<meta name="robots" content="noindex">' : ''}
-<meta property="og:title" content="${esc(title)} | Rigwatch Deals"><meta property="og:description" content="${esc(description)}"><meta property="og:type" content="website"><meta name="theme-color" content="#06080b">
+<title>${esc(fullTitle)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(canonical)}">${(refreshedAt || shared.refreshedAt) ? `<meta name="rw-at" content="${esc(refreshedAt || shared.refreshedAt)}">` : ''}${noindex ? '<meta name="robots" content="noindex">' : ''}
+<meta property="og:title" content="${esc(fullTitle)}"><meta property="og:description" content="${esc(description)}"><meta property="og:type" content="website"><meta name="theme-color" content="#06080b">${crumbsLd}
 <meta name="commission-factory-verification" content="fe9a944ae32b4d1f812ba58c92c50397"><link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/site.css?v=${BUILD}"><script src="/clicks.js?v=${BUILD}" defer></script><script type="module" src="/live.js?v=${BUILD}"></script>
 <script>try{var t=JSON.parse(localStorage.getItem('rw-theme')||'null');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}document.addEventListener('error',function(e){var i=e.target;if(i&&i.tagName==='IMG'&&i.closest('.photo,.lb-ph,.ph,.sl-photo,.mpg-ph'))i.remove()},true)</script>
 </head><body class="${esc(bodyClass)}">${sprite()}<a class="skip" href="#main">Skip to deals</a>`;

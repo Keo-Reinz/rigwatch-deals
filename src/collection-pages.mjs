@@ -79,7 +79,7 @@ export function underAdvice(max, fresh, used) {
 }
 
 export function cityIntro(c) {
-  return `Gaming PCs from sellers based within ${RADIUS_KM} km of ${plain(c.name)}: ${c.fresh.length} new${c.used.length ? ` and ${c.used.length} used or refurbished` : ''}. A nearby seller usually means faster delivery, and some offer local pickup (check the listing). Checked every 45 minutes.`;
+  return `Gaming PCs from sellers within ${RADIUS_KM} km of ${plain(c.name)}: ${c.fresh.length} new${c.used.length ? ` and ${c.used.length} used or refurbished` : ''}. Nearby sellers often mean faster delivery or local pickup.`;
 }
 
 export function cityAdvice(c) {

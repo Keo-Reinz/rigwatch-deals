@@ -1,0 +1,50 @@
+// Traffic report from Cloudflare's own server records (no tracking scripts or cookies on the site).
+// Needs CF_ANALYTICS_TOKEN (read-only: Zone Analytics, Zone Read, Account Analytics).
+// --check prints only whether each query works, never the numbers, because this repository's run logs are public.
+// Without --check it writes the report to the file given by --out (default traffic-report.md).
+import fs from 'node:fs/promises';
+
+const token = process.env.CF_ANALYTICS_TOKEN, domain = 'rigwatchdeals.com.au';
+const check = process.argv.includes('--check');
+const out = process.argv[process.argv.indexOf('--out') + 1] && process.argv.includes('--out') ? process.argv[process.argv.indexOf('--out') + 1] : 'traffic-report.md';
+const DAY = 86400000;
+const iso = d => d.toISOString().slice(0, 10);
+
+async function cf(path, body) {
+  const res = await fetch(`https://api.cloudflare.com/client/v4${path}`, { method: body ? 'POST' : 'GET', headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
+  const json = await res.json().catch(() => ({}));
+  if (path === '/graphql') { if (json.errors?.length) throw new Error(json.errors.map(e => e.message).join('; ')); return json.data; }
+  if (!json.success) throw new Error((json.errors || []).map(e => e.message).join('; ') || `HTTP ${res.status}`);
+  return json.result;
+}
+
+async function main() {
+  if (!token) throw new Error('CF_ANALYTICS_TOKEN is not set');
+  const results = {};
+  const step = async (name, fn) => { try { results[name] = await fn(); console.log(`${name}: ok`); } catch (e) { results[name] = null; console.log(`${name}: failed (${e.message})`); } };
+  let zoneTag = process.env.CF_ZONE_ID || '';
+  await step('zone lookup', async () => { if (zoneTag) return zoneTag; const z = await cf(`/zones?name=${domain}`); zoneTag = z[0]?.id; if (!zoneTag) throw new Error('zone not found'); return 'found'; });
+  if (!zoneTag) { process.exitCode = 1; return; }
+  const now = new Date(), since30 = iso(new Date(now - 30 * DAY)), today = iso(now);
+  await step('daily totals (30 days)', async () => (await cf('/graphql', { query: `{ viewer { zones(filter: {zoneTag: "${zoneTag}"}) { httpRequests1dGroups(limit: 31, orderBy: [date_ASC], filter: {date_geq: "${since30}", date_leq: "${today}"}) { dimensions { date } sum { requests pageViews countryMap { clientCountryName requests } } uniq { uniques } } } } }` })).viewer.zones[0].httpRequests1dGroups);
+  const since1 = new Date(now - DAY).toISOString();
+  await step('top pages (24 hours)', async () => (await cf('/graphql', { query: `{ viewer { zones(filter: {zoneTag: "${zoneTag}"}) { httpRequestsAdaptiveGroups(limit: 25, orderBy: [count_DESC], filter: {datetime_geq: "${since1}", edgeResponseContentTypeName: "html", requestSource: "eyeball"}) { count dimensions { clientRequestPath } } } } }` })).viewer.zones[0].httpRequestsAdaptiveGroups);
+  await step('referring sites (24 hours)', async () => (await cf('/graphql', { query: `{ viewer { zones(filter: {zoneTag: "${zoneTag}"}) { httpRequestsAdaptiveGroups(limit: 15, orderBy: [count_DESC], filter: {datetime_geq: "${since1}", edgeResponseContentTypeName: "html", requestSource: "eyeball"}) { count dimensions { clientRefererHost } } } } }` })).viewer.zones[0].httpRequestsAdaptiveGroups);
+  if (check) return;
+
+  const days = results['daily totals (30 days)'] || [];
+  const sum = (list, f) => list.reduce((s, d) => s + f(d), 0);
+  const last7 = days.slice(-7), prev7 = days.slice(-14, -7);
+  const countries = {}; for (const d of last7) for (const c of d.sum.countryMap || []) countries[c.clientCountryName] = (countries[c.clientCountryName] || 0) + c.requests;
+  const lines = [`# Rigwatch Deals traffic (${today})`, '', 'From Cloudflare server records. Counts include some automated visitors (search engines and bots), so treat them as an upper bound.', '',
+    '| | Last 7 days | Previous 7 days |', '|---|---|---|',
+    `| Unique visitors (daily, summed) | ${sum(last7, d => d.uniq.uniques)} | ${sum(prev7, d => d.uniq.uniques)} |`,
+    `| Page views | ${sum(last7, d => d.sum.pageViews)} | ${sum(prev7, d => d.sum.pageViews)} |`, '',
+    '## Daily (30 days)', '', '| Date | Visitors | Page views |', '|---|---|---|', ...days.map(d => `| ${d.dimensions.date} | ${d.uniq.uniques} | ${d.sum.pageViews} |`), '',
+    '## Countries (last 7 days, requests)', '', ...Object.entries(countries).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([c, n]) => `- ${c}: ${n}`), '',
+    '## Top pages (last 24 hours, human visitors)', '', ...(results['top pages (24 hours)'] || []).map(r => `- ${r.dimensions.clientRequestPath}: ${r.count}`), '',
+    '## Referring sites (last 24 hours)', '', ...(results['referring sites (24 hours)'] || []).map(r => `- ${r.dimensions.clientRefererHost || '(direct or hidden)'}: ${r.count}`), ''];
+  await fs.writeFile(out, lines.join('\n'));
+  console.log(`Wrote ${out}`);
+}
+main().catch(e => { console.error(`Traffic report failed: ${e.message}`); process.exitCode = 1; });

@@ -136,3 +136,20 @@ test('price history keeps first, changed and last rows only, for 30 days', async
   const out = updateHistory(hist, [{ id: 'a', price: 950, title: 'PC', gpu: 'RTX 5070' }], new Date('2026-12-05T00:00:00Z'));
   assert.deepEqual(out.map(r => [r.date.slice(0, 10), r.price]), [['2026-12-01', 1000], ['2026-12-03', 950], ['2026-12-05', 950]]);
 });
+
+test('Telegram plan: first run posts the daily list only, then high scorers, 3 a day, and marks gone posts', async () => {
+  const { plan, newDealText, dailyText, NEW_PER_DAY } = await import('../src/telegram-post.mjs');
+  const pc = (n, s, sec) => ({ id: `v1|${n}|0`, slug: String(n), t: `PC ${n} <b>`, p: 2000 + n, g: 'RTX 5070', rs: [s, 'Excellent', 0, 0, 0, 0, 'Cheap for its card.'], ...(sec ? { sec } : {}) });
+  const morning = new Date('2026-12-10T22:00:00Z'); // 9 am in Sydney
+  const first = plan({}, [pc(1, 95), pc(2, 70)], morning);
+  assert.equal(first.daily, true); assert.equal(first.fresh.length, 0);
+  const deals = [pc(1, 95), pc(3, 96), pc(4, 92), pc(5, 91), pc(6, 99), pc(7, 89), pc(8, 97, 'laptop')];
+  const next = plan({ seen: first.seen, lastDaily: '11/12/2026', posted: {} }, deals, morning);
+  assert.equal(next.daily, false);
+  assert.deepEqual(next.fresh.map(d => d.slug), ['6', '3', '4'].slice(0, NEW_PER_DAY));
+  const gone = plan({ seen: next.seen, lastDaily: '11/12/2026', posted: { 'v1|6|0': { kind: 'new', at: morning.toISOString(), msg: 9 } } }, deals.filter(d => d.slug !== '6'), morning);
+  assert.deepEqual(gone.gone, ['v1|6|0']);
+  const text = newDealText(pc(6, 99), 'https://x.au');
+  assert.match(text, /Rigwatch Score 99\/100/); assert.match(text, /&lt;b&gt;/); assert.match(text, /https:\/\/x\.au\/deal\/6\//); assert.doesNotMatch(text, /ebay\./i);
+  assert.match(dailyText(deals, 'https://x.au', morning), /^<b>Best-value gaming PCs right now<\/b>/);
+});

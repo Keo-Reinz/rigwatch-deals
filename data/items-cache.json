@@ -1791,7 +1791,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-10"
   },
   "v1|267631958641|0": {
     "itemId": "v1|267631958641|0",
@@ -549410,7 +549410,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-10"
   },
   "v1|377510216368|0": {
     "itemId": "v1|377510216368|0",
@@ -549516,7 +549516,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-10"
   },
   "v1|146259411365|0": {
     "itemId": "v1|146259411365|0",
@@ -611490,7 +611490,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-10"
   },
   "v1|227653399818|0": {
     "itemId": "v1|227653399818|0",
@@ -625124,7 +625124,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-10"
   },
   "v1|156207681263|0": {
     "itemId": "v1|156207681263|0",
@@ -625304,7 +625304,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-10"
   },
   "v1|398116375381|0": {
     "itemId": "v1|398116375381|0",
@@ -625412,7 +625412,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-10"
   },
   "v1|156831163721|0": {
     "itemId": "v1|156831163721|0",
@@ -637119,6 +637119,1052 @@
       "windows": {
         "value": "Windows 11 Home",
         "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|801026709532|0": {
+    "itemId": "v1|801026709532|0",
+    "title": "Custom Gaming PC Ryzen 7 5700X RX 9060 XT 16GB 32GB RAM 1TB NVMe Lian Li A3",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 5700X"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Item Length",
+        "value": "44.3"
+      },
+      {
+        "name": "GPU",
+        "value": "XFX Swift OC Radeon RX 9060 XT 16 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.40 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom, Whitebox"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Gigabyte B550M DS3H AC R2"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Item Height",
+        "value": "32.15"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB-C, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Dust Shield, Liquid Cooling, RGB Lighting, Virtual Reality Ready"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      },
+      {
+        "name": "Item Width",
+        "value": "19.4"
+      }
+    ],
+    "price": {
+      "value": "1674.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/801026709532",
+    "itemCreationDate": "2026-12-10T11:47:47.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Seddon",
+      "stateOrProvince": "Vic",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 9060 xt",
+        "name": "RX 9060 XT",
+        "brand": "AMD",
+        "vram": 16,
+        "perf": 42,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 5700x",
+        "name": "Ryzen 7 5700X",
+        "refName": "Ryzen 7 5700X",
+        "brand": "AMD",
+        "perf": 58,
+        "cores": 8,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 7 5700X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": "Gold",
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "rmx",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "model": "Gigabyte B550M DS3H AC R2",
+        "name": "Gigabyte B550M DS3H AC R2",
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      },
+      "case": {
+        "value": "Lian Li A3-mATX chassis",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|960294460458|0": {
+    "itemId": "v1|960294460458|0",
+    "title": "Ryzen 5 5600X GAMING DESKTOP PC 1660 Super 6GB 16GB DDR4 240GB SSD 1TB HDD Win11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5600X"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1660 SUPER"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1150.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960294460458?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BX8XLn2d4iXLiNyevW1b1mi7oyq98ywyn4VKbXQKyZ6BUZlNC3FB19YrwS0YzaP%2Bnr%2FhdcITfkux267UrWTdlJ0fAaP60auC5czDqTBrHlIHxj3TfDPnRG%2BTYHoOi5z0WIObp%2Fmi%2BK9sZ6Ibfy2bYd6ZKuIjcwsyalvrpbMwHTcQQdJ111CkyaQeFlYoC1%2F44%3D",
+    "itemCreationDate": "2026-12-10T11:01:10.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 super",
+        "name": "GTX 1660 Super",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "MSI Forge",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|960294460457|0": {
+    "itemId": "v1|960294460457|0",
+    "title": "Ryzen 5 5500 GAMING DESKTOP PC 1660 Ti 6GB 16GB DDR4 240GB SSD 1TB HDD Win11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 5500"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce 1660 Ti"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1100.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960294460457?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BtRlvykrRKJiQg97dVsVya1zhS8ataxi8QDw0ua8nbBe8vipKYLXAn8sF3aRQnhlwIvxcw8O5J71PjTqqOQwC0G98suCiV%2FWOY6gbL0%2FfQgplyEd5kdSfOWGZwbxy1t%2BMqTZA67NlNQ1NjOQ8rhl1frLzZFMaadkJJcOgY6YqQbI8SgHpGcNUbUhRaCKfJYmU%3D",
+    "itemCreationDate": "2026-12-10T11:01:10.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 ti",
+        "name": "GTX 1660 Ti",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "MSI Forge",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|960294310791|0": {
+    "itemId": "v1|960294310791|0",
+    "title": "Ryzen 5 5500 GAMING DESKTOP PC GTX 1660 Ti 6GB 16GB DDR4 240GB SSD 1TB HDD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 5500"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce 1660 Ti"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1050.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960294310791?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BHHlElMCm%2B5g%2F%2B%2BBLEZL%2Ff%2FhgJ3BQ67sdq5bRu0X1miN5KA9jSvJg1PC%2BkZN6LHrkZ0Fdnm8SPQJzO6nn%2B5kNLanwRBOucWHuwgoCiRwLY4WoquQ7JlWp6vzTkK1VpEayDWW4Wu903VClvHIJY2p7rYo04LIstpZVQobJsxkC3rIT%2Fd3u8lS3RZIVRZufl9ZA%3D",
+    "itemCreationDate": "2026-12-10T10:09:27.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 ti",
+        "name": "GTX 1660 Ti",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|960294300089|0": {
+    "itemId": "v1|960294300089|0",
+    "title": "Ryzen 5 5600X GAMING DESKTOP PC GTX 1660 Super 6GB 16GB DDR4 240GB SSD 1TB HDD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5600X"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1660 SUPER"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1100.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960294300089?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2Fus769kJ3cEQX4FHkHwWtjagc4RKIKu4MiQY5OppsjK0li7pfawY8DPcaDJWyBGbdkxpYlBQhYwLoC6BcUm8GIajON8YiWwcKuWKrhIi0KGeNNDQ5%2BNc%2B17vV4owTRWAxkWWj2aVwidzw9MAZcZi9z0FGjqYOZ1XyPoNvm%2FXN2nFssoNHci5vRSF7MOJHq1U0%3D",
+    "itemCreationDate": "2026-12-10T10:04:29.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 super",
+        "name": "GTX 1660 Super",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|820461649743|0": {
+    "itemId": "v1|820461649743|0",
+    "title": "Asus Rog Flow Z13 RTX4060 i9 13900H 16GB RAM 1TB SSD 13.4\" 1KG LAPTOP + WARRANTY",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel i9 13900H"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "MPN",
+        "value": "GZ301V"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "nVidia Geforce RTX4060 8GB GDDR6"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Release Year",
+        "value": "2024"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "2 Years"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "13.4 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "14 Core (6P+8E)2.6~5.4Ghz 20 Thread"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS ROG"
+      },
+      {
+        "name": "Type",
+        "value": "Rog Flow Z13"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1440"
+      },
+      {
+        "name": "Model",
+        "value": "GZ301V"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB-C, USB 3.2"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Battery Health",
+        "value": "90-99%"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Item Weight",
+        "value": "1.18KG"
+      }
+    ],
+    "price": {
+      "value": "2184.30",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/820461649743?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BWZQlhgR5q4XfUoRJ8gRoN7rmoL3n9hUzZrjspttfePjlmZz4JO6t2dTXrotRrNGTQcpxGjL0gOoaPfKZ%2FhHndmvQew49Eli9RbTSP6btjmvKDXdCR0FcI6TyZ1aLxcmWPNA8OtT6ba%2BimDriMjS5ejEq%2FGQEaNpP2OxqMHrOBGDOu2Iao9K7g%2BAj%2Bf3amNpA%3D",
+    "itemCreationDate": "2026-12-10T11:59:06.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Oakleigh",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i9-13900H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i9-13900H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|407423766359|0": {
+    "itemId": "v1|407423766359|0",
+    "title": "Lenovo Legion 5 15.3 high-performance gaming laptop i7 13th Rtx5070, 24gb ram",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Processor",
+        "value": "i7-13th"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.2 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "24 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "rtx 5070 laptop"
+      }
+    ],
+    "price": {
+      "value": "1934.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/407423766359",
+    "itemCreationDate": "2026-12-10T07:42:08.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Kaleen",
+      "stateOrProvince": "ACT",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13650HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13650HX",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 24,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
         "activated": null,
         "licensed": null
       }

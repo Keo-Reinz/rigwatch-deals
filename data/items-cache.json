@@ -638403,6 +638403,843 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-10"
   },
+  "v1|198859952577|0": {
+    "itemId": "v1|198859952577|0",
+    "title": "G9 Ryzen 9 9950X3D GeForce RTX 5080 COD MW4 Limited Edition Gaming PC - Powered",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "62186"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "9747.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198859952577",
+    "itemCreationDate": "2026-12-10T18:24:52.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 9 9950x3d",
+        "name": "Ryzen 9 9950X3D",
+        "refName": "Ryzen 9 9950X3D",
+        "brand": "AMD",
+        "perf": 101,
+        "cores": 16,
+        "socket": "AM5",
+        "tdp": 170,
+        "approximate": false,
+        "label": "Ryzen 9 9950X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 1200,
+        "rating": "Platinum",
+        "brand": "MSI",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "mag",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "X870E",
+        "socket": "AM5",
+        "tier": 3,
+        "formFactor": "ATX",
+        "wifi": true,
+        "model": "MSI MPG X870E Carbon WiFi AM5 ATX",
+        "name": "MSI MPG X870E Carbon WiFi AM5 ATX",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|198859952557|0": {
+    "itemId": "v1|198859952557|0",
+    "title": "G7 Ryzen 7 7800X3D GeForce RTX 5080 Gaming PC 61934",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "61934"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "5939.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198859952557",
+    "itemCreationDate": "2026-12-10T18:24:49.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 7800x3d",
+        "name": "Ryzen 7 7800X3D",
+        "refName": "Ryzen 7 7800X3D",
+        "brand": "AMD",
+        "perf": 88,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 7800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "X870",
+        "socket": "AM5",
+        "tier": 3,
+        "formFactor": "ATX",
+        "wifi": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|198859952540|0": {
+    "itemId": "v1|198859952540|0",
+    "title": "G7 Intel Ultra 7 270K GeForce RTX 5070 Ti Gaming PC 62067",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "62067"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "5379.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198859952540",
+    "itemCreationDate": "2026-12-10T18:24:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 7 270k plus",
+        "name": "Core Ultra 7 270K",
+        "refName": "Core Ultra 7 270K Plus",
+        "brand": "Intel",
+        "perf": 83,
+        "cores": 24,
+        "socket": "LGA1851",
+        "tdp": 125,
+        "approximate": true,
+        "label": "Core Ultra 7 270K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B860",
+        "socket": "LGA1851",
+        "tier": 1,
+        "formFactor": "ATX",
+        "wifi": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|198859952509|0": {
+    "itemId": "v1|198859952509|0",
+    "title": "G7 Intel Ultra 7 270K GeForce RTX 5070 Gaming PC 62525",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "62525"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "4483.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198859952509",
+    "itemCreationDate": "2026-12-10T18:24:45.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 7 270k plus",
+        "name": "Core Ultra 7 270K",
+        "refName": "Core Ultra 7 270K Plus",
+        "brand": "Intel",
+        "perf": 83,
+        "cores": 24,
+        "socket": "LGA1851",
+        "tdp": 125,
+        "approximate": true,
+        "label": "Core Ultra 7 270K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B860",
+        "socket": "LGA1851",
+        "tier": 1,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "air",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "case": {
+        "value": "Lian Li DAN-A3 Mesh mATX Case - Black Bee",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|267869118083|0": {
+    "itemId": "v1|267869118083|0",
+    "title": "Alienware Aurora R13 i9-12900KF 128GB DDR5 2TB SSD + 2TB HDD RTX 3090 Win11",
+    "condition": "Very Good - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Alienware"
+      },
+      {
+        "name": "Connectivity",
+        "value": "Ethernet"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3090"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Model",
+        "value": "Alienware Aurora R13"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i9 12th Gen."
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.2 GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "128 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Series",
+        "value": "Aurora"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD + HDD"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "5499.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/267869118083",
+    "itemCreationDate": "2026-12-10T18:49:05.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Hallam",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3090",
+        "name": "RTX 3090",
+        "brand": "NVIDIA",
+        "vram": 24,
+        "perf": 55,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i9 12900k",
+        "name": "Core i9-12900KF",
+        "refName": "Core i9-12900K",
+        "brand": "Intel",
+        "perf": 76,
+        "cores": 16,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i9-12900KF",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 128,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 2000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|920240335458|0": {
+    "itemId": "v1|920240335458|0",
+    "title": "GMKtec Gaming Mini PC AMD Ryzen 7640HS (Turbo 5.0GHz) 32GB DDR5 512GB SSD",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "GMKtec"
+      },
+      {
+        "name": "MPN",
+        "value": "6aa8ce8e3d7d9f73e6eee88e"
+      },
+      {
+        "name": "Color name",
+        "value": "M6 Ultra 32GB+512GB I 7640HS"
+      },
+      {
+        "name": "Package Dimensions",
+        "value": "18.8 x 18.4 x 10.9 inches; 1.63 kg"
+      },
+      {
+        "name": "Manufacturer",
+        "value": "GMKtec"
+      },
+      {
+        "name": "Item model number",
+        "value": "M6 Ultra"
+      },
+      {
+        "name": "Date First Available",
+        "value": "9 01M 2026"
+      },
+      {
+        "name": "Standing screen display size",
+        "value": "75 Inches"
+      },
+      {
+        "name": "Screen Resolution",
+        "value": "4096 x 2304"
+      },
+      {
+        "name": "Max Screen Resolution",
+        "value": "7680 x 4320 Pixels"
+      },
+      {
+        "name": "Processor",
+        "value": "4.3 GHz amd_r_series"
+      },
+      {
+        "name": "RAM",
+        "value": "DDR5"
+      },
+      {
+        "name": "Memory Speed",
+        "value": "4800 MHz"
+      },
+      {
+        "name": "Hard Drive",
+        "value": "512 GB Dual M.2 SSD 2280 PCIE 3.0/4.0 Slots. MAX 8TB Per Slot, 16"
+      },
+      {
+        "name": "Graphics Coprocessor",
+        "value": "AMD Radeon 760M, 8 cores, up to 2600MHz"
+      },
+      {
+        "name": "Chipset Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Card Description",
+        "value": "Integrated"
+      },
+      {
+        "name": "Graphics Card Ram Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Wireless Type",
+        "value": "2.4 GHz Radio Frequency, 5 GHz Radio Frequency, 5.8 GHz Radio Fre"
+      },
+      {
+        "name": "Number of USB 2.0 Ports",
+        "value": "1"
+      },
+      {
+        "name": "Number of USB 3.0 Ports",
+        "value": "4"
+      },
+      {
+        "name": "Series",
+        "value": "Gmktec NucBox M6 Ultra 16+512"
+      },
+      {
+        "name": "Operating System",
+        "value": "11 Pro"
+      },
+      {
+        "name": "Color",
+        "value": "M6 Ultra 32GB+512GB I 7640HS"
+      },
+      {
+        "name": "Processor Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Number of Processors",
+        "value": "6"
+      },
+      {
+        "name": "Computer Memory Type",
+        "value": "DDR5 RAM"
+      },
+      {
+        "name": "Flash Memory Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Hard Drive Interface",
+        "value": "PCIE x 16"
+      },
+      {
+        "name": "Hard Drive Rotational Speed",
+        "value": "7200 RPM"
+      },
+      {
+        "name": "Specific Uses For Product",
+        "value": "Casual Gaming / Business / Education / Home / Office / School, Ev"
+      },
+      {
+        "name": "Personal Computer Design Type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "Hard Disk Description",
+        "value": "Dual M.2 SSD 2280 PCIE 3.0/4.0 Slots. MAX 8TB Per Slot, 16TB Tota"
+      },
+      {
+        "name": "Hardware Interface",
+        "value": "3.5mm Audio, Bluetooth, Ethernet, HDMI, PCIE x 16, USB 3.2 Gen 2×"
+      },
+      {
+        "name": "Power Consumption",
+        "value": "45 Watts"
+      },
+      {
+        "name": "Specification Met",
+        "value": "CE, FCC, UL"
+      },
+      {
+        "name": "Video Output Interface",
+        "value": "DisplayPort, HDMI 2.0, USB4"
+      },
+      {
+        "name": "Hard Disk Interface",
+        "value": "PCIE x 16"
+      },
+      {
+        "name": "Style Name",
+        "value": "M6 Ultra 7640HS"
+      },
+      {
+        "name": "Cooling Method",
+        "value": "Active cooling, Dual Cooling Fan"
+      },
+      {
+        "name": "Compatible Devices",
+        "value": "Game Controller / Docking Station, Headset / Speaker / Microphone"
+      },
+      {
+        "name": "Power Plug Type",
+        "value": "Type I - 3 pin (Australian)"
+      },
+      {
+        "name": "Total Expansion Slots Quantity",
+        "value": "2"
+      }
+    ],
+    "price": {
+      "value": "1295.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/920240335458",
+    "itemCreationDate": "2026-12-10T15:28:33.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Liverpool",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 7640HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 7640HS",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 3,
+          "source": "specifics"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
   "__groups": {
     "227598870364": {
       "items": [

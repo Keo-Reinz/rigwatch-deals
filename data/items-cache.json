@@ -638172,6 +638172,237 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-10"
   },
+  "v1|940158801820|0": {
+    "itemId": "v1|940158801820|0",
+    "title": "Custom built mini ITX compact gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "No branded"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 3.0, HDMI"
+      },
+      {
+        "name": "MPN",
+        "value": "S650"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "750.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/940158801820",
+    "itemCreationDate": "2026-12-10T13:49:04.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Inala",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2060",
+        "name": "RTX 2060",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 19,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-10400",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-10400",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
+  "v1|377409786511|0": {
+    "itemId": "v1|377409786511|0",
+    "title": "NVIDIA RTX 4050 6GB, 16GB RAM 512GB SSD, V16 16in WUXGA 144Hz IPS,Intel Core 7 2",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Model:",
+        "value": "V3607VU-RP036W"
+      },
+      {
+        "name": "Processor",
+        "value": "See Description"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 Inches"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "See Description"
+      },
+      {
+        "name": "Item Dimensions L x W x Thickness",
+        "value": "35.7L x 25.1W x 2.2Th centimetr"
+      },
+      {
+        "name": "RAM memory installed size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Other Special Features of the Product",
+        "value": "Advanced Display, Next-Gen"
+      },
+      {
+        "name": "MPN",
+        "value": "Dose not apply"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "See Description"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "See Description"
+      },
+      {
+        "name": "Brand",
+        "value": "Branded"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "See Description"
+      },
+      {
+        "name": "Optical Storage Device",
+        "value": "no optical drive"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "None"
+      },
+      {
+        "name": "CPU model",
+        "value": "Intel Core 7"
+      },
+      {
+        "name": "Hard disk size",
+        "value": "512 GB"
+      },
+      {
+        "name": "Connectivity",
+        "value": "See Description"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "UPC",
+        "value": "Dose not apply"
+      }
+    ],
+    "price": {
+      "value": "2695.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/377409786511",
+    "itemCreationDate": "2026-08-11T08:51:33.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Schofields",
+      "stateOrProvince": "NSW,",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-10"
+  },
   "__groups": {
     "227598870364": {
       "items": [

@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-10T05:59:09.556Z",
-  "cursor": 58,
+  "checkedAt": "2026-12-11T14:55:04.280Z",
+  "cursor": 118,
   "exact": {
     "gpu": {
       "rtx 5060 ti/16gb/dual gb2062d graphics ne7506t019p1 palit": {
@@ -112,7 +112,7 @@
           811.5
         ],
         "seen": 2,
-        "checkedAt": "2026-12-08T09:50:08.073Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "rtx 5060 ti/8gb/gigabyte oc windforce": {
         "prices": [
@@ -128,7 +128,7 @@
           1569
         ],
         "seen": 2,
-        "checkedAt": "2026-12-08T09:50:08.073Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "rx 9070 xt/amd pulse sapphire": {
         "prices": [
@@ -145,7 +145,7 @@
           917
         ],
         "seen": 2,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "rx 9060 xt/16gb/edition oc swift xfx": {
         "prices": [
@@ -153,7 +153,7 @@
           899
         ],
         "seen": 2,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "rx 9060 xt/16gb/edition fan oc swift triple white xfx": {
         "prices": [
@@ -161,7 +161,7 @@
           959
         ],
         "seen": 2,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       }
     },
     "cpu": {
@@ -360,7 +360,7 @@
           251.99
         ],
         "seen": 3,
-        "checkedAt": "2026-12-08T09:50:08.073Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "intel core i5 12400f": {
         "prices": [
@@ -395,7 +395,7 @@
           459
         ],
         "seen": 11,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "amd ryzen 7 5700x": {
         "prices": [
@@ -403,8 +403,8 @@
           289,
           289
         ],
-        "seen": 6,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "seen": 8,
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "intel core i9 14900k": {
         "prices": [
@@ -413,7 +413,7 @@
           909
         ],
         "seen": 5,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "amd ryzen 7 5800x3d": {
         "prices": [
@@ -422,16 +422,15 @@
           596
         ],
         "seen": 5,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "intel core i5 14600k": {
         "prices": [
-          570.45,
           604.49,
-          604.49
+          606.71
         ],
-        "seen": 7,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "seen": 2,
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "amd ryzen 7 8700g": {
         "prices": [
@@ -440,16 +439,16 @@
           646
         ],
         "seen": 4,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "amd ryzen 5 8600g": {
         "prices": [
-          299,
           360.8,
-          384
+          384,
+          448
         ],
-        "seen": 5,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "seen": 4,
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "intel core i7 14700k": {
         "prices": [
@@ -457,16 +456,16 @@
           765
         ],
         "seen": 2,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "intel core ultra 9 285k": {
         "prices": [
+          686.7,
           820,
-          1059,
-          1099
+          1059
         ],
-        "seen": 6,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "seen": 7,
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "intel core ultra 7 265f": {
         "prices": [
@@ -474,7 +473,7 @@
           680.85
         ],
         "seen": 2,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "intel core ultra 7 265": {
         "prices": [
@@ -482,7 +481,7 @@
           728.21
         ],
         "seen": 2,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "intel core ultra 5 250k plus": {
         "prices": [
@@ -491,15 +490,15 @@
           319
         ],
         "seen": 11,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "intel core i3 14100f": {
         "prices": [
           189,
-          242.58
+          245.61
         ],
         "seen": 2,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "intel core i3 14100": {
         "prices": [
@@ -508,7 +507,7 @@
           235
         ],
         "seen": 5,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "amd ryzen 5 5600x": {
         "prices": [
@@ -527,7 +526,7 @@
           447.7
         ],
         "seen": 2,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "corsair/vengeance/DDR4/32/2/3200/rgb/16/": {
         "prices": [
@@ -535,7 +534,7 @@
           419
         ],
         "seen": 2,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       },
       "gskill/trident z neo/DDR4/32/2/3600/rgb/18/": {
         "prices": [
@@ -543,7 +542,7 @@
           429
         ],
         "seen": 2,
-        "checkedAt": "2026-12-09T08:24:29.574Z"
+        "checkedAt": "2026-12-11T14:55:04.280Z"
       }
     }
   }

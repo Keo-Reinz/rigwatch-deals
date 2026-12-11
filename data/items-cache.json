@@ -641736,6 +641736,1172 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-11"
   },
+  "v1|960299390975|0": {
+    "itemId": "v1|960299390975|0",
+    "title": "Ryzen 5 5600X GAMING DESKTOP PC 3070 8GB 16GB DDR4 240GB SSD 1TB HDD Win11 T2",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5600X"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3070"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1859.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960299390975?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9Rct7bV2F9c5eGpgCbcygezemgpepByiZnm%2FtnnyihPF0zBvCd--Sw1iutO7zYop8e0ThpVdrzcfKHuNfGcjKAykIaZapj1H1k%2FOjSwW4mXbFXiKb%2BrnaoSk3E%2FruCXb7swlZ96V3Bu2R0nUzP6g0zXG%2FMQtISWlQnrFdbOtDo9LQzLPZh4NG1J21Gch2seN4%3D",
+    "itemCreationDate": "2026-12-11T15:56:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3070",
+        "name": "RTX 3070",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 39,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-11"
+  },
+  "v1|960299390977|0": {
+    "itemId": "v1|960299390977|0",
+    "title": "Ryzen 5 5600X GAMING DESKTOP PC 6600 8GB 16GB DDR4 240GB SSD 1TB HDD Win11 T2",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5600X"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon RX 6600"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1579.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960299390977?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8%2FBSeCrQKq0kc%2FIBzD91Z5olSDYYjobbjAyQDHNx4H4yirMwbr2T%2Bl1I7j7IMQVDtuMOWhvSQLHInkYIHzy4N8I%2BUJxAFHw0U2xR3jOwp3%2FY0C10%2Flm5umKjiLhHa6h73WWxqaQe3hkEP1GYIgFyQ%2BBX%2BOrdfQ5NJ4Sc5RASe5eiPpoFZQJm2AV%2FxMMqY7BMU%3D",
+    "itemCreationDate": "2026-12-11T15:56:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 6600",
+        "name": "RX 6600",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 24,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-11"
+  },
+  "v1|960299390987|0": {
+    "itemId": "v1|960299390987|0",
+    "title": "Ryzen 5 5500 GAMING DESKTOP PC GTX 1660 Ti 6GB 16GB DDR4 240GB SSD 1TB HDD T2",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 5500"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce 1660 Ti"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1130.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960299390987?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FALs1VDuJjCM68EOnyA87bsX8uo5zRmbK%2FBlbHBmjj5O5wYNxTtm6Tqn2hQ6y2usvjjGY%2BVZx7aAHKweL5U%2BqsTxcihHGCgjG8Xwn1kAnLzaBCRatyHRewv8wqqoDeRP6%2FsLmkr5KLzGSfwPGCbLP%2FRdNJMQWinxNu3Rygrio1rkcmw9g3ppbAKrS8zPllb4s%3D",
+    "itemCreationDate": "2026-12-11T15:56:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 ti",
+        "name": "GTX 1660 Ti",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-11"
+  },
+  "v1|960299390994|0": {
+    "itemId": "v1|960299390994|0",
+    "title": "Ryzen 5 5500 Gaming Desktop PC 3050 6GB 16GB DDR4 240GB SSD 1TB HDD Win11 T2",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 5500"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1329.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960299390994?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BFyWQV4DTqWoSxPqOHSaDMYgxZqQb6SlImq0TgQ%2BawiPlJCWz0tNkg1sMJ3u%2FWzFelqZFzaBSmLZnyyvcBWNu07zX2ipA1POGzhY8fBpDkDI7CoOdI67uV6s8tWv9PeC%2FLgevlQ2sF%2F2fTc2Evf7H%2BFDJiVxMiXFekzmpe0oXLe8bIAwAFBwGeyjJV3VlXguo%3D",
+    "itemCreationDate": "2026-12-11T15:56:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-11"
+  },
+  "v1|960299391014|0": {
+    "itemId": "v1|960299391014|0",
+    "title": "Ryzen 5 5500 GAMING DESKTOP PC 1080 8GB 16GB DDR4 240GB SSD 1TB HDD T2",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 5500"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1080"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1180.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960299391014?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8DIYfD4WRIy9Fche1ckDJ%2BePyitjuPfaS4N5YU3WftZNwv7G0wnWHZFO9ZypMDux9s36KcV3NL%2FjHaDITWYGG28pQXaQAOX4IfYd9xpTUR9dHi24goxGDA2HDe8L%2FRNlfp87JWWaI3nL8mdSWzZiAbl9kDhLHsf6LI0bLZwY5k9scRhL6MMr%2BierbPDEvUEkk%3D",
+    "itemCreationDate": "2026-12-11T15:56:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1080",
+        "name": "GTX 1080",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 19,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-11"
+  },
+  "v1|960299391017|0": {
+    "itemId": "v1|960299391017|0",
+    "title": "Ryzen 5 5600X GAMING DESKTOP PC 1660 Super 6GB 16GB DDR4 240GB SSD 1TB HDD T2",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5600X"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1660 SUPER"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1180.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960299391017?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BZ%2BdiL%2FMrPSogCZX%2BD1ZeTYFWITFr6ssq8L%2BQa1gvQQW5c8CJ5Ps%2BUcJCeswdhblihv7ruD6qeN7vay5HwhqAnhaMDucu8bDaPlmfKsQtV3S4TQ0eZuhUuu0Vm4ZDkqIuRr%2B7vYi4dwzax745YoUbNnFSIctrrr5ZWWSDDP%2B0M%2Bhlf58GcVcQXqYS0J9pYGZg%3D",
+    "itemCreationDate": "2026-12-11T15:56:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 super",
+        "name": "GTX 1660 Super",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-11"
+  },
+  "v1|960299391026|0": {
+    "itemId": "v1|960299391026|0",
+    "title": "Ryzen 5 5500 Gaming Desktop PC GTX 1070 8GB 16GB DDR4 240GB SSD 1TB HDD Win11 T2",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 5500"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1070"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "950.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960299391026?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BTPiepAQqt70FfhUiE2e%2F13nAV1GSWDKnKzKVOSAmN0HotRex%2FpklLqNjRJ5WVO%2BtUf9wfxnGOrnEXzOJiMP499%2FlzDYRxWh1glpyU8zpfj%2FuhDdPMb05FL4ifNhfU5i2NicAg9h3YhE%2BN6pPNCzFDoKL8Y8rNiwAnRQl8ws1eZyHzADqUOc4p2cfqHgRJg4c%3D",
+    "itemCreationDate": "2026-12-11T15:56:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1070",
+        "name": "GTX 1070",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 15,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 600,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-11"
+  },
+  "v1|960299390968|0": {
+    "itemId": "v1|960299390968|0",
+    "title": "Ryzen 5 5600X Gaming Desktop PC 5700 XT 8GB 16GB DDR4 240GB SSD 1TB HDD Win11 T2",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5600X"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Industrial, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon 5700XT"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "1459.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960299390968?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BrIPczKf%2BMPd%2FQjnHiiO8nrH8dYC5aDXE--QUmAgysJjaXWxRiRztBVuT5%2Fdnyce5xBECTuUqekKQ8N0wAoP3nrrPnvKARqigeEjX13y%2FA30obkjKCeX7vwgE19RkZOzB67omvhf2L%2BdzeAxpVCzFYO1Y0kWllCZSnwXh06BSe6PEiU7r7OkqbKs2mdMmbtBc%3D",
+    "itemCreationDate": "2026-12-11T15:56:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Chatswood",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 5700 xt",
+        "name": "RX 5700 XT",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 23,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "motherboard": {
+        "chipset": "A520",
+        "socket": "AM4",
+        "tier": 0,
+        "formFactor": null,
+        "wifi": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Thermaltake",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-11"
+  },
   "__groups": {
     "227598870364": {
       "items": [

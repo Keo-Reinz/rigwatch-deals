@@ -541911,7 +541911,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-11"
   },
   "v1|307050102182|0": {
     "itemId": "v1|307050102182|0",
@@ -542958,7 +542958,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-11"
   },
   "v1|227394374868|0": {
     "itemId": "v1|227394374868|0",
@@ -543094,7 +543094,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-11"
   },
   "v1|227394374872|0": {
     "itemId": "v1|227394374872|0",
@@ -543494,7 +543494,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-11"
   },
   "v1|178226021237|0": {
     "itemId": "v1|178226021237|0",
@@ -545443,7 +545443,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-11"
   },
   "v1|227383985119|0": {
     "itemId": "v1|227383985119|0",
@@ -639721,6 +639721,92 @@
       },
       "wifi": {
         "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-11"
+  },
+  "v1|366848940624|0": {
+    "itemId": "v1|366848940624|0",
+    "title": "Lenovo Legion Go 8.8\" Handheld Gaming PC Ryzen Z1 Extreme 16GB 512GB SSD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Processor",
+        "value": "Ryzen Z1 Extreme"
+      },
+      {
+        "name": "Screen Size",
+        "value": "8.8 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Model",
+        "value": "Lenovo Legion Go 8APU1"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "729.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/366848940624",
+    "itemCreationDate": "2026-11-30T07:05:57.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Girraween",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "case": {
+        "value": "Minimal signs of wear",
         "source": "description"
       }
     },

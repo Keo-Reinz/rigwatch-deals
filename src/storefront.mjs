@@ -35,11 +35,8 @@ const ICON_PLANE = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" 
 const arrows = label => `<div class="sf-arrows"><button type="button" class="sf-arrow" data-rail-prev aria-label="Previous ${label}">${'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>'}</button><button type="button" class="sf-arrow" data-rail-next aria-label="Next ${label}">${'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>'}</button></div>`;
 const head = (kick, title, sub = '', id = '') => `<header class="sf-head sf-rv"${id ? ` id="${id}"` : ''}><p class="sf-kick">${kick}</p><h2>${title}</h2>${sub ? `<p>${sub}</p>` : ''}</header>`;
 
-// Stores reached through their own site once their product feed is approved. Shown greyed until then.
-const JOINING = [
-  ['PC Case Gear', 'Prebuilt PCs and laptops'], ['Mwave', 'Prebuilt PCs and laptops'], ['JW Computers', 'Prebuilt PCs and laptops'],
-  ['PLE', 'Prebuilt and ex-demo PCs'], ['HP Store', 'OMEN PCs and laptops'], ['Lenovo', 'Legion PCs and laptops'],
-];
+// Stores whose product feed application is in progress. Shown greyed until approved; remove a store if it is declined.
+const JOINING = [['PC Case Gear', 'Prebuilt PCs and laptops'], ['Mwave', 'Prebuilt PCs and laptops']];
 
 // ---------- banner ----------
 function heroSlides({ deals, stores, all, at, photos: usedPhotos }) {

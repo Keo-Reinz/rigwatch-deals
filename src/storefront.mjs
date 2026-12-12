@@ -97,11 +97,11 @@ function heroSlides({ deals, stores, pcsTotal, at, photos: usedPhotos }) {
 
   const liveStores = stores.filter(s => s.live);
   if (liveStores.length) {
-    slides.push({ key: 'Every store', c: '#4cc9ff', html: `
+    slides.push({ key: 'eBay stores', c: '#4cc9ff', html: `
       <div class="sf-copy">
         <p class="sf-kick">${plural(liveStores.length, 'source')} · checked every 45 minutes</p>
-        <h2 class="sf-title">Every store. <em>One score.</em></h2>
-        <p class="sf-lede">Gaming PCs from eBay sellers and Australian PC stores like ${esc(liveStores.filter(s => s.name !== 'eBay').map(s => s.name).slice(0, 3).join(', '))}, all scored the same way.</p>
+        <h2 class="sf-title">Every eBay seller. <em>One score.</em></h2>
+        <p class="sf-lede">Gaming PCs on eBay Australia from independent sellers and the official eBay shops of stores like ${esc(liveStores.filter(s => s.name !== 'eBay').map(s => s.name).slice(0, 3).join(', '))}, all scored the same way.</p>
         <div class="sf-ctas"><a class="btn btn-accent sf-cta" href="#stores">Shop by store</a><a class="btn sf-cta-2" href="/pcs/#score">How the score works</a></div>
         <ul class="sf-facts">${liveStores.slice(0, 3).map(s => `<li><b>${(s.pcsN + s.lapsN).toLocaleString('en-AU')}</b> ${esc(s.name)}</li>`).join('')}</ul>
       </div>
@@ -187,7 +187,7 @@ function combinedBar(stores, pcs, laps, pcsTotal) {
   const list = names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names[0] || 'every source';
   const btn = (kind, n, from, href) => `<a class="sf-sbtn" href="${href}">${kind === 'PCs' ? ICON_PC : ICON_LAPTOP}<span><b>All ${kind === 'PCs' ? 'PCs' : 'laptops'}</b><small>${n} · ${from}+</small></span></a>`;
   return `<div class="sf-all sf-rv" style="--c:#3df5a7">
-    <div class="sf-all-copy"><p class="sf-kick">Every store combined</p><h3>${plural(pcsTotal, 'PC')} and ${plural(laps.length, 'laptop')}, <span class="dim">one list.</span></h3><p>${esc(list)} side by side, ranked by the same score. Filter by store any time. Lower-rated sellers stay hidden until you choose to see them.</p></div>
+    <div class="sf-all-copy"><p class="sf-kick">Everything on eBay, combined</p><h3>${plural(pcsTotal, 'PC')} and ${plural(laps.length, 'laptop')}, <span class="dim">one list.</span></h3><p>${esc(list)} side by side, ranked by the same score. Filter by store any time. Lower-rated sellers stay hidden until you choose to see them.</p></div>
     <div class="sf-all-mix" aria-label="Where today's listings come from"><div class="sf-all-bar" aria-hidden="true">${mix.map((s, k) => `<i style="--w:${(s.n / total * 100).toFixed(2)}%;--c:${s.c};--k:${k}"></i>`).join('')}</div>
       <ul>${mix.map(s => `<li style="--c:${s.c}"><i></i>${esc(s.name === 'eBay' ? 'eBay sellers' : s.name)} <b>${s.n.toLocaleString('en-AU')}</b></li>`).join('')}</ul></div>
     <div class="sf-sbtns sf-all-btns">${btn('PCs', pcsTotal.toLocaleString('en-AU'), minPrice(pcs), '/pcs/#all')}${btn('Laptops', laps.length, minPrice(laps), '/laptops/')}</div>
@@ -291,13 +291,13 @@ export function storefrontPage({ deals, used, laptops, extras = [], lowRated = [
   ];
   const all = pcsTotal + laptops.length;
   const slides = heroSlides({ deals, stores, pcsTotal, at: summary.refreshedAt, photos: usedPhotos });
-  const body = `<script>document.documentElement.dataset.sf='1'</script><h1 class="sr-only">Australian gaming PC deals from every store, scored</h1>
+  const body = `<script>document.documentElement.dataset.sf='1'</script><h1 class="sr-only">Australian gaming PC deals on eBay, scored</h1>
 ${hero(slides)}
 ${doors({ deals, used, laptops, pick, pcsTotal, usedTotal })}
-<section class="wrap sf-sec" aria-labelledby="stores-h">${head(`${plural(stores.length, 'source')} · checked every 45 minutes`, 'Shop by store. <span class="dim">Same score everywhere.</span>', 'Pick where you like to buy. Every PC and laptop gets the same 100-point score, so a store PC and an eBay PC compare fairly.', 'stores')}
+<section class="wrap sf-sec" aria-labelledby="stores-h">${head(`${plural(stores.length, 'source')} · checked every 45 minutes`, 'Shop by eBay seller. <span class="dim">Same score everywhere.</span>', 'Everything here is sold on eBay Australia, by independent sellers or by stores through their official eBay shops. Every PC and laptop gets the same 100-point score.', 'stores')}
   <div class="sf-rail-wrap" data-rail-wrap><div class="sf-rail sf-stores" data-rail>${storeCards(stores, pick)}</div>${arrows('stores')}</div>
   ${combinedBar(stores, allPcs, laptops, pcsTotal)}
-  <p class="sf-store-note sf-rv">Run an Australian PC store? Listing is free: we read an official price list or product feed and score your PCs like everyone else's. <a href="/about/#stores">How stores join</a></p>
+  <p class="sf-store-note sf-rv">Run an Australian PC store? If you sell on eBay, your PCs may already be here. Listing your own website is free with your OK. <a href="/about/#stores">How stores join</a></p>
 </section>
 <section class="wrap sf-sec" aria-label="Today's deals">${head('Updated every 45 minutes', 'Ready to buy <span class="dim">today.</span>')}${shelves({ deals, used, laptops })}</section>
 ${trust(all, Object.keys(summary.tiers || {}).length)}
@@ -306,7 +306,7 @@ ${trust(all, Object.keys(summary.tiers || {}).length)}
 </section>
 <section class="wrap sf-sec sf-range-sec" aria-label="Browse the range">${head('Explore the range', 'Find it <span class="dim">your way.</span>')}${range({ deals, used, summary, cities, unders })}</section>
 ${panelShell()}`;
-  return shell({ title: 'Australian gaming PC deals from every store', body, base, path, noindex, wide: true,
-    description: 'Gaming PCs and laptops from eBay sellers and Australian PC stores, scored out of 100 on value and checked every 45 minutes.',
+  return shell({ title: 'Australian gaming PC deals on eBay, scored', body, base, path, noindex, wide: true,
+    description: 'Gaming PCs and laptops on eBay Australia, from independent sellers and official store shops, scored out of 100 on value and checked every 45 minutes.',
     script: '/storefront.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list is-store' });
 }

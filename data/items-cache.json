@@ -644734,6 +644734,113 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-12"
   },
+  "v1|377726379610|0": {
+    "itemId": "v1|377726379610|0",
+    "title": "Lenovo LOQ 15IRX9 i7 13650HX RTX 3050 6GB 16GB DDR5 512GB NVMe 15.6\" FHD 144hz",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 13th Gen."
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "windows 11"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "rtx3070"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      },
+      {
+        "name": "Colour",
+        "value": "Grey"
+      }
+    ],
+    "price": {
+      "value": "998.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/377726379610?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9zqXb2ZtU67CvhmljIc%2Fna%2FII7UlsnwEdJDE8MqQ%2BSvoKTSJ42a%2F%2Bm42C52zC%2FhjGiXsz4J0vxgEBUjbxnycsIzLa1H%2BQMZWB5SzrCKwzQJllXDPLp1OAAguU4r6KZAxqwMdDIAU%2BL4fFRN8QVrhW2UZ%2B81u1Zj0XpmCGOZkdAAvEbJ5ggt1IMih5xkxk1OrQ%3D",
+    "itemCreationDate": "2026-12-12T10:42:15.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Redbank Plains",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": null,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13650HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13650HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-12"
+  },
   "__groups": {
     "227598870364": {
       "items": [

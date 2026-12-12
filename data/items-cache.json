@@ -568326,7 +568326,7 @@
       ]
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-12"
   },
   "v1|366585140236|0": {
     "itemId": "v1|366585140236|0",
@@ -569064,7 +569064,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-12"
   },
   "v1|800254559849|0": {
     "itemId": "v1|800254559849|0",
@@ -569791,7 +569791,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-12"
   },
   "v1|178537863316|0": {
     "itemId": "v1|178537863316|0",
@@ -639725,7 +639725,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-12"
   },
   "v1|366848940624|0": {
     "itemId": "v1|366848940624|0",
@@ -644837,6 +644837,60 @@
         "activated": null,
         "licensed": null
       }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-12"
+  },
+  "v1|188659919630|0": {
+    "itemId": "v1|188659919630|0",
+    "title": "AVENKA Gaming Laptop i5-7Y54, 15.6 inch Laptop(Up to 3.20 GHz), Business Noteboo",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Branded"
+      },
+      {
+        "name": "Processor",
+        "value": "See Description"
+      },
+      {
+        "name": "Screen Size",
+        "value": "See Description"
+      }
+    ],
+    "price": {
+      "value": "1199.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/188659919630?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8BqifFkk8OozJtcXvlBT%2FCbLBmZtCOhxX8WD0xIfTAUK0272fQ6qZXhJ1XgPiY5yo2vcDbsqvpPgqHyp0VTMNaUqyX5LJLw06F1N7llFjrbApGi5xZ81YVM29QRhxwRUFfdscfhnRiHCdWWwp%2Bf8F1%2F2W2xiIMH1WXScYgZxzlA2PilbZbUigAtYdZ9lM%2FtYg%3D",
+    "itemCreationDate": "2026-07-18T12:38:13.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Sunshine West",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ]
     },
     "factsVersion": 2,
     "lastSeen": "2026-12-12"

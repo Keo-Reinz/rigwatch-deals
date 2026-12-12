@@ -37,7 +37,7 @@ const head = (kick, title, sub = '', id = '') => `<header class="sf-head sf-rv"$
 // Only stores with listings on the site appear. Stores we can't list yet are never shown or promised.
 
 // ---------- banner ----------
-function heroSlides({ deals, stores, all, at, photos: usedPhotos }) {
+function heroSlides({ deals, stores, pcsTotal, at, photos: usedPhotos }) {
   const pick = distinct(usedPhotos);
   const month = new Date(at || Date.now()), m = month.getUTCMonth(), day = month.getUTCDate();
   const boxing = m === 11 || (m === 0 && day <= 7);
@@ -58,9 +58,9 @@ function heroSlides({ deals, stores, all, at, photos: usedPhotos }) {
       <div class="sf-copy">
         <p class="sf-kick">${boxing ? 'Boxing Day · 26 December' : 'Price check'}</p>
         <h2 class="sf-title">Is that ${boxing ? 'sale ' : ''}price <em>actually good?</em></h2>
-        <p class="sf-lede">Paste any gaming PC listing and its price. We compare it with the ${plural(all, 'PC')} for sale in Australia today, right in your browser.</p>
+        <p class="sf-lede">Paste any gaming PC listing and its price. We compare it with today's prices for the same parts, right in your browser.</p>
         <div class="sf-ctas"><a class="btn btn-accent sf-cta" href="/check/">Check a price</a><a class="btn sf-cta-2" href="/boxing-day/">${boxing ? 'Boxing Day best buys' : 'Best-value PCs'}</a></div>
-        <ul class="sf-facts"><li><b>${all.toLocaleString('en-AU')}</b> PCs to compare</li><li><b>Free</b> no sign-up</li><li>Nothing leaves your browser</li></ul>
+        <ul class="sf-facts"><li><b>${pcsTotal.toLocaleString('en-AU')}</b> PCs tracked today</li><li><b>Free</b> no sign-up</li><li>Nothing leaves your browser</li></ul>
       </div>
       <div class="sf-visual" data-tilt>
         <a class="sf-check" href="${dealHref(saver)}" data-open="${esc(saver.slug)}">
@@ -83,7 +83,7 @@ function heroSlides({ deals, stores, all, at, photos: usedPhotos }) {
         <p class="sf-kick">Today's best deal · Rigwatch Score ${s}</p>
         <h2 class="sf-title">${esc(top.g)} gaming PC <em>for ${money(top.p)}</em></h2>
         <p class="sf-lede">${esc(top.rs?.[6] || 'The highest-scoring gaming PC for sale in Australia right now.')}</p>
-        <div class="sf-ctas"><a class="btn btn-accent sf-cta" href="${dealHref(top)}" data-open="${esc(top.slug)}">See the full breakdown</a><a class="btn sf-cta-2" href="/pcs/#all">All ${plural(deals.length, 'PC')}</a></div>
+        <div class="sf-ctas"><a class="btn btn-accent sf-cta" href="${dealHref(top)}" data-open="${esc(top.slug)}">See the full breakdown</a><a class="btn sf-cta-2" href="/pcs/#all">All ${plural(pcsTotal, 'PC')}</a></div>
         <ul class="sf-facts">${[top.c, top.ram, top.storage].filter(Boolean).slice(0, 3).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
       </div>
       <div class="sf-visual" data-tilt>
@@ -103,10 +103,10 @@ function heroSlides({ deals, stores, all, at, photos: usedPhotos }) {
         <h2 class="sf-title">Every store. <em>One score.</em></h2>
         <p class="sf-lede">Gaming PCs from eBay sellers and Australian PC stores like ${esc(liveStores.filter(s => s.name !== 'eBay').map(s => s.name).slice(0, 3).join(', '))}, all scored the same way.</p>
         <div class="sf-ctas"><a class="btn btn-accent sf-cta" href="#stores">Shop by store</a><a class="btn sf-cta-2" href="/pcs/#score">How the score works</a></div>
-        <ul class="sf-facts">${liveStores.slice(0, 3).map(s => `<li><b>${s.pcs.length + s.laps.length}</b> ${esc(s.name)}</li>`).join('')}</ul>
+        <ul class="sf-facts">${liveStores.slice(0, 3).map(s => `<li><b>${(s.pcsN + s.lapsN).toLocaleString('en-AU')}</b> ${esc(s.name)}</li>`).join('')}</ul>
       </div>
       <div class="sf-visual">
-        <div class="sf-sources">${liveStores.slice(0, 4).map((s, k) => `<a class="sf-source" href="${s.pcs.length ? s.pcsHref : s.lapsHref}" style="--k:${k};--c:${s.c}">${shot(pick([...s.pcs, ...s.laps]))}<span><b>${esc(s.name)}</b><small>${plural(s.pcs.length + s.laps.length, 'listing')}</small></span></a>`).join('')}</div>
+        <div class="sf-sources">${liveStores.slice(0, 4).map((s, k) => `<a class="sf-source" href="${s.pcs.length ? s.pcsHref : s.lapsHref}" style="--k:${k};--c:${s.c}">${shot(pick([...s.pcs, ...s.laps]))}<span><b>${esc(s.name)}</b><small>${plural(s.pcsN + s.lapsN, 'listing')}</small></span></a>`).join('')}</div>
       </div>` });
   }
 
@@ -140,19 +140,20 @@ function hero(slides) {
 }
 
 // ---------- category tiles ----------
-function doors({ deals, used, laptops, pick }) {
-  const under = deals.filter(d => d.p < 1500);
+// Each tile's count is the full number its page tracks (lower-rated sellers included), so it matches that page.
+function doors({ deals, used, laptops, pick, pcsTotal, usedTotal }) {
+  const under = [...deals, ...used].filter(d => d.p < 1500);
   const list = [
-    ['Gaming PCs', 'New prebuilts, best first', deals, '/pcs/#all', '#3df5a7'],
-    ['Gaming laptops', 'Scored against the same graphics chip', laptops, '/laptops/', '#4cc9ff'],
-    ['Used & refurbished', 'Cheaper, with extra checks', used, '/pcs/?sec=used#all', '#ffb547'],
-    ['Under $1,500', 'The best value at a budget price', under, '/budget/under-1500/', '#a58bff'],
+    ['Gaming PCs', 'New prebuilts, best first', deals, '/pcs/#all', '#3df5a7', pcsTotal],
+    ['Gaming laptops', 'Scored against the same graphics chip', laptops, '/laptops/', '#4cc9ff', laptops.length],
+    ['Used & refurbished', 'Cheaper, with extra checks', used, '/pcs/?sec=used#all', '#ffb547', usedTotal],
+    ['Under $1,500', 'The best value at a budget price', under, '/budget/under-1500/', '#a58bff', under.length],
   ].filter(([, , l]) => l.length);
-  return `<section class="wrap sf-doors" aria-label="Shop by type">${list.map(([name, sub, l, href, c], k) => {
+  return `<section class="wrap sf-doors" aria-label="Shop by type">${list.map(([name, sub, l, href, c, n], k) => {
     const d = pick(l), tag = k === 0 ? `Top score ${score(best(l))}` : `From ${minPrice(l)}`;
     return `<a class="sf-door sf-rv" href="${href}" style="--c:${c};--i:${k}">
       ${shot(d)}<span class="sf-ribbon">${tag}</span>
-      <span class="sf-door-label"><small>${plural(l.length, 'listing')}</small><b>${name}</b><em>${sub}</em></span><span class="sf-door-go" aria-hidden="true">${'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'}</span>
+      <span class="sf-door-label"><small>${plural(n, 'listing')}</small><b>${name}</b><em>${sub}</em></span><span class="sf-door-go" aria-hidden="true">${'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'}</span>
     </a>`;
   }).join('')}</section>`;
 }
@@ -164,14 +165,14 @@ function storeCards(stores, pick) {
     const p1 = s.pcs.length ? pick(s.pcs) : null, p2 = s.laps.length ? pick(s.laps) : null;
     for (const d of [p1, p2, s.pcs.length > 1 ? pick(s.pcs) : null, s.laps.length > 1 ? pick(s.laps) : null]) if (d && photos.length < 3 && !photos.includes(d)) photos.push(d);
     const top = best([...s.pcs, ...s.laps]);
-    const btn = (kind, list, href) => list.length
-      ? `<a class="sf-sbtn" href="${href}">${kind === 'PCs' ? ICON_PC : ICON_LAPTOP}<span><b>${kind}</b><small>${list.length} · ${minPrice(list)}+</small></span></a>`
+    const btn = (kind, list, n, href) => n
+      ? `<a class="sf-sbtn" href="${href}">${kind === 'PCs' ? ICON_PC : ICON_LAPTOP}<span><b>${kind}</b><small>${n.toLocaleString('en-AU')}${list.length ? ` · ${minPrice(list)}+` : ''}</small></span></a>`
       : `<span class="sf-sbtn is-off">${kind === 'PCs' ? ICON_PC : ICON_LAPTOP}<span><b>${kind}</b><small>None today</small></span></span>`;
     return `<article class="sf-store" style="--c:${s.c};--i:${k}">
       <div class="sf-store-top n${photos.length}">${photos.map(d => shot(d)).join('')}<span class="sf-chan">${esc(s.channel)}</span><h3 class="sf-word">${esc(s.name)}</h3></div>
       <div class="sf-store-body">
         <ul class="sf-ticks"><li>${icon('check', 14)}${esc(s.line)}</li>${top ? `<li>${icon('trophy', 14)}Best score today: <b>${score(top)}</b></li>` : ''}<li>${icon('clock', 14)}Checked every 45 minutes</li></ul>
-        <div class="sf-sbtns">${btn('PCs', s.pcs, s.pcsHref)}${btn('Laptops', s.laps, s.lapsHref)}</div>
+        <div class="sf-sbtns">${btn('PCs', s.pcs, s.pcsN, s.pcsHref)}${btn('Laptops', s.laps, s.lapsN, s.lapsHref)}</div>
       </div>
     </article>`;
   });
@@ -179,17 +180,17 @@ function storeCards(stores, pick) {
 }
 
 // One long bar under the store cards: every source in one list, with each source's share of today's listings.
-function combinedBar(stores, pcs, laps) {
-  const mix = stores.filter(s => s.pcs.length + s.laps.length).map(s => ({ ...s, n: s.pcs.length + s.laps.length }));
+function combinedBar(stores, pcs, laps, pcsTotal) {
+  const mix = stores.filter(s => s.pcsN + s.lapsN).map(s => ({ ...s, n: s.pcsN + s.lapsN }));
   const total = mix.reduce((t, s) => t + s.n, 0) || 1;
   const names = mix.map(s => s.name === 'eBay' ? 'eBay sellers' : s.name);
   const list = names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names[0] || 'every source';
   const btn = (kind, n, from, href) => `<a class="sf-sbtn" href="${href}">${kind === 'PCs' ? ICON_PC : ICON_LAPTOP}<span><b>All ${kind === 'PCs' ? 'PCs' : 'laptops'}</b><small>${n} · ${from}+</small></span></a>`;
   return `<div class="sf-all sf-rv" style="--c:#3df5a7">
-    <div class="sf-all-copy"><p class="sf-kick">Every store combined</p><h3>${plural(pcs.length, 'PC')} and ${plural(laps.length, 'laptop')}, <span class="dim">one list.</span></h3><p>${esc(list)} side by side, ranked by the same score. Filter by store any time.</p></div>
+    <div class="sf-all-copy"><p class="sf-kick">Every store combined</p><h3>${plural(pcsTotal, 'PC')} and ${plural(laps.length, 'laptop')}, <span class="dim">one list.</span></h3><p>${esc(list)} side by side, ranked by the same score. Filter by store any time. Lower-rated sellers stay hidden until you choose to see them.</p></div>
     <div class="sf-all-mix" aria-label="Where today's listings come from"><div class="sf-all-bar" aria-hidden="true">${mix.map((s, k) => `<i style="--w:${(s.n / total * 100).toFixed(2)}%;--c:${s.c};--k:${k}"></i>`).join('')}</div>
-      <ul>${mix.map(s => `<li style="--c:${s.c}"><i></i>${esc(s.name === 'eBay' ? 'eBay sellers' : s.name)} <b>${s.n}</b></li>`).join('')}</ul></div>
-    <div class="sf-sbtns sf-all-btns">${btn('PCs', pcs.length, minPrice(pcs), '/pcs/#all')}${btn('Laptops', laps.length, minPrice(laps), '/laptops/')}</div>
+      <ul>${mix.map(s => `<li style="--c:${s.c}"><i></i>${esc(s.name === 'eBay' ? 'eBay sellers' : s.name)} <b>${s.n.toLocaleString('en-AU')}</b></li>`).join('')}</ul></div>
+    <div class="sf-sbtns sf-all-btns">${btn('PCs', pcsTotal.toLocaleString('en-AU'), minPrice(pcs), '/pcs/#all')}${btn('Laptops', laps.length, minPrice(laps), '/laptops/')}</div>
   </div>`;
 }
 
@@ -269,25 +270,33 @@ function range({ deals, used, summary, cities, unders }) {
 }
 
 /** The store-style home page. `stores` lists live store names found in the data (official eBay shops). */
-export function storefrontPage({ deals, used, laptops, extras = [], summary, base, path = '/', cities = [], unders = [], noindex = false }) {
+export function storefrontPage({ deals, used, laptops, extras = [], lowRated = [], summary, base, path = '/', cities = [], unders = [], noindex = false }) {
   const usedPhotos = new Set(), pick = distinct(usedPhotos);
   const desktops = [...deals, ...used], allPcs = [...desktops, ...extras];
+  // Counts are everything tracked, as on the PC catalog ("N total listings tracked"): lower-rated sellers are
+  // counted even though their listings stay hidden until a visitor chooses to see them. Photos and prices come
+  // only from listings shown by default.
+  const pcsTotal = allPcs.length + lowRated.length, usedTotal = used.length + lowRated.filter(d => d.sec === 'used').length;
   const storeNames = [...new Set([...desktops, ...laptops].filter(d => d.known && d.seller).map(d => d.seller))].sort();
   const colours = ['#3df5a7', '#a58bff', '#ffb547', '#ff5d73', '#2dd4bf'];
+  const ebayPcs = allPcs.filter(d => !d.known), ebayLaps = laptops.filter(d => !d.known);
   const stores = [
-    { name: 'eBay', live: true, c: '#4cc9ff', channel: 'eBay marketplace', line: 'Independent sellers with 98%+ feedback', pcs: allPcs.filter(d => !d.known), laps: laptops.filter(d => !d.known), pcsHref: '/pcs/?src=ebay#all', lapsHref: '/laptops/?src=ebay' },
-    ...storeNames.map((name, k) => ({ name, live: true, c: colours[k % colours.length], channel: 'Official eBay shop', line: `Straight from ${name}`,
-      pcs: desktops.filter(d => d.known && d.seller === name), laps: laptops.filter(d => d.known && d.seller === name),
-      pcsHref: `/store/${storeSlug(name)}/`, lapsHref: `/store/${storeSlug(name)}/laptops/` })),
+    { name: 'eBay', live: true, c: '#4cc9ff', channel: 'eBay marketplace', line: 'Independent sellers, 98%+ feedback shown first', pcs: ebayPcs, laps: ebayLaps,
+      pcsN: ebayPcs.length + lowRated.filter(d => !d.known).length, lapsN: ebayLaps.length, pcsHref: '/pcs/?src=ebay#all', lapsHref: '/laptops/?src=ebay' },
+    ...storeNames.map((name, k) => {
+      const pcs = allPcs.filter(d => d.known && d.seller === name), laps = laptops.filter(d => d.known && d.seller === name);
+      return { name, live: true, c: colours[k % colours.length], channel: 'Official eBay shop', line: `Straight from ${name}`, pcs, laps, pcsN: pcs.length, lapsN: laps.length,
+        pcsHref: `/store/${storeSlug(name)}/`, lapsHref: `/store/${storeSlug(name)}/laptops/` };
+    }),
   ];
-  const all = deals.length + used.length + laptops.length;
-  const slides = heroSlides({ deals, stores, all, at: summary.refreshedAt, photos: usedPhotos });
+  const all = pcsTotal + laptops.length;
+  const slides = heroSlides({ deals, stores, pcsTotal, at: summary.refreshedAt, photos: usedPhotos });
   const body = `<script>document.documentElement.dataset.sf='1'</script><h1 class="sr-only">Australian gaming PC deals from every store, scored</h1>
 ${hero(slides)}
-${doors({ deals, used, laptops, pick })}
+${doors({ deals, used, laptops, pick, pcsTotal, usedTotal })}
 <section class="wrap sf-sec" aria-labelledby="stores-h">${head(`${plural(stores.length, 'source')} · checked every 45 minutes`, 'Shop by store. <span class="dim">Same score everywhere.</span>', 'Pick where you like to buy. Every PC and laptop gets the same 100-point score, so a store PC and an eBay PC compare fairly.', 'stores')}
   <div class="sf-rail-wrap" data-rail-wrap><div class="sf-rail sf-stores" data-rail>${storeCards(stores, pick)}</div>${arrows('stores')}</div>
-  ${combinedBar(stores, allPcs, laptops)}
+  ${combinedBar(stores, allPcs, laptops, pcsTotal)}
   <p class="sf-store-note sf-rv">Run an Australian PC store? Listing is free: we read an official price list or product feed and score your PCs like everyone else's. <a href="/about/#stores">How stores join</a></p>
 </section>
 <section class="wrap sf-sec" aria-label="Today's deals">${head('Updated every 45 minutes', 'Ready to buy <span class="dim">today.</span>')}${shelves({ deals, used, laptops })}</section>

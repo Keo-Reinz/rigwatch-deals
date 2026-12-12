@@ -147,7 +147,7 @@ if (!comingSoon) {
 if (!comingSoon) await write('boxing-day/index.html', boxingDayDesk({ deals, summary, base: siteConfig.siteUrl, bands }));
 // Store-style home page: banner, category tiles, stores, deal shelves and tools.
 if (!comingSoon) {
-  await write('index.html', storefrontPage({ deals, used, laptops, extras, summary, base: siteConfig.siteUrl, path: '/', cities, unders: underPages }));
+  await write('index.html', storefrontPage({ deals, used, laptops, extras, lowRated, summary, base: siteConfig.siteUrl, path: '/', cities, unders: underPages }));
   // One page of PCs and one of laptops for each store with an official eBay shop, linked from the store cards.
   const desktops = [...deals, ...used];
   for (const name of [...new Set([...desktops, ...laptops].filter(d => d.known && d.seller).map(d => d.seller))]) {

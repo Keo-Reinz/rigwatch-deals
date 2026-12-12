@@ -549128,7 +549128,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-12"
   },
   "v1|206742660879|0": {
     "itemId": "v1|206742660879|0",
@@ -549269,7 +549269,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-12"
   },
   "v1|327359102221|0": {
     "itemId": "v1|327359102221|0",
@@ -590315,7 +590315,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-12"
   },
   "v1|405814046411|0": {
     "itemId": "v1|405814046411|0",
@@ -619744,7 +619744,7 @@
     },
     "facts": {},
     "factsVersion": 2,
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-12"
   },
   "v1|373683929527|0": {
     "itemId": "v1|373683929527|0",
@@ -622708,7 +622708,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-12"
   },
   "v1|145599305326|0": {
     "itemId": "v1|145599305326|0",
@@ -624874,7 +624874,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-12"
   },
   "v1|313695528666|0": {
     "itemId": "v1|313695528666|0",
@@ -644481,6 +644481,251 @@
       },
       "windows": {
         "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-12"
+  },
+  "v1|307331436136|0": {
+    "itemId": "v1|307331436136|0",
+    "title": "ASUS VivoBook K6604J 16in OLED i9-13980HX 16GB 1TB SSD RTX 4060",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i9-13980HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "K6604J"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4060"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Series",
+        "value": "VivoBook"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "3200 x 2000"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS VivoBook"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB-C, USB 3.2, HDMI"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Features",
+        "value": "Bluetooth, Built-in Webcam, Wi-Fi"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2506.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307331436136",
+    "itemCreationDate": "2026-12-12T08:11:18.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Moonee ponds",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i9-13980HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i9-13980HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-12"
+  },
+  "v1|267870561465|0": {
+    "itemId": "v1|267870561465|0",
+    "title": "Functioning Alienware 13 R3 Laptop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Alienware"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i5-7300HQ"
+      },
+      {
+        "name": "Screen Size",
+        "value": "13.3 in"
+      },
+      {
+        "name": "Model",
+        "value": "Alienware 13 R3"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1050 Ti"
+      },
+      {
+        "name": "Colour",
+        "value": "Silver"
+      }
+    ],
+    "price": {
+      "value": "450.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/267870561465",
+    "itemCreationDate": "2026-12-12T09:41:43.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "AUCTION"
+    ],
+    "itemLocation": {
+      "city": "Surfers Paradise",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1050 ti",
+        "name": "GTX 1050 Ti",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 6.5,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-7300HQ",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-7300HQ",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 715,
+          "kind": "nvme",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
         "source": "specifics",
         "activated": null,
         "licensed": null

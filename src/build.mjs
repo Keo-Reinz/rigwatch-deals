@@ -19,6 +19,7 @@ import { UNDER, MIN_LISTINGS, underSlug, cityLists, usedSection, browseLinks, un
 import { page, homePage, gpuPage, budgetPage, calculators, aboutPage, privacyPage, notFoundPage, dealCard, dealSlug, esc } from './render.mjs';
 import { buildGamePages, gamePageUrls, gamesHub } from './game-pages.mjs';
 import { aiModelsPage, AI_PAGE_URL } from './ai-pages.mjs';
+import { storefrontPage, storeSlug } from './storefront.mjs';
 import { livePriceShape } from './sources/part-prices.mjs';
 
 const output = path.join(root, 'dist');
@@ -51,7 +52,7 @@ const bands = [
   ['under-1500', 'Under $1,500', 0, 1500], ['1500-2000', '$1,500–$2,000', 1500, 2000], ['2000-3000', '$2,000–$3,000', 2000, 3000], ['3000-4000', '$3,000–$4,000', 3000, 4000], ['4000-plus', '$4,000+', 4000, Infinity]
 ];
 const write = async (file, content) => { const full = path.join(output, file); await fs.mkdir(path.dirname(full), { recursive: true }); await fs.writeFile(full, content); };
-const css = await fs.readFile(path.join(root, 'templates/desk.css'), 'utf8');
+const css = await fs.readFile(path.join(root, 'templates/desk.css'), 'utf8') + await fs.readFile(path.join(root, 'templates/storefront.css'), 'utf8');
 const places = await readJson('web/au-places.json').catch(() => []);
 const deals = compactDeals(data.items, places), laptops = comingSoon ? [] : compactDeals(data.items, places, 'laptop'), summary = deskSummary(deals, data.refreshedAt);
 summary.hidden = hiddenLowRam(data.items);
@@ -84,7 +85,7 @@ await write('site.css', css);
 for (const asset of ['favicon.png','apple-touch-icon.png']) await fs.copyFile(path.join(root,'web/assets',asset),path.join(output,asset));
 await fs.mkdir(path.join(output,'assets'),{recursive:true}); await fs.copyFile(path.join(root,'web/assets/logo.svg'),path.join(output,'assets/logo.svg'));
 for (const asset of ['no-photo-desktop.webp','no-photo-desktop-sm.webp','no-photo-laptop.webp','no-photo-laptop-sm.webp']) await fs.copyFile(path.join(root,'web/assets',asset),path.join(output,'assets',asset));
-for (const asset of ['site.js','clicks.js','live.js','boards.js','desk.js','history-page.js','history-render.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','bg-shader.js','shortlist.js','au-map.js','map-page.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
+for (const asset of ['site.js','clicks.js','live.js','boards.js','desk.js','history-page.js','history-render.js','deck.js','desk-render.js','game-reqs.js','ai-reqs.js','check.js','wallpaper.js','smart-search.js','motion.js','scam-signs.js','compare-ui.js','bg-shader.js','shortlist.js','au-map.js','map-page.js','storefront.js','au-places.json']) await fs.copyFile(path.join(root,'web',asset),path.join(output,asset));
 await fs.cp(path.join(root, 'web/vendor'), path.join(output, 'vendor'), { recursive: true });
 await fs.cp(path.join(root, 'src/analysis'), path.join(output, 'analysis'), { recursive: true, filter: async source => (await fs.stat(source)).isDirectory() || source.endsWith('.mjs') });
 // compact-deal.mjs (used by the listing check in the browser) imports ../locate.mjs.
@@ -144,6 +145,19 @@ if (!comingSoon) {
   for (const [slug,label,low,high] of [['under-1500','under $1,500',0,1500],['1500-2500','$1,500 to $2,500',1500,2500],['2500-plus','$2,500 and over',2500,Infinity]]) await write(`laptops/${slug}/index.html`,listDesk({title:`Gaming laptops ${label} in Australia`,heading:`Gaming laptops ${label}`,label:'gaming laptop',intro:`Gaming laptops ${label} on eBay Australia, scored on performance per dollar against laptops with the same graphics chip.`,list:laptops.filter(d=>d.p>=low&&d.p<high),deals:laptops,summary,base:siteConfig.siteUrl,path:`/laptops/${slug}/`}));
 }
 if (!comingSoon) await write('boxing-day/index.html', boxingDayDesk({ deals, summary, base: siteConfig.siteUrl, bands }));
+// Store-style home page, built alongside the current home page for review. Hidden: noindex and out of the sitemap.
+if (!comingSoon) {
+  await write('preview/home/index.html', storefrontPage({ deals, used, laptops, extras, summary, base: siteConfig.siteUrl, path: '/preview/home/', cities, unders: underPages }));
+  // One page of PCs and one of laptops for each store with an official eBay shop, linked from the store cards.
+  const desktops = [...deals, ...used];
+  for (const name of [...new Set([...desktops, ...laptops].filter(d => d.known && d.seller).map(d => d.seller))]) {
+    const slug = storeSlug(name), pcs = desktops.filter(d => d.known && d.seller === name), laps = laptops.filter(d => d.known && d.seller === name);
+    if (pcs.length) await write(`store/${slug}/index.html`, listDesk({ title: `${name} gaming PCs`, heading: `${name} gaming PCs`, label: `gaming PC from ${name}`, noGuide: true, noindex: true,
+      intro: `Gaming PCs from ${name}'s official eBay shop, scored on the same scale as every other PC and checked every 45 minutes.`, list: pcs, deals, summary, base: siteConfig.siteUrl, path: `/store/${slug}/` }));
+    if (laps.length) await write(`store/${slug}/laptops/index.html`, listDesk({ title: `${name} gaming laptops`, heading: `${name} gaming laptops`, label: `gaming laptop from ${name}`, noGuide: true, noindex: true,
+      intro: `Gaming laptops from ${name}'s official eBay shop, compared only with laptops using the same graphics chip.`, list: laps, deals: laptops, summary, base: siteConfig.siteUrl, path: `/store/${slug}/laptops/` }));
+  }
+}
 if (!comingSoon) {
   const savings = deals.filter(d => d.vsDiy != null && d.vsDiy < 0).sort((a, b) => a.vsDiy - b.vsDiy);
   const closest = [...deals].filter(d => d.vsDiy != null).sort((a, b) => a.vsDiy - b.vsDiy).slice(0, 6);

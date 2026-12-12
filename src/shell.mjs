@@ -61,7 +61,7 @@ export function breadcrumbLd(body, base, canonical) {
   return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
 }
 
-export function shell({ title, body, base, path = '/', description = 'Every new prebuilt gaming PC from Australian stores on eBay, scored on what you get for the money.', script = '/site.js', refreshedAt = null, ticker = '', bodyClass = '', noindex = false }) {
+export function shell({ title, body, base, path = '/', description = 'Every new prebuilt gaming PC from Australian stores on eBay, scored on what you get for the money.', script = '/site.js', refreshedAt = null, ticker = '', bodyClass = '', noindex = false, wide = false }) {
   const canonical = `${base.replace(/\/$/, '')}${path}`;
   const fullTitle = pageTitle(title);
   const crumbsLd = breadcrumbLd(body, base, canonical);
@@ -80,7 +80,7 @@ export function shell({ title, body, base, path = '/', description = 'Every new 
   }
   const motion = !bodyClass.split(/\s+/).includes('is-map-page');
   return `${meta}<div class="scroll-progress" aria-hidden="true"><i></i></div>${standardHeader({ title, ticker, fresh, motion })}
-<main id="main" class="wrap">${body}</main>${standardFooter()}
+<main id="main" class="${wide ? 'sf-main' : 'wrap'}">${body}</main>${standardFooter()}
 <script type="module" src="${esc(script)}?v=${BUILD}"></script>
 ${motion ? `<script type="module">import {initShader} from '/bg-shader.js?v=${BUILD}';initShader(document.querySelector('#bg'));</script>` : ''}
 </body></html>`;

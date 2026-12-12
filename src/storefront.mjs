@@ -154,7 +154,7 @@ function doors({ deals, used, laptops, pick }) {
     ['Under $1,500', 'The best value at a budget price', under, '/budget/under-1500/', '#a58bff'],
   ].filter(([, , l]) => l.length);
   return `<section class="wrap sf-doors" aria-label="Shop by type">${list.map(([name, sub, l, href, c], k) => {
-    const d = pick(l), tag = k === 0 ? `Top score ${score(best(l))}` : k === 3 ? `${l.filter(x => band(x) === 'Excellent').length} rated Excellent` : `From ${minPrice(l)}`;
+    const d = pick(l), tag = k === 0 ? `Top score ${score(best(l))}` : `From ${minPrice(l)}`;
     return `<a class="sf-door sf-rv" href="${href}" style="--c:${c};--i:${k}">
       ${shot(d)}<span class="sf-ribbon">${tag}</span>
       <span class="sf-door-label"><small>${plural(l.length, 'listing')}</small><b>${name}</b><em>${sub}</em></span><span class="sf-door-go" aria-hidden="true">${'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'}</span>

@@ -1,5 +1,4 @@
-// Store product feeds from affiliate networks (Awin, Commission Factory). These are the only way store
-// listings reach the site: official feeds the stores give approved affiliates, never scraping.
+// Official store product feeds from affiliate networks.
 // Each feed's address is private and comes from an environment variable named in config/stores.json.
 // Feed rows become eBay-shaped items so the same parser and scorer handle them; description text is
 // used only to read the parts and is never stored.
@@ -107,7 +106,7 @@ const money = value => { const n = Number(String(value).replace(/[^0-9.]/g, ''))
 export function allowedUrl(value, hosts = []) {
   try {
     const url = new URL(value);
-    if (url.protocol !== 'https:') return '';
+    if (url.protocol !== 'https:' || url.username || url.password || url.port) return '';
     const host = url.hostname.toLowerCase();
     return hosts.some(h => host === h || host.endsWith('.' + h)) ? url.toString() : '';
   } catch { return ''; }
@@ -161,7 +160,8 @@ export function feedItem(row, store, now = new Date()) {
 export function finishRetail(normal, raw, store) {
   return {
     ...normal,
-    retail: store.id, store: store.name, sellerLabel: undefined,
+    retail: store.id, store: store.name, seller: store.name, sellerLabel: undefined,
+    channel: 'web', affiliate: true, known: true,
     url: allowedUrl(raw.itemAffiliateWebUrl, store.linkHosts),
     image: allowedUrl(raw.image?.imageUrl, store.imageHosts) || null
   };

@@ -1,12 +1,11 @@
 // Store-style home page: a rotating banner, big category tiles, a store carousel, product shelves,
 // a trust strip, tools and a range explorer. Built from the same live data as the deal desk.
-import { esc, money, icon, gpuColour, dealHref } from '../web/desk-render.js';
+import { esc, money, icon, gpuColour, dealHref, hasListingPhoto, sellerChannel, sellerButton, sellerLinkAttrs, baseBuildNote } from '../web/desk-render.js';
 import { shell, telegramButton } from './shell.mjs';
 import { panelShell } from './home-deck.mjs';
 import { GAME_REQS } from '../web/game-reqs.js';
 import { gameSlug } from './game-pages.mjs';
 
-const REL = 'sponsored nofollow noopener';
 const BAND = { Excellent: '#3df5a7', Good: '#4cc9ff', Fair: '#ffb547', Skip: '#6d7d90' };
 const score = d => d.rs?.[0] ?? d.sc ?? 0;
 const band = d => d.rs?.[1] || (score(d) >= 85 ? 'Excellent' : score(d) >= 70 ? 'Good' : score(d) >= 55 ? 'Fair' : 'Skip');
@@ -15,9 +14,9 @@ const byBest = (a, b) => score(b) - score(a) || a.p - b.p;
 const best = list => [...list].sort(byBest)[0];
 export const storeSlug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const gpuSlug = g => encodeURIComponent(g.toLowerCase().replaceAll(' ', '-'));
-const usable = d => d?.img && String(d.img).startsWith('https://i.ebayimg.com/');
+const usable = hasListingPhoto;
 const shot = (d, eager = false) => usable(d)
-  ? `<img src="${esc(d.img)}" alt="" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer">`
+  ? `<img src="${esc(d.img)}" alt="${esc(d.t)}" width="500" height="340" loading="lazy" ${eager ? 'fetchpriority="high"' : ''} decoding="async" referrerpolicy="no-referrer">`
   : `<img src="/assets/no-photo-${d?.sec === 'laptop' ? 'laptop' : 'desktop'}.webp" alt="" loading="lazy" decoding="async">`;
 // Lowest price among scored listings (PCs without a graphics card or with vague specs would make "from" look cheaper than any gaming PC).
 const minPrice = list => { const l = list.filter(d => d.sec !== 'nogpu' && d.sec !== 'vague'); return l.length ? money(Math.min(...l.map(d => d.p))) : ''; };
@@ -97,11 +96,11 @@ function heroSlides({ deals, stores, pcsTotal, at, photos: usedPhotos }) {
 
   const liveStores = stores.filter(s => s.live);
   if (liveStores.length) {
-    slides.push({ key: 'eBay stores', c: '#4cc9ff', html: `
+    slides.push({ key: 'Stores', c: '#4cc9ff', html: `
       <div class="sf-copy">
         <p class="sf-kick">${plural(liveStores.length, 'source')} · checked every 45 minutes</p>
         <h2 class="sf-title">Every eBay seller. <em>One score.</em></h2>
-        <p class="sf-lede">Gaming PCs on eBay Australia from independent sellers and the official eBay shops of stores like ${esc(liveStores.filter(s => s.name !== 'eBay').map(s => s.name).slice(0, 3).join(', '))}, all scored the same way.</p>
+        <p class="sf-lede">Gaming PCs from independent eBay sellers and Australian PC stores like ${esc(liveStores.filter(s => s.name !== 'eBay').map(s => s.name).slice(0, 3).join(', '))}, all scored the same way.</p>
         <div class="sf-ctas"><a class="btn btn-accent sf-cta" href="#stores">Shop by store</a><a class="btn sf-cta-2" href="/pcs/#score">How the score works</a></div>
         <ul class="sf-facts">${liveStores.slice(0, 3).map(s => `<li><b>${(s.pcsN + s.lapsN).toLocaleString('en-AU')}</b> ${esc(s.name)}</li>`).join('')}</ul>
       </div>
@@ -171,7 +170,7 @@ function storeCards(stores, pick) {
     return `<article class="sf-store" style="--c:${s.c};--i:${k}">
       <div class="sf-store-top n${photos.length}">${photos.map(d => shot(d)).join('')}<span class="sf-chan">${esc(s.channel)}</span><h3 class="sf-word">${esc(s.name)}</h3></div>
       <div class="sf-store-body">
-        <ul class="sf-ticks"><li>${icon('check', 14)}${esc(s.line)}</li>${top ? `<li>${icon('trophy', 14)}Best score today: <b>${score(top)}</b></li>` : ''}<li>${icon('clock', 14)}Checked every 45 minutes</li></ul>
+        <ul class="sf-ticks"><li>${icon('check', 14)}${esc(s.line)}</li>${top ? `<li>${icon('trophy', 14)}Best score today: <b>${score(top)}</b></li>` : ''}</ul>
         <div class="sf-sbtns">${btn('PCs', s.pcs, s.pcsN, s.pcsHref)}${btn('Laptops', s.laps, s.lapsN, s.lapsHref)}</div>
       </div>
     </article>`;
@@ -187,7 +186,7 @@ function combinedBar(stores, pcs, laps, pcsTotal) {
   const list = names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names[0] || 'every source';
   const btn = (kind, n, from, href) => `<a class="sf-sbtn" href="${href}">${kind === 'PCs' ? ICON_PC : ICON_LAPTOP}<span><b>All ${kind === 'PCs' ? 'PCs' : 'laptops'}</b><small>${n} · ${from}+</small></span></a>`;
   return `<div class="sf-all sf-rv" style="--c:#3df5a7">
-    <div class="sf-all-copy"><p class="sf-kick">Everything on eBay, combined</p><h3>${plural(pcsTotal, 'PC')} and ${plural(laps.length, 'laptop')}, <span class="dim">one list.</span></h3><p>${esc(list)} side by side, ranked by the same score. Filter by store any time. Lower-rated sellers stay hidden until you choose to see them.</p></div>
+    <div class="sf-all-copy"><p class="sf-kick">Every seller, combined</p><h3>${plural(pcsTotal, 'PC')} and ${plural(laps.length, 'laptop')}, <span class="dim">one list.</span></h3><p>${esc(list)} side by side, ranked by the same score. Filter by store any time. Lower-rated sellers stay hidden until you choose to see them.</p></div>
     <div class="sf-all-mix" aria-label="Where today's listings come from"><div class="sf-all-bar" aria-hidden="true">${mix.map((s, k) => `<i style="--w:${(s.n / total * 100).toFixed(2)}%;--c:${s.c};--k:${k}"></i>`).join('')}</div>
       <ul>${mix.map(s => `<li style="--c:${s.c}"><i></i>${esc(s.name === 'eBay' ? 'eBay sellers' : s.name)} <b>${s.n.toLocaleString('en-AU')}</b></li>`).join('')}</ul></div>
     <div class="sf-sbtns sf-all-btns">${btn('PCs', pcsTotal.toLocaleString('en-AU'), minPrice(pcs), '/pcs/#all')}${btn('Laptops', laps.length, minPrice(laps), '/laptops/')}</div>
@@ -198,13 +197,13 @@ function combinedBar(stores, pcs, laps, pcsTotal) {
 function prodCard(d, label = '') {
   const s = score(d), gap = d.med ? d.med - d.p : 0, gc = gpuColour(d.g);
   return `<article class="sf-prod" style="--gc:${gc};--bc:${bandC(d)}">
-    <a class="sf-prod-shot" href="${dealHref(d)}" data-open="${esc(d.slug)}" tabindex="-1" aria-hidden="true">${shot(d)}${ring(s, bandC(d))}${label ? `<span class="sf-prod-label">${esc(label)}</span>` : ''}${d.known ? `<span class="sf-prod-src">${icon('store', 11)}${esc(d.seller)}</span>` : ''}</a>
+    <a class="sf-prod-shot" href="${dealHref(d)}" data-open="${esc(d.slug)}" tabindex="-1" aria-hidden="true">${shot(d)}${ring(s, bandC(d))}${label ? `<span class="sf-prod-label">${esc(label)}</span>` : ''}${d.known ? `<span class="sf-prod-src">${icon('store', 11)}${esc(sellerChannel(d))}</span>` : ''}</a>
     <div class="sf-prod-body">
       <p class="sf-prod-spec"><i style="background:${gc}"></i>${specLine(d)}</p>
       <h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3>
       <div class="sf-prod-price"><b>${money(d.p)}</b>${d.cond ? `<span class="sf-cond">${esc(d.cond)}</span>` : ''}</div>
       <p class="sf-prod-save ${gap >= 25 ? 'good' : gap <= -25 ? 'bad' : ''}">${gap >= 25 ? `${money(gap)} under typical (${money(d.med)})` : gap <= -25 ? `${money(-gap)} over typical (${money(d.med)})` : d.med ? 'About the typical price' : esc(band(d))}</p>
-      <div class="sf-prod-foot"><a class="sf-go" href="${dealHref(d)}" data-open="${esc(d.slug)}">Full breakdown<span aria-hidden="true">→</span></a>${d.url ? `<a class="sf-out" href="${esc(d.url)}" target="_blank" rel="${REL}" aria-label="${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'}">${icon('out', 15)}</a>` : ''}</div>
+      ${baseBuildNote(d)}<div class="sf-prod-foot"><a class="sf-go" href="${dealHref(d)}" data-open="${esc(d.slug)}">Full breakdown<span aria-hidden="true">→</span></a>${d.url ? `<a class="sf-out" href="${esc(d.url)}" target="_blank" ${sellerLinkAttrs(d)} aria-label="${esc(sellerButton(d))}">${icon('out', 15)}</a>` : ''}</div>
     </div>
   </article>`;
 }
@@ -277,7 +276,7 @@ export function storefrontPage({ deals, used, laptops, extras = [], lowRated = [
   // counted even though their listings stay hidden until a visitor chooses to see them. Photos and prices come
   // only from listings shown by default.
   const pcsTotal = allPcs.length + lowRated.length, usedTotal = used.length + lowRated.filter(d => d.sec === 'used').length;
-  const storeNames = [...new Set([...desktops, ...laptops].filter(d => d.known && d.seller).map(d => d.seller))].sort();
+  const storeNames = [...new Set([...allPcs, ...laptops].filter(d => d.known && d.seller).map(d => d.seller))].sort();
   const colours = ['#3df5a7', '#a58bff', '#ffb547', '#ff5d73', '#2dd4bf'];
   const ebayPcs = allPcs.filter(d => !d.known), ebayLaps = laptops.filter(d => !d.known);
   const stores = [
@@ -285,8 +284,11 @@ export function storefrontPage({ deals, used, laptops, extras = [], lowRated = [
       pcsN: ebayPcs.length + lowRated.filter(d => !d.known).length, lapsN: ebayLaps.length, pcsHref: '/pcs/?src=ebay#all', lapsHref: '/laptops/?src=ebay' },
     ...storeNames.map((name, k) => {
       const pcs = allPcs.filter(d => d.known && d.seller === name), laps = laptops.filter(d => d.known && d.seller === name);
-      return { name, live: true, c: colours[k % colours.length], channel: 'Official eBay shop', line: `Straight from ${name}`, pcs, laps, pcsN: pcs.length, lapsN: laps.length,
-        pcsHref: `/store/${storeSlug(name)}/`, lapsHref: `/store/${storeSlug(name)}/laptops/` };
+      const channels = new Set([...pcs, ...laps].flatMap(d => [d.channel || 'ebay', d.also?.channel]));
+      const channel = channels.has('web') ? (channels.has('ebay') ? 'Website and eBay shop' : 'Store website') : 'Official eBay shop';
+      const slug = (pcs[0] || laps[0]).storeSlug || storeSlug(name);
+      return { name, live: true, c: colours[k % colours.length], channel, line: `Straight from ${name}`, pcs, laps, pcsN: pcs.length, lapsN: laps.length,
+        pcsHref: `/store/${slug}/`, lapsHref: `/store/${slug}/laptops/` };
     }),
   ];
   const all = pcsTotal + laptops.length;
@@ -294,7 +296,7 @@ export function storefrontPage({ deals, used, laptops, extras = [], lowRated = [
   const body = `<script>document.documentElement.dataset.sf='1'</script><h1 class="sr-only">Australian gaming PC deals on eBay, scored</h1>
 ${hero(slides)}
 ${doors({ deals, used, laptops, pick, pcsTotal, usedTotal })}
-<section class="wrap sf-sec" aria-labelledby="stores-h">${head(`${plural(stores.length, 'source')} · checked every 45 minutes`, 'Shop by eBay seller. <span class="dim">Same score everywhere.</span>', 'Everything here is sold on eBay Australia, by independent sellers or by stores through their official eBay shops. Every PC and laptop gets the same 100-point score.', 'stores')}
+<section class="wrap sf-sec" aria-labelledby="stores-h">${head(plural(stores.length, 'source'), 'Shop by seller. <span class="dim">Same score everywhere.</span>', 'Most listings are sold on eBay Australia, by independent sellers or by stores through their official eBay shops. A few stores’ own websites are included where their terms allow it. Every PC and laptop gets the same 100-point score.', 'stores')}
   <div class="sf-rail-wrap" data-rail-wrap><div class="sf-rail sf-stores" data-rail>${storeCards(stores, pick)}</div>${arrows('stores')}</div>
   ${combinedBar(stores, allPcs, laptops, pcsTotal)}
   <p class="sf-store-note sf-rv">Run an Australian PC store? If you sell on eBay, your PCs may already be here. Listing your own website is free with your OK. <a href="/about/#stores">How stores join</a></p>

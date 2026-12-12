@@ -1,0 +1,60 @@
+{
+  "stores": [
+    {
+      "id": "centrecom", "name": "Centre Com", "slug": "centre-com", "enabled": true, "photos": true, "minHours": 3,
+      "pc": ["https://www.centrecom.com.au/gaming-pcs", "https://www.centrecom.com.au/branded-gaming-pcs"],
+      "linkHosts": ["centrecom.com.au"], "imageHosts": ["centrecom.com.au"],
+      "pickup": { "suburb": "Sunshine", "state": "VIC" }
+    },
+    {
+      "id": "ple", "name": "PLE Computers", "slug": "ple", "ebayName": "PLE", "enabled": true, "photos": true, "minHours": 3,
+      "pc": ["https://www.ple.com.au/gaming-pc"], "laptop": ["https://www.ple.com.au/Categories/421"],
+      "linkHosts": ["ple.com.au"], "imageHosts": ["ple.com.au"],
+      "pickup": { "suburb": "Dandenong South", "state": "VIC" }
+    },
+    {
+      "id": "evatech", "name": "Evatech", "slug": "evatech", "enabled": true, "photos": true, "minHours": 3,
+      "pc": ["https://evatech.com.au/prebuilt_computers/"],
+      "linkHosts": ["evatech.com.au"], "imageHosts": ["evatech.com.au"],
+      "pickup": { "suburb": "Keysborough", "state": "VIC" }
+    },
+    {
+      "id": "umart", "name": "Umart", "slug": "umart", "enabled": true, "photos": false, "minHours": 3,
+      "pc": ["https://www.umart.com.au/laptops-computers/desktop-computers/gaming-pcs-ready2go-466", "https://www.umart.com.au/laptops-computers/desktop-computers/branded-gaming-pcs-729"],
+      "laptop": ["https://www.umart.com.au/laptops-computers/laptops/laptops-by-brands-1198"],
+      "linkHosts": ["umart.com.au"], "imageHosts": ["umart.com.au"],
+      "pickup": { "suburb": "Mulgrave", "state": "VIC" }
+    },
+    {
+      "id": "msy", "name": "MSY", "slug": "msy", "enabled": true, "photos": false, "minHours": 3,
+      "pc": ["https://www.msy.com.au/laptops-computers/desktop-computers/gaming-pcs-ready2go-466", "https://www.msy.com.au/laptops-computers/desktop-computers/branded-gaming-pcs-729"],
+      "laptop": ["https://www.msy.com.au/laptops-computers/laptops/laptops-by-brands-1198"],
+      "linkHosts": ["msy.com.au"], "imageHosts": ["msy.com.au"],
+      "pickup": { "suburb": "Mulgrave", "state": "VIC" }
+    },
+    {
+      "id": "computeralliance", "name": "Computer Alliance", "slug": "computer-alliance", "enabled": false, "photos": true, "minHours": 3,
+      "pc": ["https://www.computeralliance.com.au/alliance-gaming-pcs/"],
+      "linkHosts": ["computeralliance.com.au"], "imageHosts": ["computeralliance.com.au"],
+      "pickup": { "suburb": "Mount Gravatt", "state": "QLD" }
+    },
+    {
+      "id": "radium", "name": "Radium PCs", "slug": "radium-pcs", "enabled": false, "photos": true, "minHours": 6, "shopify": true,
+      "pc": ["https://radiumpcs.com.au/", "https://radiumpcs.com.au/collections/prebuilt-gaming-pcs"],
+      "linkHosts": ["radiumpcs.com.au"], "imageHosts": ["radiumpcs.com.au", "cdn.shopify.com"],
+      "pickup": { "suburb": "Yarraville", "state": "VIC" }
+    },
+    {
+      "id": "nebula", "name": "Nebula PC", "slug": "nebula-pc", "enabled": false, "photos": true, "minHours": 6, "shopify": true,
+      "pc": ["https://www.nebulapc.com.au/collections/gaming-pcs"],
+      "linkHosts": ["nebulapc.com.au"], "imageHosts": ["nebulapc.com.au", "cdn.shopify.com"],
+      "pickup": { "suburb": "Seven Hills", "state": "NSW" }
+    },
+    {
+      "id": "aftershock", "name": "Aftershock PC", "slug": "aftershock-pc", "enabled": false, "photos": true, "minHours": 3,
+      "pc": ["https://aftershockpc.com.au/ready-to-ship/desktops"],
+      "linkHosts": ["aftershockpc.com.au"], "imageHosts": ["aftershockpc.com.au"],
+      "pickup": { "suburb": "West Melbourne", "state": "VIC" }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 // Deal desk behaviour. Everything stays in this browser (localStorage); no network calls except /desk.json.
 import { parseCommand } from './smart-search.js';
-import { breakdown, money, esc } from './desk-render.js';
+import { breakdown, money, esc, sellerChannel } from './desk-render.js';
 import { leaderboard, marketPulse } from './boards.js';
 import { compareIds, toggleCompare } from './compare-ui.js';
 
@@ -132,7 +132,7 @@ const lr = { on: false, touched: false, pct: LR_PCT.includes(lrSaved.pct) ? lrSa
 function lrPass(c) { return lr.on && +c.dataset.spct >= lr.pct && +c.dataset.scount >= lr.count; }
 function lrUi() {
   const pctOut = $('#lrPctOut'); if (!pctOut) return;
-  const rule = $('#sellerRule'); if (rule) rule.textContent = lr.on ? `Lower-rated sellers are switched on (down to ${lr.pct ? lr.pct + '%' : 'any rating'}${lr.count ? ` from ${lr.count}+ ratings` : ''}); every other seller has 98%+ positive feedback from 20+ ratings.` : 'Every seller has 98%+ positive feedback from 20+ ratings.';
+  const rule = $('#sellerRule'); if (rule) rule.textContent = lr.on ? `Showing eBay sellers down to ${lr.pct ? lr.pct + '%' : 'any rating'}${lr.count ? ` from ${lr.count}+ ratings` : ''}.` : 'eBay sellers have 98%+ positive feedback from 20+ ratings.';
   pctOut.textContent = lr.pct ? lr.pct + '%' : 'Any'; $('#lrCountOut').textContent = lr.count ? lr.count + '+' : 'Any';
   $('#lrPct').value = String(LR_PCT.indexOf(lr.pct)); $('#lrCount').value = String(LR_COUNT.indexOf(lr.count));
   $('#lrWarn').hidden = !(lr.pct < 90 || lr.count < 5);
@@ -156,7 +156,7 @@ function loadLowRated() {
 function refreshBoards() {
   const lb = $('#lb'), mp = $('#mp'); if (!lb || !mp) return;
   loadDeals().then(() => {
-    const list = Object.values(dealsById).filter(d => !d.sec && !d.rt && (!d.lr || (lr.on && +d.sellerPct >= lr.pct && +d.sellerCount >= lr.count)));
+    const list = Object.values(dealsById).filter(d => !d.sec && (!d.lr || (lr.on && +d.sellerPct >= lr.pct && +d.sellerCount >= lr.count)));
     const top = lb.scrollTop; lb.innerHTML = leaderboard(list); lb.scrollTop = top;
     const keep = $('.mp-scroll', mp)?.scrollTop || 0; mp.innerHTML = marketPulse(list); const sc = $('.mp-scroll', mp); if (sc) sc.scrollTop = keep;
   }).catch(() => {});
@@ -445,10 +445,18 @@ document.addEventListener('click', e => {
 
 // Share and Discord
 var dealsById = null, dealsBySlug = null, loading = null;
-function loadDeals() { return loading ||= fetch('/desk.json').then(r => r.json()).then(list => { dealsById = Object.fromEntries(list.map(d => [d.id, d])); dealsBySlug = Object.fromEntries(list.map(d => [d.slug, d])); return list; }); }
+function indexDeals(list) {
+  for (const d of list) {
+    dealsById[d.id] = d;
+    dealsBySlug[d.slug] = d;
+    if (d.also) dealsBySlug[d.also.slug] = d;
+  }
+  return list;
+}
+function loadDeals() { return loading ||= fetch('/desk.json').then(r => r.json()).then(list => { dealsById = {}; dealsBySlug = {}; return indexDeals(list); }); }
 // Used and refurbished PCs live in their own file, fetched the first time one is opened.
 let loadingUsed = null;
-function loadUsed() { return loadingUsed ||= loadDeals().then(() => fetch('/desk-used.json')).then(r => r.ok ? r.json() : []).then(list => { for (const d of list) { dealsById[d.id] = d; dealsBySlug[d.slug] = d; } return list; }).catch(() => []); }
+function loadUsed() { return loadingUsed ||= loadDeals().then(() => fetch('/desk-used.json')).then(r => r.ok ? r.json() : []).then(indexDeals).catch(() => []); }
 const dealUrl = slug => `${location.origin}/deal/${slug}/`;
 async function copy(text) { try { await navigator.clipboard.writeText(text); return true; } catch { return false; } }
 document.addEventListener('click', async e => {
@@ -470,7 +478,7 @@ const backdrop = $('[data-panel]'), drawer = $('.bd-drawer');
 let opener = null, current = null, tab = 'overview';
 function renderPanel() {
   const d = current; if (!d) return;
-  $('[data-bd-seller]').textContent = `${d.seller} · ${d.rt ? 'Australian retailer' : 'eBay Australia'}${d.sellerCount ? ` · ${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings` : ''}`; $('[data-bd-title]').textContent = d.t; $('[data-bd-page]').href = `/deal/${d.slug}/`;
+  $('[data-bd-seller]').textContent = `${sellerChannel(d)}${d.sellerCount ? ` · ${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings` : ''}`; $('[data-bd-title]').textContent = d.t; $('[data-bd-page]').href = `/deal/${d.slug}/`;
   $('[data-bd-body]').innerHTML = breakdown(d, { byId: dealsById }, { mode: 'panel', tab });
   syncWatch(); reveal();
   pinTabs(); requestAnimationFrame(pinTabs);
@@ -494,8 +502,8 @@ window.rwOpenDeal = slug => openPanel(slug);
 // Every listing (desktops, used, laptops) for the watch list and compare pages.
 let loadingAll = null;
 function loadAll() {
-  return loadingAll ||= Promise.all([loadDeals(), loadUsed(), fetch('/desk-laptops.json').then(r => r.ok ? r.json() : []).catch(() => []), document.querySelector('a[href="/retailers/"]') ? fetch('/desk-retail.json').then(r => r.ok ? r.json() : []).catch(() => []) : []])
-    .then(([deals, used, laptops, retail]) => loadLowRatedData().then(low => { const more = [...laptops, ...retail, ...low]; for (const d of more) { dealsById[d.id] = d; dealsBySlug[d.slug] = d; } return [...deals, ...used, ...more]; }));
+  return loadingAll ||= Promise.all([loadDeals(), loadUsed(), loadLowRatedData()])
+    .then(([deals, used, low]) => [...deals, ...used, ...indexDeals(low)]);
 }
 // Watched or compared PCs from lower-rated sellers still need their data on the watch list and compare pages.
 function loadLowRatedData() { return fetch('/desk-lowrated.json').then(r => r.ok ? r.json() : []).catch(() => []);

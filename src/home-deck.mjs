@@ -1,5 +1,5 @@
 import { topHeader, telegramButton } from './shell.mjs';
-import { esc, money, icon, gpuColour, dealHref, photo, condBadge, diyLine } from '../web/desk-render.js';
+import { esc, money, icon, gpuColour, dealHref, photo, condBadge, diyLine, sellerChannel, sellerButton, sellerLinkAttrs, baseBuildNote, deliveryNote } from '../web/desk-render.js';
 import { GPUS } from './analysis/parts-data.mjs';
 import { RAW_EXCELLENT } from './analysis/rig-score.mjs';
 import { leaderboard, marketPulse } from '../web/boards.js';
@@ -11,7 +11,6 @@ export function boxingLine(at) {
   return `<p class="bd-line"><b>Boxing Day:</b> is that sale price actually good? <a href="/boxing-day/">See the best-value PCs</a> or <a href="/check/">check a sale price</a>.</p>`;
 }
 
-const REL = 'sponsored nofollow noopener';
 const PARTS = [
   { key: 'Market', i: 2, w: 30, c: '#3df5a7', what: 'Price against similar PCs' },
   { key: 'Speed', i: 3, w: 35, c: '#4cc9ff', what: 'Speed for every $1,000' },
@@ -26,13 +25,13 @@ const band = d => d.rs?.[1] || (d.sec === 'laptop' ? (score(d) >= 85 ? 'Excellen
 export const PAGE = 25;
 const BAND = { Excellent: '#3df5a7', Good: '#4cc9ff', Fair: '#ffb547', Skip: '#6d7d90' };
 const bandC = d => BAND[band(d)] || BAND.Skip;
-const sourceName = d => d.rt || (d.known && d.seller) || 'eBay sellers';
-const sourceSlug = d => sourceName(d) === 'eBay sellers' ? 'ebay' : sourceName(d).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const sourceName = d => (d.known && d.seller) || 'eBay sellers';
+const sourceSlug = d => d.storeSlug || (sourceName(d) === 'eBay sellers' ? 'ebay' : sourceName(d).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
 const sectionOf = d => d.sec === 'laptop' ? (d.laptopUsed ? 'used' : 'full') : d.sec || 'full';
 const median = xs => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[s.length >> 1] : 0; };
 // Red high-risk line on lower-rated cards with common scam signs.
 const riskLine = d => d.rk?.length ? `<p class="lr-risk">${icon('shield', 12)}<b>High risk:</b> ${esc(d.rk.map(r => r[0]).join(' · '))}</p>` : '';
-const safePhoto = d => d.img && (String(d.img).startsWith('https://i.ebayimg.com/') || (d.rt && String(d.img).startsWith('https://'))) ? photo(d, 600, 380) : photo({ ...d, img: null });
+const safePhoto = d => photo(d, 600, 380);
 const underTag = d => {
   if (!d.med) return '';
   const gap = d.med - d.p;
@@ -93,7 +92,7 @@ export function card(d, index, maxVpk) {
   const screen = laptop ? [d.screenInches ? `${d.screenInches}″` : '', d.refreshHz ? `${d.refreshHz} Hz` : '', d.resolution || ''].filter(Boolean).join(' · ') : '';
   return `<article class="card deal-card${d.lr ? ' is-lowrated' : ''}" data-deal${d.lr ? ` data-lr="1" data-spct="${d.sellerPct || 0}" data-scount="${d.sellerCount || 0}"` : ''} data-sec="${sectionOf(d)}" data-src="${esc(sourceSlug(d))}" data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-under="${d.med ? Math.round(d.med - d.p) : ''}" data-vsdiy="${d.vsDiy ?? ''}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="${s}" data-band="${esc(band(d))}" data-perf="${d.gp || 0}" data-vpk="${d.vpk || 0}" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}"${laptop ? ` data-screen="${d.screenInches || ''}"` : ''} style="--gpu:${gc};--bc:${bc};--s:${s};--d:${(index % PAGE * .035).toFixed(3)}s"${hidden}>
     <div class="card-media">${safePhoto(d)}<span class="scan"></span>
-      <span class="seller-tag ${d.lr ? 'lowrated' : d.known ? 'known' : ''}">${icon(d.lr ? 'shield' : 'tag', 11)}${d.lr ? 'Lower-rated seller' : esc(d.seller || 'eBay seller')}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : d.lr ? '<small class="seller-rating">New seller · no ratings yet</small>' : ''}
+      <span class="seller-tag ${d.lr ? 'lowrated' : d.known ? 'known' : ''}">${icon(d.lr ? 'shield' : 'tag', 11)}${d.lr ? 'Lower-rated seller' : esc(sellerChannel(d))}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : d.lr ? '<small class="seller-rating">New seller · no ratings yet</small>' : ''}
       <span class="ring" aria-label="Rigwatch Score ${s} out of 100"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="bg" cx="28" cy="28" r="23"/><circle class="fg" cx="28" cy="28" r="23" pathLength="100"/></svg><b>${s}</b></span>
       <span class="badges"><span class="badge" style="--bc:${bc}">${esc(band(d))}</span>${d.top && d.top <= 10 ? `<span class="badge" style="--bc:#edf3f8">Top ${d.top}%</span>` : ''}</span>
       <button class="watch" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this ${laptop ? 'laptop' : 'PC'}">${icon('star', 15)}</button>
@@ -101,6 +100,7 @@ export function card(d, index, maxVpk) {
     <div class="card-body">${riskLine(d)}
       <div class="card-title"><h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small></div>
       <div class="price-row"><b class="price">${money(d.p)}</b>${condBadge(d)}${underTag(d)}</div>
+      ${baseBuildNote(d)}${deliveryNote(d)}
       ${diyLine(d) || '<p class="diy-comparison is-empty" aria-hidden="true"></p>'}
       ${d.rs?.[6] ? `<p class="reason">${esc(d.rs[6])}</p>` : laptop && d.med ? `<p class="reason">Scored against other ${esc(d.g.replace(/ Laptop GPU$/, ''))} laptops${d.peers ? `` : ''}.</p>` : '<p class="reason is-empty" aria-hidden="true"></p>'}
       ${laptop ? `<span class="q-chip">${icon('gpu', 12)}${esc(screen ? `Laptop · ${screen}` : 'Laptop · screen not stated')}${d.laptopUsed ? ' · used' : ''}</span>` : `<span class="q-chip ${qualityClass}">${icon('shield', 12)}${esc(`${d.statedParts ?? 0} of 8 parts stated`)}${d.qs ? ` · ${esc(d.qs)}` : ''}</span>`}
@@ -116,7 +116,7 @@ export function card(d, index, maxVpk) {
         ${d.diy ? `<span class="chip">${money(d.diy)} in parts</span>` : ''}
       </div>
       <div class="vpk"><div class="bar"><i style="--w:${Math.min(100, (+d.vpk || 0) / maxVpk * 100).toFixed(1)}"></i></div><span><b>${(+d.vpk || 0).toFixed(1)}</b> speed / $1k</span></div>
-      <div class="card-foot"><span class="signs">${signs}</span><a class="bd-btn" href="${dealHref(d)}" data-open="${esc(d.slug)}">Full breakdown</a><a class="icon-btn" href="${esc(d.url || '#')}" target="_blank" rel="${REL}" aria-label="${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'}">${icon('out', 15)}</a></div>
+      <div class="card-foot"><span class="signs">${signs}</span><a class="bd-btn" href="${dealHref(d)}" data-open="${esc(d.slug)}">Full breakdown</a><a class="icon-btn" href="${esc(d.url || '#')}" target="_blank" ${sellerLinkAttrs(d)} aria-label="${esc(sellerButton(d))}">${icon('out', 15)}</a></div>
     </div>
   </article>`;
 }
@@ -266,10 +266,10 @@ function lowRatedControl(total) {
 function extraCard(d, index = PAGE) {
   const nog = d.sec === 'nogpu', colour = nog ? '#94a3b8' : '#ffb547';
   const tip = nog ? BUILT_IN[d.igTier] || BUILT_IN.basic : `${d.miss?.length ? `Not stated: ${d.miss.join(', ')}. ` : ''}Ask the seller for the exact parts before you buy.`;
-  const postage = d.ship === 0 ? 'free postage' : d.ship ? `+ ${money(d.ship)} postage` : (d.rt ? `postage shown at ${esc(d.rt)}` : 'postage shown on eBay');
+  const postage = d.ship === 0 ? 'free postage' : d.ship ? `+ ${money(d.ship)} postage` : (d.channel === 'web' ? `postage shown at ${esc(d.seller)}` : 'postage shown on eBay');
   return `<article class="card deal-card is-extra${d.lr ? ' is-lowrated' : ''}" data-deal${d.lr ? ` data-lr="1" data-spct="${d.sellerPct || 0}" data-scount="${d.sellerCount || 0}"` : ''} data-sec="${d.sec}" data-src="${esc(sourceSlug(d))}" data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-under="${d.med ? Math.round(d.med - d.p) : ''}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="0" data-band="" data-perf="${d.gp || 0}" data-vpk="0" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}" style="--gpu:${colour};--bc:${colour}"${index >= PAGE ? ' hidden' : ''}>
     <div class="card-media">${safePhoto(d)}
-      <span class="seller-tag ${d.lr ? 'lowrated' : d.known ? 'known' : ''}">${icon(d.lr ? 'shield' : 'tag', 11)}${d.lr ? 'Lower-rated seller' : esc(d.seller || 'eBay seller')}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : d.lr ? '<small class="seller-rating">New seller · no ratings yet</small>' : ''}
+      <span class="seller-tag ${d.lr ? 'lowrated' : d.known ? 'known' : ''}">${icon(d.lr ? 'shield' : 'tag', 11)}${d.lr ? 'Lower-rated seller' : esc(sellerChannel(d))}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : d.lr ? '<small class="seller-rating">New seller · no ratings yet</small>' : ''}
       <span class="badges"><span class="badge" style="--bc:${colour}">${nog ? 'No graphics card' : 'Vague specs'}</span></span>
       <button class="watch" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this PC">${icon('star', 15)}</button>
     </div>
@@ -285,7 +285,7 @@ function extraCard(d, index = PAGE) {
         <span class="chip ${d.ram ? '' : 'miss'}">${icon('ram', 12)}${esc(d.ram || 'Memory not stated')}</span>
         <span class="chip ${storageName(d) ? '' : 'miss'}">${icon('disk', 12)}${esc(storageName(d) || 'Storage not stated')}</span>
       </div>
-      <div class="card-foot"><span class="signs">Not scored</span><a class="bd-btn" href="${dealHref(d)}" data-open="${esc(d.slug)}">Details</a><a class="icon-btn" href="${esc(d.url || '#')}" target="_blank" rel="${REL}" aria-label="${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'}">${icon('out', 15)}</a></div>
+      <div class="card-foot"><span class="signs">Not scored</span><a class="bd-btn" href="${dealHref(d)}" data-open="${esc(d.slug)}">Details</a><a class="icon-btn" href="${esc(d.url || '#')}" target="_blank" ${sellerLinkAttrs(d)} aria-label="${esc(sellerButton(d))}">${icon('out', 15)}</a></div>
     </div>
   </article>`;
 }
@@ -307,12 +307,12 @@ function sourceSelect(list) {
     source.count++;
     sources.set(slug, source);
   }
-  if (sources.size < 2) return '';
+  if (!sources.has('ebay')) sources.set('ebay', { name: 'eBay sellers', count: 0 });
   const ordered = [...sources].sort(([a, x], [b, y]) => a === 'ebay' ? -1 : b === 'ebay' ? 1 : x.name.localeCompare(y.name));
   return `<select id="src" aria-label="Where from"><option value="all">All sources (${list.length})</option>${ordered.map(([slug, { name, count }]) => `<option value="${esc(slug)}">${esc(name)} (${count})</option>`).join('')}</select>`;
 }
 
-export function catalogSection({ kind = 'pc', full = [], used = [], extras = [], summary = {}, heading, kicker = '', lowRated = 0, home = false, sortBySavings = false }) {
+export function catalogSection({ kind = 'pc', full = [], used = [], extras = [], summary = {}, heading, kicker = '', lowRated = 0, home = false, sortBySavings = false, showSources = true }) {
   const laptop = kind === 'laptop', plural = laptop ? 'laptops' : 'PCs';
   const defaultSort = sortBySavings ? 'vsdiy' : 'score', reveal = home ? ' reveal' : '';
   const ordered = [...full, ...used].sort(sortBySavings ? (a, b) => (a.vsDiy ?? Infinity) - (b.vsDiy ?? Infinity) : byScore);
@@ -332,7 +332,7 @@ export function catalogSection({ kind = 'pc', full = [], used = [], extras = [],
   const secTabs = `<div class="sec-tabs" id="secTabs" role="group" aria-label="Which ${plural} to show"${showTabs ? '' : ' hidden'}>${[['all', `All ${plural}`, 'Every section together, scored first', list.length], ...tabs].map(([key, label, tip, count]) => `<button type="button" data-sec-tab="${key}" aria-pressed="${key === 'all'}"${count ? '' : ' hidden'}><b>${label}</b><small>${count}</small><em>${tip}</em></button>`).join('')}</div><p class="sec-note small muted" id="secNote" hidden></p>`;
   const budgetOptions = [...budgets.common, ...budgets[kind]].map(([key, label]) => `<option value="${key}">${label}</option>`).join('');
   const screen = laptop ? '<select id="screen" aria-label="Screen size"><option value="any">Any screen</option><option value="14">14″ or smaller</option><option value="15-16">15 to 16″</option><option value="17">17″ or larger</option></select>' : '';
-  const sources = sourceSelect(list);
+  const sources = showSources ? sourceSelect(list) : '';
   const toggleOptions = [
     ['x3d', 'X3D', d => /x3d/i.test(d.c || '')],
     ['ram32', '32 GB+ memory', d => d.ramGb >= 32],
@@ -340,7 +340,7 @@ export function catalogSection({ kind = 'pc', full = [], used = [], extras = [],
     ['drops', 'Price dropped', d => d.drop > 0]
   ].filter(([, , matches]) => list.some(matches));
   const toggles = toggleOptions.length ? `<div class="toggle-row" id="toggleRow"><span>Only show</span>${toggleOptions.map(([key, label]) => `<button type="button" data-toggle="${key}" aria-pressed="false">${label}</button>`).join('')}</div>` : '';
-  const sellerRule = list.some(d => d.rt) ? '' : '<span id="sellerRule">Every seller has 98%+ positive feedback from 20+ ratings.</span>';
+  const sellerRule = '<span id="sellerRule">eBay sellers have 98%+ positive feedback from 20+ ratings.</span>';
   return `<section id="all" class="${home ? 'wrap sec ' : ''}cat-sec" data-kind="${kind}" data-sort="${defaultSort}">${kicker ? `<div class="kicker${reveal}">${kicker}</div>` : ''}<h2 class="h2${reveal}" id="allHeading">${heading || `All <span id="allCount">${list.length}</span> ${plural}, <span class="dim">${sortBySavings ? 'biggest saving first.' : 'best first.'}</span>`}</h2>
   ${secTabs}
   <div class="toolbar"><div class="tb"><div class="seg" id="bandSeg" role="group" aria-label="Score band">${bandSeg([...full, ...used])}</div>

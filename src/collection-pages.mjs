@@ -33,8 +33,8 @@ export const nearCity = (list, ll) => list.filter(d => Array.isArray(d.ll) && (d
 const an = g => /^(?:[AEIOU]|RTX|RX|R\d)/i.test(g) ? 'an' : 'a';
 const plain = name => name.replace(/^the /, '');
 
-export function cityLists(deals, used) {
-  return CITIES.map(([slug, name, state, ll]) => ({ slug, name, state, fresh: nearCity(deals, ll), used: nearCity(used, ll) }))
+export function cityLists(deals, used, laptops = []) {
+  return CITIES.map(([slug, name, state, ll]) => ({ slug, name, state, fresh: nearCity(deals, ll), used: nearCity(used, ll), laptops: nearCity(laptops, ll) }))
     .filter(c => c.fresh.length + c.used.length >= CITY_MIN);
 }
 
@@ -50,7 +50,7 @@ const budgetOrder = href => { const m = href.match(/under-(\d+)|(\d+)-(?:\d+|plu
 // Text for an "under $X" page. The first paragraph answers the question directly.
 export function underIntro(max, fresh, used) {
   const parts = [];
-  parts.push(fresh.length ? `${fresh.length} new gaming PC${fresh.length === 1 ? '' : 's'} under ${money(max)} from Australian sellers on eBay${used.length ? `, plus ${used.length} used or refurbished` : ''}. Best value first, checked every 45 minutes.` : `No new gaming PCs are listed under ${money(max)} right now, so this page shows ${used.length} used and refurbished PCs instead, checked every 45 minutes.`);
+  parts.push(fresh.length ? `${fresh.length} new gaming PC${fresh.length === 1 ? '' : 's'} under ${money(max)} from Australian stores and eBay sellers${used.length ? `, plus ${used.length} used or refurbished` : ''}. Best value first.` : `This page shows ${used.length} used and refurbished PCs under ${money(max)}.`);
   return parts.join(' ');
 }
 
@@ -82,7 +82,7 @@ export function cityAdvice(c) {
   if (bestUsed) lines.push(`Best used PC near ${plain(c.name)}: the ${bestUsed.t} at ${money(bestUsed.p)}, sold from ${bestUsed.loc} (Rigwatch Score ${rscore(bestUsed)}/100 among used PCs).`);
   lines.push(`Prices here run from ${money(Math.min(...all.map(d => d.p)))} to ${money(Math.max(...all.map(d => d.p)))}, with a middle price of ${money(median(all.map(d => d.p)))}.`);
   if (top.length > 1) lines.push(`Most of these sellers are in ${top.join(', ')}.`);
-  lines.push('If you pick up in person, still pay through eBay checkout so the eBay Money Back Guarantee covers you, and test the PC before you leave.');
+  lines.push('Test the PC before you leave. For eBay listings, pay through eBay checkout so the eBay Money Back Guarantee covers you.');
   return lines;
 }
 
@@ -98,7 +98,7 @@ export function gpuVerdict(gpu, deals, used = []) {
     const lo = round10(quantile(prices, 0.25)), hi = round10(quantile(prices, 0.75));
     lines.push(`Typical price: ${money(typical)} across ${list.length} new ${gpu} PCs. Most sell for ${money(lo)} to ${money(hi)}.`);
     lines.push(`Fair price: under ${money(lo)} is a good deal for ${an(gpu)} ${gpu} PC with 16 GB of memory and a 1 TB drive. Above ${money(hi)}, check you're getting a better processor, more storage or a longer warranty.`);
-    faq.push([`What is a fair price for ${an(gpu)} ${gpu} gaming PC in Australia?`, `Right now most new ${gpu} gaming PCs on eBay Australia sell for ${money(lo)} to ${money(hi)}, with a typical price of ${money(typical)}. Under ${money(lo)} is a good deal.`]);
+    faq.push([`What is a fair price for ${an(gpu)} ${gpu} gaming PC in Australia?`, `Most new ${gpu} gaming PCs we track sell for ${money(lo)} to ${money(hi)}, with a typical price of ${money(typical)}. Under ${money(lo)} is a good deal.`]);
   }
   // Trend from our own price checks: the first price we recorded for each PC against its price today.
   const tracked = list.filter(d => Array.isArray(d.hist) && d.hist.length > 1);
@@ -129,5 +129,5 @@ export function adviceHtml(title, lines) {
 }
 
 export function cityHub(cities) {
-  return `<h1>Gaming PCs by city</h1><p>Gaming PCs from Australian eBay sellers near each city, within ${RADIUS_KM} km. A city gets a page once at least ${CITY_MIN} PCs are listed near it.</p><ul>${cities.map(c => `<li><a href="/city/${c.slug}/">Gaming PCs in ${esc(plain(c.name))}</a> (${c.fresh.length} new, ${c.used.length} used)</li>`).join('')}</ul><p>Or see every listing on the <a href="/map/">map</a>.</p>`;
+  return `<h1>Gaming PCs by city</h1><p>Gaming PCs from stores and eBay sellers within ${RADIUS_KM} km of each city. A city gets a page once at least ${CITY_MIN} PCs are listed near it.</p><ul>${cities.map(c => `<li><a href="/city/${c.slug}/">Gaming PCs in ${esc(plain(c.name))}</a> (${c.fresh.length} new, ${c.used.length} used)</li>`).join('')}</ul><p>Or see every listing on the <a href="/map/">map</a>.</p>`;
 }

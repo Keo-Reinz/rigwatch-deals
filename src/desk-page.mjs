@@ -1,5 +1,5 @@
 // Deal desk pages: home, deal file and filtered lists. Rendered at build time so they work with JavaScript off.
-import { esc, money, icon, card, breakdown, gpuColour, dealHref } from '../web/desk-render.js';
+import { esc, money, icon, card, breakdown, gpuColour, dealHref, sellerChannel, sellerButton, sellerLinkAttrs } from '../web/desk-render.js';
 import { shell, telegramButton } from './shell.mjs';
 import { homeDeck, panelShell, catalogSection } from './home-deck.mjs';
 
@@ -18,18 +18,17 @@ export function homeDesk(deals, summary, base, extras = [], path = '/') {
 }
 
 // On phones the seller button sits far down the page, so a slim bar keeps price and button in reach.
-const BUY_REL = 'sponsored nofollow noopener';
 function buyBar(d) {
   if (!d.url) return '';
-  const where = d.rt ? 'View at ' + esc(d.rt) : 'View on eBay';
-  return `<div class="buy-bar" role="region" aria-label="Buy"><span class="buy-bar-price"><b>${money(d.p)}</b>${(d.rs?.[0] ?? d.sc) ? `<small>Rigwatch Score ${d.rs?.[0] ?? d.sc}/100</small>` : ''}</span><a class="btn btn-primary" href="${esc(d.url)}" target="_blank" rel="${BUY_REL}">${where} ${icon('out', 14)}</a></div>`;
+  const where = esc(sellerButton(d));
+  return `<div class="buy-bar" role="region" aria-label="Buy"><span class="buy-bar-price"><b>${money(d.p)}</b>${(d.rs?.[0] ?? d.sc) ? `<small>Rigwatch Score ${d.rs?.[0] ?? d.sc}/100</small>` : ''}</span><a class="btn btn-primary" href="${esc(d.url)}" target="_blank" ${sellerLinkAttrs(d)}>${where} ${icon('out', 14)}</a></div>`;
 }
 
 export function dealDesk(d, deals, summary, base) {
   const byId = Object.fromEntries(deals.map(x => [x.id, x]));
-  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/pcs/">All deals</a> / ${d.rt ? '<a href="/retailers/">Australian retailers</a>' : d.lr ? '<a href="/pcs/#all">Lower-rated sellers</a>' : d.sec === 'laptop' ? '<a href="/laptops/">Gaming laptops</a>' : d.sec ? `<a href="/pcs/?sec=${d.sec}#all">${d.sec === 'nogpu' ? 'PCs without a graphics card' : d.sec === 'used' ? 'Used and refurbished PCs' : 'PCs with vague specs'}</a>` : `<a href="/gpu/${gpuSlug(d.g)}/">${esc(d.g)} PCs</a>`}</nav>
-<article class="deal-file panel" style="--acc:${gpuColour(d.g)}"><p class="eyebrow">${icon(d.known ? 'store' : 'tag', 13)} ${esc(d.seller)} · ${d.rt ? 'Australian retailer' : 'eBay Australia'}</p><h1>${esc(d.t)}</h1>${breakdown(d, { byId }, { mode: 'static' })}</article>${buyBar(d)}${panelShell()}`;
-  return shell({ title: d.t, body, base, path: dealHref(d), noindex: !!d.lr, description: d.lr ? `${d.t}: ${money(d.p)} from a lower-rated eBay seller. Check the seller carefully and pay only through eBay checkout.` : d.sec && d.sec !== 'used' ? `${d.t}: ${money(d.p)} from a reliable Australian eBay seller. ${d.sec === 'nogpu' ? 'No graphics card included.' : 'The listing doesn’t name every main part.'}` : `${d.t}: ${money(d.p)}, Rigwatch Score ${d.rs?.[0] ?? d.sc}/100. ${d.sec === 'laptop' ? 'Laptop specifications and comparison with the same graphics chip.' : `What you get, what the parts would cost and how it compares with other ${d.g} PCs in Australia.`}`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-deal' });
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/pcs/">All deals</a> / ${d.lr ? '<a href="/pcs/#all">Lower-rated sellers</a>' : d.sec === 'laptop' ? '<a href="/laptops/">Gaming laptops</a>' : d.sec ? `<a href="/pcs/?sec=${d.sec}#all">${d.sec === 'nogpu' ? 'PCs without a graphics card' : d.sec === 'used' ? 'Used and refurbished PCs' : 'PCs with vague specs'}</a>` : `<a href="/gpu/${gpuSlug(d.g)}/">${esc(d.g)} PCs</a>`}</nav>
+<article class="deal-file panel" style="--acc:${gpuColour(d.g)}"><p class="eyebrow">${icon(d.known ? 'store' : 'tag', 13)} ${esc(sellerChannel(d))}</p><h1>${esc(d.t)}</h1>${breakdown(d, { byId }, { mode: 'static' })}</article>${buyBar(d)}${panelShell()}`;
+  return shell({ title: d.t, body, base, path: dealHref(d), noindex: !!d.lr, description: d.lr ? `${d.t}: ${money(d.p)} from a lower-rated eBay seller. Check the seller carefully and pay only through eBay checkout.` : ['nogpu', 'vague'].includes(d.sec) ? `${d.t}: ${money(d.p)} from a reliable Australian eBay seller. ${d.sec === 'nogpu' ? 'No graphics card included.' : 'The listing doesn’t name every main part.'}` : `${d.t}: ${money(d.p)}, Rigwatch Score ${d.rs?.[0] ?? d.sc}/100. ${d.sec === 'laptop' ? 'Laptop specifications and comparison with the same graphics chip.' : `What you get, what the parts would cost and how it compares with other ${d.g} PCs in Australia.`}`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-deal' });
 }
 
 const monthOf = iso => new Date(iso || Date.now()).toLocaleDateString('en-AU', { month: 'long', year: 'numeric', timeZone: 'Australia/Sydney' });
@@ -75,15 +74,16 @@ const schema = (list, faq, base, title) => jsonLd({ '@context': 'https://schema.
   ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])
 ] });
 
-export function listDesk({ title, intro, list, used = [], kind = 'pc', summary, base, path, label = 'gaming PC', heading, sortBySavings = false, source = 'eBay Australia', top = '', after = '', extraFaq = [], countLabel = '', noGuide = false, noindex = false }) {
+export function listDesk({ title, intro, list, used = [], extras = [], kind = 'pc', summary, base, path, label = 'gaming PC', heading, sortBySavings = false, source = 'Australian stores and eBay', top = '', after = '', extraFaq = [], countLabel = '', noGuide = false, noindex = false }) {
   const ordered = [...list, ...used].sort(sortBySavings ? (a, b) => (a.vsDiy ?? Infinity) - (b.vsDiy ?? Infinity) : (a, b) => rscore(b) - rscore(a) || a.p - b.p);
   const g = noGuide ? { html: '', faq: extraFaq } : guide(ordered, label, summary, base, extraFaq, source === 'eBay Australia' ? 'on eBay Australia' : 'from ' + source);
   const isUsed = d => d.sec === 'used' || d.laptopUsed;
   const full = ordered.filter(d => !isUsed(d)), secondHand = ordered.filter(isUsed);
-  const catalog = catalogSection({ kind, full, used: secondHand, summary, sortBySavings });
+  const catalog = catalogSection({ kind, full, used: secondHand, extras, summary, sortBySavings, showSources: !path.startsWith('/store/') });
   const parent = path.startsWith('/city/') && path !== '/city/' ? '<a href="/city/">Gaming PCs by city</a> / ' : path.startsWith('/laptops/') && path !== '/laptops/' ? '<a href="/laptops/">Gaming laptops</a> / ' : '';
   const noun = kind === 'laptop' ? 'laptop' : 'PC';
-  const count = countLabel || ordered.length + ' ' + noun + (ordered.length === 1 ? '' : 's');
+  const total = ordered.length + extras.length;
+  const count = countLabel || total + ' ' + noun + (total === 1 ? '' : 's');
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/pcs/">All deals</a> / ${parent}${esc(heading || title)}</nav><section class="title-row"><div><p class="eyebrow live"><i></i>${count} · ${esc(source)} · updated every 45 minutes</p><h1>${esc(heading || title)}</h1></div><p class="muted">${esc(intro)}</p></section>
 ${top}${g.html}${catalog}${after}${faqHtml(g.faq)}${ordered.length ? schema(ordered, g.faq, base, title) : ''}${panelShell()}`;
   return shell({ title, body, base, path, description: intro, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list', noindex });

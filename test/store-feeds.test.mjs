@@ -62,9 +62,9 @@ test('store PCs are scored against eBay PCs without changing eBay scores', () =>
   assert.equal(compact[0].seller, 'PC Case Gear');
 });
 
-test('no store listings means no Retailers tab, page or image hosts', () => {
+test('the old Retailers route redirects to the main catalog', () => {
   const html = fs.readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
   assert.equal(html.includes('href="/retailers/"'), false);
   assert.equal(fs.existsSync(new URL('../dist/retailers/index.html', import.meta.url)), false);
-  assert.equal(fs.readFileSync(new URL('../dist/_headers', import.meta.url), 'utf8').includes('productserve'), false);
+  assert.match(fs.readFileSync(new URL('../dist/_redirects', import.meta.url), 'utf8'), /^\/retailers\/ \/pcs\/#all 301/m);
 });

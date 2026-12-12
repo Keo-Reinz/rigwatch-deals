@@ -55,7 +55,7 @@ test('GPU pages and generated city and store pages use the shared catalog', () =
   const listings = [...JSON.parse(readDist('desk.json')), ...JSON.parse(readDist('desk-used.json'))];
   const stores = listings.filter(d => d.known && d.seller && (!d.sec || ['used', 'laptop'].includes(d.sec)));
   const storeRoutes = new Set(stores.map(d => {
-    const slug = d.seller.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const slug = d.storeSlug || d.seller.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     return `store/${slug}${d.sec === 'laptop' ? '/laptops' : ''}`;
   }));
   for (const route of storeRoutes) {

@@ -1,8 +1,7 @@
 // Watch list and compare pages. Everything is worked out in this browser from the public deal files.
-import { esc, money, icon, photo, ring, gpuColour, dealHref } from './desk-render.js';
+import { esc, money, icon, photo, ring, gpuColour, dealHref, sellerButton, sellerLinkAttrs } from './desk-render.js';
 import { compareIds, toggleCompare } from './compare-ui.js';
 
-const REL = 'sponsored nofollow noopener';
 const $ = (s, r = document) => r.querySelector(s);
 const day = iso => { const d = new Date(iso); return Number.isNaN(+d) ? '' : d.toLocaleDateString('en-AU', { day: 'numeric', month: 'short' }); };
 const num = s => { const m = String(s ?? '').replace(/,/g, '').match(/\d+(\.\d+)?/); return m ? +m[0] : null; };
@@ -18,8 +17,22 @@ export async function init(c) {
   root.innerHTML = '<p class="muted sl-loading">Loading the latest prices…</p>';
   try { all = await ctx.loadAll(); } catch { root.innerHTML = '<p class="muted">Live deal data is unavailable right now. Try again in a minute.</p>'; return; }
   byId = Object.fromEntries(all.map(d => [d.id, d])); bySlug = Object.fromEntries(all.map(d => [d.slug, d]));
-  const stale = compareIds().filter(id => !byId[id]);
-  if (stale.length) { localStorage.setItem('rw-compare', JSON.stringify(compareIds().filter(id => byId[id]))); ctx.sync(); if (root.dataset.shortlist === 'compare') ctx.toast(`Removed ${stale.length} PC${stale.length === 1 ? '' : 's'} that ${stale.length === 1 ? 'is' : 'are'} no longer listed`); }
+  const aliases = new Map(all.filter(d => d.also).map(d => [d.also.id, d.id]));
+  let movedWatch = false;
+  for (const [old, id] of aliases) {
+    if (!ctx.watches[old]) continue;
+    ctx.watches[id] ||= ctx.watches[old];
+    delete ctx.watches[old];
+    movedWatch = true;
+  }
+  if (movedWatch) ctx.saveWatches();
+  const saved = compareIds(), resolved = saved.map(id => aliases.get(id) || id);
+  const stale = resolved.filter(id => !byId[id]);
+  if (stale.length || resolved.some((id, n) => id !== saved[n])) {
+    localStorage.setItem('rw-compare', JSON.stringify([...new Set(resolved.filter(id => byId[id]))]));
+    ctx.sync();
+    if (stale.length && root.dataset.shortlist === 'compare') ctx.toast(`Removed ${stale.length} PC${stale.length === 1 ? '' : 's'} that ${stale.length === 1 ? 'is' : 'are'} no longer listed`);
+  }
   const page = root.dataset.shortlist;
   const render = page === 'watch' ? () => renderWatch(root) : () => renderCompare(root);
   // Re-draw after the shared watch and compare buttons (handled in desk.js) change the saved lists.
@@ -94,7 +107,7 @@ ${specs.length ? `<ul class="sl-specs">${specs.map(x => `<li>${esc(x)}</li>`).jo
 <dl class="sl-prices"><div class="is-now"><dt>Price now</dt><dd class="mono">${money(d.p)}</dd></div><div><dt>When you saved it</dt><dd>${w.price ? `<span class="mono">${money(w.price)}</span><small>${esc(day(w.date))}</small>` : '<span class="muted">Not recorded</span>'}</dd></div><div><dt>Change</dt><dd>${changeCell}</dd></div><div><dt>Lowest we've seen</dt><dd>${moved ? spark(pts, 70, 22) : ''}<span class="mono">${low}</span></dd></div></dl>
 <div class="sl-foot"><label class="sl-target">${icon('bell', 14)}Alert me at <span class="sl-input"><span>$</span><input type="number" inputmode="numeric" min="1" step="10" placeholder="${Math.round(d.p * .9 / 10) * 10}" value="${w.target || ''}" data-target="${esc(id)}" aria-label="Target price for ${esc(d.t)}"></span></label>${hit ? `<span class="sl-hit">${icon('check', 14)} At or under your target</span>` : gap > 0 ? `<span class="muted small">${money(gap)} to go</span>` : '<span class="muted small">The Watch list count turns green when it gets there.</span>'}</div>
 </div>
-<div class="sl-actions"><a class="btn btn-accent" href="${esc(d.url)}" target="_blank" rel="${REL}">${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'} ${icon('out', 13)}</a><a class="btn btn-ghost" href="${dealHref(d)}" data-open="${esc(d.slug)}">Full breakdown</a><button class="btn btn-ghost" type="button" data-compare="${esc(id)}" aria-pressed="false"><span data-compare-label>Compare</span></button><button class="sl-remove" type="button" data-watch="${esc(id)}" aria-pressed="true" aria-label="Stop watching ${esc(d.t)}">${icon('x', 13)} Stop watching</button></div>
+<div class="sl-actions"><a class="btn btn-accent" href="${esc(d.url)}" target="_blank" ${sellerLinkAttrs(d)}>${esc(sellerButton(d))} ${icon('out', 13)}</a><a class="btn btn-ghost" href="${dealHref(d)}" data-open="${esc(d.slug)}">Full breakdown</a><button class="btn btn-ghost" type="button" data-compare="${esc(id)}" aria-pressed="false"><span data-compare-label>Compare</span></button><button class="sl-remove" type="button" data-watch="${esc(id)}" aria-pressed="true" aria-label="Stop watching ${esc(d.t)}">${icon('x', 13)} Stop watching</button></div>
 </article>`;
 }
 function endedRow({ id, w }) {
@@ -186,7 +199,7 @@ function renderCompare(root) {
   }
   const rows = rowsFor(list), cols = list.length + (list.length < 3 && !viewingShared ? 1 : 0);
   const pick = bestPick(list);
-  const head = list.map(d => `<th scope="col" class="sl-col${d === pick ? ' is-pick' : ''}" style="--gpu:${gpuColour(d.g)}">${d === pick ? '<span class="sl-pick">Best value</span>' : ''}<a class="sl-col-photo" href="${dealHref(d)}" data-open="${esc(d.slug)}" tabindex="-1" aria-hidden="true">${photo(d, 320, 220)}<span class="sl-photo-score">${ring(scoreOf(d), 44)}</span></a><a class="sl-col-title" href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a><p class="sl-col-price"><b class="mono">${money(d.p)}</b><small>${esc(d.g || '')}</small></p><div class="sl-col-act"><a class="btn btn-accent" href="${esc(d.url)}" target="_blank" rel="${REL}">${d.rt ? 'View at ' + esc(d.rt) : 'View on eBay'} ${icon('out', 12)}</a>${viewingShared ? '' : `<button class="icon-btn" type="button" data-compare="${esc(d.id)}" aria-label="Remove ${esc(d.t)} from compare" title="Remove from compare">${icon('x', 14)}</button>`}</div></th>`).join('') + (cols > list.length ? `<th scope="col" class="sl-col is-add">${adder(list)}</th>` : '');
+  const head = list.map(d => `<th scope="col" class="sl-col${d === pick ? ' is-pick' : ''}" style="--gpu:${gpuColour(d.g)}">${d === pick ? '<span class="sl-pick">Best value</span>' : ''}<a class="sl-col-photo" href="${dealHref(d)}" data-open="${esc(d.slug)}" tabindex="-1" aria-hidden="true">${photo(d, 320, 220)}<span class="sl-photo-score">${ring(scoreOf(d), 44)}</span></a><a class="sl-col-title" href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a><p class="sl-col-price"><b class="mono">${money(d.p)}</b><small>${esc(d.g || '')}</small></p><div class="sl-col-act"><a class="btn btn-accent" href="${esc(d.url)}" target="_blank" ${sellerLinkAttrs(d)}>${esc(sellerButton(d))} ${icon('out', 12)}</a>${viewingShared ? '' : `<button class="icon-btn" type="button" data-compare="${esc(d.id)}" aria-label="Remove ${esc(d.t)} from compare" title="Remove from compare">${icon('x', 14)}</button>`}</div></th>`).join('') + (cols > list.length ? `<th scope="col" class="sl-col is-add">${adder(list)}</th>` : '');
   const body = rows.map(([label, cell, rank]) => {
     if (!cell) return `<tr class="sl-group"><th colspan="${cols + 1}">${esc(label)}</th></tr>`;
     const values = rank ? list.map(rank) : [], valid = values.filter(v => v != null);

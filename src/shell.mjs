@@ -9,7 +9,7 @@ const nextCheck = refreshedAt => refreshedAt
 /** The top bar on every page (the home page's design). On the home page its links jump within the page. */
 // The build shares the latest check time and the newest-listings ticker, so every page's top bar shows them.
 const shared = { refreshedAt: null, ticker: '', telegram: '' };
-export const setTopBar = ({ refreshedAt = null, ticker = '', retailers = false, telegram = '' } = {}) => Object.assign(shared, { refreshedAt, ticker, retailers, telegram });
+export const setTopBar = ({ refreshedAt = null, ticker = '', storePhotos = false, telegram = '' } = {}) => Object.assign(shared, { refreshedAt, ticker, storePhotos, telegram });
 // Deal alerts on Telegram. Hidden until config/site.json has a telegramUrl (an https://t.me/ link).
 export const telegramButton = (where = '') => /^https:\/\/t\.me\/[A-Za-z0-9_]+\/?$/.test(shared.telegram || '') ? `<a class="btn tg-btn${where ? ' ' + where : ''}" href="${esc(shared.telegram)}" target="_blank" rel="noopener">Get deal alerts on Telegram</a>` : '';
 
@@ -22,7 +22,7 @@ export function topHeader({ refreshedAt = null, ticker = '', home = false } = {}
   <form class="search" id="search" action="${to('all')}" role="search"><label class="sr-only" for="query">Search PCs</label>${icon('search', 16)}<input id="query" type="search" name="q" autocomplete="off" placeholder="Try 5070 under 3500 or x3d 32gb" aria-label="Search PCs"><kbd>/</kbd></form>
   <div class="status"><span class="pulse"></span><span><b>Checked ${esc(checked)}</b><small>next check within 45 minutes</small></span></div>
   <nav class="nav site-nav" id="site-nav" aria-label="Main navigation">
-    <a class="btn btn-accent" href="${to('all')}">Find a PC</a><a href="/laptops/">Laptops</a>${shared.retailers ? '<a href="/retailers/">Retailers</a>' : ''}<a href="${to('score')}">How we score</a><a href="/map/">Map</a><a href="/history/">History</a><a href="/check/">Check a listing</a>
+    <a class="btn btn-accent" href="${to('all')}">Find a PC</a><a href="/laptops/">Laptops</a><a href="${to('score')}">How we score</a><a href="/map/">Map</a><a href="/history/">History</a><a href="/check/">Check a listing</a>
     <a href="/compare/">Compare <span class="count" id="compare-count">0</span></a><a href="/watchlist/">Watch list <span class="count" id="watch-count">0</span></a>
     <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme">${icon('moon', 15)}</button>
   </nav><button class="menu-btn icon-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-menu><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -36,8 +36,8 @@ ${topHeader({ refreshedAt: fresh.at, ticker })}`;
 }
 
 function standardFooter() {
-  return `<footer class="site-footer wrap"><div><p><b>Affiliate disclosure:</b> We may earn a commission when you buy through links on this site, at no extra cost to you. It never changes a score.</p><p>No accounts, cookies or trackers. We only count presses of each listing's seller button, with nothing about you. Your watch list, compare list and theme stay in your browser. Listing photos load from eBay${shared.retailers ? ' and the retailers' : ''}.</p></div>
-<nav aria-label="More pages"><a href="/laptops/">Laptops</a>${shared.retailers ? '<a href="/retailers/">Retailers</a>' : ''}<a href="/boxing-day/">Boxing Day deals</a><a href="/cheaper-than-building/">Cheaper than building</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/calculators/">Calculators</a><a href="/budget/under-1000/">Under $1,000</a><a href="/budget/under-1500/">Under $1,500</a><a href="/budget/1500-2000/">$1,500–$2,000</a><a href="/budget/2000-3000/">$2,000–$3,000</a><a href="/budget/3000-4000/">$3,000–$4,000</a><a href="/gpu/rtx-5060/">RTX 5060 PCs</a><a href="/gpu/rtx-5070/">RTX 5070 PCs</a><a href="/city/">By city</a><a href="/games/">Gaming PCs by game</a><a href="/pcs-for-ai-models/">PCs for running AI models</a><a href="/guide/">Find me a PC</a><a href="/check/">Check a listing</a></nav>${telegramButton('tg-foot')}</footer>`;
+  return `<footer class="site-footer wrap"><div><p><b>Affiliate disclosure:</b> We may earn a commission when you buy through links on this site, at no extra cost to you. It never changes a score.</p><p>No accounts, cookies or trackers. We only count presses of each listing's seller button, with nothing about you. Your watch list, compare list and theme stay in your browser. Listing photos load from eBay${shared.storePhotos ? ' and Australian stores' : ''}.</p></div>
+<nav aria-label="More pages"><a href="/laptops/">Laptops</a><a href="/boxing-day/">Boxing Day deals</a><a href="/cheaper-than-building/">Cheaper than building</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/calculators/">Calculators</a><a href="/budget/under-1000/">Under $1,000</a><a href="/budget/under-1500/">Under $1,500</a><a href="/budget/1500-2000/">$1,500–$2,000</a><a href="/budget/2000-3000/">$2,000–$3,000</a><a href="/budget/3000-4000/">$3,000–$4,000</a><a href="/gpu/rtx-5060/">RTX 5060 PCs</a><a href="/gpu/rtx-5070/">RTX 5070 PCs</a><a href="/city/">By city</a><a href="/games/">Gaming PCs by game</a><a href="/pcs-for-ai-models/">PCs for running AI models</a><a href="/guide/">Find me a PC</a><a href="/check/">Check a listing</a></nav>${telegramButton('tg-foot')}</footer>`;
 }
 
 // Google shows about 60 characters of a title; the brand goes last and is left off when it would be cut.

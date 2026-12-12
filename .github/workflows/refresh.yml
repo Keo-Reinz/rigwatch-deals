@@ -41,8 +41,11 @@ jobs:
         continue-on-error: true
         env:
           PCCG_FEED_URL: ${{ secrets.PCCG_FEED_URL }}
-          MWAVE_FEED_URL: ${{ secrets.MWAVE_FEED_URL }}
         run: node src/refresh-retail.mjs
+      - name: Refresh public store pages
+        continue-on-error: true
+        timeout-minutes: 12
+        run: node src/refresh-store-pages.mjs
       - run: npm test
       - id: build
         run: npm run build
@@ -68,7 +71,7 @@ jobs:
         run: node scripts/telegram-post.mjs
       - name: Commit changed data
         # Runs last so the Telegram post state is saved too; only after a successful build.
-        if: ${{ !cancelled() && env.HAS_EBAY == 'true' && steps.build.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com

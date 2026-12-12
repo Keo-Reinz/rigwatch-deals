@@ -117,7 +117,9 @@ test('v6 home build includes compact deal data and server-rendered sections and 
   const desk = JSON.parse(await fs.readFile('dist/desk.json', 'utf8'));
   assert.ok(desk.length > 0 && Buffer.byteLength(JSON.stringify(desk)) / desk.length < 3 * 1024); // grows with the number of listings, so cap each PC; Cloudflare serves it compressed
   assert.ok(desk.every(d => d.slug && Array.isArray(d.q) && Array.isArray(d.games) && Array.isArray(d.hist)));
-  assert.ok(desk.every(d => !d.img || d.img.startsWith('https://i.ebayimg.com/')));
+  // Photos come from eBay, or from a store website's approved image hosts (stores with photos turned off have none).
+  const storeHosts = JSON.parse(await fs.readFile('config/store-pages.json', 'utf8')).stores.filter(s => s.enabled && s.photos).flatMap(s => s.imageHosts || []);
+  assert.ok(desk.every(d => !d.img || d.img.startsWith('https://i.ebayimg.com/') || storeHosts.some(h => { const host = new URL(d.img).hostname; return host === h || host.endsWith('.' + h); })));
   assert.match(html, /Full breakdown/);
   assert.match(html, /rel="sponsored nofollow noopener"/);
   assert.match(html, /<article class="card deal-card"/);

@@ -1,5 +1,5 @@
 // Store listings from affiliate product feeds (run after the eBay refresh).
-// eBay stays the front of the site; these go on the separate Retailers tab, scored on the same scale:
+// Feed listings join the main catalog on the same scale:
 // each store PC is scored alongside the current eBay PCs, but never changes the eBay scores.
 // A store whose feed address isn't set is skipped quietly; a failing feed keeps its last good listings.
 import { normaliseItem } from './normalise.mjs';

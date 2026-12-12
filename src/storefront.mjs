@@ -288,7 +288,7 @@ ${doors({ deals, used, laptops, pick })}
 <section class="wrap sf-sec" aria-labelledby="stores-h">${head(`${plural(stores.length, 'source')} · checked every 45 minutes`, 'Shop by store. <span class="dim">Same score everywhere.</span>', 'Pick where you like to buy. Every PC and laptop gets the same 100-point score, so a store PC and an eBay PC compare fairly.', 'stores')}
   <div class="sf-rail-wrap" data-rail-wrap><div class="sf-rail sf-stores" data-rail>${storeCards(stores, pick)}</div>${arrows('stores')}</div>
   ${combinedBar(stores, allPcs, laptops)}
-  <p class="sf-store-note sf-rv">Run an Australian PC store? Listing is free: we read an official price list or product feed and score your PCs like everyone else's. <a href="/about/">How stores join</a></p>
+  <p class="sf-store-note sf-rv">Run an Australian PC store? Listing is free: we read an official price list or product feed and score your PCs like everyone else's. <a href="/about/#stores">How stores join</a></p>
 </section>
 <section class="wrap sf-sec" aria-label="Today's deals">${head('Updated every 45 minutes', 'Ready to buy <span class="dim">today.</span>')}${shelves({ deals, used, laptops })}</section>
 ${trust(all, Object.keys(summary.tiers || {}).length)}

@@ -26,15 +26,13 @@ test('every game receives a server-rendered page and official requirements', () 
 test('cards are drawn only from the appropriate game check tier and never include unknown GPUs', () => {
   for (const game of GAME_REQS) {
     const page = pages.find(p => p.url === `/games/${gameSlug(game.name)}/`);
-    const sections = [...page.html.matchAll(/<section class="deals is-list game-deals">([\s\S]*?)<\/section>/g)].map(m => m[1]);
-    const recSection = sections[0] || '';
-    const minSection = sections[1] || '';
-    const recIds = [...recSection.matchAll(/data-id="([^"]+)"/g)].map(m => m[1]);
-    const minIds = [...minSection.matchAll(/data-id="([^"]+)"/g)].map(m => m[1]);
-    for (const id of recIds) assert.ok(['above', 'rec'].includes(gameCheck(pcFromDeal(deals.find(d => d.id === id)), game).level));
-    for (const id of minIds) assert.equal(gameCheck(pcFromDeal(deals.find(d => d.id === id)), game).level, 'min');
-    assert.ok(!recIds.includes('unknown'));
-    assert.ok(!minIds.includes('unknown'));
+    const recSection = page.html.match(/<div class="grid" id="deal-grid">([\s\S]*?)<\/div><div class="table-wrap catalog-table"/);
+    const minSection = page.html.match(/<section class="deals is-list game-deals">([\s\S]*?)<\/section>/);
+    assert.ok(recSection && minSection, game.name);
+    const cardIds = section => [...section[1].matchAll(/<article[^>]+data-id="([^"]+)"/g)].map(m => m[1]).sort();
+    const expectedIds = (...levels) => deals.filter(d => levels.includes(gameCheck(pcFromDeal(d), game).level)).map(d => d.id).sort();
+    assert.deepEqual(cardIds(recSection), expectedIds('above', 'rec'), game.name);
+    assert.deepEqual(cardIds(minSection), expectedIds('min'), game.name);
   }
 });
 

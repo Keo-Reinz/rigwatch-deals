@@ -55,7 +55,7 @@ test('generated pages have resolving internal links and secure absolute buy link
   assert.ok(files.length >= 10, 'expected the full static page set');
   for (const file of files) {
     const html = await fs.readFile(file,'utf8');
-    for (let [,href] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+    for (let [,href] of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
       href = href.split(/[?#]/)[0] || '/';
       if (href.startsWith('https://www.ebay.com.au/itm/')) continue;
       if (/^https?:/.test(href)) continue;

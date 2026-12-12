@@ -2,7 +2,6 @@
 // graphics card page. Every sentence is built from the current listings and our own price history, never written
 // by an AI. A page only exists when it has enough live listings to be useful.
 import { esc, money, dealHref } from '../web/desk-render.js';
-import { card as deckCard } from './home-deck.mjs';
 
 const rscore = d => d.rs?.[0] ?? d.sc ?? 0;
 const median = xs => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[Math.floor(s.length / 2)] : 0; };
@@ -37,14 +36,6 @@ const plain = name => name.replace(/^the /, '');
 export function cityLists(deals, used) {
   return CITIES.map(([slug, name, state, ll]) => ({ slug, name, state, fresh: nearCity(deals, ll), used: nearCity(used, ll) }))
     .filter(c => c.fresh.length + c.used.length >= CITY_MIN);
-}
-
-// A second grid under the main list, for used PCs. They keep their own score scale.
-export function usedSection(used, heading, note) {
-  if (!used.length) return '';
-  const ordered = [...used].sort((a, b) => rscore(b) - rscore(a) || a.p - b.p), shown = ordered.slice(0, 24);
-  const maxVpk = Math.max(1, ...ordered.map(d => +d.vpk || 0));
-  return `<section class="deals is-list used-list" aria-label="${esc(heading)}"><div class="title-row"><div><h2>${esc(heading)}</h2></div><p class="muted">${esc(note)}</p></div><div class="grid">${shown.map((d, i) => deckCard(d, i, maxVpk)).join('')}</div>${ordered.length > shown.length ? `<p class="muted">${shown.length} of ${ordered.length} shown. <a href="/?sec=used#all">See every used PC</a>.</p>` : ''}</section>`;
 }
 
 // Links between the collection pages, so each one is reachable and visitors can move to a nearby budget or city.
@@ -128,7 +119,7 @@ export function gpuVerdict(gpu, deals, used = []) {
     if (parts.length) lines.push({ html: `Compared with nearby cards: ${parts.join('; ')}.` });
   }
   const usedHere = used.filter(d => d.g === gpu);
-  if (usedHere.length) lines.push({ html: `Also ${usedHere.length} used or refurbished ${esc(gpu)} PC${usedHere.length === 1 ? '' : 's'} from ${money(Math.min(...usedHere.map(d => d.p)))}: <a href="/?sec=used#all">see used PCs</a>.` });
+  if (usedHere.length) lines.push({ html: `Also ${usedHere.length} used or refurbished ${esc(gpu)} PC${usedHere.length === 1 ? '' : 's'} from ${money(Math.min(...usedHere.map(d => d.p)))}: <a href="/pcs/?sec=used#all">see used PCs</a>.` });
   const html = `<section class="panel gpu-verdict"><h2>${esc(gpu)} price check</h2><ul>${lines.map(l => `<li>${typeof l === 'string' ? esc(l) : l.html}</li>`).join('')}</ul><p class="muted small">From the current listings and our own price checks. <a href="${dealHref(best)}" data-open="${esc(best.slug)}">Open the top pick</a>.</p></section>`;
   return { html, faq };
 }

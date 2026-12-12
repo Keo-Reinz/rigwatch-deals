@@ -43,7 +43,7 @@ function similar(g, price, exclude = new Set(), n = 3) {
     .sort((a, b) => Math.abs(a.p - (price || a.p)) - Math.abs(b.p - (price || b.p)) || scoreOf(b) - scoreOf(a)).slice(0, n);
 }
 const miniRow = d => `<a class="row-link" href="${dealHref(d)}" data-open="${esc(d.slug)}"><span class="ellip">${esc(d.t)}</span><span class="muted small">score ${scoreOf(d)}</span><b class="mono">${money(d.p)}</b></a>`;
-const empty = (title, text, picks) => `<section class="panel sl-empty" style="--acc:#3df5a7"><div class="sl-empty-ic">${icon('star', 26)}</div><h2>${title}</h2><p class="muted">${text}</p>${picks.length ? `<p class="eyebrow">Best deals right now</p><div class="sl-picks">${picks.map(miniRow).join('')}</div>` : ''}<a class="btn btn-accent" href="/#all">Browse all PCs</a></section>`;
+const empty = (title, text, picks) => `<section class="panel sl-empty" style="--acc:#3df5a7"><div class="sl-empty-ic">${icon('star', 26)}</div><h2>${title}</h2><p class="muted">${text}</p>${picks.length ? `<p class="eyebrow">Best deals right now</p><div class="sl-picks">${picks.map(miniRow).join('')}</div>` : ''}<a class="btn btn-accent" href="/pcs/#all">Browse all PCs</a></section>`;
 const topPicks = () => all.filter(d => (d.sec || 'full') === 'full').sort((a, b) => scoreOf(b) - scoreOf(a) || a.p - b.p).slice(0, 4);
 
 // ---------- watch list ----------

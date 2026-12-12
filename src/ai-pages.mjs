@@ -35,11 +35,11 @@ export function aiModelsPage({ deals, summary, base }) {
     ['Can I run a 70B model on one of these PCs?', 'Not at full speed: a 4-bit 70B model needs about 43 GB, more than any single gaming graphics card. With 24–32 GB of graphics memory and 64 GB of system memory it runs, but slowly.'],
     ['NVIDIA or AMD for AI models?', `NVIDIA cards work with every common AI tool out of the box. AMD cards run chat models well in Ollama and LM Studio, but image tools need extra setup. ${nvidia16[0] ? `The cheapest NVIDIA PC with 16 GB or more is ${money(nvidia16[0].p)} (${nvidia16[0].g}).` : ''}`],
   ];
-  const sections = groups.map(g => `<section class="deals is-list game-deals"><h2 class="pane-h">${esc(g.title)} <small>(${g.list.length})</small></h2><p class="muted">${esc(g.sub)}</p><div class="grid">${g.list.slice(0, 12).map(card).join('') || '<p class="muted">No PCs in this group right now.</p>'}</div>${g.list.length > 12 ? `<a class="btn more" href="/?vram=${g.min}#all">See every PC with ${g.min} GB or more</a>` : ''}</section>`).join('');
+  const sections = groups.map(g => `<section class="deals is-list game-deals"><h2 class="pane-h">${esc(g.title)} <small>(${g.list.length})</small></h2><p class="muted">${esc(g.sub)}</p><div class="grid">${g.list.slice(0, 12).map(card).join('') || '<p class="muted">No PCs in this group right now.</p>'}</div>${g.list.length > 12 ? `<a class="btn more" href="/pcs/?vram=${g.min}#all">See every PC with ${g.min} GB or more</a>` : ''}</section>`).join('');
   const lead = g16[0]
     ? `${g12.length} PCs on eBay Australia have 12 GB or more of graphics memory, enough for mid-size AI chat models and FLUX. The cheapest with 16 GB is ${money(g16[0].p)}.`
     : `${g12.length} PCs on eBay Australia have 12 GB or more of graphics memory.`;
-  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> › PCs for running AI models</nav>
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/pcs/">All deals</a> › PCs for running AI models</nav>
 <section class="title-row"><div><p class="eyebrow live"><i></i>${g24.length} with 24 GB+ · ${g16.length} with 16 GB+ · ${g12.length} with 12 GB+</p><h1>Best PCs for running AI models in Australia</h1></div><p class="muted">${esc(lead)}</p></section>
 <section class="panel"><h2>What each amount of graphics memory runs</h2><p>Running AI models on your own PC, with tools like Ollama, LM Studio or ComfyUI, depends mostly on graphics memory. A model that fits runs fast; one that doesn’t either runs slowly from system memory or not at all.</p>${jobsTable()}</section>
 ${sections}

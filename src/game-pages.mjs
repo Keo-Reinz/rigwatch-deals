@@ -1,12 +1,12 @@
 import { GAME_REQS, gameCheck, pcFromDeal } from '../web/game-reqs.js';
 import { card, esc, money } from '../web/desk-render.js';
 import { shell } from './shell.mjs';
+import { catalogSection, panelShell } from './home-deck.mjs';
 
 export const gameSlug = name => name.toLowerCase()
   .replace(/[^a-z0-9]+/g, '-')
   .replace(/^-|-$/g, '');
 
-const abs = (base, url) => `${base.replace(/\/$/, '')}${url}`;
 const monthOf = iso => new Date(iso || Date.now()).toLocaleDateString('en-AU', { month: 'long', year: 'numeric', timeZone: 'Australia/Sydney' });
 const reqs = game => `<dl class="game-req-list"><div><dt>Minimum</dt><dd>${esc(game.min.gpuText)} graphics · ${esc(game.min.cpuText)} processor · ${game.min.ram} GB RAM</dd></div>${game.rec ? `<div><dt>Recommended</dt><dd>${esc(game.rec.gpuText)} graphics · ${esc(game.rec.cpuText)} processor · ${game.rec.ram} GB RAM</dd></div>` : ''}${game.note ? `<div><dt>Note</dt><dd>${esc(game.note)}</dd></div>` : ''}</dl>`;
 const jsonLd = obj => `<script type="application/ld+json">${JSON.stringify(obj).replaceAll('<', '\\u003c')}</script>`;
@@ -57,16 +57,16 @@ function picksHtml(recommended, minimum, game) {
   return `<section class="panel game-picks"><p class="eyebrow">Three picks</p>${pick(`Cheapest meeting ${levelName}`, recCheap)}${pick(`Best Rigwatch Score meeting ${levelName}`, recScore)}${pick('Cheapest meeting minimum', minCheap)}</section>`;
 }
 
-function cardSection(title, list, limit, moreUrl = '') {
-  const shown = limit ? list.slice(0, limit) : list;
-  return `<section class="deals is-list game-deals"><h2 class="pane-h">${title} <small>(${list.length})</small></h2><div class="grid">${shown.map(card).join('') || '<p class="muted">No PCs match this tier right now.</p>'}</div>${moreUrl ? `<a class="btn more" href="${moreUrl}">See all ${list.length} PCs that meet recommended</a>` : ''}</section>`;
+function minimumSection(list) {
+  const shown = [...list].sort(byPrice).slice(0, 12);
+  return `<section class="deals is-list game-deals"><h2 class="pane-h">Meets minimum only <small>(${list.length})</small></h2><div class="grid">${shown.map(card).join('') || '<p class="muted">No PCs match this tier right now.</p>'}</div></section>`;
 }
 
 function pageFor({ game, deals, summary, base, month, commonGpu, budget = 1500, all = false, under = 0 }) {
   const { recommended, minimum } = classify(game, deals);
   const slug = gameSlug(game.name), path = `/games/${slug}${all ? '/all' : under ? `/under-${under}` : ''}/`;
   const cap = under ? ` under ${money(under)}` : '';
-  const count = all ? recommended.length : recommended.length;
+  const count = recommended.length;
   const cheapest = [...recommended].sort(byPrice)[0];
   const title = all ? `Every PC that runs ${game.name}: all ${recommended.length} in Australia` : `Best PC for ${game.name}${cap} in Australia (${month})`;
   const description = all && cheapest ? `The full list of ${count} Australian eBay PCs that meet ${game.name} ${game.rec ? 'recommended specs' : 'requirements'}, sorted by Rigwatch Score, from ${money(cheapest.p)}.` : cheapest
@@ -77,10 +77,11 @@ function pageFor({ game, deals, summary, base, month, commonGpu, budget = 1500, 
     : `No current PCs on eBay Australia meet ${game.name}’s ${game.rec ? 'recommended specs' : 'listed requirements'}. Listings update every 45 minutes.`;
   const faq = faqFor(game, recommended, minimum, commonGpu, budget);
   const official = `<section class="panel game-official"><h2>Official requirements</h2><p>These specifications come from the publisher’s official page. We compare the listed graphics card, processor and memory against these requirements.</p>${reqs(game)}<a href="${esc(game.src)}" target="_blank" rel="noopener">View publisher requirements</a></section>`;
-  const breadcrumbs = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> › <a href="/games/">Games</a> › ${under || all ? `<a href="/games/${slug}/">${esc(game.name)}</a> › ${all ? 'All PCs' : `Under ${money(under)}`}` : esc(game.name)}</nav>`;
+  const breadcrumbs = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/pcs/">All deals</a> › <a href="/games/">Games</a> › ${under || all ? `<a href="/games/${slug}/">${esc(game.name)}</a> › ${all ? 'All PCs' : `Under ${money(under)}`}` : esc(game.name)}</nav>`;
   const recLabel = game.rec ? 'Meets recommended' : 'Meets listed requirements';
-  const body = `${breadcrumbs}<section class="title-row"><div><p class="eyebrow live"><i></i>${recommended.length} meet ${game.rec ? 'recommended' : 'listed requirements'} · ${minimum.length} meet minimum only</p><h1>${all ? `Every PC that runs ${esc(game.name)}` : `Best PC for ${esc(game.name)}${esc(cap)} in Australia`}</h1></div><p class="muted">${esc(lead)}</p></section>${picksHtml(recommended, minimum, game)}${official}${all || under ? cardSection(recLabel, recommended, 0) : cardSection(recLabel, [...recommended].sort(byScore), 24, recommended.length > 24 ? `${path.replace(/all\/$/, '')}all/` : '')}${all ? '' : cardSection('Meets minimum only', [...minimum].sort(byPrice), 12)}${all ? '' : faqHtml(faq)}${all ? '' : jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })}`;
-  return shell({ title, body, base, path, description, refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
+  const catalog = catalogSection({ full: recommended, summary, kicker: recLabel });
+  const body = `${breadcrumbs}<section class="title-row"><div><p class="eyebrow live"><i></i>${recommended.length} meet ${game.rec ? 'recommended' : 'listed requirements'} · ${minimum.length} meet minimum only</p><h1>${all ? `Every PC that runs ${esc(game.name)}` : `Best PC for ${esc(game.name)}${esc(cap)} in Australia`}</h1></div><p class="muted">${esc(lead)}</p></section>${picksHtml(recommended, minimum, game)}${official}${catalog}${all ? '' : minimumSection(minimum)}${all ? '' : faqHtml(faq)}${all ? '' : jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })}${panelShell()}`;
+  return shell({ title, body, base, path, description, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
 }
 
 export function buildGamePages({ deals, summary, base }) {
@@ -108,7 +109,7 @@ export function gamesHub({ deals, summary, base }) {
     const cheapest = [...recommended].sort(byPrice)[0];
     return `<a class="game-tile" href="/games/${gameSlug(game.name)}/"><b>${esc(game.name)}</b><span>${recommended.length} PCs meet ${game.rec ? 'recommended specs' : 'the listed requirements'}</span><strong>${cheapest ? `From ${money(cheapest.p)}` : 'No current matches'}</strong></a>`;
   }).join('');
-  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> › Games</nav><section class="title-row"><div><p class="eyebrow live"><i></i>${GAME_REQS.length} games · checked every 45 minutes</p><h1>Will it run? Gaming PCs by game</h1></div><p class="muted">${month} listings checked against each publisher’s official PC requirements.</p></section><div class="game-grid">${rows}</div>`;
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/pcs/">All deals</a> › Games</nav><section class="title-row"><div><p class="eyebrow live"><i></i>${GAME_REQS.length} games · checked every 45 minutes</p><h1>Will it run? Gaming PCs by game</h1></div><p class="muted">${month} listings checked against each publisher’s official PC requirements.</p></section><div class="game-grid">${rows}</div>`;
   return shell({ title: 'Will it run? Gaming PCs by game', body, base, path: '/games/', description: 'Find Australian gaming PCs that meet official game requirements. Updated every 45 minutes.', refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
 }
 

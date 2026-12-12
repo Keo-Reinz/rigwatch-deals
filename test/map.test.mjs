@@ -22,7 +22,7 @@ test('loosely typed towns still find their place', () => {
 });
 
 test('the home page has the Radar | Map switch and ships the map script', () => {
-  const html = fs.readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
+  const html = fs.readFileSync(new URL('../dist/pcs/index.html', import.meta.url), 'utf8');
   assert.match(html, /data-view="map"/);
   assert.match(html, /id="mapStage"/);
   assert.ok(fs.existsSync(new URL('../dist/au-map.js', import.meta.url)));

@@ -107,7 +107,7 @@ test('public data and build do not expose raw seller fields or unsupported few-r
 
 test('v6 home build includes compact deal data and server-rendered sections and cards', async () => {
   const browserData = JSON.parse(await fs.readFile('dist/deals.json', 'utf8'));
-  const html = await fs.readFile('dist/index.html', 'utf8');
+  const html = await fs.readFile('dist/pcs/index.html', 'utf8');
   assert.ok(browserData.length > 0);
   // Size grows with the number of listings, so cap each PC rather than the whole file.
   assert.ok(Buffer.byteLength(JSON.stringify(browserData)) / browserData.length < 4 * 1024);

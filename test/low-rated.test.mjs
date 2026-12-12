@@ -64,7 +64,7 @@ test('lower-rated cards are marked, and their pages carry a warning and stay out
 
 test('the built site only offers the switch when there are lower-rated listings, and keeps them out of the sitemap', () => {
   const dist = new URL('../dist/', import.meta.url);
-  const home = fs.readFileSync(new URL('index.html', dist), 'utf8');
+  const home = fs.readFileSync(new URL('pcs/index.html', dist), 'utf8'); // the PC catalog (the old home page)
   const sitemap = fs.readFileSync(new URL('sitemap.xml', dist), 'utf8');
   const file = new URL('desk-lowrated.json', dist);
   if (!fs.existsSync(file)) { assert.equal(home.includes('id="lrSwitch"'), false); return; }

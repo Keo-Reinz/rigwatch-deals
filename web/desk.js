@@ -10,6 +10,11 @@ const set = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catc
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const root = document.documentElement;
 const isHome = document.body.classList.contains('is-home');
+const catalog = $('#all[data-kind]');
+const hasCatalog = !!catalog;
+const laptop = catalog?.dataset.kind === 'laptop';
+const plural = laptop ? 'laptops' : 'PCs';
+const defaultSort = catalog?.dataset.sort || 'score';
 
 // Theme
 $('[data-theme-toggle]')?.addEventListener('click', () => { root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light'; set('rw-theme', root.dataset.theme); });
@@ -81,27 +86,44 @@ syncWatch();
 // Filters, sort, search
 const PAGE = 25;
 const params = new URLSearchParams(location.search);
-var state = { budget: params.get('budget') || 'any', gpus: (params.get('gpu') || '').split(',').filter(Boolean), toggles: new Set((params.get('only') || '').split(',').filter(Boolean)), sort: params.get('sort') === 'nearest' && !get('rw-loc', null) ? 'score' : params.get('sort') || (get('rw-loc', null) ? 'nearest' : 'score'), vram: +params.get('vram') || 0, sec: ['full', 'used', 'nogpu', 'vague'].includes(params.get('sec')) ? params.get('sec') : 'all', band: params.get('band') || 'any', view: 'cards', q: params.get('q') || '', limit: PAGE, only: null, onlySet: null };
-if (!['all', 'full', 'used'].includes(state.sec) && state.sort === 'score') state.sort = 'price'; // unscored tabs list cheapest first
-const query = $('#query'), query2 = $('#q2'); if (query) query.value = state.q; if (query2) query2.value = state.q; if ($('#price')) $('#price').value = state.budget; if ($('#sort')) $('#sort').value = state.sort; if ($('#vram')) $('#vram').value = String(state.vram);
-const cards = $$('#deal-grid [data-deal]');
-const secOf = c => c.dataset.sec || 'full';
+const paramOption = (key, selector, fallback) => {
+  const value = params.get(key);
+  return $$(selector).some(option => option.value === value) ? value : fallback;
+};
+const pageSort = () => get('rw-loc', null) ? 'nearest' : defaultSort;
+const tabButtons = $$('#secTabs [data-sec-tab]');
+const defaultSection = tabButtons.find(b => !b.hidden && b.dataset.secTab === params.get('sec'))?.dataset.secTab || 'all';
+const toggleButtons = $$('[data-toggle]', catalog || document);
+const enabledToggles = new Set(toggleButtons.map(b => b.dataset.toggle));
+const sortParam = paramOption('sort', '#sort option', pageSort());
+const budget = $('#price'), source = $('#src'), screen = $('#screen'), sort = $('#sort'), vram = $('#vram');
+const state = {
+  budget: paramOption('budget', '#price option', 'any'),
+  source: paramOption('src', '#src option', 'all'),
+  screen: paramOption('screen', '#screen option', 'any'),
+  gpus: (params.get('gpu') || '').split(',').filter(Boolean),
+  toggles: new Set((params.get('only') || '').split(',').filter(key => enabledToggles.has(key))),
+  sort: sortParam === 'nearest' && !get('rw-loc', null) ? defaultSort : sortParam,
+  vram: +paramOption('vram', '#vram option', '0'),
+  sec: defaultSection,
+  band: $$('#bandSeg [data-band]').some(b => b.dataset.band === params.get('band')) ? params.get('band') : 'any',
+  view: 'cards', q: params.get('q') || '', limit: PAGE, only: null, onlySet: null
+};
+if (['nogpu', 'vague'].includes(state.sec) && state.sort === 'score') state.sort = 'price';
+const query = $('#query'), query2 = $('#q2');
+if (query) query.value = state.q;
+if (query2) query2.value = state.q;
+const grid = hasCatalog ? $('#deal-grid', catalog) : null;
+const cards = grid ? $$('[data-deal]', grid) : [];
+const tableBody = $('[data-catalog-table] tbody');
+const rows = new Map(tableBody ? $$('[data-table-row]', tableBody).map(row => [row.dataset.id, row]) : []);
 // "All PCs" (the default tab) shows every section: scored PCs first, best first, then unscored ones.
-const inSec = (c, sec = state.sec) => sec === 'all' || secOf(c) === sec;
+const inSec = (c, sec = state.sec) => sec === 'all' || c.dataset.sec === sec;
 // Graphics picker: brand, then series, then model. Each step narrows the filter; models with no PCs stay listed.
 const gpuPick = $('#gpuPick'), readCatalog = v => { try { return JSON.parse(v || '[]'); } catch { return []; } };
-const catalogs = { full: readCatalog(gpuPick?.dataset.catalog), used: readCatalog(gpuPick?.dataset.catalogUsed) };
-catalogs.all = (() => { // full and used catalogs merged, counts added
-  const brands = new Map();
-  for (const b of [...catalogs.full, ...catalogs.used]) {
-    const nb = brands.get(b.brand) || { brand: b.brand, n: 0, series: [] }; nb.n += b.n || 0; brands.set(b.brand, nb);
-    for (const s of b.series || []) {
-      let ns = nb.series.find(x => x.name === s.name); if (!ns) nb.series.push(ns = { name: s.name, n: 0, models: [] }); ns.n += s.n || 0;
-      for (const [m, n] of s.models || []) { const nm = ns.models.find(x => x[0] === m); if (nm) nm[1] = (nm[1] || 0) + (n || 0); else ns.models.push([m, n || 0]); }
-    }
-  }
-  return [...brands.values()];
-})();
+const catalogs = { full: readCatalog(gpuPick?.dataset.catalog), used: readCatalog(gpuPick?.dataset.catalogUsed), all: readCatalog(gpuPick?.dataset.catalogAll) };
+const searchGpu = name => name.toLowerCase().replace(/ laptop gpu$/, '');
+const searchGpus = catalogs.all.flatMap(b => b.series.flatMap(s => s.models.map(([name]) => ({ key: searchGpu(name) }))));
 const scored = () => state.sec === 'all' || state.sec === 'full' || state.sec === 'used';
 // Lower-rated sellers: off on every visit; switching on asks first. Slider choices are remembered in this browser.
 const LR_PCT = [98, 97, 95, 90, 85, 80, 0], LR_COUNT = [20, 10, 5, 1, 0];
@@ -119,10 +141,14 @@ function lrUi() {
 }
 function loadLowRated() {
   return lr.loading ||= Promise.all([fetch('/lowrated-cards.html').then(r => r.ok ? r.text() : ''), fetch('/desk-lowrated.json').then(r => r.ok ? r.json() : []).catch(() => [])]).then(([html, list]) => {
-    const doc = new DOMParser().parseFromString(html, 'text/html'), grid = $('#deal-grid'), body = $('[data-catalog-table] tbody');
+    const doc = new DOMParser().parseFromString(html, 'text/html');
     const tpl = doc.querySelector('#lrCards');
     for (const c of tpl ? [...tpl.content.children] : []) { const node = document.importNode(c, true); grid.append(node); cards.push(node); }
-    for (const row of doc.querySelectorAll('#lrRows tr')) body?.append(document.importNode(row, true));
+    for (const row of doc.querySelectorAll('#lrRows tr')) {
+      const node = document.importNode(row, true);
+      tableBody.append(node);
+      rows.set(node.dataset.id, node);
+    }
     return loadDeals().then(() => { for (const d of list) { dealsById[d.id] = d; dealsBySlug[d.slug] = d; } });
   }).catch(() => { lr.loading = null; toast('Lower-rated listings could not load. Try again.'); });
 }
@@ -140,17 +166,17 @@ function lrSet(on) {
   $('#lrSwitch')?.setAttribute('aria-checked', String(on)); const panel = $('#lrPanel'); if (panel) panel.hidden = !on;
   if (on) loadLowRated().then(() => { apply(false); reveal(); refreshBoards(); }); else { apply(false); refreshBoards(); }
 }
-const catalogNow = () => catalogs[state.sec] || catalogs.full;
+const catalogNow = () => laptop ? catalogs.all : catalogs[state.sec] || catalogs.full;
 const gpuSel = { brand: '', series: '', model: '' };
 (function selFromParam() {
   const raw = params.get('gpu') || ''; if (!raw) return;
   const [a, b, c] = raw.split('|');
-  const catalog = [...catalogNow(), ...catalogs.full];
+  const catalog = catalogs.all;
   if (catalog.some(x => x.brand === a)) { Object.assign(gpuSel, { brand: a, series: b || '', model: c || '' }); return; }
   for (const br of catalog) for (const s of br.series) if (s.models.some(m => m[0] === a)) { Object.assign(gpuSel, { brand: br.brand, series: s.name, model: a }); return; }
 })();
 function gpuNames() {
-  const b = [...catalogNow(), ...catalogs.full].find(x => x.brand === gpuSel.brand); if (!b) return [];
+  const b = catalogs.all.find(x => x.brand === gpuSel.brand); if (!b) return [];
   if (gpuSel.model) return [gpuSel.model];
   return (gpuSel.series ? b.series.filter(s => s.name === gpuSel.series) : b.series).flatMap(s => s.models.map(m => m[0]));
 }
@@ -175,10 +201,11 @@ function renderPicker() {
 }
 function setGpu(next) { Object.assign(gpuSel, next); state.gpus = gpuNames(); state.limit = PAGE; renderPicker(); apply(); }
 state.gpus = gpuSel.brand ? gpuNames() : state.gpus;
+const defaultHeading = $('#allHeading')?.innerHTML;
 const SEC_TEXT = {
-  all: { head: n => `All <span id="allCount">${n}</span> PCs, <span class="dim">best first.</span>`, note: '' },
-  full: { head: n => `<span id="allCount">${n}</span> PCs with full specs, <span class="dim">best first.</span>`, note: '' },
-  used: { head: n => `<span id="allCount">${n}</span> used and refurbished PCs, <span class="dim">best first.</span>`, note: 'From the same reliable sellers. Each one is scored against other used and refurbished PCs, not against new ones, so a used PC’s score tells you how it compares with what else is on the second-hand market. Check the condition and warranty on eBay before you buy.' },
+  all: { head: () => defaultHeading, note: '' },
+  full: { head: n => `<span id="allCount">${n}</span> ${laptop ? 'new laptops' : 'PCs with full specs'}, <span class="dim">best first.</span>`, note: '' },
+  used: { head: n => `<span id="allCount">${n}</span> used and refurbished ${plural}, <span class="dim">best first.</span>`, note: laptop ? 'Check the battery health, condition and warranty on eBay before you buy.' : 'From the same reliable sellers. Each one is scored against other used and refurbished PCs, not against new ones, so a used PC’s score tells you how it compares with what else is on the second-hand market. Check the condition and warranty on eBay before you buy.' },
   nogpu: { head: n => `<span id="allCount">${n}</span> PCs <span class="dim">without a graphics card.</span>`, note: 'From the same reliable sellers. These have graphics built into the processor, or come without a graphics card, so they aren’t scored or compared with the gaming PCs. Cheapest first.' },
   vague: { head: n => `<span id="allCount">${n}</span> PCs <span class="dim">with vague specs.</span>`, note: 'From the same reliable sellers, but the listing doesn’t name the graphics card or processor model, so we can’t score them. Ask the seller for the exact parts before you buy. Cheapest first.' }
 };
@@ -191,9 +218,9 @@ window.rwNearbyState = nearby;
 const kmBetween = (a, b) => { const rad = n => n * Math.PI / 180, dlat = rad(b[0] - a[0]), dlon = rad(b[1] - a[1]), h = Math.sin(dlat / 2) ** 2 + Math.cos(rad(a[0])) * Math.cos(rad(b[0])) * Math.sin(dlon / 2) ** 2; return 6371.0088 * 2 * Math.atan2(Math.sqrt(h), Math.sqrt(1 - h)); };
 function setLocation(loc) { nearby.location = loc; if (loc) set('rw-loc', loc); else { try { localStorage.removeItem('rw-loc'); } catch {} } $('#forgetLocation').hidden = !loc; if (loc) $('#nearInput').value = loc.label || ''; if ($('#sort')) { const option = $('#sort').querySelector('[value="nearest"]'); if (option) option.hidden = !loc; if (loc && state.sort === 'score') state.sort = 'nearest'; if (!loc && state.sort === 'nearest') state.sort = 'score'; $('#sort').value = state.sort; } window.dispatchEvent(new CustomEvent('rw-location-change', { detail: nearby })); apply(); }
 async function preparePlaces() { try { await loadPlaces(); } catch { $('#nearStatus').textContent = 'Postcode lookup is unavailable right now.'; } }
-function choosePlace(value) { const v = String(value || '').trim().toLowerCase(); if (!v || !places) return false; let row = places.find(r => String(r[0]) === v); row ||= places.find(r => `${r[1]} ${r[2]} ${r[0]}`.toLowerCase() === v); row ||= places.find(r => `${r[1]} ${r[2]}`.toLowerCase() === v); row ||= places.find(r => String(r[1]).trim().toLowerCase() === v); if (!row) return false; setLocation({ lat: +row[3], lon: +row[4], label: `${row[1]} ${row[2]} ${row[0]}` }); $('#nearStatus').textContent = `Showing PCs near ${row[1]}, ${row[2]}.`; return true; }
+function choosePlace(value) { const v = String(value || '').trim().toLowerCase(); if (!v || !places) return false; let row = places.find(r => String(r[0]) === v); row ||= places.find(r => `${r[1]} ${r[2]} ${r[0]}`.toLowerCase() === v); row ||= places.find(r => `${r[1]} ${r[2]}`.toLowerCase() === v); row ||= places.find(r => String(r[1]).trim().toLowerCase() === v); if (!row) return false; setLocation({ lat: +row[3], lon: +row[4], label: `${row[1]} ${row[2]} ${row[0]}` }); $('#nearStatus').textContent = `Showing ${plural} near ${row[1]}, ${row[2]}.`; return true; }
 $('#nearControl')?.addEventListener('toggle', e => { if (e.target.open) preparePlaces(); });
-$('#nearInput')?.addEventListener('input', async e => { const q=e.target.value.trim().toLowerCase(); if(q.length<2) return; await preparePlaces(); const rows=places.filter(r=>String(r[0]).startsWith(q)||String(r[1]).toLowerCase().includes(q)).slice(0,40); $('#placeOptions').innerHTML=rows.map(r=>`<option value="${esc(`${r[1]} ${r[2]} ${r[0]}`)}"></option>`).join(''); });
+$('#nearInput')?.addEventListener('input', async e => { const q=e.target.value.trim().toLowerCase(); if(q.length<2) return; await preparePlaces(); if (!places) return; const rows=places.filter(r=>String(r[0]).startsWith(q)||String(r[1]).toLowerCase().includes(q)).slice(0,40); $('#placeOptions').innerHTML=rows.map(r=>`<option value="${esc(`${r[1]} ${r[2]} ${r[0]}`)}"></option>`).join(''); });
 $('#nearInput')?.addEventListener('change', async e => { await preparePlaces(); if (!choosePlace(e.target.value)) $('#nearStatus').textContent = 'Choose a postcode or suburb from the suggestions.'; });
 $('#radius')?.addEventListener('change', e => { nearby.radius = +e.target.value; state.sort = nearby.location ? 'nearest' : state.sort; apply(); window.dispatchEvent(new CustomEvent('rw-radius-change', { detail: nearby })); });
 // The radar panel's own "See PCs near you" row drives the same controls as the toolbar's Near panel.
@@ -206,25 +233,42 @@ window.addEventListener('rw-location-change', () => { const r = $('#radarNearInp
 $('#forgetLocation')?.addEventListener('click', () => { setLocation(null); $('#nearInput').value = ''; $('#nearStatus').textContent = 'Your location was forgotten.'; });
 $('#useLocation')?.addEventListener('click', () => { if (!navigator.geolocation) { $('#nearStatus').textContent = 'Location sharing is unavailable in this browser.'; return; } $('#nearStatus').textContent = 'Waiting for your location...'; navigator.geolocation.getCurrentPosition(async pos => { const loc = { lat: pos.coords.latitude, lon: pos.coords.longitude, label: 'Your location' }; await preparePlaces(); const nearest = places?.reduce((best, r) => { const d = kmBetween([loc.lat,loc.lon],[+r[3],+r[4]]); return !best || d < best.d ? {r,d} : best; }, null); if (nearest && nearest.d < 30) loc.label = `${nearest.r[1]} ${nearest.r[2]} ${nearest.r[0]}`; setLocation(loc); $('#nearStatus').textContent = 'Your location stays in this browser.'; }, () => { $('#nearStatus').textContent = 'Could not get your location. Enter a postcode or suburb instead.'; }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 }); });
 if (nearby.location && $('#nearControl')) { $('#nearControl').open = false; $('#nearInput').value = nearby.location.label || 'Saved location'; $('#radius').value = String(nearby.radius); $('#forgetLocation').hidden = false; const nearestOption = $('#sort')?.querySelector('[value="nearest"]'); if (nearestOption) nearestOption.hidden = false; preparePlaces(); }
-if ($('#radius')) $('#radius').value = String(nearby.radius); // only the home page has the Near controls
+if ($('#radius')) $('#radius').value = String(nearby.radius);
 const STATES = ['NSW','VIC','QLD','WA','SA','TAS','ACT','NT'];
-const BANDS = { any: [0, Infinity], lt2: [0, 2000], b23: [2000, 3000], b34: [3000, 4000], gt4: [4000, Infinity] };
+const BANDS = { any: [0, Infinity], lt1: [0, 1000], lt15: [0, 1500], lt2: [0, 2000], b23: [2000, 3000], b34: [3000, 4000], gt4: [4000, Infinity], lt25: [0, 2500], gt25: [2500, Infinity] };
+const screenMatches = {
+  any: () => true,
+  '14': inches => inches > 0 && inches <= 14,
+  '15-16': inches => inches >= 15 && inches < 17,
+  '17': inches => inches >= 17
+};
 let currentPass = () => true; // the latest filter test, for buttons outside apply()
 function apply(push = true) {
-  if (!isHome) return;
-  const parsed = parseCommand(state.q || ''), f = parsed.filters || {}, [lo, hi] = BANDS[state.budget] || BANDS.any;
+  if (!hasCatalog) return;
+  const parsed = parseCommand(state.q, { gpus: searchGpus }), f = parsed.filters, [lo, hi] = BANDS[state.budget];
+  const fitsScreen = screenMatches[state.screen];
+  const allowed = cards.filter(c => !c.dataset.lr || lrPass(c));
+  if (lr.touched && state.sec !== 'all' && !allowed.some(c => inSec(c))) {
+    state.sec = 'all';
+    state.sort = pageSort();
+    push = true;
+  }
   const t = state.toggles, words = (f.q || (parsed.tokens?.length ? '' : state.q) || '').toLowerCase().split(/\s+/).filter(Boolean);
-  const pass = (c, ignoreGpu = false) => {
-    const p = +c.dataset.price, ram = +c.dataset.ram, text = c.textContent.toLowerCase();
-    const distance = nearby.location && Number.isFinite(+c.dataset.lat) && Number.isFinite(+c.dataset.lon) ? kmBetween([nearby.location.lat, nearby.location.lon], [+c.dataset.lat, +c.dataset.lon]) : null;
+  for (const c of cards) {
+    const distance = nearby.location && c.dataset.lat && c.dataset.lon ? kmBetween([nearby.location.lat, nearby.location.lon], [+c.dataset.lat, +c.dataset.lon]) : null;
     c.dataset.distance = distance == null ? '' : String(distance);
     const distanceLabel = c.querySelector('.near-distance');
     if (distanceLabel) { distanceLabel.hidden = !nearby.location; distanceLabel.textContent = !nearby.location ? '' : distance == null ? (c.dataset.st || '') : `${c.dataset.llq === 'area' ? 'About ' : ''}${Math.round(distance)} km away${c.dataset.loc ? ' · ' + c.dataset.loc : ''}`; }
+  }
+  const pass = (c, ignoreGpu = false) => {
+    const p = +c.dataset.price, ram = +c.dataset.ram, inches = +c.dataset.screen || 0;
     if (!inSec(c)) return false;
     if (c.dataset.lr && !lrPass(c)) return false;
     if (nearby.state !== 'all' && c.dataset.st !== nearby.state) return false;
-    if (nearby.location && (distance == null || (nearby.radius < 4000 && distance > nearby.radius))) return false;
+    if (nearby.location && nearby.radius < 4000 && (!c.dataset.distance || +c.dataset.distance > nearby.radius)) return false;
     if (p < lo || p >= hi) return false;
+    if (state.source !== 'all' && c.dataset.src !== state.source) return false;
+    if (!fitsScreen(inches)) return false;
     if (scored() && state.band !== 'any' && c.dataset.band !== state.band) return false;
     if (!ignoreGpu && scored() && state.gpus.length && !state.gpus.includes(c.dataset.gpu)) return false;
     if (scored() && state.vram && +c.dataset.vram < state.vram) return false;
@@ -234,64 +278,123 @@ function apply(push = true) {
     if (t.has('drops') && c.dataset.drops !== 'true') return false;
     if (state.onlySet && !state.onlySet.has(c.dataset.id)) return false;
     if (f.priceMax && p > f.priceMax) return false; if (f.priceMin && p < f.priceMin) return false; if (f.minRam && ram < f.minRam) return false;
-    if (f.gpus?.length && !f.gpus.some(g => c.dataset.gpu.toLowerCase() === g.toLowerCase())) return false;
-    if (words.length && !words.every(w => text.includes(w))) return false;
+    if (f.gpus?.length && !f.gpus.includes(searchGpu(c.dataset.gpu))) return false;
+    if (words.length) {
+      const text = c.textContent.toLowerCase();
+      if (!words.every(word => text.includes(word))) return false;
+    }
     return true;
   };
   currentPass = pass;
   if (gpuPick && scored()) { liveCounts = new Map(); for (const c of cards) if (pass(c, true)) liveCounts.set(c.dataset.gpu, (liveCounts.get(c.dataset.gpu) || 0) + 1); renderPicker(); }
-  for (const c of cards) if (nearby.location && Number.isFinite(+c.dataset.lat) && Number.isFinite(+c.dataset.lon)) c.dataset.distance = String(kmBetween([nearby.location.lat, nearby.location.lon], [+c.dataset.lat, +c.dataset.lon])); else c.dataset.distance = '';
-  const sorted = [...cards].sort((a, b) => state.sort === 'nearest' ? (a.dataset.distance ? +a.dataset.distance : Infinity) - (b.dataset.distance ? +b.dataset.distance : Infinity) : state.sort === 'price' ? a.dataset.price - b.dataset.price : state.sort === 'perf' ? b.dataset.perf - a.dataset.perf || a.dataset.price - b.dataset.price : state.sort === 'under' ? (b.dataset.under === '' ? -1e9 : +b.dataset.under) - (a.dataset.under === '' ? -1e9 : +a.dataset.under) || a.dataset.price - b.dataset.price : state.sort === 'vsdiy' ? (a.dataset.vsdiy === '' ? Infinity : +a.dataset.vsdiy) - (b.dataset.vsdiy === '' ? Infinity : +b.dataset.vsdiy) : state.sort === 'newest' ? new Date(b.dataset.created) - new Date(a.dataset.created) : b.dataset.score - a.dataset.score || a.dataset.price - b.dataset.price);
-  const grid = $('#deal-grid'); let shown = 0, matched = 0;
-  const matchedIds = new Set();
-  for (const c of sorted) { grid.append(c); const ok = pass(c); c.dataset.matches = String(ok); if (ok) { matched++; matchedIds.add(c.dataset.id); } const vis = ok && shown < state.limit; if (vis) shown++; c.hidden = !vis; }
-  const tableBody=$('[data-catalog-table] tbody');
-  for(const c of sorted){const row=$(`[data-table-row][data-id="${CSS.escape(c.dataset.id)}"]`);if(row){tableBody?.append(row);row.hidden=!matchedIds.has(c.dataset.id);}}
+  const sorted = [...cards].sort((a, b) => state.sort === 'nearest' ? (a.dataset.distance ? +a.dataset.distance : Infinity) - (b.dataset.distance ? +b.dataset.distance : Infinity) : state.sort === 'price' ? a.dataset.price - b.dataset.price : state.sort === 'perf' ? b.dataset.perf - a.dataset.perf || a.dataset.price - b.dataset.price : state.sort === 'under' ? (b.dataset.under === '' ? -1e9 : +b.dataset.under) - (a.dataset.under === '' ? -1e9 : +a.dataset.under) || a.dataset.price - b.dataset.price : state.sort === 'vsdiy' ? (a.dataset.vsdiy === '' ? Infinity : +a.dataset.vsdiy) - (b.dataset.vsdiy === '' ? Infinity : +b.dataset.vsdiy) : state.sort === 'newest' ? (Date.parse(b.dataset.created) || 0) - (Date.parse(a.dataset.created) || 0) : b.dataset.score - a.dataset.score || Number(a.classList.contains('is-extra')) - Number(b.classList.contains('is-extra')) || a.dataset.price - b.dataset.price);
+  let matched = 0;
+  let cardPosition = grid.firstElementChild, rowPosition = tableBody.firstElementChild;
+  for (const c of sorted) {
+    if (c !== cardPosition) grid.insertBefore(c, cardPosition);
+    cardPosition = c.nextElementSibling;
+    const ok = pass(c);
+    c.dataset.matches = String(ok);
+    if (ok) matched++;
+    c.hidden = !ok || matched > state.limit;
+    const row = rows.get(c.dataset.id);
+    if (row) {
+      if (row !== rowPosition) tableBody.insertBefore(row, rowPosition);
+      rowPosition = row.nextElementSibling;
+      row.hidden = c.hidden;
+    }
+  }
   const table = $('[data-catalog-table]'); if (table) table.hidden = state.view !== 'table'; grid.hidden = state.view === 'table';
-  $('[data-shown]').textContent = Math.min(state.limit, matched); $('[data-empty]').hidden = matched > 0 || (nearby.location && nearby.radius < 4000 && matched === 0); $('[data-more]').hidden = matched <= state.limit; $('.more-row').hidden = matched <= state.limit;
-  const missingCoords = cards.filter(c => !c.dataset.lat || !c.dataset.lon).length;
-  const unknownNote = $('#unknownLocationNote'); if (unknownNote) { unknownNote.hidden = !nearby.location || nearby.radius >= 4000 || !missingCoords; unknownNote.textContent = `${missingCoords} PCs with no clear location aren't shown in radius searches.`; }
-  const emptyNear = $('#nearEmpty'); if (emptyNear) { emptyNear.hidden = matched > 0 || !nearby.location || nearby.radius >= 4000; if (!emptyNear.hidden) { const savedRadius = nearby.radius, savedState = nearby.state; nearby.radius = 4000; nearby.state = 'all'; const candidates = cards.filter(c => c.dataset.distance && pass(c)); nearby.radius = savedRadius; nearby.state = savedState; const nearest = [...candidates].sort((a,b) => +a.dataset.distance - +b.dataset.distance)[0]; const next = RADII.find(r => r > nearby.radius && r < 4000); emptyNear.innerHTML = `No PCs within ${nearby.radius.toLocaleString('en-AU')} km match.${nearest ? ` Nearest match: ${Math.round(+nearest.dataset.distance)} km away in ${esc(nearest.dataset.loc || nearest.dataset.st)}.` : ''} ${next ? `<button type="button" data-widen="${next}">Widen to ${next.toLocaleString('en-AU')} km</button>` : ''}<button type="button" data-australia>All of Australia</button><button type="button" data-nearest-state>Try the nearest state</button>`; } }
-  const secCards = cards.filter(c => inSec(c) && (!c.dataset.lr || lrPass(c)));
-  if (lr.touched) $$('[data-sec-tab]').forEach(b => { const n = b.querySelector('small'); if (n) n.textContent = cards.filter(c => inSec(c, b.dataset.secTab) && (!c.dataset.lr || lrPass(c))).length; });
+  $('[data-shown]').textContent = Math.min(state.limit, matched); $('[data-empty]').hidden = matched > 0 || (nearby.location && nearby.radius < 4000); $('#moreRow').hidden = matched <= state.limit;
+  const missingCoords = cards.filter(c => inSec(c) && (!c.dataset.lr || lrPass(c)) && (!c.dataset.lat || !c.dataset.lon)).length;
+  const unknownNote = $('#unknownLocationNote'); if (unknownNote) { unknownNote.hidden = !nearby.location || nearby.radius >= 4000 || !missingCoords; unknownNote.textContent = `${missingCoords} ${plural} with no clear location aren't shown in radius searches.`; }
+  const emptyNear = $('#nearEmpty'); if (emptyNear) { emptyNear.hidden = matched > 0 || !nearby.location || nearby.radius >= 4000; if (!emptyNear.hidden) { const savedRadius = nearby.radius, savedState = nearby.state; nearby.radius = 4000; nearby.state = 'all'; const candidates = cards.filter(c => c.dataset.distance && pass(c)); nearby.radius = savedRadius; nearby.state = savedState; const nearest = [...candidates].sort((a,b) => +a.dataset.distance - +b.dataset.distance)[0]; const next = RADII.find(r => r > nearby.radius && r < 4000); emptyNear.innerHTML = `No ${plural} within ${nearby.radius.toLocaleString('en-AU')} km match.${nearest ? ` Nearest match: ${Math.round(+nearest.dataset.distance)} km away in ${esc(nearest.dataset.loc || nearest.dataset.st)}.` : ''} ${next ? `<button type="button" data-widen="${next}">Widen to ${next.toLocaleString('en-AU')} km</button>` : ''}<button type="button" data-australia>All of Australia</button><button type="button" data-nearest-state>Try the nearest state</button>`; } }
+  const secCards = allowed.filter(c => inSec(c));
+  if (lr.touched) {
+    for (const b of tabButtons) {
+      const count = allowed.filter(c => inSec(c, b.dataset.secTab)).length;
+      b.querySelector('small').textContent = count;
+      b.hidden = !count;
+    }
+    $('#secTabs').hidden = tabButtons.filter(b => !b.hidden).length < 3;
+  }
   lrUi();
-  const stateCounts = Object.fromEntries(['NSW','VIC','QLD','WA','SA','TAS','ACT','NT'].map(st => [st, secCards.filter(c => c.dataset.st === st).length]));
+  const stateCounts = Object.fromEntries(STATES.map(st => [st, secCards.filter(c => c.dataset.st === st).length]));
   const chipKey = `${state.sec}|${lr.on}|${lr.pct}|${lr.count}`, chips = $('#stateChips'); if (chips && chips.dataset.key !== chipKey) chips.dataset.key = chipKey, chips.innerHTML = `<button type="button" data-state="all">All states <small>${secCards.length}</small></button>${Object.entries(stateCounts).map(([st,n]) => `<button type="button" data-state="${st}">${st} <small>${n}</small></button>`).join('')}`;
   $$('[data-state]').forEach(b => { b.classList.toggle('on', b.dataset.state === nearby.state); b.setAttribute('aria-pressed', String(b.dataset.state === nearby.state)); });
   const moreLabel = $('.more-row small'); if (moreLabel) moreLabel.textContent = `${Math.min(state.limit, matched)} of ${matched} shown`;
   const moreBar = $('.more-bar i'); if (moreBar) moreBar.style.width = `${matched ? Math.min(state.limit, matched) / matched * 100 : 0}%`;
-  $$('[data-budget]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.budget === state.budget)));
-  $$('[data-toggle]').forEach(b => b.setAttribute('aria-pressed', String(t.has(b.dataset.toggle))));
-  $$('[data-sort]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.sort === state.sort)));
-  $$('[data-gpu-filter]').forEach(i => { i.checked = state.gpus.includes(i.value); });
-  // Section tabs: full specs (scored), no graphics card, vague specs. Score, graphics and memory filters only apply to full specs.
-  $$('[data-sec-tab]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.secTab === state.sec)));
-  const heading = $('#allHeading'); if (heading) heading.innerHTML = SEC_TEXT[state.sec].head(secCards.length);
+  for (const [select, value] of [[budget, state.budget], [source, state.source], [screen, state.screen], [sort, state.sort], [vram, state.vram]]) {
+    if (select) select.value = String(value);
+  }
+  for (const b of toggleButtons) b.setAttribute('aria-pressed', String(t.has(b.dataset.toggle)));
+  for (const b of tabButtons) b.setAttribute('aria-pressed', String(b.dataset.secTab === state.sec));
+  const heading = $('#allHeading');
+  heading.innerHTML = SEC_TEXT[state.sec].head(secCards.length);
+  const count = $('#allCount', heading);
+  if (count) count.textContent = secCards.length;
   const note = $('#secNote'); if (note) { note.textContent = SEC_TEXT[state.sec].note; note.hidden = !note.textContent; }
   const total = $('[data-total]'); if (total) total.textContent = matched;
   for (const el of [$('#bandSeg'), gpuPick, $('#vram')]) if (el) el.hidden = !scored();
   if (scored()) { const counts = { any: secCards.length, Excellent: 0, Good: 0, Fair: 0, Skip: 0 }; for (const c of secCards) counts[c.dataset.band] = (counts[c.dataset.band] || 0) + 1; $$('[data-band-count]').forEach(n => { n.textContent = counts[n.dataset.bandCount] ?? 0; }); }
-  const hint = $('[data-empty-hint]'); if (hint) { let text = ''; if (!matched && scored() && gpuSel.model) { const s = catalogNow().find(x => x.brand === gpuSel.brand)?.series.find(x => x.name === gpuSel.series); const live = s?.models.filter(m => m[1] > 0).map(m => m[0]) || []; text = `No ${gpuSel.model} PCs are listed right now.${live.length ? ` In the same series: ${live.join(', ')}.` : ''}`; } hint.textContent = text; }
-  $$('.r-dot').forEach(d => d.classList.toggle('is-dim', state.gpus.length > 0 && !state.gpus.includes(d.dataset.gpu)));
+  const hint = $('[data-empty-hint]'); if (hint) { let text = ''; if (!matched && scored() && gpuSel.model) { const s = catalogNow().find(x => x.brand === gpuSel.brand)?.series.find(x => x.name === gpuSel.series); const live = s?.models.filter(m => m[1] > 0).map(m => m[0]) || []; text = `No ${gpuSel.model} ${plural} are listed right now.${live.length ? ` In the same series: ${live.join(', ')}.` : ''}`; } hint.textContent = text; }
+  if (isHome) $$('.r-dot').forEach(d => d.classList.toggle('is-dim', state.gpus.length > 0 && !state.gpus.includes(d.dataset.gpu)));
   $$('#bandSeg [data-band]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.band === state.band)));
-  if (push) { const u = new URL(location.href); for (const [k, v] of [['q', state.q], ['budget', state.budget === 'any' ? '' : state.budget], ['gpu', gpuSel.brand ? [gpuSel.brand, gpuSel.series, gpuSel.model].join('|').replace(/\|+$/, '') : ''], ['sec', state.sec === 'all' ? '' : state.sec], ['only', [...t].join(',')], ['band', state.band === 'any' ? '' : state.band], ['sort', state.sort === 'score' || state.sort === 'nearest' ? '' : state.sort], ['vram', state.vram ? String(state.vram) : ''], ['radius', nearby.radius === 50 ? '' : String(nearby.radius)], ['state', nearby.state === 'all' ? '' : nearby.state]]) v ? u.searchParams.set(k, v) : u.searchParams.delete(k); u.searchParams.delete('location'); u.searchParams.delete('postcode'); history.replaceState(history.state, '', u); }
+  if (push) {
+    const u = new URL(location.href);
+    const values = {
+      q: state.q,
+      budget: state.budget === 'any' ? '' : state.budget,
+      src: state.source === 'all' ? '' : state.source,
+      screen: state.screen === 'any' ? '' : state.screen,
+      gpu: gpuSel.brand ? [gpuSel.brand, gpuSel.series, gpuSel.model].filter(Boolean).join('|') : state.gpus.join(','),
+      sec: state.sec === 'all' ? '' : state.sec,
+      only: [...t].join(','),
+      band: state.band === 'any' ? '' : state.band,
+      sort: state.sort === pageSort() ? '' : state.sort,
+      vram: state.vram,
+      radius: nearby.radius === 50 ? '' : nearby.radius,
+      state: nearby.state === 'all' ? '' : nearby.state
+    };
+    for (const [key, value] of Object.entries(values)) {
+      if (value) u.searchParams.set(key, value);
+      else u.searchParams.delete(key);
+    }
+    u.searchParams.delete('location');
+    u.searchParams.delete('postcode');
+    history.replaceState(history.state, '', u);
+  }
   reveal();
 }
-if (isHome) {
-  $$('[data-budget]').forEach(b => b.addEventListener('click', () => { state.budget = b.dataset.budget; state.limit = PAGE; apply(); }));
-  $$('[data-toggle]').forEach(b => b.addEventListener('click', () => { const k = b.dataset.toggle; state.toggles.has(k) ? state.toggles.delete(k) : state.toggles.add(k); state.limit = PAGE; apply(); }));
-  $$('[data-sort]').forEach(b => b.addEventListener('click', () => { state.sort = b.dataset.sort; apply(); }));
+if (hasCatalog) {
+  toggleButtons.forEach(b => b.addEventListener('click', () => { const k = b.dataset.toggle; state.toggles.has(k) ? state.toggles.delete(k) : state.toggles.add(k); state.limit = PAGE; apply(); }));
   $('#stateChips')?.addEventListener('click', e => { const b = e.target.closest('[data-state]'); if (!b) return; nearby.state = b.dataset.state; state.limit = PAGE; apply(); });
   $('#nearEmpty')?.addEventListener('click', e => { const widen = e.target.closest('[data-widen]'); if (widen) { nearby.radius = +widen.dataset.widen; $('#radius').value = String(nearby.radius); window.dispatchEvent(new CustomEvent('rw-radius-change', { detail: nearby })); apply(); } if (e.target.closest('[data-australia]')) { nearby.radius = 4000; $('#radius').value = '4000'; window.dispatchEvent(new CustomEvent('rw-radius-change', { detail: nearby })); apply(); } if (e.target.closest('[data-nearest-state]')) { const oldRadius=nearby.radius,oldState=nearby.state;nearby.radius=4000;nearby.state='all';const candidates=cards.filter(c=>c.dataset.distance&&currentPass(c));nearby.radius=oldRadius;nearby.state=oldState;const nearest=[...candidates].sort((a,b)=>+a.dataset.distance-+b.dataset.distance)[0];if(nearest){nearby.state=nearest.dataset.st;nearby.radius=4000;$('#radius').value='4000';apply();} } });
   $$('#bandSeg [data-band]').forEach(b => b.addEventListener('click', () => { state.band = b.dataset.band; state.limit = PAGE; apply(); }));
-  $$('[data-view]').forEach(b => b.addEventListener('click', () => { state.view = b.dataset.view; $$('[data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); apply(false); }));
-  $$('[data-gpu-filter]').forEach(i => i.addEventListener('change', () => { state.gpus = $$('[data-gpu-filter]:checked').map(x => x.value); state.limit = PAGE; apply(); }));
-  const reset = () => { Object.assign(gpuSel, { brand: '', series: '', model: '' }); renderPicker(); Object.assign(state, { budget: 'any', gpus: [], toggles: new Set(), band: 'any', q: '', sort: scored() ? 'score' : 'price', vram: 0, limit: PAGE, only: null, onlySet: null }); if ($('#vram')) $('#vram').value = '0'; if (query) query.value = ''; if (query2) query2.value = ''; if ($('#price')) $('#price').value = 'any'; if ($('#sort')) $('#sort').value = state.sort; $$('[data-since-filter]').forEach(x => x.classList.remove('is-on')); apply(); };
-  $('#filter-reset')?.addEventListener('click', reset); $('[data-reset-inline]')?.addEventListener('click', reset);
+  const views = $$('#viewSeg [data-view]');
+  for (const b of views) b.addEventListener('click', () => {
+    state.view = b.dataset.view;
+    for (const view of views) {
+      view.classList.toggle('on', view === b);
+      view.setAttribute('aria-pressed', String(view === b));
+    }
+    apply(false);
+  });
+  const reset = () => {
+    Object.assign(gpuSel, { brand: '', series: '', model: '' });
+    Object.assign(state, { budget: 'any', source: 'all', screen: 'any', gpus: [], toggles: new Set(),
+      band: 'any', q: '', sort: scored() ? pageSort() : 'price', vram: 0, limit: PAGE, only: null, onlySet: null });
+    nearby.state = 'all';
+    if (query) query.value = '';
+    if (query2) query2.value = '';
+    $$('[data-since-filter]').forEach(x => x.classList.remove('is-on'));
+    apply();
+  };
+  $('[data-reset-inline]').addEventListener('click', reset);
   $('[data-more]')?.addEventListener('click', () => { state.limit += PAGE; apply(false); });
-  $('#price')?.addEventListener('change', e => { state.budget = e.target.value; state.limit = PAGE; apply(); });
-  $('#vram')?.addEventListener('change', e => { state.vram = +e.target.value || 0; state.limit = PAGE; apply(); });
-  $('#sort')?.addEventListener('change', e => { state.sort = e.target.value; state.limit = PAGE; apply(); });
+  for (const [select, key] of [[budget, 'budget'], [source, 'source'], [screen, 'screen'], [sort, 'sort'], [vram, 'vram']]) {
+    select?.addEventListener('change', () => { state[key] = key === 'vram' ? +select.value : select.value; state.limit = PAGE; apply(); });
+  }
   $('#gpuBrand')?.addEventListener('change', e => setGpu({ brand: e.target.value, series: '', model: '' }));
   $('#gpuSeries')?.addEventListener('change', e => setGpu({ series: e.target.value, model: '' }));
   $('#gpuModel')?.addEventListener('change', e => setGpu({ model: e.target.value }));
@@ -302,11 +405,21 @@ if (isHome) {
   lrDialog?.addEventListener('click', e => { if (e.target.closest('[data-lr-cancel]')) lrDialog.close(); else if (e.target.closest('[data-lr-confirm]')) { lrDialog.close(); lrSet(true); } });
   const lrSlide = () => { lr.pct = LR_PCT[+$('#lrPct').value] ?? 90; lr.count = LR_COUNT[+$('#lrCount').value] ?? 5; set('rw-lowrated', { pct: lr.pct, count: lr.count }); state.limit = PAGE; apply(false); if (lr.on) refreshBoards(); };
   $('#lrPct')?.addEventListener('input', lrSlide); $('#lrCount')?.addEventListener('input', lrSlide);
-  $('#secTabs')?.addEventListener('click', e => { const b = e.target.closest('[data-sec-tab]'); if (!b || b.dataset.secTab === state.sec) return; state.sec = b.dataset.secTab; state.limit = PAGE; if (state.sort !== 'nearest') state.sort = scored() ? 'score' : 'price'; if ($('#sort')) $('#sort').value = state.sort; nearby.state = 'all'; state.gpus = gpuSel.brand ? gpuNames() : []; renderPicker(); apply(); });
+  $('#secTabs')?.addEventListener('click', e => {
+    const b = e.target.closest('[data-sec-tab]');
+    if (!b || b.dataset.secTab === state.sec) return;
+    state.sec = b.dataset.secTab;
+    state.limit = PAGE;
+    if (state.sort !== 'nearest') state.sort = scored() ? defaultSort : 'price';
+    nearby.state = 'all';
+    apply();
+  });
   query?.addEventListener('input', () => { state.q = query.value; if (query2) query2.value = query.value; state.limit = PAGE; apply(); });
   query2?.addEventListener('input', () => { state.q = query2.value; if (query) query.value = query2.value; state.limit = PAGE; apply(); });
-  $('#search')?.addEventListener('submit', e => { e.preventDefault(); const all = $('#all'); if (all) all.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' }); else location.href = `/?q=${encodeURIComponent(query?.value || '')}#all`; });
-  const fo = $('[data-filters-open]'); fo?.addEventListener('click', () => { const open = !$('#filters').classList.contains('is-open'); $('#filters').classList.toggle('is-open', open); fo.setAttribute('aria-expanded', String(open)); });
+  $('#search')?.addEventListener('submit', e => {
+    e.preventDefault();
+    catalog.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
+  });
   apply(false);
 }
 
@@ -410,26 +523,3 @@ document.addEventListener('keydown', e => {
 });
 function fromHash() { const m = location.hash.match(/^#deal=([A-Za-z0-9-]+)(?:&tab=(\w+))?/); if (m) openPanel(m[1], m[2], true); else closePanel(); }
 window.addEventListener('hashchange', fromHash); if (location.hash.startsWith('#deal=')) fromHash();
-
-// Laptop list filters stay on the page and only filter the generated laptop cards.
-// List pages show 25 cards at a time; "Show 25 more" adds the next 25 of the cards that pass the laptop filters.
-(function listPager() {
-  const more = $('[data-list-more]'), controls = $$('[data-laptop-filter]'), grid = $('#deal-grid');
-  if (isHome || !grid || (!more && !controls.length)) return;
-  const step = +(more?.dataset.page || 25); let limit = step;
-  const cards = $$('[data-deal]', grid);
-  const passes = c => {
-    if (!controls.length) return true;
-    const v = Object.fromEntries(controls.map(x => [x.dataset.laptopFilter, x.value])), price = +c.dataset.price, screen = +c.dataset.laptopScreen;
-    return (!v.gpu || c.dataset.laptopGpu === v.gpu) && (!v.price || price <= +v.price) && (!v.screen || (v.screen === '15' ? screen > 0 && screen <= 15 : screen >= 16)) && (!v.condition || c.dataset.laptopCondition === v.condition);
-  };
-  const show = () => {
-    let matched = 0, shown = 0;
-    for (const c of cards) { const ok = passes(c); if (ok) matched++; const vis = ok && shown < limit; if (vis) shown++; c.hidden = !vis; }
-    if (more) { more.hidden = matched <= limit; const n = $('[data-list-count]', more); if (n) n.textContent = `${shown} of ${matched} shown`; const b = $('[data-list-more-btn]', more); if (b) b.textContent = `Show ${Math.min(step, matched - shown)} more`; }
-    reveal();
-  };
-  more?.addEventListener('click', e => { if (!e.target.closest('[data-list-more-btn]')) return; limit += step; show(); });
-  controls.forEach(x => x.addEventListener('change', () => { limit = step; show(); }));
-  show();
-})();

@@ -1,7 +1,7 @@
 // Deal desk pages: home, deal file and filtered lists. Rendered at build time so they work with JavaScript off.
 import { esc, money, icon, card, breakdown, gpuColour, dealHref } from '../web/desk-render.js';
 import { shell, telegramButton } from './shell.mjs';
-import { homeDeck, panelShell, card as deckCard, PAGE } from './home-deck.mjs';
+import { homeDeck, panelShell, catalogSection } from './home-deck.mjs';
 
 const gpuSlug = g => encodeURIComponent(g.toLowerCase().replaceAll(' ', '-'));
 
@@ -12,9 +12,9 @@ export function ticker(deals, summary, byId) {
   return `<div class="ticker" aria-label="Newest listings"><div class="ticker-track">${one}<span aria-hidden="true" class="ticker-dup">${one.replaceAll('<a ', '<a tabindex="-1" ')}</span></div></div>`;
 }
 
-export function homeDesk(deals, summary, base, extras = []) {
+export function homeDesk(deals, summary, base, extras = [], path = '/') {
   const body = homeDeck(deals, summary, base, extras, ticker(deals, summary, Object.fromEntries(deals.map(d => [d.id, d]))));
-  return shell({ title: 'Australian gaming PC deals, scored', body, base, path: '/', script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-home' });
+  return shell({ title: 'Australian gaming PC deals, scored', body, base, path, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-home' });
 }
 
 // On phones the seller button sits far down the page, so a slim bar keeps price and button in reach.
@@ -27,7 +27,7 @@ function buyBar(d) {
 
 export function dealDesk(d, deals, summary, base) {
   const byId = Object.fromEntries(deals.map(x => [x.id, x]));
-  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> / ${d.rt ? '<a href="/retailers/">Australian retailers</a>' : d.lr ? '<a href="/#all">Lower-rated sellers</a>' : d.sec === 'laptop' ? '<a href="/laptops/">Gaming laptops</a>' : d.sec ? `<a href="/?sec=${d.sec}#all">${d.sec === 'nogpu' ? 'PCs without a graphics card' : d.sec === 'used' ? 'Used and refurbished PCs' : 'PCs with vague specs'}</a>` : `<a href="/gpu/${gpuSlug(d.g)}/">${esc(d.g)} PCs</a>`}</nav>
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/pcs/">All deals</a> / ${d.rt ? '<a href="/retailers/">Australian retailers</a>' : d.lr ? '<a href="/pcs/#all">Lower-rated sellers</a>' : d.sec === 'laptop' ? '<a href="/laptops/">Gaming laptops</a>' : d.sec ? `<a href="/pcs/?sec=${d.sec}#all">${d.sec === 'nogpu' ? 'PCs without a graphics card' : d.sec === 'used' ? 'Used and refurbished PCs' : 'PCs with vague specs'}</a>` : `<a href="/gpu/${gpuSlug(d.g)}/">${esc(d.g)} PCs</a>`}</nav>
 <article class="deal-file panel" style="--acc:${gpuColour(d.g)}"><p class="eyebrow">${icon(d.known ? 'store' : 'tag', 13)} ${esc(d.seller)} · ${d.rt ? 'Australian retailer' : 'eBay Australia'}</p><h1>${esc(d.t)}</h1>${breakdown(d, { byId }, { mode: 'static' })}</article>${buyBar(d)}${panelShell()}`;
   return shell({ title: d.t, body, base, path: dealHref(d), noindex: !!d.lr, description: d.lr ? `${d.t}: ${money(d.p)} from a lower-rated eBay seller. Check the seller carefully and pay only through eBay checkout.` : d.sec && d.sec !== 'used' ? `${d.t}: ${money(d.p)} from a reliable Australian eBay seller. ${d.sec === 'nogpu' ? 'No graphics card included.' : 'The listing doesn’t name every main part.'}` : `${d.t}: ${money(d.p)}, Rigwatch Score ${d.rs?.[0] ?? d.sc}/100. ${d.sec === 'laptop' ? 'Laptop specifications and comparison with the same graphics chip.' : `What you get, what the parts would cost and how it compares with other ${d.g} PCs in Australia.`}`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-deal' });
 }
@@ -75,14 +75,17 @@ const schema = (list, faq, base, title) => jsonLd({ '@context': 'https://schema.
   ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])
 ] });
 
-export function listDesk({ title, intro, list, deals, summary, base, path, label = 'gaming PC', heading, sortBySavings = false, source = 'eBay Australia', top = '', after = '', extraFaq = [], countLabel = '', noGuide = false, noindex = false }) {
-  const ordered = [...list].sort(sortBySavings ? (a, b) => (a.vsDiy ?? Infinity) - (b.vsDiy ?? Infinity) : (a, b) => rscore(b) - rscore(a) || a.p - b.p);
-  const g = noGuide ? { html: '', faq: extraFaq } : guide(ordered, label, summary, base, extraFaq, source === 'eBay Australia' ? 'on eBay Australia' : `from ${source}`);
-  const laptopControls = path.startsWith('/laptops/') ? `<section class="panel laptop-filters"><label>Graphics chip <select data-laptop-filter="gpu"><option value="">Any chip</option>${[...new Set(list.map(d=>d.g))].map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>Price up to <select data-laptop-filter="price"><option value="">Any price</option><option value="1500">$1,500</option><option value="2500">$2,500</option></select></label><label>Screen size <select data-laptop-filter="screen"><option value="">Any size</option><option value="15">15 inch or smaller</option><option value="16">16 inch or larger</option></select></label><label>Condition <select data-laptop-filter="condition"><option value="">New and used</option><option value="new">New</option><option value="used">Used or refurbished</option></select></label></section>` : '';
+export function listDesk({ title, intro, list, used = [], kind = 'pc', summary, base, path, label = 'gaming PC', heading, sortBySavings = false, source = 'eBay Australia', top = '', after = '', extraFaq = [], countLabel = '', noGuide = false, noindex = false }) {
+  const ordered = [...list, ...used].sort(sortBySavings ? (a, b) => (a.vsDiy ?? Infinity) - (b.vsDiy ?? Infinity) : (a, b) => rscore(b) - rscore(a) || a.p - b.p);
+  const g = noGuide ? { html: '', faq: extraFaq } : guide(ordered, label, summary, base, extraFaq, source === 'eBay Australia' ? 'on eBay Australia' : 'from ' + source);
+  const isUsed = d => d.sec === 'used' || d.laptopUsed;
+  const full = ordered.filter(d => !isUsed(d)), secondHand = ordered.filter(isUsed);
+  const catalog = catalogSection({ kind, full, used: secondHand, summary, sortBySavings });
   const parent = path.startsWith('/city/') && path !== '/city/' ? '<a href="/city/">Gaming PCs by city</a> / ' : path.startsWith('/laptops/') && path !== '/laptops/' ? '<a href="/laptops/">Gaming laptops</a> / ' : '';
-  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> / ${parent}${esc(heading || title)}</nav><section class="title-row"><div><p class="eyebrow live"><i></i>${countLabel || `${ordered.length} ${path.startsWith('/laptops/') ? 'laptop' : 'PC'}${ordered.length === 1 ? '' : 's'}`} · ${esc(source)} · updated every 45 minutes</p><h1>${esc(heading || title)}</h1></div><p class="muted">${esc(intro)}</p></section>
-${top}${g.html}${laptopControls}${!ordered.length && after ? '' : `<section class="deals is-list" aria-label="Deals"><div class="grid" id="deal-grid">${ordered.map((d, i) => deckCard(d, i, Math.max(1, ...ordered.map(x => +x.vpk || 0)))).join('') || '<p class="muted">No PCs here right now. Deals are checked every 45 minutes.</p>'}</div>
-${ordered.length > PAGE ? `<div class="more-row list-more" data-list-more data-page="${PAGE}"><button type="button" class="btn" data-list-more-btn>Show ${PAGE} more</button><small data-list-count>${PAGE} of ${ordered.length} shown</small></div>` : ''}</section>`}${after}${faqHtml(g.faq)}${ordered.length ? schema(ordered, g.faq, base, title) : ''}${panelShell()}`;
+  const noun = kind === 'laptop' ? 'laptop' : 'PC';
+  const count = countLabel || ordered.length + ' ' + noun + (ordered.length === 1 ? '' : 's');
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/pcs/">All deals</a> / ${parent}${esc(heading || title)}</nav><section class="title-row"><div><p class="eyebrow live"><i></i>${count} · ${esc(source)} · updated every 45 minutes</p><h1>${esc(heading || title)}</h1></div><p class="muted">${esc(intro)}</p></section>
+${top}${g.html}${catalog}${after}${faqHtml(g.faq)}${ordered.length ? schema(ordered, g.faq, base, title) : ''}${panelShell()}`;
   return shell({ title, body, base, path, description: intro, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list', noindex });
 }
 
@@ -108,7 +111,7 @@ export function boxingDayDesk({ deals, summary, base, bands }) {
     ['When do Boxing Day PC sales start in Australia?', 'Many Australian stores start their sales on Christmas Day or the morning of 26 December, and some run early "Boxing Day" prices through mid-December. This page is updated every 45 minutes.']];
   const g = guide(ordered, 'gaming PC', summary, base, extra);
   const title = `Boxing Day gaming PC deals ${year}: which are good (Australia)`;
-  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a> / Boxing Day ${year}</nav><section class="title-row"><div><p class="eyebrow live"><i></i>Boxing Day ${year} · updated every 45 minutes</p><h1>Boxing Day gaming PC deals <span>${year}</span></h1></div><p class="muted">A "sale" price isn’t always a good price. Here are the best-value gaming PCs on eBay Australia right now, each compared with the typical price for its graphics card and what its parts would cost, plus a free check for any sale price you find in a store.</p></section>
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/pcs/">All deals</a> / Boxing Day ${year}</nav><section class="title-row"><div><p class="eyebrow live"><i></i>Boxing Day ${year} · updated every 45 minutes</p><h1>Boxing Day gaming PC deals <span>${year}</span></h1></div><p class="muted">A "sale" price isn’t always a good price. Here are the best-value gaming PCs on eBay Australia right now, each compared with the typical price for its graphics card and what its parts would cost, plus a free check for any sale price you find in a store.</p></section>
 <section class="bd-count" aria-label="At a glance"><div><b class="mono">${esc(status)}</b><span>${daysTo > 0 ? `Friday 26 December ${year}` : 'Prices are checked every 45 minutes'}</span></div><div><b class="mono">${deals.length}</b><span>new PCs scored right now</span></div><div><b class="mono">${below.length}</b><span>priced below typical for their graphics card</span></div><div><b class="mono">${underParts}</b><span>cost less than their parts</span></div></section>
 <section class="panel bd-check" style="--acc:#4cc9ff"><div><p class="eyebrow">${icon('shield', 13)} Found a sale price in a store?</p><h2>Check whether it’s actually good</h2><p class="muted">Paste the PC’s specs and sale price from any store. We compare it with every live PC that has the same graphics card and estimate what its parts are worth. Nothing you paste leaves your browser.</p></div><a class="btn btn-primary" href="/check/">Check a sale price</a></section>
 ${telegramButton('tg-panel')}
@@ -117,7 +120,7 @@ ${g.html}
 <section class="panel" style="--acc:#ffb547"><p class="eyebrow">${icon('tag', 13)} Priced below typical right now</p>${below.length ? `<div class="rows">${below.slice(0, 12).map(x => `<a class="row-link" href="${dealHref(x.d)}" data-open="${esc(x.d.slug)}"><span class="ellip">${esc(x.d.t)}</span><span class="t-good small mono">${money(x.amt)} below a typical ${esc(x.d.g)} PC${x.d.diy ? ` · parts about ${money(x.d.diy)}` : ''}</span><b class="mono">${money(x.d.p)}</b></a>`).join('')}</div>` : '<p class="muted">No PCs are well below the typical price for their graphics card right now. This list is updated every 45 minutes.</p>'}</section>
 <section class="panel" style="--acc:#a58bff"><p class="eyebrow">${icon('shield', 13)} Spotting a fake discount</p><ul class="signs-list"><li class="warn">The "was" price is often a price the PC never sold at. Compare with the typical price for its graphics card instead.</li><li class="warn">A big percentage off can still be above the typical price. Check the table above.</li><li class="good">A genuine deal costs less than its parts, or close to it. Every PC here shows its parts value.</li></ul></section>
 <section class="panel" style="--acc:#4cc9ff"><p class="eyebrow">${icon('trophy', 13)} Best deal at every budget</p><div class="grid">${perBand.map(([slug, label, d]) => `<div class="band-pick"><a class="band-h" href="/budget/${slug}/">${esc(label)} →</a>${card(d)}</div>`).join('')}</div></section>
-<section class="deals is-list" aria-label="Top deals"><h2 class="pane-h">Top ${Math.min(12, ordered.length)} deals right now</h2><div class="grid" id="deal-grid">${ordered.slice(0, 12).map(card).join('')}</div><a class="btn more" href="/#all">See all ${deals.length} PCs</a></section>
+<section class="deals is-list" aria-label="Top deals"><h2 class="pane-h">Top ${Math.min(12, ordered.length)} deals right now</h2><div class="grid" id="deal-grid">${ordered.slice(0, 12).map(card).join('')}</div><a class="btn more" href="/pcs/#all">See all ${deals.length} PCs</a></section>
 ${faqHtml(g.faq)}${schema(ordered, g.faq, base, title)}${panelShell()}`;
   return shell({ title, body, base, path: '/boxing-day/', description: `Boxing Day ${year} gaming PC deals in Australia: which sale prices are actually good, typical prices by graphics card, and a free price check.`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
 }
@@ -128,23 +131,23 @@ export function soldDesk(s, matches, summary, base, gpuPages = new Set()) {
   const noun = s.sec === 'laptop' ? 'laptop' : 'PC';
   const specs = [['Graphics', s.g ? `${s.g}${s.vr ? ` ${s.vr} GB` : ''}` : ''], ['Processor', s.c], ['Memory', s.ram], ['Storage', s.storage]].filter(r => r[1]);
   const facts = [`Last seen at <b>${money(s.p)}</b>`, s.sc != null ? `Rigwatch Score <b>${s.sc}/100</b>${s.band ? ` (${esc(s.band)})` : ''}` : '', s.med ? `typical ${esc(s.g)} ${noun} then: ${money(s.med)}` : '', s.diy ? `parts about ${money(s.diy)}` : ''].filter(Boolean);
-  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a>${gpuPages.has(s.g) && s.sec !== 'laptop' ? ` / <a href="/gpu/${gpuSlug(s.g)}/">${esc(s.g)} PCs</a>` : ''}</nav>
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/pcs/">All deals</a>${gpuPages.has(s.g) && s.sec !== 'laptop' ? ` / <a href="/gpu/${gpuSlug(s.g)}/">${esc(s.g)} PCs</a>` : ''}</nav>
 <article class="panel sold-file" style="--acc:#ffb547"><p class="eyebrow">${icon('clock', 13)} No longer listed · since ${esc(when)}</p><h1>${esc(s.t)}</h1><p class="muted">This ${noun} stopped appearing on eBay Australia around ${esc(when)}. It was sold, the seller ended the listing, or it no longer meets our checks. ${facts.join(' · ')}.</p>${specs.length ? `<dl class="sold-specs">${specs.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}</article>
-<section class="deals is-list" aria-label="Closest PCs for sale"><h2 class="pane-h">${matches.length ? `Closest ${noun}s for sale right now` : `No similar ${noun}s for sale right now`}</h2>${matches.length ? `<div class="grid" id="deal-grid">${matches.map(card).join('')}</div>` : ''}<a class="btn more" href="${s.sec === 'laptop' ? '/laptops/' : gpuPages.has(s.g) ? `/gpu/${gpuSlug(s.g)}/` : '/#all'}">${s.sec === 'laptop' ? 'See all gaming laptops' : gpuPages.has(s.g) ? `See all ${esc(s.g)} PCs` : 'See all PCs'}</a></section>${panelShell()}`;
+<section class="deals is-list" aria-label="Closest PCs for sale"><h2 class="pane-h">${matches.length ? `Closest ${noun}s for sale right now` : `No similar ${noun}s for sale right now`}</h2>${matches.length ? `<div class="grid" id="deal-grid">${matches.map(card).join('')}</div>` : ''}<a class="btn more" href="${s.sec === 'laptop' ? '/laptops/' : gpuPages.has(s.g) ? `/gpu/${gpuSlug(s.g)}/` : '/pcs/#all'}">${s.sec === 'laptop' ? 'See all gaming laptops' : gpuPages.has(s.g) ? `See all ${esc(s.g)} PCs` : 'See all PCs'}</a></section>${panelShell()}`;
   return shell({ title: `No longer listed: ${s.t}`, body, base, path: `/deal/${s.slug}/`, noindex: true, description: `This ${noun} is no longer listed. See the closest ${noun}s for sale in Australia right now.`, script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list' });
 }
 
 // Watch list and compare: the page is a frame, and web/shortlist.js fills it from this browser's saved lists.
 export function shortlistPage(kind, base, summary = {}) {
   const watch = kind === 'watch';
-  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a></nav>
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/pcs/">All deals</a></nav>
 <section class="title-row"><div><p class="eyebrow">${icon(watch ? 'star' : 'compare', 13)} Saved in this browser · no account</p><h1>${watch ? 'Your watch list' : 'Compare PCs'}</h1></div><p class="muted">${watch ? 'See how the PCs you starred have moved in price, set a target price for each one, and find similar PCs if one sells.' : 'Put up to three PCs side by side. We mark the strongest value in every row and pick a winner. Share the comparison with one link.'}</p></section>
 <div class="shortlist" data-shortlist="${watch ? 'watch' : 'compare'}"><noscript><p class="muted">This page needs JavaScript, because your list is saved in your browser.</p></noscript></div>${panelShell()}`;
   return shell({ title: watch ? 'Watch list' : 'Compare gaming PCs', body, base, path: watch ? '/watchlist/' : '/compare/', description: watch ? 'Track price changes on gaming PCs you are watching and set target prices. Saved in your browser, no account needed.' : 'Compare up to three Australian gaming PCs side by side: price, deal score, parts, game frame rates and weak spots.', script: '/desk.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list is-shortlist' });
 }
 
 export function checkPage(base) {
-  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All deals</a></nav>
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/pcs/">All deals</a></nav>
 <section class="title-row"><div><p class="eyebrow">${icon('shield', 13)} Browser-only check</p><h1>Check a listing</h1></div><p class="muted">Paste a gaming PC listing and compare its price and parts with live deals on Rigwatch.</p></section>
 <form class="check-form panel" id="check-form" style="--acc:#4cc9ff"><label for="check-title">Listing title or description</label><textarea id="check-title" name="t" rows="4" maxlength="600" placeholder="e.g. Ryzen 7 7800X3D RTX 5070 32GB DDR5 1TB NVMe Gaming PC"></textarea><div class="check-fields"><label>Price in AUD<input id="check-price" name="p" inputmode="decimal" type="number" min="1" step="1" required placeholder="2499"></label><label>Postage (optional)<input id="check-shipping" name="s" inputmode="decimal" type="number" min="0" step="1" placeholder="0"></label></div><div class="check-examples"><span class="muted small">Try an example:</span><button type="button" class="since-chip" data-example="Gaming PC Ryzen 7 7800X3D RTX 5070 12GB 32GB DDR5 2TB NVMe 850W Gold Windows 11" data-example-price="2899">RTX 5070 at $2,899</button><button type="button" class="since-chip" data-example="Budget Gaming PC Intel i5 12400F RTX 5060 8GB 16GB DDR4 1TB SSD WiFi" data-example-price="1499">RTX 5060 at $1,499</button><button type="button" class="since-chip" data-example="RGB Gaming Computer RTX 4060 i7 16GB 512GB Win 11" data-example-price="1999">Vague listing at $1,999</button></div><div class="check-form-foot"><p class="muted small">We never see what you paste. The check runs in your browser.</p><button class="btn btn-primary" type="submit">${icon('radar', 15)}Check this PC</button></div></form>
 <section id="check-result" aria-live="polite" hidden></section>${panelShell()}

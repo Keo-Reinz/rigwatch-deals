@@ -18,6 +18,7 @@ const PARTS = [
   { key: 'Parts', i: 4, w: 25, c: '#a58bff', what: 'Price against its parts' },
   { key: 'Build', i: 5, w: 10, c: '#ffb547', what: 'Weak spots in the build' },
 ];
+const byScore = (a, b) => score(b) - score(a) || a.p - b.p;
 const score = d => d.rs?.[0] ?? d.sc ?? 0;
 const storageName = d => d.storage ?? (['NSW','VIC','QLD','WA','SA','TAS','ACT','NT'].includes(d.st) ? '' : d.st || '');
 const band = d => d.rs?.[1] || (d.sec === 'laptop' ? (score(d) >= 85 ? 'Excellent' : score(d) >= 70 ? 'Good' : score(d) >= 55 ? 'Fair' : 'Skip') : 'Skip');
@@ -25,6 +26,9 @@ const band = d => d.rs?.[1] || (d.sec === 'laptop' ? (score(d) >= 85 ? 'Excellen
 export const PAGE = 25;
 const BAND = { Excellent: '#3df5a7', Good: '#4cc9ff', Fair: '#ffb547', Skip: '#6d7d90' };
 const bandC = d => BAND[band(d)] || BAND.Skip;
+const sourceName = d => d.rt || (d.known && d.seller) || 'eBay sellers';
+const sourceSlug = d => sourceName(d) === 'eBay sellers' ? 'ebay' : sourceName(d).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const sectionOf = d => d.sec === 'laptop' ? (d.laptopUsed ? 'used' : 'full') : d.sec || 'full';
 const median = xs => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[s.length >> 1] : 0; };
 // Red high-risk line on lower-rated cards with common scam signs.
 const riskLine = d => d.rk?.length ? `<p class="lr-risk">${icon('shield', 12)}<b>High risk:</b> ${esc(d.rk.map(r => r[0]).join(' · '))}</p>` : '';
@@ -87,12 +91,12 @@ export function card(d, index, maxVpk) {
   const hidden = index >= PAGE ? ' hidden' : '';
   const laptop = d.sec === 'laptop';
   const screen = laptop ? [d.screenInches ? `${d.screenInches}″` : '', d.refreshHz ? `${d.refreshHz} Hz` : '', d.resolution || ''].filter(Boolean).join(' · ') : '';
-  return `<article class="card deal-card${d.lr ? ' is-lowrated' : ''}" data-deal${d.lr ? ` data-lr="1" data-spct="${d.sellerPct || 0}" data-scount="${d.sellerCount || 0}"` : ''}${d.sec ? ` data-sec="${d.sec}"` : ''} data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-under="${d.med ? Math.round(d.med - d.p) : ''}" data-vsdiy="${d.vsDiy ?? ''}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="${s}" data-band="${esc(band(d))}" data-perf="${d.gp || 0}" data-vpk="${d.vpk || 0}" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}"${laptop ? ` data-laptop-gpu="${esc(d.g)}" data-laptop-screen="${d.screenInches || ''}" data-laptop-condition="${d.laptopUsed ? 'used' : 'new'}"` : ''} style="--gpu:${gc};--bc:${bc};--s:${s};--d:${(index % PAGE * .035).toFixed(3)}s"${hidden}>
+  return `<article class="card deal-card${d.lr ? ' is-lowrated' : ''}" data-deal${d.lr ? ` data-lr="1" data-spct="${d.sellerPct || 0}" data-scount="${d.sellerCount || 0}"` : ''} data-sec="${sectionOf(d)}" data-src="${esc(sourceSlug(d))}" data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-under="${d.med ? Math.round(d.med - d.p) : ''}" data-vsdiy="${d.vsDiy ?? ''}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="${s}" data-band="${esc(band(d))}" data-perf="${d.gp || 0}" data-vpk="${d.vpk || 0}" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}"${laptop ? ` data-screen="${d.screenInches || ''}"` : ''} style="--gpu:${gc};--bc:${bc};--s:${s};--d:${(index % PAGE * .035).toFixed(3)}s"${hidden}>
     <div class="card-media">${safePhoto(d)}<span class="scan"></span>
       <span class="seller-tag ${d.lr ? 'lowrated' : d.known ? 'known' : ''}">${icon(d.lr ? 'shield' : 'tag', 11)}${d.lr ? 'Lower-rated seller' : esc(d.seller || 'eBay seller')}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : d.lr ? '<small class="seller-rating">New seller · no ratings yet</small>' : ''}
       <span class="ring" aria-label="Rigwatch Score ${s} out of 100"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="bg" cx="28" cy="28" r="23"/><circle class="fg" cx="28" cy="28" r="23" pathLength="100"/></svg><b>${s}</b></span>
       <span class="badges"><span class="badge" style="--bc:${bc}">${esc(band(d))}</span>${d.top && d.top <= 10 ? `<span class="badge" style="--bc:#edf3f8">Top ${d.top}%</span>` : ''}</span>
-      <button class="watch" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this PC">${icon('star', 15)}</button>
+      <button class="watch" type="button" data-watch="${esc(d.id)}" aria-pressed="false" aria-label="Watch this ${laptop ? 'laptop' : 'PC'}">${icon('star', 15)}</button>
     </div>
     <div class="card-body">${riskLine(d)}
       <div class="card-title"><h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3><small class="near-distance" hidden></small></div>
@@ -207,10 +211,10 @@ export function seriesOf(name = '') {
   return 'Other';
 }
 const brandOf = name => /^(?:RTX|GTX)/.test(name) ? 'NVIDIA' : /^RX/.test(name) ? 'AMD' : /^Arc/.test(name) ? 'Intel' : 'Other';
-export function gpuCatalog(deals) {
+export function gpuCatalog(deals, laptop = false) {
   const counts = {}; for (const d of deals) counts[d.g] = (counts[d.g] || 0) + 1;
   const perf = Object.fromEntries(Object.values(GPUS).map(g => [g.name, g.perf || 0]));
-  const names = [...new Set([...Object.values(GPUS).map(g => g.name), ...Object.keys(counts)])];
+  const names = laptop ? Object.keys(counts) : [...new Set([...Object.keys(perf), ...Object.keys(counts)])];
   const brands = {};
   for (const name of names) {
     const b = brandOf(name), s = seriesOf(name);
@@ -220,10 +224,11 @@ export function gpuCatalog(deals) {
   return ['NVIDIA', 'AMD', 'Intel', 'Other'].filter(b => brands[b]).map(b => ({ brand: b, n: Object.values(brands[b]).flat().reduce((t, x) => t + x[1], 0),
     series: Object.entries(brands[b]).sort((x, y) => SERIES_ORDER.indexOf(x[0]) - SERIES_ORDER.indexOf(y[0])).map(([s, models]) => ({ name: s, n: models.reduce((t, x) => t + x[1], 0), models: models.sort((x, y) => (perf[x[0]] || 0) - (perf[y[0]] || 0)) })) }));
 }
-function gpuPicker(deals, used = []) {
-  const catalog = gpuCatalog(deals);
-  return `<div class="gpu-pick" id="gpuPick" data-catalog="${esc(JSON.stringify(catalog))}" data-catalog-used="${esc(JSON.stringify(gpuCatalog(used)))}"><span class="gpu-pick-label">${icon('gpu', 14)}Graphics card</span>
-<select id="gpuBrand" aria-label="Graphics card brand"><option value="">Any brand</option>${catalog.map(b => `<option value="${esc(b.brand)}">${esc(b.brand)} (${b.n})</option>`).join('')}</select>
+function gpuPicker(full, used, laptop) {
+  const catalog = gpuCatalog(full, laptop);
+  const all = gpuCatalog([...full, ...used], laptop);
+  return `<div class="gpu-pick" id="gpuPick" data-catalog="${esc(JSON.stringify(catalog))}" data-catalog-used="${esc(JSON.stringify(gpuCatalog(used, laptop)))}" data-catalog-all="${esc(JSON.stringify(all))}"><span class="gpu-pick-label">${icon('gpu', 14)}Graphics card</span>
+<select id="gpuBrand" aria-label="Graphics card brand"><option value="">Any brand</option>${all.map(b => `<option value="${esc(b.brand)}">${esc(b.brand)} (${b.n})</option>`).join('')}</select>
 <select id="gpuSeries" aria-label="Graphics card series" disabled><option value="">Any series</option></select>
 <select id="gpuModel" aria-label="Graphics card model" disabled><option value="">Any model</option></select>
 <button type="button" id="gpuClear" class="link-btn" hidden>Clear</button></div>`;
@@ -236,7 +241,7 @@ const BUILT_IN = {
   basic: 'Built-in graphics: fine for office work and video, and only older or lighter games.',
   none: 'Sold without a graphics card. You add your own before gaming.'
 };
-const tableRow = d => `<tr data-table-row data-id="${esc(d.id)}"${d.lr ? ' data-lr="1"' : ''} hidden><td><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a>${d.lr ? ' <small class="lr-mark">Lower-rated seller</small>' : ''}${d.rk?.length ? ' <small class="lr-mark lr-risk-mark">High risk</small>' : ''}</td><td>${d.sec && d.sec !== 'used' ? 'Not scored' : `${score(d)} · ${esc(band(d))}`}</td><td>${esc(d.g)}</td><td>${esc(d.c || 'Not stated')}</td><td>${esc(d.ram || 'Not stated')}</td><td>${esc(storageName(d) || 'Not stated')}</td><td>${d.vsDiy == null ? '?' : d.vsDiy < 0 ? `Saves ${money(-d.vsDiy)} vs building` : `${money(d.vsDiy)} more vs building`}</td><td>${money(d.p)}</td></tr>`;
+const tableRow = (d, laptop = false) => `<tr data-table-row data-id="${esc(d.id)}"${d.lr ? ' data-lr="1"' : ''} hidden><td><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a>${d.lr ? ' <small class="lr-mark">Lower-rated seller</small>' : ''}${d.rk?.length ? ' <small class="lr-mark lr-risk-mark">High risk</small>' : ''}</td><td>${['nogpu', 'vague'].includes(d.sec) ? 'Not scored' : `${score(d)} · ${esc(band(d))}`}</td><td>${esc(d.g)}</td><td>${esc(d.c || 'Not stated')}</td><td>${esc(d.ram || 'Not stated')}</td><td>${esc(storageName(d) || 'Not stated')}</td><td>${laptop ? (d.screenInches ? `${d.screenInches}″` : 'Not stated') : d.vsDiy == null ? '?' : d.vsDiy < 0 ? `Saves ${money(-d.vsDiy)} vs building` : `${money(d.vsDiy)} more vs building`}</td><td>${money(d.p)}</td></tr>`;
 
 // Lower-rated sellers: cards and table rows, loaded only when a visitor switches them on.
 export function lowRatedFragment(list) {
@@ -244,8 +249,8 @@ export function lowRatedFragment(list) {
   const used = list.filter(d => d.sec === 'used').sort((a, b) => score(b) - score(a) || a.p - b.p);
   const extra = list.filter(d => d.sec === 'nogpu' || d.sec === 'vague').sort((a, b) => a.p - b.p);
   const maxFull = Math.max(1, ...full.map(d => +d.vpk || 0)), maxUsed = Math.max(1, ...used.map(d => +d.vpk || 0));
-  const cards = full.map(d => card(d, PAGE, maxFull)).join('') + used.map(d => card(d, PAGE, maxUsed)).join('') + extra.map(extraCard).join('');
-  return `<template id="lrCards">${cards}</template><table><tbody id="lrRows">${[...full, ...used, ...extra].map(tableRow).join('')}</tbody></table>`;
+  const cards = full.map(d => card(d, PAGE, maxFull)).join('') + used.map(d => card(d, PAGE, maxUsed)).join('') + extra.map(d => extraCard(d)).join('');
+  return `<template id="lrCards">${cards}</template><table><tbody id="lrRows">${[...full, ...used, ...extra].map(d => tableRow(d)).join('')}</tbody></table>`;
 }
 
 function lowRatedControl(total) {
@@ -258,11 +263,11 @@ function lowRatedControl(total) {
 <div class="lr-actions"><button type="button" class="btn" data-lr-cancel>Keep reliable only</button><button type="button" class="btn btn-accent" data-lr-confirm>Show them</button></div></dialog>`;
 }
 
-function extraCard(d) {
+function extraCard(d, index = PAGE) {
   const nog = d.sec === 'nogpu', colour = nog ? '#94a3b8' : '#ffb547';
   const tip = nog ? BUILT_IN[d.igTier] || BUILT_IN.basic : `${d.miss?.length ? `Not stated: ${d.miss.join(', ')}. ` : ''}Ask the seller for the exact parts before you buy.`;
   const postage = d.ship === 0 ? 'free postage' : d.ship ? `+ ${money(d.ship)} postage` : (d.rt ? `postage shown at ${esc(d.rt)}` : 'postage shown on eBay');
-  return `<article class="card deal-card is-extra${d.lr ? ' is-lowrated' : ''}" data-deal${d.lr ? ` data-lr="1" data-spct="${d.sellerPct || 0}" data-scount="${d.sellerCount || 0}"` : ''} data-sec="${d.sec}" data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-under="${d.med ? Math.round(d.med - d.p) : ''}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="0" data-band="" data-perf="${d.gp || 0}" data-vpk="0" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}" style="--gpu:${colour};--bc:${colour}" hidden>
+  return `<article class="card deal-card is-extra${d.lr ? ' is-lowrated' : ''}" data-deal${d.lr ? ` data-lr="1" data-spct="${d.sellerPct || 0}" data-scount="${d.sellerCount || 0}"` : ''} data-sec="${d.sec}" data-src="${esc(sourceSlug(d))}" data-id="${esc(d.id)}" data-slug="${esc(d.slug)}" data-open="${esc(d.slug)}" data-price="${d.p}" data-under="${d.med ? Math.round(d.med - d.p) : ''}" data-gpu="${esc(d.g)}" data-vram="${d.vr || 0}" data-ram="${d.ramGb || 0}" data-storage="${d.stGb || 0}" data-score="0" data-band="" data-perf="${d.gp || 0}" data-vpk="0" data-cpu="${esc(d.c || '')}" data-created="${esc(d.created || '')}" data-drops="${d.drop > 0}" data-st="${esc(d.st || '')}" data-lat="${d.ll?.[0] ?? ''}" data-lon="${d.ll?.[1] ?? ''}" data-loc="${esc(d.loc || '')}" data-llq="${d.llq || ''}" style="--gpu:${colour};--bc:${colour}"${index >= PAGE ? ' hidden' : ''}>
     <div class="card-media">${safePhoto(d)}
       <span class="seller-tag ${d.lr ? 'lowrated' : d.known ? 'known' : ''}">${icon(d.lr ? 'shield' : 'tag', 11)}${d.lr ? 'Lower-rated seller' : esc(d.seller || 'eBay seller')}</span>${d.sellerCount ? `<small class="seller-rating">${d.sellerPct.toFixed(1)}% positive · ${d.sellerCount.toLocaleString('en-AU')} ratings</small>` : d.lr ? '<small class="seller-rating">New seller · no ratings yet</small>' : ''}
       <span class="badges"><span class="badge" style="--bc:${colour}">${nog ? 'No graphics card' : 'Vague specs'}</span></span>
@@ -289,6 +294,72 @@ export function panelShell() {
   return `<div class="bd-backdrop dw" data-panel hidden><div class="dw-scrim" data-close></div><aside class="bd-drawer dw-panel" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="bd-title" tabindex="-1"><div class="bd-top dw-top"><div class="bd-titles"><p class="eyebrow" data-bd-seller></p><h2 id="bd-title" data-bd-title></h2></div><a class="icon-btn" data-bd-page href="#" aria-label="Open the full deal page">${icon('out', 15)}</a><button type="button" class="icon-btn" data-close aria-label="Close breakdown">${icon('x', 16)}</button></div><div class="bd-body dw-body" data-bd-body></div></aside></div><div class="toast" role="status" aria-live="polite" hidden></div>`;
 }
 
+const budgets = {
+  common: [['any', 'Any budget'], ['lt1', 'Under $1,000'], ['lt15', 'Under $1,500'], ['lt2', 'Under $2,000']],
+  pc: [['b23', '$2,000 to $3,000'], ['b34', '$3,000 to $4,000'], ['gt4', '$4,000 and up']],
+  laptop: [['lt25', 'Under $2,500'], ['gt25', '$2,500 and up']]
+};
+
+function sourceSelect(list) {
+  const sources = new Map();
+  for (const d of list) {
+    const slug = sourceSlug(d), source = sources.get(slug) || { name: sourceName(d), count: 0 };
+    source.count++;
+    sources.set(slug, source);
+  }
+  if (sources.size < 2) return '';
+  const ordered = [...sources].sort(([a, x], [b, y]) => a === 'ebay' ? -1 : b === 'ebay' ? 1 : x.name.localeCompare(y.name));
+  return `<select id="src" aria-label="Where from"><option value="all">All sources (${list.length})</option>${ordered.map(([slug, { name, count }]) => `<option value="${esc(slug)}">${esc(name)} (${count})</option>`).join('')}</select>`;
+}
+
+export function catalogSection({ kind = 'pc', full = [], used = [], extras = [], summary = {}, heading, kicker = '', lowRated = 0, home = false, sortBySavings = false }) {
+  const laptop = kind === 'laptop', plural = laptop ? 'laptops' : 'PCs';
+  const defaultSort = sortBySavings ? 'vsdiy' : 'score', reveal = home ? ' reveal' : '';
+  const ordered = [...full, ...used].sort(sortBySavings ? (a, b) => (a.vsDiy ?? Infinity) - (b.vsDiy ?? Infinity) : byScore);
+  const list = [...ordered, ...[...extras].sort((a, b) => a.p - b.p)];
+  const maxVpk = Math.max(1, ...full.map(d => +d.vpk || 0)), maxUsedVpk = Math.max(1, ...used.map(d => +d.vpk || 0));
+  const cards = list.map((d, i) => ['nogpu', 'vague'].includes(d.sec) ? extraCard(d, i) : card(d, i, sectionOf(d) === 'used' ? maxUsedVpk : maxVpk)).join('');
+  const tableRows = list.map(d => tableRow(d, laptop)).join('');
+  const tabs = [
+    ['full', laptop ? 'New' : 'Full specs', laptop ? 'New gaming laptops' : 'Every part named and scored', full.length],
+    ['used', 'Used &amp; refurbished', laptop ? 'Used and refurbished gaming laptops' : 'Scored against other used PCs', used.length],
+    ...(!laptop ? [
+      ['nogpu', 'No graphics card', 'Built-in graphics or bring your own card', extras.filter(d => d.sec === 'nogpu').length],
+      ['vague', 'Vague specs', 'Graphics card or processor model not named', extras.filter(d => d.sec === 'vague').length]
+    ] : [])
+  ];
+  const showTabs = tabs.filter(([, , , count]) => count).length > 1;
+  const secTabs = `<div class="sec-tabs" id="secTabs" role="group" aria-label="Which ${plural} to show"${showTabs ? '' : ' hidden'}>${[['all', `All ${plural}`, 'Every section together, scored first', list.length], ...tabs].map(([key, label, tip, count]) => `<button type="button" data-sec-tab="${key}" aria-pressed="${key === 'all'}"${count ? '' : ' hidden'}><b>${label}</b><small>${count}</small><em>${tip}</em></button>`).join('')}</div><p class="sec-note small muted" id="secNote" hidden></p>`;
+  const budgetOptions = [...budgets.common, ...budgets[kind]].map(([key, label]) => `<option value="${key}">${label}</option>`).join('');
+  const screen = laptop ? '<select id="screen" aria-label="Screen size"><option value="any">Any screen</option><option value="14">14″ or smaller</option><option value="15-16">15 to 16″</option><option value="17">17″ or larger</option></select>' : '';
+  const sources = sourceSelect(list);
+  const toggleOptions = [
+    ['x3d', 'X3D', d => /x3d/i.test(d.c || '')],
+    ['ram32', '32 GB+ memory', d => d.ramGb >= 32],
+    ['tb1', '1 TB+ storage', d => d.stGb >= 1000],
+    ['drops', 'Price dropped', d => d.drop > 0]
+  ].filter(([, , matches]) => list.some(matches));
+  const toggles = toggleOptions.length ? `<div class="toggle-row" id="toggleRow"><span>Only show</span>${toggleOptions.map(([key, label]) => `<button type="button" data-toggle="${key}" aria-pressed="false">${label}</button>`).join('')}</div>` : '';
+  const sellerRule = list.some(d => d.rt) ? '' : '<span id="sellerRule">Every seller has 98%+ positive feedback from 20+ ratings.</span>';
+  return `<section id="all" class="${home ? 'wrap sec ' : ''}cat-sec" data-kind="${kind}" data-sort="${defaultSort}">${kicker ? `<div class="kicker${reveal}">${kicker}</div>` : ''}<h2 class="h2${reveal}" id="allHeading">${heading || `All <span id="allCount">${list.length}</span> ${plural}, <span class="dim">${sortBySavings ? 'biggest saving first.' : 'best first.'}</span>`}</h2>
+  ${secTabs}
+  <div class="toolbar"><div class="tb"><div class="seg" id="bandSeg" role="group" aria-label="Score band">${bandSeg([...full, ...used])}</div>
+    <details class="near-control" id="nearControl"><summary>Near</summary><div class="near-panel"><button type="button" id="useLocation">Use my location</button><label>Postcode or suburb<input id="nearInput" type="search" list="placeOptions" autocomplete="off" placeholder="Parramatta NSW 2150"></label><datalist id="placeOptions"></datalist><label>Radius<select id="radius"><option value="25">25 km</option><option value="50" selected>50 km</option><option value="100">100 km</option><option value="250">250 km</option><option value="500">500 km</option><option value="1000">1,000 km</option><option value="4000">All of Australia</option></select></label><button type="button" id="forgetLocation" hidden>Forget my location</button><small id="nearStatus" aria-live="polite"></small></div></details><select id="price" aria-label="Budget">${budgetOptions}</select>${sources}${screen}
+    <select id="vram" aria-label="Graphics memory, for running AI models"><option value="0">Any graphics memory</option><option value="12">12 GB+ graphics memory</option><option value="16">16 GB+ graphics memory</option><option value="24">24 GB+ graphics memory</option></select>
+    <select id="sort" aria-label="Sort"><option value="score"${sortBySavings ? '' : ' selected'}>Best score</option><option value="nearest" hidden>Nearest</option><option value="price">Lowest price</option><option value="perf">Fastest graphics</option><option value="under">Biggest saving vs typical price</option>${laptop ? '' : `<option value="vsdiy"${sortBySavings ? ' selected' : ''}>Biggest saving vs building it</option>`}<option value="newest">Newest</option></select>
+    <input type="search" id="q2" placeholder="Filter: 5070, 32GB, x3d…" aria-label="Filter ${plural}">
+    <span class="grow"></span><div class="seg" id="viewSeg" role="group" aria-label="View"><button type="button" class="on" data-view="cards" aria-pressed="true">Cards</button><button type="button" data-view="table" aria-pressed="false">Table</button></div>
+  </div>${gpuPicker(full, used, laptop)}
+  <div class="catalog-extra">${toggles}<p class="small muted">${sellerRule}${home ? ` PCs with under 16 GB of system memory (RAM) are hidden (${summary.hidden || 0}).` : ''}</p></div>
+  </div>
+  <div class="chips-row"><nav class="state-chips" id="stateChips" aria-label="Filter by state"></nav>${laptop ? '' : lowRatedControl(lowRated)}</div><p class="lr-note small" id="lrNote" hidden></p><p class="small muted" id="unknownLocationNote" hidden></p>${home ? '<section class="since" data-since hidden aria-live="polite"></section>' : ''}
+  <div class="result-line"><span><b data-shown>${Math.min(PAGE, list.length)}</b> of <span data-total>${list.length}</span> ${plural}</span><span>Prices include delivery. Scores update every 45 minutes.</span></div>
+  <div id="results"><div class="grid" id="deal-grid">${cards}</div><div class="table-wrap catalog-table" data-catalog-table hidden><table class="tbl"><thead><tr><th>${laptop ? 'Laptop' : 'PC'}</th><th>Score</th><th>Graphics</th><th>Processor</th><th>Memory</th><th>Storage</th><th>${laptop ? 'Screen' : 'Compared with building'}</th><th>Price</th></tr></thead><tbody>${tableRows}</tbody></table></div></div>
+  <p class="empty" data-empty${list.length ? ' hidden' : ''}><span data-empty-hint></span> No ${plural} match these filters. <button type="button" class="link-btn" data-reset-inline>Reset filters</button></p><div id="nearEmpty" class="empty nearby-empty" hidden></div>
+  <div class="more-row" id="moreRow"${list.length > PAGE ? '' : ' hidden'}><button type="button" class="btn" data-more>Show more ${plural}</button><div class="more-bar"><i></i></div><small>${Math.min(PAGE, list.length)} of ${list.length} shown</small></div>
+</section>`;
+}
+
 export function homeDeck(deals, summary, base, extras = [], tickerMarkup) {
   if (typeof extras === 'string') { tickerMarkup = extras; extras = []; }
   const ordered = [...deals].sort((a, b) => score(b) - score(a) || a.p - b.p);
@@ -298,7 +369,6 @@ export function homeDeck(deals, summary, base, extras = [], tickerMarkup) {
   const middleMarkup = markups.length ? median(markups) : 0;
   const leader = ordered[0];
   const bestScore = leader ? score(leader) : 0;
-  const maxVpk = Math.max(1, ...ordered.map(d => +d.vpk || 0));
   const checking = summary.refreshedAt ? new Date(summary.refreshedAt).toLocaleString('en-AU', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Australia/Sydney' }) : 'not checked yet';
   const radarFamilies = new Map();
   ordered.forEach(d => { radarFamilies.set(d.g, (radarFamilies.get(d.g) || 0) + 1); });
@@ -315,18 +385,9 @@ export function homeDeck(deals, summary, base, extras = [], tickerMarkup) {
   const lock = targetLock(leader, 0, Math.min(6, ordered.length));
   const lead = leaderboard(ordered);
   const pulse = marketPulse(ordered);
-  const usedList = extras.filter(d => d.sec === 'used').sort((a, b) => score(b) - score(a) || a.p - b.p);
-  const extraList = extras.filter(d => d.sec !== 'used').sort((a, b) => a.p - b.p);
-  const maxUsedVpk = Math.max(1, ...usedList.map(d => +d.vpk || 0));
-  const cards = ordered.map((d, i) => card(d, i, maxVpk)).join('') + usedList.map(d => card(d, PAGE, maxUsedVpk)).join('') + extraList.map(extraCard).join('');
-  const nNoGpu = extras.filter(d => d.sec === 'nogpu').length, nVague = extras.filter(d => d.sec === 'vague').length;
-  const secTabs = `<div class="sec-tabs" id="secTabs" role="group" aria-label="Which PCs to show"><button type="button" data-sec-tab="all" aria-pressed="true"><b>All PCs</b><small>${ordered.length + usedList.length + nNoGpu + nVague}</small><em>Every section together, scored PCs first</em></button><button type="button" data-sec-tab="full" aria-pressed="false"><b>Full specs</b><small>${ordered.length}</small><em>Every part named and scored</em></button><button type="button" data-sec-tab="used" aria-pressed="false"><b>Used &amp; refurbished</b><small>${usedList.length}</small><em>Scored against other used PCs</em></button><button type="button" data-sec-tab="nogpu" aria-pressed="false"><b>No graphics card</b><small>${nNoGpu}</small><em>Built-in graphics or bring your own card</em></button><button type="button" data-sec-tab="vague" aria-pressed="false"><b>Vague specs</b><small>${nVague}</small><em>Graphics card or processor model not named</em></button></div>
-  <p class="sec-note small muted" id="secNote" hidden></p>`;
   const picks = pickCards(ordered);
   const story = scoreStory(leader, ordered);
   const checked = esc(checking);
-  const gpuList = gpuPicker(ordered, usedList);
-  const tableRows = [...ordered, ...usedList, ...extraList].map(tableRow).join('');
   const ticker = tickerMarkup || '';
   return `<canvas id="bg" aria-hidden="true"></canvas><div class="bg-grid" aria-hidden="true"></div><div class="bg-grain" aria-hidden="true"></div><div class="progress" aria-hidden="true"></div>
 ${topHeader({ refreshedAt: summary.refreshedAt, ticker, home: true })}
@@ -345,23 +406,7 @@ ${topHeader({ refreshedAt: summary.refreshedAt, ticker, home: true })}
   <div class="rp-foot"><div class="legend" id="legend">${legends}</div>${lock}</div>
 </div></div></section>
 <section id="picks" class="wrap sec"><div class="sec-head"><div><div class="kicker reveal">01 <em>/ Today's picks</em></div><h2 class="h2 reveal">Best for <span class="dim">your budget.</span></h2><p class="sub reveal">The highest-scoring PC in each price range right now: under $1,500, $1,500 to $2,000, $2,000 to $3,000, $3,000 to $4,000, and over $4,000.</p></div></div><div class="picks" id="picksGrid">${picks}</div></section>
-<section id="all" class="wrap sec cat-sec"><div class="kicker reveal">02 <em>/ Every PC</em></div><h2 class="h2 reveal" id="allHeading">All <span id="allCount">${ordered.length}</span> PCs, <span class="dim">best first.</span></h2>
-  ${secTabs}
-  <div class="toolbar"><div class="tb"><div class="seg" id="bandSeg" role="group" aria-label="Score band">${bandSeg(ordered)}</div>
-    <details class="near-control" id="nearControl"><summary>Near</summary><div class="near-panel"><button type="button" id="useLocation">Use my location</button><label>Postcode or suburb<input id="nearInput" type="search" list="placeOptions" autocomplete="off" placeholder="Parramatta NSW 2150"></label><datalist id="placeOptions"></datalist><label>Radius<select id="radius"><option value="25">25 km</option><option value="50" selected>50 km</option><option value="100">100 km</option><option value="250">250 km</option><option value="500">500 km</option><option value="1000">1,000 km</option><option value="4000">All of Australia</option></select></label><button type="button" id="forgetLocation" hidden>Forget my location</button><small id="nearStatus" aria-live="polite"></small></div></details><select id="price" aria-label="Budget"><option value="any">Any budget</option><option value="lt2">Under $2,000</option><option value="b23">$2,000 to $3,000</option><option value="b34">$3,000 to $4,000</option><option value="gt4">$4,000 and up</option></select>
-    <select id="vram" aria-label="Graphics memory, for running AI models"><option value="0">Any graphics memory</option><option value="12">12 GB+ graphics memory</option><option value="16">16 GB+ graphics memory</option><option value="24">24 GB+ graphics memory</option></select>
-    <select id="sort" aria-label="Sort"><option value="score">Best score</option><option value="nearest" hidden>Nearest</option><option value="price">Lowest price</option><option value="perf">Fastest graphics</option><option value="under">Biggest saving vs typical price</option><option value="vsdiy">Biggest saving vs building it</option><option value="newest">Newest</option></select>
-    <input type="search" id="q2" placeholder="Filter: 5070, 32GB, x3d…" aria-label="Filter PCs">
-    <span class="grow"></span><div class="seg" id="viewSeg" role="group" aria-label="View"><button type="button" class="on" data-view="cards" aria-pressed="true">Cards</button><button type="button" data-view="table" aria-pressed="false">Table</button></div>
-  </div>${gpuList}
-  <div class="catalog-extra"><div class="toggle-row" id="toggleRow"><span>Also show</span><button type="button" data-toggle="x3d" aria-pressed="false">X3D</button><button type="button" data-toggle="ram32" aria-pressed="false">32 GB+ memory</button><button type="button" data-toggle="tb1" aria-pressed="false">1 TB+ storage</button><button type="button" data-toggle="drops" aria-pressed="false">Price dropped</button></div><p class="small muted"><span id="sellerRule">Every seller has 98%+ positive feedback from 20+ ratings.</span> PCs with under 16 GB of system memory (RAM) are hidden (${summary.hidden || 0}).</p></div>
-  </div>
-  <div class="chips-row"><nav class="state-chips" id="stateChips" aria-label="Filter by state"></nav>${lowRatedControl(summary.lowRated)}</div><p class="lr-note small" id="lrNote" hidden></p><p class="small muted" id="unknownLocationNote" hidden></p><section class="since" data-since hidden aria-live="polite"></section>
-  <div class="result-line"><span><b data-shown>${Math.min(PAGE, ordered.length)}</b> of <span data-total>${ordered.length}</span> PCs</span><span>Prices include delivery. Scores update every 45 minutes.</span></div>
-  <div id="results"><div class="grid" id="deal-grid">${cards}</div><div class="table-wrap catalog-table" data-catalog-table hidden><table class="tbl"><thead><tr><th>PC</th><th>Score</th><th>Graphics</th><th>Processor</th><th>Memory</th><th>Storage</th><th>Compared with building</th><th>Price</th></tr></thead><tbody>${tableRows}</tbody></table></div></div>
-  <p class="empty" data-empty hidden><span data-empty-hint></span> No PCs match these filters. <button type="button" class="link-btn" data-reset-inline>Reset filters</button></p><div id="nearEmpty" class="empty nearby-empty" hidden></div>
-  <div class="more-row" id="moreRow"><button type="button" class="btn" data-more>Show more PCs</button><div class="more-bar"><i></i></div><small>${Math.min(PAGE, ordered.length)} of ${ordered.length} shown</small></div>
-</section>
+${catalogSection({ full: ordered, used: extras.filter(d => d.sec === 'used'), extras: extras.filter(d => d.sec !== 'used'), summary, kicker: '02 <em>/ Every PC</em>', lowRated: summary.lowRated, home: true })}
 <section id="board" class="wrap sec"><div class="sec-head"><div><div class="kicker reveal">03 <em>/ Speed for the money</em></div><h2 class="h2 reveal">Most frames <span class="dim">per dollar.</span></h2><p class="sub reveal">Our speed estimate for each PC, divided by its price. Then what every graphics card is going for today.</p></div></div>
   <div class="board-grid"><div class="panel reveal" id="lbPanel"><div class="panel-h"><b>Value leaderboard</b><span>speed per $1,000</span></div><div id="lb" class="board-scroll" data-lenis-prevent tabindex="0" aria-label="Value leaderboard, top 20">${lead}</div></div>
     <div class="panel reveal" id="mpPanel"><div class="panel-h"><b>Market pulse</b><span>price range by graphics card</span></div><div id="mp">${pulse}</div><div class="mp-key"><span><i style="width:18px;height:6px;border-radius:4px;background:rgba(148,178,210,.3)"></i>where most PCs sit</span><span><i style="width:2px;height:12px;background:#edf3f8"></i>typical</span><span><i style="width:9px;height:9px;border-radius:50%;background:var(--accent)"></i>cheapest</span></div></div>

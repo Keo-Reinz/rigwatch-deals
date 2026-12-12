@@ -39,7 +39,7 @@ test('fixture prices make a compact deal carry its comparison fields', () => {
 });
 
 test('built home page includes the parts comparison fields and plain English figure', () => {
-  const html = fs.readFileSync('dist/index.html', 'utf8');
+  const html = fs.readFileSync('dist/pcs/index.html', 'utf8');
   assert.match(html, /data-vsdiy=/);
   assert.match(html, /compared with building it yourself|more than building it yourself/i);
 });

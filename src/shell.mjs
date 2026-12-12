@@ -16,10 +16,10 @@ export const telegramButton = (where = '') => /^https:\/\/t\.me\/[A-Za-z0-9_]+\/
 export function topHeader({ refreshedAt = null, ticker = '', home = false } = {}) {
   refreshedAt ||= shared.refreshedAt; ticker ||= shared.ticker;
   const checked = refreshedAt ? new Date(refreshedAt).toLocaleString('en-AU', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Australia/Sydney' }) : 'not checked yet';
-  const to = id => home ? `#${id}` : `/#${id}`;
+  const to = id => home ? `#${id}` : `/pcs/#${id}`;
   return `<header class="top" id="top"><div class="hdr">
   <a class="brand" href="/" aria-label="Rigwatch Deals home"><span class="brand-mark">R</span>Rigwatch <b>Deals</b></a>
-  <form class="search" id="search" action="/#all" role="search"><label class="sr-only" for="query">Search PCs</label>${icon('search', 16)}<input id="query" type="search" name="q" autocomplete="off" placeholder="Try 5070 under 3500 or x3d 32gb" aria-label="Search PCs"><kbd>/</kbd></form>
+  <form class="search" id="search" action="${to('all')}" role="search"><label class="sr-only" for="query">Search PCs</label>${icon('search', 16)}<input id="query" type="search" name="q" autocomplete="off" placeholder="Try 5070 under 3500 or x3d 32gb" aria-label="Search PCs"><kbd>/</kbd></form>
   <div class="status"><span class="pulse"></span><span><b>Checked ${esc(checked)}</b><small>next check within 45 minutes</small></span></div>
   <nav class="nav site-nav" id="site-nav" aria-label="Main navigation">
     <a class="btn btn-accent" href="${to('all')}">Find a PC</a><a href="/laptops/">Laptops</a>${shared.retailers ? '<a href="/retailers/">Retailers</a>' : ''}<a href="${to('score')}">How we score</a><a href="/map/">Map</a><a href="/history/">History</a><a href="/check/">Check a listing</a>

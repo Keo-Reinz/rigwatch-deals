@@ -19,7 +19,8 @@ const usable = d => d?.img && String(d.img).startsWith('https://i.ebayimg.com/')
 const shot = (d, eager = false) => usable(d)
   ? `<img src="${esc(d.img)}" alt="" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer">`
   : `<img src="/assets/no-photo-${d?.sec === 'laptop' ? 'laptop' : 'desktop'}.webp" alt="" loading="lazy" decoding="async">`;
-const minPrice = list => list.length ? money(Math.min(...list.map(d => d.p))) : '';
+// Lowest price among scored listings (PCs without a graphics card or with vague specs would make "from" look cheaper than any gaming PC).
+const minPrice = list => { const l = list.filter(d => d.sec !== 'nogpu' && d.sec !== 'vague'); return l.length ? money(Math.min(...l.map(d => d.p))) : ''; };
 const plural = (n, one, many = one + 's') => `${n.toLocaleString('en-AU')} ${n === 1 ? one : many}`;
 const ring = (s, colour, cls = '') => `<span class="sf-ring ${cls}" style="--s:${s};--rc:${colour}" aria-label="Rigwatch Score ${s} out of 100"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="bg" cx="22" cy="22" r="19"/><circle class="fg" cx="22" cy="22" r="19" pathLength="100"/></svg><b>${s}</b></span>`;
 const specLine = d => [d.g + (d.vr ? ` ${d.vr} GB` : ''), d.c, d.ram].filter(Boolean).map(esc).join(' · ');
@@ -30,13 +31,10 @@ function distinct(used) {
 
 const ICON_PC = '<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2"/><circle cx="12" cy="16" r="2.4"/><path d="M9 6.5h6M9 9.5h6"/></svg>';
 const ICON_LAPTOP = '<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4.5" width="16" height="11" rx="1.5"/><path d="M2 19.5h20l-1.6-3.5H3.6z"/></svg>';
-const ICON_LOCK = '<svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
 const ICON_PLANE = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 3.5 2.8 10.7c-.9.4-.9 1.6 0 1.9l4.7 1.6 1.8 5.6c.2.7 1.1.9 1.6.4l2.7-2.6 4.8 3.5c.6.4 1.4.1 1.6-.6L22.9 4.8c.2-.9-.6-1.6-1.4-1.3Z"/><path d="m7.6 14.2 10.1-7.3-7.8 8.6"/></svg>';
 const arrows = label => `<div class="sf-arrows"><button type="button" class="sf-arrow" data-rail-prev aria-label="Previous ${label}">${'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>'}</button><button type="button" class="sf-arrow" data-rail-next aria-label="Next ${label}">${'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>'}</button></div>`;
 const head = (kick, title, sub = '', id = '') => `<header class="sf-head sf-rv"${id ? ` id="${id}"` : ''}><p class="sf-kick">${kick}</p><h2>${title}</h2>${sub ? `<p>${sub}</p>` : ''}</header>`;
-
-// Stores whose product feed application is in progress. Shown greyed until approved; remove a store if it is declined.
-const JOINING = [['PC Case Gear', 'Prebuilt PCs and laptops'], ['Mwave', 'Prebuilt PCs and laptops']];
+// Only stores with listings on the site appear. Stores we can't list yet are never shown or promised.
 
 // ---------- banner ----------
 function heroSlides({ deals, stores, all, at, photos: usedPhotos }) {
@@ -85,7 +83,7 @@ function heroSlides({ deals, stores, all, at, photos: usedPhotos }) {
         <p class="sf-kick">Today's best deal · Rigwatch Score ${s}</p>
         <h2 class="sf-title">${esc(top.g)} gaming PC <em>for ${money(top.p)}</em></h2>
         <p class="sf-lede">${esc(top.rs?.[6] || 'The highest-scoring gaming PC for sale in Australia right now.')}</p>
-        <div class="sf-ctas"><a class="btn btn-accent sf-cta" href="${dealHref(top)}" data-open="${esc(top.slug)}">See the full breakdown</a><a class="btn sf-cta-2" href="/#all">All ${plural(deals.length, 'PC')}</a></div>
+        <div class="sf-ctas"><a class="btn btn-accent sf-cta" href="${dealHref(top)}" data-open="${esc(top.slug)}">See the full breakdown</a><a class="btn sf-cta-2" href="/pcs/#all">All ${plural(deals.length, 'PC')}</a></div>
         <ul class="sf-facts">${[top.c, top.ram, top.storage].filter(Boolean).slice(0, 3).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
       </div>
       <div class="sf-visual" data-tilt>
@@ -103,8 +101,8 @@ function heroSlides({ deals, stores, all, at, photos: usedPhotos }) {
       <div class="sf-copy">
         <p class="sf-kick">${plural(liveStores.length, 'source')} · checked every 45 minutes</p>
         <h2 class="sf-title">Every store. <em>One score.</em></h2>
-        <p class="sf-lede">Gaming PCs from eBay sellers and Australian PC stores like ${esc(liveStores.filter(s => s.name !== 'eBay').map(s => s.name).slice(0, 3).join(', '))}, all scored the same way. More stores are joining.</p>
-        <div class="sf-ctas"><a class="btn btn-accent sf-cta" href="#stores">Shop by store</a><a class="btn sf-cta-2" href="/#score">How the score works</a></div>
+        <p class="sf-lede">Gaming PCs from eBay sellers and Australian PC stores like ${esc(liveStores.filter(s => s.name !== 'eBay').map(s => s.name).slice(0, 3).join(', '))}, all scored the same way.</p>
+        <div class="sf-ctas"><a class="btn btn-accent sf-cta" href="#stores">Shop by store</a><a class="btn sf-cta-2" href="/pcs/#score">How the score works</a></div>
         <ul class="sf-facts">${liveStores.slice(0, 3).map(s => `<li><b>${s.pcs.length + s.laps.length}</b> ${esc(s.name)}</li>`).join('')}</ul>
       </div>
       <div class="sf-visual">
@@ -145,9 +143,9 @@ function hero(slides) {
 function doors({ deals, used, laptops, pick }) {
   const under = deals.filter(d => d.p < 1500);
   const list = [
-    ['Gaming PCs', 'New prebuilts, best first', deals, '/#all', '#3df5a7'],
+    ['Gaming PCs', 'New prebuilts, best first', deals, '/pcs/#all', '#3df5a7'],
     ['Gaming laptops', 'Scored against the same graphics chip', laptops, '/laptops/', '#4cc9ff'],
-    ['Used & refurbished', 'Cheaper, with extra checks', used, '/?sec=used#all', '#ffb547'],
+    ['Used & refurbished', 'Cheaper, with extra checks', used, '/pcs/?sec=used#all', '#ffb547'],
     ['Under $1,500', 'The best value at a budget price', under, '/budget/under-1500/', '#a58bff'],
   ].filter(([, , l]) => l.length);
   return `<section class="wrap sf-doors" aria-label="Shop by type">${list.map(([name, sub, l, href, c], k) => {
@@ -177,14 +175,22 @@ function storeCards(stores, pick) {
       </div>
     </article>`;
   });
-  const soon = JOINING.filter(([n]) => !stores.some(s => s.live && s.name === n)).map(([name, what]) => `<article class="sf-store is-soon" style="--c:#a58bff">
-      <div class="sf-store-top"><span class="sf-ghost" aria-hidden="true">${esc(name)}</span><span class="sf-chan">${ICON_LOCK}Joining soon</span><h3 class="sf-word">${esc(name)}</h3></div>
-      <div class="sf-store-body">
-        <ul class="sf-ticks"><li>${icon('store', 14)}${esc(what)}</li><li>${icon('bolt', 14)}Straight from their own site</li><li>${icon('shield', 14)}Scored the same way as everyone</li></ul>
-        <div class="sf-sbtns"><span class="sf-sbtn is-off">${ICON_PC}<span><b>PCs</b><small>Joining soon</small></span></span><span class="sf-sbtn is-off">${ICON_LAPTOP}<span><b>Laptops</b><small>Joining soon</small></span></span></div>
-      </div>
-    </article>`);
-  return [...live, ...soon].join('');
+  return live.join('');
+}
+
+// One long bar under the store cards: every source in one list, with each source's share of today's listings.
+function combinedBar(stores, pcs, laps) {
+  const mix = stores.filter(s => s.pcs.length + s.laps.length).map(s => ({ ...s, n: s.pcs.length + s.laps.length }));
+  const total = mix.reduce((t, s) => t + s.n, 0) || 1;
+  const names = mix.map(s => s.name === 'eBay' ? 'eBay sellers' : s.name);
+  const list = names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names[0] || 'every source';
+  const btn = (kind, n, from, href) => `<a class="sf-sbtn" href="${href}">${kind === 'PCs' ? ICON_PC : ICON_LAPTOP}<span><b>All ${kind === 'PCs' ? 'PCs' : 'laptops'}</b><small>${n} · ${from}+</small></span></a>`;
+  return `<div class="sf-all sf-rv" style="--c:#3df5a7">
+    <div class="sf-all-copy"><p class="sf-kick">Every store combined</p><h3>${plural(pcs.length, 'PC')} and ${plural(laps.length, 'laptop')}, <span class="dim">one list.</span></h3><p>${esc(list)} side by side, ranked by the same score. Filter by store any time.</p></div>
+    <div class="sf-all-mix" aria-label="Where today's listings come from"><div class="sf-all-bar" aria-hidden="true">${mix.map((s, k) => `<i style="--w:${(s.n / total * 100).toFixed(2)}%;--c:${s.c};--k:${k}"></i>`).join('')}</div>
+      <ul>${mix.map(s => `<li style="--c:${s.c}"><i></i>${esc(s.name === 'eBay' ? 'eBay sellers' : s.name)} <b>${s.n}</b></li>`).join('')}</ul></div>
+    <div class="sf-sbtns sf-all-btns">${btn('PCs', pcs.length, minPrice(pcs), '/pcs/#all')}${btn('Laptops', laps.length, minPrice(laps), '/laptops/')}</div>
+  </div>`;
 }
 
 // ---------- product shelf ----------
@@ -211,11 +217,11 @@ function shelves({ deals, used, laptops }) {
   const speed = [...deals].sort((a, b) => (+b.vpk || 0) - (+a.vpk || 0)).slice(0, 10);
   const laps = [...laptops].sort(byBest).slice(0, 10), usd = [...used].sort(byBest).slice(0, 10);
   const tabs = [
-    ['budget', 'Best for your budget', budget.map(([l, d]) => prodCard(d, l)), '/#all'],
-    ['savings', 'Biggest savings', savings.map(d => prodCard(d)), '/#all'],
-    ['speed', 'Most speed per dollar', speed.map(d => prodCard(d)), '/#board'],
+    ['budget', 'Best for your budget', budget.map(([l, d]) => prodCard(d, l)), '/pcs/#all'],
+    ['savings', 'Biggest savings', savings.map(d => prodCard(d)), '/pcs/?sort=under#all'],
+    ['speed', 'Most speed per dollar', speed.map(d => prodCard(d)), '/pcs/#board'],
     ['laptops', 'Gaming laptops', laps.map(d => prodCard(d)), '/laptops/'],
-    ['used', 'Used & refurbished', usd.map(d => prodCard(d)), '/?sec=used#all'],
+    ['used', 'Used & refurbished', usd.map(d => prodCard(d)), '/pcs/?sec=used#all'],
   ].filter(t => t[2].length);
   return `<div class="sf-shelf-tabs sf-rv" role="tablist" aria-label="Deal shelves">${tabs.map(([k, label], n) => `<button type="button" role="tab" id="tab-${k}" aria-controls="shelf-${k}" aria-selected="${n === 0}" data-shelf="${k}">${label}</button>`).join('')}<span class="sf-tab-ink" aria-hidden="true"></span></div>
   ${tabs.map(([k, label, cards, more], n) => `<div class="sf-shelf" id="shelf-${k}" role="tabpanel" aria-labelledby="tab-${k}"${n ? ' hidden' : ''} data-rail-wrap>
@@ -263,13 +269,13 @@ function range({ deals, used, summary, cities, unders }) {
 }
 
 /** The store-style home page. `stores` lists live store names found in the data (official eBay shops). */
-export function storefrontPage({ deals, used, laptops, extras = [], summary, base, path, cities = [], unders = [] }) {
+export function storefrontPage({ deals, used, laptops, extras = [], summary, base, path = '/', cities = [], unders = [], noindex = false }) {
   const usedPhotos = new Set(), pick = distinct(usedPhotos);
-  const desktops = [...deals, ...used];
+  const desktops = [...deals, ...used], allPcs = [...desktops, ...extras];
   const storeNames = [...new Set([...desktops, ...laptops].filter(d => d.known && d.seller).map(d => d.seller))].sort();
   const colours = ['#3df5a7', '#a58bff', '#ffb547', '#ff5d73', '#2dd4bf'];
   const stores = [
-    { name: 'eBay', live: true, c: '#4cc9ff', channel: 'Marketplace · every seller', line: 'Australian sellers with 98%+ feedback', pcs: desktops, laps: laptops, pcsHref: '/#all', lapsHref: '/laptops/' },
+    { name: 'eBay', live: true, c: '#4cc9ff', channel: 'eBay marketplace', line: 'Independent sellers with 98%+ feedback', pcs: allPcs.filter(d => !d.known), laps: laptops.filter(d => !d.known), pcsHref: '/pcs/?src=ebay#all', lapsHref: '/laptops/?src=ebay' },
     ...storeNames.map((name, k) => ({ name, live: true, c: colours[k % colours.length], channel: 'Official eBay shop', line: `Straight from ${name}`,
       pcs: desktops.filter(d => d.known && d.seller === name), laps: laptops.filter(d => d.known && d.seller === name),
       pcsHref: `/store/${storeSlug(name)}/`, lapsHref: `/store/${storeSlug(name)}/laptops/` })),
@@ -279,8 +285,9 @@ export function storefrontPage({ deals, used, laptops, extras = [], summary, bas
   const body = `<script>document.documentElement.dataset.sf='1'</script><h1 class="sr-only">Australian gaming PC deals from every store, scored</h1>
 ${hero(slides)}
 ${doors({ deals, used, laptops, pick })}
-<section class="wrap sf-sec" aria-labelledby="stores-h">${head(`${plural(stores.length, 'source')} live · more joining`, 'Shop by store. <span class="dim">Same score everywhere.</span>', 'Pick where you like to buy. Every PC and laptop gets the same 100-point score, so a store PC and an eBay PC compare fairly.', 'stores')}
+<section class="wrap sf-sec" aria-labelledby="stores-h">${head(`${plural(stores.length, 'source')} · checked every 45 minutes`, 'Shop by store. <span class="dim">Same score everywhere.</span>', 'Pick where you like to buy. Every PC and laptop gets the same 100-point score, so a store PC and an eBay PC compare fairly.', 'stores')}
   <div class="sf-rail-wrap" data-rail-wrap><div class="sf-rail sf-stores" data-rail>${storeCards(stores, pick)}</div>${arrows('stores')}</div>
+  ${combinedBar(stores, allPcs, laptops)}
   <p class="sf-store-note sf-rv">Run an Australian PC store? Listing is free: we read an official price list or product feed and score your PCs like everyone else's. <a href="/about/">How stores join</a></p>
 </section>
 <section class="wrap sf-sec" aria-label="Today's deals">${head('Updated every 45 minutes', 'Ready to buy <span class="dim">today.</span>')}${shelves({ deals, used, laptops })}</section>
@@ -290,7 +297,7 @@ ${trust(all, Object.keys(summary.tiers || {}).length)}
 </section>
 <section class="wrap sf-sec sf-range-sec" aria-label="Browse the range">${head('Explore the range', 'Find it <span class="dim">your way.</span>')}${range({ deals, used, summary, cities, unders })}</section>
 ${panelShell()}`;
-  return shell({ title: 'Gaming PC deals from every Australian store, scored', body, base, path, noindex: true, wide: true,
+  return shell({ title: 'Australian gaming PC deals from every store', body, base, path, noindex, wide: true,
     description: 'Gaming PCs and laptops from eBay sellers and Australian PC stores, scored out of 100 on value and checked every 45 minutes.',
     script: '/storefront.js', refreshedAt: summary.refreshedAt, bodyClass: 'is-list is-store' });
 }

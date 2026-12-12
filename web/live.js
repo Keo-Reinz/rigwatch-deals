@@ -53,7 +53,7 @@ export function noticesFor(events, { slug = null, watch = {} } = {}) {
   const out = [];
   const mine = events.filter(e => slug && e[7] === slug);
   for (const e of mine.slice(0, 1)) {
-    if (e[0] === 'r') out.push({ tone: 'warn', sticky: true, title: 'This PC is no longer listed', text: 'It has probably sold or the seller ended it. The closest matches are still on the site.', actions: [{ label: 'Find similar PCs', href: '/#all' }] });
+    if (e[0] === 'r') out.push({ tone: 'warn', sticky: true, title: 'This PC is no longer listed', text: 'It has probably sold or the seller ended it. The closest matches are still on the site.', actions: [{ label: 'Find similar PCs', href: '/pcs/#all' }] });
     else if (e[0] === 'd') out.push({ tone: 'good', title: `Price dropped to ${money(e[6])}`, text: `With delivery. It was ${money(e[5])}, so ${money(e[5] - e[6])} cheaper now.`, actions: [reload] });
     else if (e[0] === 'u') out.push({ title: `Price went up to ${money(e[6])}`, text: `With delivery. It was ${money(e[5])}.`, actions: [reload] });
   }

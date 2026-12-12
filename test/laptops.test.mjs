@@ -58,13 +58,13 @@ test('laptops score within new or used same-chip groups and leave desktop scores
   assert.equal(newLaptop.diyEstimate, null);
 });
 
-test('fixture laptops render the laptop list and same-chip Specs panel', () => {
+test('fixture laptops render the shared laptop catalog', () => {
   const rows = scoreDeals(normaliseItems(laptopFixture.itemSummaries, new Date('2026-12-08T00:00:00Z')));
   const deals = compactDeals(rows, [], 'laptop');
   assert.equal(deals.length, 2);
-  const html = listDesk({ title: 'Gaming laptop deals', heading: 'Gaming laptops', label: 'gaming laptop', intro: 'Laptop deals.', list: deals, deals, summary: { refreshedAt: null }, base: 'https://example.test', path: '/laptops/' });
-  assert.match(html, /data-laptop-filter="gpu"/);
-  assert.match(html, /data-laptop-filter="screen"/);
+  const html = listDesk({ title: 'Gaming laptop deals', heading: 'Gaming laptops', label: 'gaming laptop', kind: 'laptop', intro: 'Laptop deals.', list: deals, summary: { refreshedAt: null }, base: 'https://example.test', path: '/laptops/' });
+  assert.match(html, /id="gpuPick"/);
+  assert.match(html, /id="screen" aria-label="Screen size"/);
   assert.match(html, /Gaming laptops/);
   assert.ok(deals.every(x => x.sec === 'laptop'));
 });

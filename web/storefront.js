@@ -2,6 +2,12 @@
 // The deal desk script handles the breakdown panel, watch list, theme and search.
 import './desk.js';
 
+// Links and bookmarks made before this page took over the home page (/#all, /?gpu=..., /#score) go to the PC catalog.
+if (location.pathname === '/') {
+  const old = /^#(all|picks|board|score|hero)$/.test(location.hash), params = new URLSearchParams(location.search);
+  if (old || ['q', 'budget', 'gpu', 'only', 'sort', 'vram', 'sec', 'band', 'src'].some(k => params.has(k))) location.replace('/pcs/' + location.search + location.hash);
+}
+
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(pointer: fine)').matches;

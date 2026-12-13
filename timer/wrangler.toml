@@ -1,0 +1,11 @@
+# Refresh timer Worker (timer/worker.js). Deployed by .github/workflows/timer.yml. No public URL.
+name = "rigwatch-refresh-timer"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+preview_urls = false
+
+[triggers]
+# Every 15 minutes; the Worker only starts a refresh when none started in the last 30 minutes,
+# so refreshes land about every 45 minutes (about 32 a day, within eBay's daily call limit).
+crons = ["*/15 * * * *"]

@@ -65,8 +65,10 @@ test('synthetic click and traffic reports round-trip privately, including failur
   const { writeReport } = await import('../scripts/encrypted-report.mjs');
   await assert.rejects(writeReport('traffic','../../extra','bad'));
   await writeReport('traffic', '2026-01-01', 'test traffic');
-  t.mock.method(fs, 'readdirSync', () => [...files.keys()].map(key => key.slice('reports/'.length)));
-  t.mock.method(fs, 'readFileSync', path => path === 'private' ? privateKey.export({ type: 'pkcs8', format: 'pem' }) : files.get(path));
+  // Node's module loader may read source files through fs.readFileSync (it does on Linux), so pass unknown paths through.
+  const realReadFileSync = fs.readFileSync, realReaddirSync = fs.readdirSync;
+  t.mock.method(fs, 'readdirSync', (path, ...rest) => String(path).replaceAll('\\', '/').replace(/\/$/, '').endsWith('reports') ? [...files.keys()].map(key => key.slice('reports/'.length)) : realReaddirSync(path, ...rest));
+  t.mock.method(fs, 'readFileSync', (path, ...rest) => path === 'private' ? privateKey.export({ type: 'pkcs8', format: 'pem' }) : files.has(path) ? files.get(path) : realReadFileSync(path, ...rest));
   for (const arg of ['--clicks', file, '']) {
     process.argv = ['node','reader','private',arg];
     await import('../scripts/read-traffic.mjs?' + encodeURIComponent(arg));

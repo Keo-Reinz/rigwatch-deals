@@ -314274,7 +314274,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-13"
   },
   "v1|920245444864|0": {
     "itemId": "v1|920245444864|0",
@@ -319028,6 +319028,1057 @@
       "case": {
         "value": "SilverStone Precision PS15 RGB Black mATX Case",
         "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-13"
+  },
+  "v1|840216911178|0": {
+    "itemId": "v1|840216911178|0",
+    "title": "Gaming PC - Ryzen 7 7800X3D RTX 5070 32GB 1TB NVMe Win11 Pro",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 7800X3D"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "MS-7E26"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5070"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.20 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Thermaltake"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "Thermaltake View 270"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "MSI B650 Gaming Plus WiFi 6E"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Model",
+        "value": "View 270 Gaming PC"
+      },
+      {
+        "name": "Connectivity",
+        "value": "WiFi 6E"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, Liquid Cooling, Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe"
+      }
+    ],
+    "price": {
+      "value": "2849.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/840216911178",
+    "itemCreationDate": "2026-12-13T08:28:34.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Glenhaven",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 7800x3d",
+        "name": "Ryzen 7 7800X3D",
+        "refName": "Ryzen 7 7800X3D",
+        "brand": "AMD",
+        "perf": 88,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 7800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": true,
+        "model": "MSI B650 Gaming Plus WiFi 6E",
+        "name": "MSI B650 Gaming Plus WiFi 6E",
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-13"
+  },
+  "v1|227659841870|0": {
+    "itemId": "v1|227659841870|0",
+    "title": "Intel NUC 11 Enthusiast Phantom Canyon i7-1165G7 RTX 2060 32GB RAM 1TB SSD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Series",
+        "value": "Intel NUC"
+      },
+      {
+        "name": "Processor",
+        "value": "i7-1165G7"
+      },
+      {
+        "name": "Screen Size",
+        "value": "NA"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Model",
+        "value": "NUC 11 Enthusiast Phantom Canyon"
+      },
+      {
+        "name": "Features",
+        "value": "Bluetooth, Built-in Microphone, USB-PD (fast charging), Wi-Fi"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 2060"
+      }
+    ],
+    "price": {
+      "value": "949.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227659841870",
+    "itemCreationDate": "2026-12-13T07:34:09.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Banyo",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2060",
+        "name": "RTX 2060",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 19,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-13"
+  },
+  "v1|126749880611|0": {
+    "itemId": "v1|126749880611|0",
+    "title": "15.6' OLED ASUS Vivobook Pro M3500Q Ryzen R7 5800H 3.2Ghz 8G 512G SSD RTX3050",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 5800H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "8 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.2 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS VivoBook"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, Widescreen Display, Wi-Fi"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "648.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/126749880611",
+    "itemCreationDate": "2024-10-30T06:25:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Melbourne",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 5800H",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 5800H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 8,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-13"
+  },
+  "v1|801037100682|0": {
+    "itemId": "v1|801037100682|0",
+    "title": "Lenovo Legion 5a Gen 11 15.3\" OLED Gaming Laptop Ryzen 7 250 RTX 5060 32GB 1TB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 250"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.3 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "83Q7X00LR1"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.10 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1600"
+      },
+      {
+        "name": "Model",
+        "value": "Legion 5a Gen 11"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "2200.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/801037100682",
+    "itemCreationDate": "2026-12-13T05:24:13.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Adelaide",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-13"
+  },
+  "v1|257896396820|0": {
+    "itemId": "v1|257896396820|0",
+    "title": "Dell XPS 15 9520 4K Touch Laptop i7-12700H 32GB 1TB RTX 3050 Ti W11 Immaculate",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-12700H"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "MPN",
+        "value": "XPS 15 9520"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "954 GB"
+      },
+      {
+        "name": "Item Length",
+        "value": "13.56 in"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3050 Ti"
+      },
+      {
+        "name": "Colour",
+        "value": "Silver, Black"
+      },
+      {
+        "name": "Release Year",
+        "value": "2022"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "FCC ID",
+        "value": "07E-DT3"
+      },
+      {
+        "name": "Item Height",
+        "value": "0.73 in"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "954 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Webcam"
+      },
+      {
+        "name": "Item Width",
+        "value": "9.06 in"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15-15.9 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.30 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Dell"
+      },
+      {
+        "name": "Series",
+        "value": "XPS"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "3840 x 2400"
+      },
+      {
+        "name": "Model",
+        "value": "Dell XPS 15 9520"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB-C, SD Card Slot"
+      },
+      {
+        "name": "Battery Health",
+        "value": "100%"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Item Weight",
+        "value": "1.84 kg"
+      }
+    ],
+    "price": {
+      "value": "1299.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257896396820",
+    "itemCreationDate": "2026-12-13T04:23:05.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Two Wells",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-12700H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-12700H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-13"
+  },
+  "v1|840217207923|0": {
+    "itemId": "v1|840217207923|0",
+    "title": "Gaming Laptop - Acer Nitro v 15 | 15.5inch",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 6000 Series"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "NVIDIA GeForce RTX 3050 6GB GDDR6"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.50 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Series",
+        "value": "Nitro"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "Acer Nitro V15"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, IPS Panel, Wi-Fi"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Battery Health",
+        "value": "90-99%"
+      },
+      {
+        "name": "Storage Type",
+        "value": "PCIe NVMe SSD"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      }
+    ],
+    "price": {
+      "value": "945.66",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/840217207923",
+    "itemCreationDate": "2026-12-13T11:00:46.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Sandringham",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": null,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 5 6000",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 5 6000",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-13"
+  },
+  "v1|287796182819|0": {
+    "itemId": "v1|287796182819|0",
+    "title": "Gigabyte AERO X16 16\" Gaming Laptop - Lunar White (1WH93AUC94DH)",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "GigaByte"
+      },
+      {
+        "name": "MPN",
+        "value": "1WH93AUC94DH"
+      },
+      {
+        "name": "Model",
+        "value": "1WH93AUC94DH"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Processor",
+        "value": "Ryzen AI 7 350"
+      },
+      {
+        "name": "Processor Model",
+        "value": "Ryzen AI 7 350"
+      },
+      {
+        "name": "Colour",
+        "value": "lunar white"
+      },
+      {
+        "name": "Connectivity",
+        "value": "Wireless"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wi-Fi"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Display Technology",
+        "value": "ips"
+      },
+      {
+        "name": "Chipset Manufacturer",
+        "value": "nvidia"
+      },
+      {
+        "name": "Chipset/GPU Model",
+        "value": "GeForce RTX 5070"
+      },
+      {
+        "name": "Storage Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Display Resolution",
+        "value": "WQXGA"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD"
+      },
+      {
+        "name": "Warranty",
+        "value": "2 year warranty"
+      },
+      {
+        "name": "Wireless",
+        "value": "Wireless AX + Bluetooth"
+      },
+      {
+        "name": "Ram Type",
+        "value": "DDR5"
+      },
+      {
+        "name": "Processor Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Storage",
+        "value": "1TB"
+      },
+      {
+        "name": "Storage Interface",
+        "value": "NVMe"
+      },
+      {
+        "name": "Webcam",
+        "value": "IR-Webcam"
+      },
+      {
+        "name": "Display Type",
+        "value": "IPS"
+      },
+      {
+        "name": "Graphics Card",
+        "value": "nvidia geforce rtx 5070 8gb gddr7"
+      },
+      {
+        "name": "Gpu Model",
+        "value": "geforce rtx 5070"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB"
+      }
+    ],
+    "price": {
+      "value": "2793.13",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/287796182819",
+    "itemCreationDate": "2026-12-13T05:12:51.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Bribie Island",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
       }
     },
     "factsVersion": 2,

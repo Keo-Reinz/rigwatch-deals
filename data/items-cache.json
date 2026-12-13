@@ -131208,7 +131208,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-13"
   },
   "v1|336824978847|546145481676": {
     "itemId": "v1|336824978847|546145481676",
@@ -159539,7 +159539,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-13"
   },
   "v1|287785102013|0": {
     "itemId": "v1|287785102013|0",
@@ -203173,7 +203173,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-13"
   },
   "v1|128058939403|0": {
     "itemId": "v1|128058939403|0",
@@ -318649,6 +318649,147 @@
       "windows": {
         "value": "Windows 11 Pro",
         "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-13"
+  },
+  "v1|960305238491|0": {
+    "itemId": "v1|960305238491|0",
+    "title": "GIGABYTE Gaming A16 GA63H 16in FHD+ Ryzen 7 260 16GB 1TB SSD RTX 5070",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 260"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "GA63H"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5070 Laptop GPU (8 GB)"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.80 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "GIGABYTE"
+      },
+      {
+        "name": "Series",
+        "value": "Gaming A16"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "Sunday 13 December"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "FHD+"
+      },
+      {
+        "name": "Model",
+        "value": "GIGABYTE Gaming A16"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB-C"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1775.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960305238491",
+    "itemCreationDate": "2026-12-13T00:29:10.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Gladstone",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
         "activated": null,
         "licensed": null
       }

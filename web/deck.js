@@ -1,5 +1,5 @@
 import { hasListingPhoto } from './desk-render.js';
-import { initShader } from './bg-shader.js';
+import { radarData, loadIndex } from './catalog.js';
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -33,9 +33,7 @@ function safeImage(d, width = 600, height = 380) {
 
 let D = [];
 try {
-  const response = await fetch('/desk.json');
-  if (!response.ok) throw new Error('Could not load current deal data');
-  D = (await response.json()).filter(d => !d.sec); // the radar only shows full-spec, scored PCs
+  D = (await radarData()).deals;
 } catch (error) {
   console.error('Rigwatch home interactions could not load deal data.', error);
 }
@@ -108,6 +106,7 @@ function initRadar() {
   $('#radarMode')?.addEventListener('click', () => { nearbyMode = !nearbyMode; drawOnce(); });
   window.addEventListener('rw-location-change', () => { nearbyMode = !!window.rwNearbyState?.location; drawOnce(); });
   window.addEventListener('rw-radius-change', drawOnce);
+  window.addEventListener('rw-results', drawOnce);
   function drawOnce() { if (!reduced) return; frame(performance.now()); }
   let pinchStart = null, pinchZoom = 1;
   cv.addEventListener('touchstart', e => { if (e.touches.length === 2) pinchZoom = zoom, pinchStart = Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY); }, { passive:true });
@@ -123,7 +122,7 @@ function initRadar() {
     const current = lock.querySelector('.lock-target');
     if (!current) return;
     current.setAttribute('aria-label', `${label}. Open breakdown for ${d.t}`);
-    current.innerHTML = `<span class="ph">${safeImage(d, 54, 54)}</span><span class="meta"><small>${esc(label)}<em>${esc(d.g)}</em></small><span class="lock-title">${esc(d.t)}</span><span class="row"><span>${money(d.p)}</span><b style="color:${bandC(d)}">${score(d)} · ${esc(band(d))}</b></span></span>`;
+    current.innerHTML = `<span class="ph">${safeImage(d, 54, 54)}</span><span class="meta"><small>${esc(label)}<em>${esc(d.g)}</em></small><span class="lock-title">${esc(d.t)}</span><span class="row"><span>${money(d.p) + (d.ship == null ? ' plus delivery' : '')}</span><b style="color:${bandC(d)}">${score(d)} · ${esc(band(d))}</b></span></span>`;
     lock.classList.remove('flash'); void lock.offsetWidth; lock.classList.add('flash');
   }
   function showTop(index) {
@@ -199,14 +198,13 @@ function initRadar() {
     ctx.lineWidth = 1;
     let visibleCount=0, beyondCount=0;
     for (const b of blips) {
-      const card = document.querySelector(`[data-deal][data-id="${CSS.escape(b.d.id)}"]`);
       let x, y, pointDistance=null;
       if (near) {
-        if (!b.d.ll || !card) { b.visible=false; continue; }
+        if (!b.d.ll) { b.visible=false; continue; }
         pointDistance = kmBetweenRadar([near.location.lat,near.location.lon], b.d.ll);
         // Count PCs past the radius before the list filter hides them (the list hides them because of the radius itself).
         if (pointDistance > nearRadius) { b.visible=false; beyondCount++; continue; }
-        if (card.dataset.matches === 'false') { b.visible=false; continue; }
+        if (window.rwMatchingIds && !window.rwMatchingIds.has(b.d.id)) { b.visible=false; continue; }
         const bearing = bearingRadar([near.location.lat,near.location.lon],b.d.ll), rr=Math.min(1,pointDistance/nearRadius)*R;
         x=cx+Math.sin(bearing)*rr; y=cy-Math.cos(bearing)*rr; b.visible=true; visibleCount++;
       } else { const rz = b.rr * zoom; if (rz > 1.03) { b.visible=false; continue; } x=cx+Math.cos(b.ang)*rz*R; y=cy+Math.sin(b.ang)*rz*R; b.visible=true; visibleCount++; }
@@ -252,7 +250,7 @@ function initRadar() {
     const { best, mx, my } = pick(e); hover = best; cv.style.cursor = best ? 'pointer' : 'default';
     if (best) {
       const d = best.d;
-      tip.innerHTML = `${safeImage(d, 210, 118)}<p>${esc(d.t)}</p><div class="row"><span>${money(d.p)}</span><span class="gpu-tag" style="--c:${best.f.c}">${esc(d.g)}</span><b style="color:${bandC(d)}">${score(d)}</b></div>`;
+      tip.innerHTML = `${safeImage(d, 210, 118)}<p>${esc(d.t)}</p><div class="row"><span>${money(d.p) + (d.ship == null ? ' plus delivery' : '')}</span><span class="gpu-tag" style="--c:${best.f.c}">${esc(d.g)}</span><b style="color:${bandC(d)}">${score(d)}</b></div>`;
       const left = mx + 248 > W ? mx - 248 : mx + 18, top = clamp(my - 70, 6, H - 190);
       tip.style.left = `${left}px`; tip.style.top = `${top}px`; tip.classList.add('on');
     } else tip.classList.remove('on');
@@ -324,23 +322,6 @@ function goTo(selector) {
   else target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
 }
 
-function countUp(element, duration = 1.4) {
-  const target = +element.dataset.count, suffix = element.dataset.suf || '';
-  if (reduced || !window.gsap) { element.textContent = target + suffix; return; }
-  const value = { n: 0 };
-  window.gsap.to(value, { n: target, duration, ease: 'power3.out', onUpdate: () => { element.textContent = Math.round(value.n) + suffix; } });
-}
-
-function decode(element) {
-  if (!element || reduced) return;
-  const final = element.textContent, chars = '01#/<>_$%ABCDEFX';
-  let frame = 0; const total = 18;
-  const timer = setInterval(() => {
-    frame++; element.textContent = final.split('').map((ch, i) => ch === ' ' || i < frame / total * final.length ? ch : chars[Math.random() * chars.length | 0]).join('');
-    if (frame >= total) { clearInterval(timer); element.textContent = final; }
-  }, 40);
-}
-
 function initMotion(story) {
   const progress = $('.progress'), top = $('#top'), jump = $('#jump'), all = $('#all'), hero = $('#hero');
   const onScroll = () => {
@@ -363,68 +344,30 @@ function initMotion(story) {
   }
   document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (!a || a.getAttribute('href').length < 2) return; e.preventDefault(); goTo(a.getAttribute('href')); });
 
-  if (reduced || !window.gsap || !window.ScrollTrigger) {
+  function showStatic() {
     $('#hl')?.style.setProperty('--u', 1);
+    story?.apply(1);
     $$('.step').forEach(step => step.classList.add('on'));
-    if (story) story.apply(1);
     $('#bigWord')?.style.setProperty('--fill', '100%');
     $$('.lb-row,.mp-row,.pick,.panel').forEach(el => el.classList.add('in'));
-    return;
   }
-
-  const gsap = window.gsap, ScrollTrigger = window.ScrollTrigger;
-  gsap.registerPlugin(ScrollTrigger);
-  const lenis = new window.Lenis({ lerp: .1, smoothWheel: true });
-  window.lenis = lenis;
-  lenis.on('scroll', ScrollTrigger.update);
-  gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
-  gsap.timeline({ defaults: { ease: 'expo.out' } })
-    .from('.eyebrow', { y: 16, opacity: 0, duration: .8 })
-    .from('.h1 .ln>span', { yPercent: 110, duration: 1.2, stagger: .1 }, '-=.5')
-    .add(() => $('#hl')?.style.setProperty('--u', 1), '-=.6')
-    .from('.lede', { y: 18, opacity: 0, duration: .9 }, '-=.9')
-    .from('.ctas .btn', { y: 16, opacity: 0, duration: .8, stagger: .08 }, '-=.75')
-    .from('#stats .stat', { opacity: 0, y: 18, duration: .8, stagger: .07, onStart: () => $$('#stats [data-count]').forEach(node => countUp(node)) }, '-=.6')
-    .from('#radarPanel', { opacity: 0, scale: .94, y: 30, duration: 1.4 }, .2)
-    .from('#legend button', { opacity: 0, y: 8, stagger: .03, duration: .5 }, '-=.8');
-  $$('.reveal').forEach(el => gsap.fromTo(el, { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 97%', once: true, onEnter: () => { el.classList.add('in'); $$('[data-count]', el).forEach(node => countUp(node, 1.2)); } } }));
-  $$('.pick').forEach((el, k) => gsap.fromTo(el, { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 1.1, delay: k * .1, ease: 'expo.out', scrollTrigger: { trigger: '#picksGrid', start: 'top 82%', once: true } }));
-  $$('.kicker').forEach(kicker => ScrollTrigger.create({ trigger: kicker, start: 'top 90%', once: true, onEnter: () => decode(kicker.querySelector('em')) }));
-  if (matchMedia('(min-width: 981px)').matches && story) {
-    // No pin: the catalogue above changes height as people filter, which left a pinned stage floating over the cards.
-    // The score builds up as the stage scrolls through the view instead.
-    ScrollTrigger.create({ trigger: '#scoreStage', start: 'top 85%', end: 'bottom 55%', scrub: true, onUpdate: self => story.apply(self.progress) });
-  } else if (story) {
-    $$('.step').forEach(step => ScrollTrigger.create({ trigger: step, start: 'top 75%', once: true, onEnter: () => step.classList.add('on') }));
-    ScrollTrigger.create({ trigger: '#bigDial', start: 'top 70%', once: true, onEnter: () => { const value = { p: 0 }; gsap.to(value, { p: 1, duration: 2.2, ease: 'power2.inOut', onUpdate: () => story.apply(value.p) }); } });
-  }
-  // Filtering, tabs and "Show more" change the page height: re-measure every scroll trigger when they do.
-  { let t; new ResizeObserver(() => { clearTimeout(t); t = setTimeout(() => ScrollTrigger.refresh(), 150); }).observe(document.querySelector('#main') || document.body); }
-  gsap.to('#bigWord', { '--fill': '100%', duration: 1.6, ease: 'power2.inOut', scrollTrigger: { trigger: '.big-word', start: 'top 98%', once: true } });
-  $$('.pick').forEach(el => {
-    el.addEventListener('pointermove', e => {
-      const r = el.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
-      el.querySelector('.pick-in')?.style.setProperty('--mx', px * 100 + '%'); el.querySelector('.pick-in')?.style.setProperty('--my', py * 100 + '%');
-      el.style.transform = `perspective(900px) rotateY(${(px - .5) * 7}deg) rotateX(${(.5 - py) * 6}deg) translateY(-4px)`;
-    });
-    el.addEventListener('pointerleave', () => { el.style.transform = ''; });
+  if (reduced) return showStatic();
+  requestAnimationFrame(() => {
+    const bg = $('#bg');
+    if (bg) import('./bg-shader.js').then(m => m.initShader(bg));
+    import('./deck-motion.js').then(m => m.animate(story)).catch(showStatic);
   });
 }
 
-initShader(document.querySelector('#bg'));
 initRadar();
 initMotion(initScoreStory());
 
-// Radar | Map switch: the map shows where every PC in the catalogue is sold.
-import('./au-map.js').then(({ initMap }) => {
+// A visitor who stays on the radar needs neither map code nor the filter indexes.
+(function mapSwitch() {
   const panel = $('#radarPanel'), stage = $('#mapStage');
   if (!panel || !stage) return;
-  const getDeals = async () => {
-    const load = url => fetch(url).then(r => r.ok ? r.json() : []).catch(() => []);
-    const [main, used] = await Promise.all([load('/desk.json'), load('/desk-used.json')]);
-    return [...main, ...used];
-  };
-  const map = initMap(stage, getDeals, { onOpen: slug => window.rwOpenDeal ? window.rwOpenDeal(slug) : (location.href = '/deal/' + slug + '/') });
+  const getDeals = async () => (await Promise.all([loadIndex('/pcs/catalog.json'), loadIndex('/laptops/catalog.json')])).flat();
+  let map;
   const title = $('#radarTitle').textContent, sub = $('#radarSub').textContent;
   $$('.rp-views [data-view]', panel).forEach(b => b.addEventListener('click', async () => {
     const isMap = b.dataset.view === 'map';
@@ -434,8 +377,15 @@ import('./au-map.js').then(({ initMap }) => {
     if (isMap) {
       $('#radarTitle').textContent = 'Where they’re sold';
       $('#radarSub').textContent = 'loading…';
-      const n = await map.show();
-      $('#radarSub').textContent = `${n.placed} PCs in ${n.suburbs} suburbs`;
+      try {
+        const { initMap } = await import('./au-map.js');
+        if (stage.hidden) return;
+        map ||= initMap(stage, getDeals, { onOpen: slug => window.rwOpenDeal ? window.rwOpenDeal(slug) : (location.href = '/deal/' + slug + '/') });
+        const n = await map.show();
+        if (!stage.hidden) $('#radarSub').textContent = `${n.placed} PCs in ${n.suburbs} suburbs`;
+      } catch {
+        if (!stage.hidden) $('#radarSub').textContent = 'The map could not load. Try again.';
+      }
     } else { $('#radarTitle').textContent = title; $('#radarSub').textContent = sub; }
   }));
-});
+})();

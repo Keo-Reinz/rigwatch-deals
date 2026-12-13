@@ -66,7 +66,7 @@ export function deskSummary(deals, refreshedAt) {
   for (const d of deals) tiers[d.g] = (tiers[d.g] || 0) + 1;
   return {
     refreshedAt, count: deals.length, stores: deals.filter(d => d.known).length,
-    under2k: deals.filter(d => d.p < 2000).length, drops: deals.filter(d => d.drop > 0).length,
+    under2k: deals.filter(d => d.p < 2000).length, drops: deals.filter(d => !!d.drops).length,
     picks: [
       best && { key: 'best', label: 'Best deal', sub: 'Most gaming performance per dollar', id: best.id },
       budget && { key: 'budget', label: budget.p < 1600 ? 'Best under $1,600' : 'Best under $2,000', sub: 'Cheapest PC worth buying', id: budget.id },

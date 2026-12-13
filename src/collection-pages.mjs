@@ -1,7 +1,7 @@
 // Collection pages that answer one buying question each: "under $X" budgets, cities, and the verdict on each
 // graphics card page. Every sentence is built from the current listings and our own price history, never written
 // by an AI. A page only exists when it has enough live listings to be useful.
-import { esc, money, dealHref } from '../web/desk-render.js';
+import { offerPrice, esc, money, dealHref } from '../web/desk-render.js';
 
 const rscore = d => d.rs?.[0] ?? d.sc ?? 0;
 const median = xs => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[Math.floor(s.length / 2)] : 0; };
@@ -60,8 +60,8 @@ export function underAdvice(max, fresh, used) {
   const cards = {}; for (const d of all) cards[d.g] = (cards[d.g] || 0) + 1;
   const common = Object.entries(cards).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([g]) => g);
   const lines = [];
-  if (best) lines.push(`Best new PC under ${money(max)}: the ${best.t} at ${money(best.p)}, with ${best.g === 'Graphics not stated' ? 'an unnamed graphics card' : `${an(best.g)} ${best.g}`} (Rigwatch Score ${rscore(best)}/100).`);
-  if (bestUsed) lines.push(`Best used PC under ${money(max)}: the ${bestUsed.t} at ${money(bestUsed.p)}, with ${bestUsed.g === 'Graphics not stated' ? 'an unnamed graphics card' : `${an(bestUsed.g)} ${bestUsed.g}`} (Rigwatch Score ${rscore(bestUsed)}/100 among used PCs).`);
+  if (best) lines.push(`Best new PC under ${money(max)}: the ${best.t} at ${offerPrice(best)}, with ${best.g === 'Graphics not stated' ? 'an unnamed graphics card' : `${an(best.g)} ${best.g}`} (Rigwatch Score ${rscore(best)}/100).`);
+  if (bestUsed) lines.push(`Best used PC under ${money(max)}: the ${bestUsed.t} at ${offerPrice(bestUsed)}, with ${bestUsed.g === 'Graphics not stated' ? 'an unnamed graphics card' : `${an(bestUsed.g)} ${bestUsed.g}`} (Rigwatch Score ${rscore(bestUsed)}/100 among used PCs).`);
   if (common.length) lines.push(`The most common graphics cards at this budget are ${common.join(', ')}.`);
   if (max <= 1200) lines.push(fresh.length < 5 ? `At this budget most good-value PCs are used. Buy through eBay checkout so you're covered by the eBay Money Back Guarantee, and check the photos match the parts listed.` : `At this budget expect 1080p gaming at medium to high settings. Leave room for a bigger drive if the PC comes with 512 GB.`);
   else if (max <= 1800) lines.push('At this budget a good PC plays current games well at 1080p and many at 1440p with lower settings.');
@@ -78,8 +78,8 @@ export function cityAdvice(c) {
   const best = [...c.fresh].sort((a, b) => rscore(b) - rscore(a) || a.p - b.p)[0], bestUsed = [...c.used].sort((a, b) => rscore(b) - rscore(a) || a.p - b.p)[0];
   const suburbs = {}; for (const d of all) { const s = String(d.loc || '').split(',')[0].trim(); if (s) suburbs[s] = (suburbs[s] || 0) + 1; }
   const top = Object.entries(suburbs).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([s]) => s);
-  if (best) lines.push(`Best new PC near ${plain(c.name)}: the ${best.t} at ${money(best.p)}, sold from ${best.loc} (Rigwatch Score ${rscore(best)}/100).`);
-  if (bestUsed) lines.push(`Best used PC near ${plain(c.name)}: the ${bestUsed.t} at ${money(bestUsed.p)}, sold from ${bestUsed.loc} (Rigwatch Score ${rscore(bestUsed)}/100 among used PCs).`);
+  if (best) lines.push(`Best new PC near ${plain(c.name)}: the ${best.t} at ${offerPrice(best)}, sold from ${best.loc} (Rigwatch Score ${rscore(best)}/100).`);
+  if (bestUsed) lines.push(`Best used PC near ${plain(c.name)}: the ${bestUsed.t} at ${offerPrice(bestUsed)}, sold from ${bestUsed.loc} (Rigwatch Score ${rscore(bestUsed)}/100 among used PCs).`);
   lines.push(`Prices here run from ${money(Math.min(...all.map(d => d.p)))} to ${money(Math.max(...all.map(d => d.p)))}, with a middle price of ${money(median(all.map(d => d.p)))}.`);
   if (top.length > 1) lines.push(`Most of these sellers are in ${top.join(', ')}.`);
   lines.push('Test the PC before you leave. For eBay listings, pay through eBay checkout so the eBay Money Back Guarantee covers you.');

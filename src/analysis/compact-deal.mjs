@@ -1,3 +1,4 @@
+import { delivered } from './delivered.mjs';
 // Pure compact deal projection shared by the build and the browser listing check.
 import { ratePartQuality } from './part-quality-core.mjs';
 import { performanceBands } from './performance-core.mjs';
@@ -26,7 +27,7 @@ export function cpuFamily(title = '') {
 
 export function compactDeal(i, live = [i], rank = 0, places = []) {
   const peers = live.filter(x => x.id !== i.id && gpuLabel(x) === gpuLabel(i) && (x.section === 'laptop') === (i.section === 'laptop') && (!!x.specs?.laptop?.used === !!i.specs?.laptop?.used));
-  const paid = Number(i.totalPrice ?? (i.price + (Number.isFinite(Number(i.shipping)) ? Number(i.shipping) : 0)));
+  const paid = delivered(i);
   const specs = i.specs || {}, quality = ratePartQuality(specs), games = performanceBands(specs)?.games || [];
   const diy = i.diyEstimate, ramGb = specs.ram?.gb || i.ram || 0;
   const fam = specs.cpu?.name ? null : cpuFamily(i.title);
@@ -40,7 +41,7 @@ export function compactDeal(i, live = [i], rank = 0, places = []) {
   const rs = rigScore({ price: paid, typical: i.medianPrice || 0, peers: peers.length, valuePer1k: i.valuePer1k || 0,
     partsTotal: diy?.total ?? null, partsShare, coreStated, weakSpots: quality.weakCount ? quality.weakCount : known >= 3 ? 0 : null, gpu: (i.section === 'used' ? 'used ' : '') + gpuLabel(i) });
   return {
-    id: i.id, slug: slug(i.id), t: i.title, p: i.price, paid, ship: i.shipping ?? null, img: i.image || null, url: i.url ?? null,
+    id: i.id, slug: slug(i.id), t: i.title, p: paid, base: i.price, paid, ship: i.shipping ?? null, img: i.image || null, url: i.url ?? null,
     st: location.state, loc: location.city ? `${location.city}${location.state ? ', ' + location.state : ''}` : location.state, ll: location.ll ? location.ll.map(n => Math.round(n * 100) / 100) : null, llq: location.llq,
     sellerPct: Number(i.sellerFeedbackPercentage) || 0, sellerCount: Number(i.sellerRatings) || 0,
     seller: i.store || i.sellerLabel || 'eBay seller', known: !!i.store, ...(i.cond && i.cond !== 'New' ? { cond: i.cond } : {}),
@@ -67,12 +68,12 @@ export function compactDeal(i, live = [i], rank = 0, places = []) {
     flags: (i.flags || []).map(f => [f.level, f.text]),
     q: quality.areas.map(a => [a.label, a.rating, a.reason, a.impact || '', a.fixCost || '']), qs: quality.summary || '', statedParts: partsStatedCount,
     games: games.map(x => [x.name, band(x.bands?.['1080p']), band(x.bands?.['1440p'])]),
-    peers: peers.length, pRank: pct(peers.filter(x => Number(x.totalPrice ?? (x.price + (Number.isFinite(Number(x.shipping)) ? Number(x.shipping) : 0))) > paid).length, peers.length),
+    peers: peers.length, pRank: pct(peers.filter(x => delivered(x) > paid).length, peers.length),
     vRank: pct(peers.filter(x => (x.valuePer1k || 0) < (i.valuePer1k || 0)).length, peers.length),
     sRank: pct(peers.filter(x => (x.score || 0) < (i.score || 0)).length, peers.length),
-    same: [...peers].sort((a, b) => b.score - a.score || a.price - b.price).slice(0, 4).map(x => x.id),
+    same: [...peers].sort((a, b) => b.score - a.score || delivered(a) - delivered(b)).slice(0, 4).map(x => x.id),
     ...(i.options ? { options: { count: i.options.count, chosen: i.options.chosen, others: i.options.others || [], titleMismatch: !!i.options.titleMismatch } } : {}),
-    hist: (i.priceHistory || [i.price]).map(Number), low: i.lowestSeen ?? i.price, drop: i.dropAmount || 0,
+    hist: (i.priceHistory || [paid]).map(Number), low: i.lowestSeen ?? paid, drops: !!i.drops, drop: i.drops ? i.dropAmount : 0, previousLow: i.previousLow ?? null, priorCount: i.priorCount || 0,
     created: i.createdAt || null, checked: i.checkedAt || null
   };
 }

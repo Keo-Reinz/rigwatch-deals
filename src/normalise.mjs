@@ -1,3 +1,4 @@
+import { sellerIssues, validAmount, offerFilter } from './seller-check.mjs';
 import { normaliseState } from './locate.mjs';
 import { GPUS } from './analysis/parts-data.mjs';
 
@@ -7,7 +8,7 @@ const GPU_PATTERNS = [
   ...['4090','4080','4070 Ti','4070','4060 Ti','4060'].map(x => [`RTX ${x}`, new RegExp(`RTX\\s*${x.replace(' ', '\\s*')}`, 'i')]),
   ...['7900 XTX','7900 XT','7800 XT','7700 XT','7600'].map(x => [`RX ${x}`, new RegExp(`RX\\s*${x.replace(' ', '\\s*')}`, 'i')])
 ];
-const amount = item => Number(item.price?.value || item.price || 0);
+const decimal = value => typeof value === 'number' || (typeof value === 'string' && /^\d+(?:\.\d+)?$/.test(value)) ? Number(value) : NaN;
 
 // Laptop titles often write memory and storage as "16GB/512GB", "16GB 1TB", "32GB LPDDR5" or a bare "32GB".
 // Used only when the normal parser found nothing. A size straight after a graphics chip ("RTX 5070 Ti 12GB") is graphics memory.
@@ -51,7 +52,7 @@ export function ebayLink(value) {
   try { const url = new URL(value); return url.protocol === 'https:' && /(^|\.)ebay\.com(\.au)?$/i.test(url.hostname) ? url.toString() : ''; } catch { return ''; }
 }
 
-export function normaliseItem(item, now = new Date()) {
+export function normaliseItem(item, now = new Date(), source = 'ebay') {
   // Title and item specifics are re-read every time (so parser fixes reach cached listings); facts saved from an
   // earlier read of the description fill in on top, and win where both have a value.
   const fromSpecifics = extractListingFacts({ title: item.title || '', localizedAspects: item.itemSpecifics || [], description: '' });
@@ -86,13 +87,15 @@ export function normaliseItem(item, now = new Date()) {
   const knownBuilder = /lenovo|legion|\bloq\b|\bhp\b|omen|victus|dell|alienware|asus|\brog\b|\bmsi\b|gigabyte|aorus|acer|predator|nitro|centre com|aftershock|\bple\b/i.test(details);
   // No eBay member data is kept: known stores show their store name, everyone else shows a generic label.
   const seller = 'eBay seller';
-  const percentage = Number(String(item.seller?.feedbackPercentage || '0').replace('%', ''));
-  const feedbackCount = Number(item.seller?.feedbackScore || 0);
+  const feedback = item.seller?.feedbackPercentage;
+  const percentage = decimal(typeof feedback === 'string' ? feedback.replace(/%$/, '') : feedback);
+  const feedbackCount = decimal(item.seller?.feedbackScore);
   const store = item._fakeStore || '';
   const rawImage = item.image?.imageUrl || item.image || null;
   const image = typeof rawImage === 'string' && /^https:\/\/i\.ebayimg\.com\//i.test(rawImage)
     ? rawImage.replace(/s-l\d+(?=\.)/i, 's-l500') : null;
-  const shippingValue = Number(item.shippingOptions?.[0]?.shippingCost?.value);
+  const postage = item.shippingOptions?.[0]?.shippingCost;
+  const shipping = postage == null ? null : postage.currency && postage.currency !== 'AUD' ? NaN : decimal(postage.value);
   const lower = title.toLowerCase();
   const condition = item.condition || '';
   const date = item.itemCreationDate || now.toISOString();
@@ -139,20 +142,20 @@ export function normaliseItem(item, now = new Date()) {
   // Network storage boxes and retro machines (Windows 98/XP era) aren't gaming PCs; nor are AMD A-series or FX chips.
   if (/\bNAS\b|\b\d-Bay\b|\bretro\s+gaming\b|\bwindows\s*(?:9[58]|xp|me)\b/i.test(title)) reasons.push('excluded title');
   if (/\bA(?:4|6|8|10|12)[\s-]\d{4}[A-Z]?\b|\bFX[\s-]?\d{4}\b/i.test(title)) reasons.push('old CPU');
-  if (amount(item) < (preOwned ? 300 : 400) || amount(item) > 40000) reasons.push('outside price range');
+  const amounts = { price: decimal(item.price?.value), currency: item.price?.currency, shipping, cond };
+  if (source === 'feed' || source === 'website') {
+    if (!validAmount(amounts)) reasons.push('outside price range');
+  } else reasons.push(...sellerIssues({ ...amounts, sellerFeedbackPercentage: percentage, sellerRatings: feedbackCount }));
   // Listings found only by the whole-category sweep: keep the ones that look like gaming PCs (a graphics card, or a
   // gaming word in the title or item specifics) and leave office and business desktops out.
   if (item._wide && !isLaptop && !gpu && !WIDE_GAMING.test(details)) reasons.push('not a gaming PC');
   if (oldCpu) reasons.push('old CPU');
-  // Seller rule: 98% positive feedback from at least 20 ratings. "Established seller" is kept for 100+ ratings.
-  if (!store && !(percentage >= 98 && feedbackCount >= 20)) reasons.push('seller below threshold');
   const itemLocation = item.itemLocation || {};
   const location = { city: String(itemLocation.city || '').trim(), state: normaliseState(itemLocation.stateOrProvince), postcode: String(itemLocation.postalCode || '').trim() };
   return {
-    id: item.itemId || item.id || '', title, price: amount(item), currency: item.price?.currency || 'AUD', seller,
-    image, shipping: Number.isFinite(shippingValue) ? shippingValue : null,
+    id: item.itemId || item.id || '', title, source, ...amounts, seller, image,
     ...(percentage >= 98 && feedbackCount >= 100 ? { sellerLabel: 'Established seller' } : {}), sellerFeedbackPercentage: Number.isFinite(percentage) ? percentage : 0, sellerRatings: Number.isFinite(feedbackCount) ? feedbackCount : 0,
-    location, store, gpu, section, cond, ...(section === 'nogpu' ? { igpu, byoGpu } : {}), ram: ram || parsed.ram?.gb || 0,
+    location, store, gpu, section, ...(section === 'nogpu' ? { igpu, byoGpu } : {}), ram: ram || parsed.ram?.gb || 0,
     storageTb: storageTb || storageGb / 1000 || (parsed.storageTotalGB || 0) / 1000, cpu: cpu || parsed.cpu?.name || '',
     ...(item.options ? { options: item.options } : {}),
     specs: isLaptop ? { ...parsed, gpu: laptopGpu, laptop: { screenInches: Number(details.match(/\b(\d{2}(?:\.\d)?)\s*(?:inch|in\.?|\")/i)?.[1]) || null, refreshHz: Number(details.match(/\b(\d{2,3})\s*Hz\b/i)?.[1]) || null, resolution: details.match(/\b(3840\s*[xX?]\s*2160|2560\s*[x?]\s*1600|2560\s*[x?]\s*1440|1920\s*[x?]\s*1080|WQXGA|QHD|FHD|UHD)\b/i)?.[0] || null, weightKg: Number(details.match(/\b([0-5](?:\.\d+)?)\s*kg\b/i)?.[1]) || null, singleChannel: /\b(?:single[ -]channel|1\s*[x?]\s*\d+\s*GB)\b/i.test(details), oldCpu: oldCpu, used: preOwned } } : parsed,
@@ -168,8 +171,10 @@ const WIDE_GAMING = /\b(?:gaming|gamer|rtx|gtx|geforce|radeon\s*rx|rx\s*-?\d{3,4
 export function normaliseItems(items, now) {
   // Drop exact repeats: the same listing, or the same title at the same price listed several times.
   const seen = new Set();
-  return items.map(item => normaliseItem(item, now)).filter(item => {
-    if (item.excluded) return false;
+  const rows = items.map(item => normaliseItem(item, now));
+  const allowed = offerFilter(rows);
+  return rows.filter(item => {
+    if (!allowed(item)) return false;
     const hasVariation = /\|[^|]+\|[^|]+$/.test(item.id) && !item.id.endsWith('|0');
     const keys = [item.id, hasVariation ? '' : item.url.split('?')[0], hasVariation ? '' : `${item.title.toLowerCase().replace(/\s+/g, ' ')}|${item.price}`].filter(Boolean);
     if (keys.some(key => seen.has(key))) return false;

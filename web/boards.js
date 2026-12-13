@@ -1,7 +1,7 @@
 import { hasListingPhoto } from './desk-render.js';
 // Section 3 on the home page: the value leaderboard and the market pulse. Shared by the build (first paint) and the
 // browser, which redraws both boards when lower-rated sellers are switched on or their sliders move.
-import { esc, money, gpuColour } from './desk-render.js';
+import { offerPrice, esc, money, gpuColour } from './desk-render.js';
 
 // Every desktop graphics card we know, newest release first (launch month, then the higher model first).
 export const GPU_RELEASES = [
@@ -28,14 +28,14 @@ const median = xs => { const s = [...xs].sort((a, b) => a - b); return s.length 
 export const LEADERBOARD_SIZE = 20;
 
 export function leaderboard(deals) {
-  const list = deals.filter(d => score(d) >= 75 && d.vpk).sort((a, b) => b.vpk - a.vpk).slice(0, LEADERBOARD_SIZE);
+  const list = deals.filter(d => !d.lr && score(d) >= 75 && d.vpk).sort((a, b) => b.vpk - a.vpk).slice(0, LEADERBOARD_SIZE);
   if (!list.length) return '<p class="sub">No PCs score highly enough to rank right now.</p>';
   const max = list[0].vpk || 1;
   return list.map((d, i) => `<div class="lb-row${d.lr ? ' is-lowrated' : ''}" data-open="${esc(d.slug)}" style="--c:${gpuColour(d.g)}">
     <span class="lb-rank">${String(i + 1).padStart(2, '0')}</span>
     <span class="lb-ph">${hasListingPhoto(d) ? `<img src="${esc(d.img)}" alt="${esc(d.t)}" width="46" height="38" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : `<img src="/assets/no-photo-${d.sec === 'laptop' ? 'laptop' : 'desktop'}-sm.webp" alt="" width="46" height="38" loading="lazy" decoding="async">`}</span>
     <div class="lb-t"><p>${esc(d.t)}</p><div class="lb-bar"><i style="--w:${(d.vpk / max * 100).toFixed(1)}%;--dl:${(Math.min(i, 8) * .08).toFixed(2)}s"></i></div></div>
-    <div class="lb-v"><b>${(+d.vpk).toFixed(1)}</b><span>${d.lr ? '<em class="lb-lr">Lower-rated</em> · ' : ''}${money(d.p)} · <span class="gpu-tag" style="--c:${gpuColour(d.g)}">${esc(d.g.replace(/^RTX /, ''))}</span></span></div>
+    <div class="lb-v"><b>${(+d.vpk).toFixed(1)}</b><span>${d.lr ? '<em class="lb-lr">Lower-rated</em> · ' : ''}${offerPrice(d)} · <span class="gpu-tag" style="--c:${gpuColour(d.g)}">${esc(d.g.replace(/^RTX /, ''))}</span></span></div>
   </div>`).join('');
 }
 
@@ -43,7 +43,7 @@ export function leaderboard(deals) {
 // The bar covers the middle 80% of prices so one odd listing can't stretch it.
 export function marketPulse(deals) {
   const all = new Map();
-  for (const d of deals) { if (!all.has(d.g)) all.set(d.g, []); all.get(d.g).push(d); }
+  for (const d of deals) { if (d.lr) continue; if (!all.has(d.g)) all.set(d.g, []); all.get(d.g).push(d); }
   const q = (ps, p) => ps[Math.min(ps.length - 1, Math.max(0, Math.round((ps.length - 1) * p)))];
   const known = new Set(GPU_RELEASES.map(([g]) => g));
   const names = [...GPU_RELEASES.map(([g]) => g), ...[...all.keys()].filter(g => !known.has(g) && !/not stated/i.test(g))];

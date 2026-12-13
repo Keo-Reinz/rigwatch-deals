@@ -7,11 +7,11 @@ import { findCpu } from '../src/analysis/specs.mjs';
 import { gpuCatalog, seriesOf } from '../src/home-deck.mjs';
 
 const reliable = { feedbackPercentage: '99.5', feedbackScore: 900 };
-const item = (title, extra = {}) => normaliseItem({ itemId: 'v1|' + title.length + '|0', title, price: { value: 1500 }, condition: 'Brand New', seller: reliable, ...extra });
+const item = (title, extra = {}) => normaliseItem({ itemId: 'v1|' + title.length + '|0', title, price: { value: 1500, currency: 'AUD' }, condition: 'Brand New', seller: reliable, ...extra });
 
 test('listings sort into full specs, no graphics card and vague specs; all need a reliable seller', () => {
   assert.equal(item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB DDR5 1TB').section, 'full');
-  const mini = item('GMKtec Mini PC Ryzen 9 8945HS 32GB DDR5 1TB', { itemSpecifics: [{ name: 'GPU', value: 'AMD Radeon 780M' }], price: { value: 700 } });
+  const mini = item('GMKtec Mini PC Ryzen 9 8945HS 32GB DDR5 1TB', { itemSpecifics: [{ name: 'GPU', value: 'AMD Radeon 780M' }], price: { value: 700, currency: 'AUD' } });
   assert.equal(mini.section, 'nogpu'); assert.equal(mini.igpu, 'Radeon 780M'); assert.equal(mini.excluded, false);
   assert.equal(item('Intel Core i7 12 Cores NVIDIA 16GB DDR5 Ram 1TB SSD Desktop Gaming PC', { itemSpecifics: [{ name: 'GPU', value: 'Dedicated Graphics' }] }).section, 'vague');
   assert.equal(item('Gaming PC Intel Core i7 RTX 5060 16GB').section, 'full'); // a processor family with a 2020-or-newer card counts as stated
@@ -25,7 +25,7 @@ test('unscored tabs never reach the scored list, picks or radar data', () => {
   const now = new Date('2026-12-07T00:00:00Z');
   const items = scoreDeals([
     item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB DDR5 1TB SSD'),
-    item('Mini PC Ryzen 7 7840HS 32GB DDR5 1TB SSD', { itemSpecifics: [{ name: 'GPU', value: 'AMD Radeon 780M' }], price: { value: 800 } }),
+    item('Mini PC Ryzen 7 7840HS 32GB DDR5 1TB SSD', { itemSpecifics: [{ name: 'GPU', value: 'AMD Radeon 780M' }], price: { value: 800, currency: 'AUD' } }),
     item('Gaming PC Intel Core i7 GeForce 32GB RAM 1TB SSD')
   ], [], now);
   const full = compactDeals(items), extras = compactExtras(items);
@@ -58,12 +58,12 @@ test('graphics card upgrade add-ons are not PCs', () => {
 
 test('used and refurbished PCs get their own scored tab, priced only against each other', () => {
   const now = new Date('2026-12-07T00:00:00Z');
-  const used = item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB DDR5 1TB SSD used', { condition: 'Used', conditionId: '3000', price: { value: 1200 } });
+  const used = item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB DDR5 1TB SSD used', { condition: 'Used', conditionId: '3000', price: { value: 1200, currency: 'AUD' } });
   assert.equal(used.section, 'used'); assert.equal(used.cond, 'Used');
   assert.equal(item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB', { condition: 'Seller refurbished', conditionId: '2500' }).cond, 'Refurbished');
   assert.equal(item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB', { condition: 'Open box', conditionId: '1500' }).section, 'full');
   assert.ok(item('Gaming PC Ryzen 7 RTX 5070', { condition: 'For parts or not working', conditionId: '7000' }).excludeReasons.includes('for parts'));
-  const scored = scoreDeals([item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB DDR5 1TB SSD', { price: { value: 2400 } }), used], [], now);
+  const scored = scoreDeals([item('Gaming PC Ryzen 7 7800X3D RTX 5070 32GB DDR5 1TB SSD', { price: { value: 2400, currency: 'AUD' } }), used], [], now);
   assert.equal(scored.find(i => i.section === 'used').medianPrice, 1200); // not dragged up by the new PC's price
   const full = compactDeals(scored), usedTab = compactDeals(scored, [], 'used');
   assert.equal(full.length, 1); assert.equal(usedTab.length, 1); assert.equal(usedTab[0].sec, 'used'); assert.equal(usedTab[0].cond, 'Used');

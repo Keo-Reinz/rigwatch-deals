@@ -28,13 +28,14 @@ test('/pcs/ renders the radar and a catalog and appears in the sitemap', () => {
   assert.match(readDist('sitemap.xml'), /<loc>https:\/\/[^<]+\/pcs\/<\/loc>/);
 });
 
-test('/laptops/ renders laptop tabs, budget, screen and table with laptop wording', () => {
+test('/laptops/ renders laptop tabs, budget, screen and a table switch', () => {
   const html = htmlAt('laptops');
   assertCatalog(html);
   assert.match(html, /id="secTabs"/);
   for (const key of ['lt1', 'lt15', 'lt2', 'lt25', 'gt25']) assert.ok(html.includes(`value="${key}"`));
   assert.match(html, /id="screen" aria-label="Screen size"/);
-  assert.match(html, /<th>Laptop<\/th>.*<th>Screen<\/th>/);
+  assert.match(html, /data-view="table"/);
+  assert.doesNotMatch(html, /data-table-row/);
   assert.match(html, /Show more laptops/);
   assert.doesNotMatch(html, /id="lrSwitch"|value="vsdiy"|data-laptop-filter/);
   assert.ok(cards(html).every(card => card.includes(' data-screen="')));

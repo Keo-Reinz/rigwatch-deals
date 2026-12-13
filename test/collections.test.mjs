@@ -61,7 +61,7 @@ test('section 3 boards: every card in release order and up to 20 ranked PCs', as
   assert.ok(tags.indexOf('RTX 5060') < tags.indexOf('RTX 3060'));
   assert.match(html, /RTX 4090<\/span>\s*<div class="mp-track"[^>]*><\/div>\s*<div class="mp-v"><b>–<\/b>no listings/);
   assert.equal((leaderboard(pcs).match(/class="lb-row/g) || []).length, 20);
-  assert.match(leaderboard([{ ...pcs[0], lr: 1 }]), /is-lowrated[\s\S]*Lower-rated/);
+  assert.doesNotMatch(leaderboard([{ ...pcs[0], lr: 1 }]), /lb-row/);
 });
 
 test('whole-category sweep keeps gaming PCs at any price and leaves office PCs out', () => {
@@ -129,12 +129,12 @@ test('sold archive records vanished PCs, ignores mass removals and keeps 30 days
   assert.deepEqual(near.map(d => d.slug), ['4', '3', '5']);
 });
 
-test('price history keeps first, changed and last rows only, for 30 days', async () => {
+test('price history keeps both ends of price intervals, for 30 days', async () => {
   const { updateHistory } = await import('../src/history.mjs');
   const row = (date, price) => ({ id: 'a', price, totalPrice: price, title: 'PC', gpu: 'RTX 5070', date });
   const hist = [row('2026-11-01T00:00:00Z', 900), row('2026-12-01T00:00:00Z', 1000), row('2026-12-02T00:00:00Z', 1000), row('2026-12-03T00:00:00Z', 950), row('2026-12-04T00:00:00Z', 950)];
   const out = updateHistory(hist, [{ id: 'a', price: 950, title: 'PC', gpu: 'RTX 5070' }], new Date('2026-12-05T00:00:00Z'));
-  assert.deepEqual(out.map(r => [r.date.slice(0, 10), r.price]), [['2026-12-01', 1000], ['2026-12-03', 950], ['2026-12-05', 950]]);
+  assert.deepEqual(out.map(r => [r.date.slice(0, 10), r.price]), [['2026-12-01', 1000], ['2026-12-02', 1000], ['2026-12-03', 950], ['2026-12-05', 950]]);
 });
 
 test('Telegram plan: first run posts the daily list only, then high scorers, 3 a day, and marks gone posts', async () => {

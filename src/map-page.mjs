@@ -1,6 +1,6 @@
 // The full map page: the map fills the screen, with filters floating on the left and the PCs in view on the right.
 import { esc } from '../web/desk-render.js';
-import { shell } from './shell.mjs';
+import { disclosure, shell } from './shell.mjs';
 import { panelShell } from './home-deck.mjs';
 
 export function mapPage({ deals = [], extras = [], used = [], laptops = [], summary = {}, base }) {
@@ -22,7 +22,7 @@ export function mapPage({ deals = [], extras = [], used = [], laptops = [], summ
     <label class="mpg-field">Graphics card<select id="mpGpu"><option value="">Any graphics card</option>${gpus.map(([g, n]) => `<option value="${esc(g)}">${esc(g)} (${n})</option>`).join('')}</select></label>
     <label class="mpg-field">Price up to<select id="mpMax"><option value="">Any price</option>${[1000, 1500, 2000, 2500, 3000, 4000, 6000].map(n => `<option value="${n}">$${n.toLocaleString('en-AU')}</option>`).join('')}</select></label>
     <p class="mpg-note">${all.length - placed} PCs only give a state, not a suburb: they show as a “+N” count on their state.</p>
-    <p class="mpg-note"><b>Affiliate disclosure:</b> we may earn a commission when you buy through links on this site, at no extra cost to you. It never changes a score.</p>
+    <p class="mpg-note"><b>Affiliate disclosure:</b> ${disclosure}</p>
   </aside>
   <section class="mpg-list mpg-float" id="mpList" aria-label="PCs on the map"><header><button type="button" class="mpg-grab" id="mpGrab" aria-label="Show more of the list" aria-expanded="false"></button><div><b id="mpCount">Loading the map…</b><button type="button" id="mpBack" hidden>← Everything in view</button></div><label class="sr-only" for="mpSort">Sort</label><select id="mpSort"><option value="best">Best first</option><option value="price">Lowest price</option><option value="new">Newest</option></select></header><ol id="mpRows"></ol><p class="mpg-more" id="mpMore" hidden></p></section>
 </div>

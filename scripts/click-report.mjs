@@ -1,20 +1,20 @@
 // Weekly summary of seller-link presses counted by functions/api/click.js (Workers Analytics Engine).
-// Needs CLOUDFLARE_ACCOUNT_ID and a CLOUDFLARE_API_TOKEN with "Account Analytics: Read". Prints Markdown, and
-// appends it to the GitHub step summary when run in Actions. Counts only: no visitor data exists to report.
-import fs from 'node:fs';
+// Uses the same public key and authenticated report format as the weekly traffic job.
+import { writeReport } from './encrypted-report.mjs';
 
 const account = process.env.CLOUDFLARE_ACCOUNT_ID, token = process.env.CLOUDFLARE_API_TOKEN;
-const days = Math.max(1, Math.min(90, Number(process.env.DAYS) || 7));
+const days = Math.max(1, Math.min(90, Math.trunc(Number(process.env.DAYS) || 7)));
 const out = [];
-const say = line => { out.push(line); console.log(line); };
+const say = (...lines) => out.push(...lines);
 
 async function sql(query) {
   const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${account}/analytics_engine/sql`, {
     method: 'POST', headers: { Authorization: `Bearer ${token}` }, body: query,
   });
-  const text = await res.text();
-  if (!res.ok) throw new Error(`${res.status}: ${text.slice(0, 300)}`);
-  return JSON.parse(text).data || [];
+  if (!res.ok) throw new Error('QUERY_FAILED');
+  const { data } = await res.json();
+  if (!Array.isArray(data)) throw new Error('INVALID_RESPONSE');
+  return data;
 }
 
 const since = `timestamp > NOW() - INTERVAL '${days}' DAY`;
@@ -33,9 +33,9 @@ try {
   for (const r of byPage) say(`| ${r.page} | ${r.presses} |`);
   say('', '| eBay item | From page | Presses |', '| --- | --- | ---: |');
   for (const r of byItem) say(`| ${r.item} | ${r.page} | ${r.presses} |`);
-} catch (err) {
-  say(`## Seller-link presses: not available`);
-  say('', `Reason: ${err.message}`);
-  if (/\b(401|403)\b|authentication|permission/i.test(err.message)) say('', 'The Cloudflare token needs the "Account Analytics: Read" permission (see Ventures/OWNER-TODO.md).');
+  await writeReport('clicks', new Date().toISOString().slice(0, 10), out.join('\n') + '\n');
+  console.log('report written');
+} catch {
+  console.error('CLICK_REPORT_FAILED');
+  process.exitCode = 1;
 }
-if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, out.join('\n') + '\n');

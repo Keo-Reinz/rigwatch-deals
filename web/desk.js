@@ -1,7 +1,8 @@
-// Deal desk behaviour. Everything stays in this browser (localStorage); no network calls except /desk.json.
-import { parseCommand } from './smart-search.js';
-import { breakdown, money, esc, sellerChannel } from './desk-render.js';
-import { leaderboard, marketPulse } from './boards.js';
+import { distanceFrom, kmBetween, PAGE, sectionOf, band, stateChips, catalogOrder, catalogPass, renderCards, renderTable, loadIndex, radarData } from './catalog.js';
+import { lowerRatedAccess } from './lower-rated.js';
+// Deal desk behaviour. Preferences stay in this browser.
+
+import { drawerTarget, offerPrice, breakdown, money, esc, sellerChannel } from './desk-render.js';
 import { compareIds, toggleCompare } from './compare-ui.js';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -38,6 +39,11 @@ const menuBtn = $('[data-menu]');
 menuBtn?.addEventListener('click', () => { const open = menuBtn.getAttribute('aria-expanded') !== 'true'; menuBtn.setAttribute('aria-expanded', String(open)); $('#site-nav')?.classList.toggle('is-open', open); });
 
 // Watch list and compare
+const access = lowerRatedAccess();
+const sellerWarning = 'Show PCs from lower-rated sellers? Scams are more common among them. Pay only through eBay checkout.';
+const lookup = id => dealsById?.[id] || access.rows.find(d => d.id === id);
+const lookupSlug = slug => dealsBySlug?.[slug] || access.rows.find(d => d.slug === slug);
+let prices = {};
 const watches = get('rw-watch', {});
 function syncWatch() {
   const n = Object.keys(watches).length; const c = $('#watch-count'); if (c) { const hits = targetHits().length; c.textContent = n; c.classList.toggle('is-zero', !n); c.classList.toggle('has-hit', hits > 0); c.title = hits ? `${hits} watched PC${hits === 1 ? ' is' : 's are'} at or under your target price` : ''; }
@@ -45,15 +51,15 @@ function syncWatch() {
   const ids = compareIds(); const cc = $('#compare-count'); if (cc) cc.textContent = ids.length;
   for (const b of $$('[data-compare]')) { const on = ids.includes(b.dataset.compare); b.setAttribute('aria-pressed', String(on)); const l = $('[data-compare-label]', b); if (l) l.textContent = on ? 'In compare' : 'Compare'; }
 }
-const priceOf = id => { const c = document.querySelector(`[data-deal][data-id="${CSS.escape(id)}"]`); return c ? +c.dataset.price : dealsById?.[id]?.p; };
+const priceOf = id => { const c = document.querySelector(`[data-deal][data-id="${CSS.escape(id)}"]`); return c ? +c.dataset.price : lookup(id)?.p ?? prices[id]; };
 // A watched PC keeps its title and graphics card, so the watch list can still name it and suggest similar PCs after the listing ends.
 function snapshotOf(id) {
-  const d = dealsById?.[id], c = document.querySelector(`[data-deal][data-id="${CSS.escape(id)}"]`);
+  const d = lookup(id), c = document.querySelector(`[data-deal][data-id="${CSS.escape(id)}"]`);
   const t = d?.t || c?.querySelector('h3')?.textContent?.trim() || '', g = d?.g || c?.dataset.gpu || '', slug = d?.slug || c?.dataset.slug || '';
-  return { t: t.slice(0, 140), g, slug };
+  return { lr: !!(d?.lr || c?.dataset.lr), t: t.slice(0, 140), g, slug };
 }
 // Deal pages have no card to read, so fill in the saved price and name from the deal files.
-function fillWatch(id) { loadAll().then(() => { const d = dealsById[id], w = watches[id]; if (!d || !w) return; Object.assign(w, { price: w.price ?? d.p, t: d.t.slice(0, 140), g: d.g || '', slug: d.slug }); set('rw-watch', watches); syncWatch(); }).catch(() => {}); }
+function fillWatch(id) { loadAll().then(() => { const d = lookup(id), w = watches[id]; if (!d || !w) return; Object.assign(w, { price: w.price ?? d.p, t: d.t.slice(0, 140), g: d.g || '', slug: d.slug }); set('rw-watch', watches); syncWatch(); }).catch(() => {}); }
 // Price targets: a watched PC at or under the price its watcher set lights the Watch list count.
 function targetHits() { return Object.entries(watches).filter(([id, w]) => { const p = priceOf(id); return w.target > 0 && p > 0 && p <= w.target; }).map(([id]) => id); }
 document.addEventListener('click', e => {
@@ -65,13 +71,15 @@ document.addEventListener('click', e => {
 syncWatch();
 
 // Since you last looked (home only)
-(function since() {
-  const box = $('[data-since]'); if (!box || !isHome) return;
-  const now = Object.fromEntries($$('[data-deal]:not([data-sec])').map(c => [c.dataset.id, +c.dataset.price]));
+function since(snapshot) {
+  const box = $('[data-since]'); if (!box) return;
+  const now = Object.fromEntries(snapshot);
+  prices = now;
+  syncWatch();
   const last = get('rw-last', null);
   if (!last || Date.now() - new Date(last.at).getTime() > 3600000) set('rw-last', { at: new Date().toISOString(), prices: now });
   if (!last?.prices) return;
-  const ids = Object.keys(now), fresh = ids.filter(id => !(id in last.prices)), drops = ids.filter(id => id in last.prices && now[id] < last.prices[id]);
+  const ids = Object.keys(now), fresh = ids.filter(id => !(id in last.prices)), drops = snapshot.filter(([, , drop]) => drop).map(([id]) => id).filter(id => id in last.prices && now[id] < last.prices[id]);
   const watched = Object.entries(watches).filter(([id, w]) => id in now && w.price && now[id] !== w.price);
   const gone = Object.keys(watches).filter(id => !(id in now)).length, hits = targetHits().filter(id => id in now);
   if (!fresh.length && !drops.length && !watched.length && !gone && !hits.length) return;
@@ -81,10 +89,11 @@ syncWatch();
   box.hidden = false;
   const sets = { new: new Set(fresh), drops: new Set(drops), watch: new Set(watched.map(w => w[0])) };
   box.addEventListener('click', e => { const b = e.target.closest('[data-since-filter]'); if (!b) return; state.only = state.only === b.dataset.sinceFilter ? null : b.dataset.sinceFilter; state.onlySet = sets[state.only] || null; $$('[data-since-filter]', box).forEach(x => x.classList.toggle('is-on', x.dataset.sinceFilter === state.only)); apply(); $('#all')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' }); });
-})();
+}
+if (isHome) radarData().then(({ prices }) => since(prices)).catch(() => {});
 
 // Filters, sort, search
-const PAGE = 25;
+
 const params = new URLSearchParams(location.search);
 const paramOption = (key, selector, fallback) => {
   const value = params.get(key);
@@ -114,11 +123,10 @@ const query = $('#query'), query2 = $('#q2');
 if (query) query.value = state.q;
 if (query2) query2.value = state.q;
 const grid = hasCatalog ? $('#deal-grid', catalog) : null;
-const cards = grid ? $$('[data-deal]', grid) : [];
-const tableBody = $('[data-catalog-table] tbody');
-const rows = new Map(tableBody ? $$('[data-table-row]', tableBody).map(row => [row.dataset.id, row]) : []);
+let offset = +(catalog?.dataset.offset || 0);
+let index, cards = [], revision = 0;
 // "All PCs" (the default tab) shows every section: scored PCs first, best first, then unscored ones.
-const inSec = (c, sec = state.sec) => sec === 'all' || c.dataset.sec === sec;
+const inSec = (c, sec = state.sec) => sec === 'all' || sectionOf(c) === sec;
 // Graphics picker: brand, then series, then model. Each step narrows the filter; models with no PCs stay listed.
 const gpuPick = $('#gpuPick'), readCatalog = v => { try { return JSON.parse(v || '[]'); } catch { return []; } };
 const catalogs = { full: readCatalog(gpuPick?.dataset.catalog), used: readCatalog(gpuPick?.dataset.catalogUsed), all: readCatalog(gpuPick?.dataset.catalogAll) };
@@ -128,43 +136,36 @@ const scored = () => state.sec === 'all' || state.sec === 'full' || state.sec ==
 // Lower-rated sellers: off on every visit; switching on asks first. Slider choices are remembered in this browser.
 const LR_PCT = [98, 97, 95, 90, 85, 80, 0], LR_COUNT = [20, 10, 5, 1, 0];
 const lrSaved = get('rw-lowrated', {});
-const lr = { on: false, touched: false, pct: LR_PCT.includes(lrSaved.pct) ? lrSaved.pct : 90, count: LR_COUNT.includes(lrSaved.count) ? lrSaved.count : 5, loading: null };
-function lrPass(c) { return lr.on && +c.dataset.spct >= lr.pct && +c.dataset.scount >= lr.count; }
+const lr = { on: false, touched: false, pct: LR_PCT.includes(lrSaved.pct) ? lrSaved.pct : 90, count: LR_COUNT.includes(lrSaved.count) ? lrSaved.count : 5 };
+function lrPass(c) { return lr.on && (c.sellerPct || 0) >= lr.pct && (c.sellerCount || 0) >= lr.count; }
 function lrUi() {
   const pctOut = $('#lrPctOut'); if (!pctOut) return;
   const rule = $('#sellerRule'); if (rule) rule.textContent = lr.on ? `Showing eBay sellers down to ${lr.pct ? lr.pct + '%' : 'any rating'}${lr.count ? ` from ${lr.count}+ ratings` : ''}.` : 'eBay sellers have 98%+ positive feedback from 20+ ratings.';
   pctOut.textContent = lr.pct ? lr.pct + '%' : 'Any'; $('#lrCountOut').textContent = lr.count ? lr.count + '+' : 'Any';
   $('#lrPct').value = String(LR_PCT.indexOf(lr.pct)); $('#lrCount').value = String(LR_COUNT.indexOf(lr.count));
   $('#lrWarn').hidden = !(lr.pct < 90 || lr.count < 5);
-  const shown = cards.filter(c => c.dataset.lr && lrPass(c)).length, note = $('#lrNote');
+  const shown = access.rows.filter(lrPass).length, note = $('#lrNote');
   note.hidden = !lr.on; note.textContent = lr.on ? `Showing ${shown} PC${shown === 1 ? '' : 's'} from lower-rated sellers, marked in amber. Pay only through eBay checkout.` : '';
 }
-function loadLowRated() {
-  return lr.loading ||= Promise.all([fetch('/lowrated-cards.html').then(r => r.ok ? r.text() : ''), fetch('/desk-lowrated.json').then(r => r.ok ? r.json() : []).catch(() => [])]).then(([html, list]) => {
-    const doc = new DOMParser().parseFromString(html, 'text/html');
-    const tpl = doc.querySelector('#lrCards');
-    for (const c of tpl ? [...tpl.content.children] : []) { const node = document.importNode(c, true); grid.append(node); cards.push(node); }
-    for (const row of doc.querySelectorAll('#lrRows tr')) {
-      const node = document.importNode(row, true);
-      tableBody.append(node);
-      rows.set(node.dataset.id, node);
-    }
-    return loadDeals().then(() => { for (const d of list) { dealsById[d.id] = d; dealsBySlug[d.slug] = d; } });
-  }).catch(() => { lr.loading = null; toast('Lower-rated listings could not load. Try again.'); });
-}
-// Section 3 boards follow the lower-rated switch: the same PCs the catalogue shows (new PCs with full specs).
-function refreshBoards() {
-  const lb = $('#lb'), mp = $('#mp'); if (!lb || !mp) return;
-  loadDeals().then(() => {
-    const list = Object.values(dealsById).filter(d => !d.sec && (!d.lr || (lr.on && +d.sellerPct >= lr.pct && +d.sellerCount >= lr.count)));
-    const top = lb.scrollTop; lb.innerHTML = leaderboard(list); lb.scrollTop = top;
-    const keep = $('.mp-scroll', mp)?.scrollTop || 0; mp.innerHTML = marketPulse(list); const sc = $('.mp-scroll', mp); if (sc) sc.scrollTop = keep;
-  }).catch(() => {});
+function hideRestricted() {
+  access.reset();
+  if (current?.lr) {
+    closePanel();
+    backdrop.hidden = true;
+    $('[data-bd-body]').replaceChildren();
+    $('[data-bd-title]').textContent = '';
+  }
 }
 function lrSet(on) {
   lr.on = on; lr.touched = true; state.limit = PAGE;
   $('#lrSwitch')?.setAttribute('aria-checked', String(on)); const panel = $('#lrPanel'); if (panel) panel.hidden = !on;
-  if (on) loadLowRated().then(() => { apply(false); reveal(); refreshBoards(); }); else { apply(false); refreshBoards(); }
+  offset = 0;
+  if (on) access.accept().then(list => {
+    if (!lr.on) return;
+    if (!list.length) { toast('Lower-rated listings could not load. Try again.'); lrSet(false); return; }
+    apply(false);
+  });
+  else { hideRestricted(); apply(false); }
 }
 const catalogNow = () => laptop ? catalogs.all : catalogs[state.sec] || catalogs.full;
 const gpuSel = { brand: '', series: '', model: '' };
@@ -215,7 +216,6 @@ const loadPlaces = () => placesLoading ||= fetch('/au-places.json').then(r => { 
 const radiusFromUrl = +params.get('radius') || 50;
 const nearby = { location: get('rw-loc', null), radius: RADII.includes(radiusFromUrl) ? radiusFromUrl : 50, state: params.get('state') || 'all' };
 window.rwNearbyState = nearby;
-const kmBetween = (a, b) => { const rad = n => n * Math.PI / 180, dlat = rad(b[0] - a[0]), dlon = rad(b[1] - a[1]), h = Math.sin(dlat / 2) ** 2 + Math.cos(rad(a[0])) * Math.cos(rad(b[0])) * Math.sin(dlon / 2) ** 2; return 6371.0088 * 2 * Math.atan2(Math.sqrt(h), Math.sqrt(1 - h)); };
 function setLocation(loc) { nearby.location = loc; if (loc) set('rw-loc', loc); else { try { localStorage.removeItem('rw-loc'); } catch {} } $('#forgetLocation').hidden = !loc; if (loc) $('#nearInput').value = loc.label || ''; if ($('#sort')) { const option = $('#sort').querySelector('[value="nearest"]'); if (option) option.hidden = !loc; if (loc && state.sort === 'score') state.sort = 'nearest'; if (!loc && state.sort === 'nearest') state.sort = 'score'; $('#sort').value = state.sort; } window.dispatchEvent(new CustomEvent('rw-location-change', { detail: nearby })); apply(); }
 async function preparePlaces() { try { await loadPlaces(); } catch { $('#nearStatus').textContent = 'Postcode lookup is unavailable right now.'; } }
 function choosePlace(value) { const v = String(value || '').trim().toLowerCase(); if (!v || !places) return false; let row = places.find(r => String(r[0]) === v); row ||= places.find(r => `${r[1]} ${r[2]} ${r[0]}`.toLowerCase() === v); row ||= places.find(r => `${r[1]} ${r[2]}`.toLowerCase() === v); row ||= places.find(r => String(r[1]).trim().toLowerCase() === v); if (!row) return false; setLocation({ lat: +row[3], lon: +row[4], label: `${row[1]} ${row[2]} ${row[0]}` }); $('#nearStatus').textContent = `Showing ${plural} near ${row[1]}, ${row[2]}.`; return true; }
@@ -232,98 +232,88 @@ $('#radarNearInput')?.addEventListener('keydown', e => { if (e.key === 'Enter') 
 window.addEventListener('rw-location-change', () => { const r = $('#radarNearInput'); if (r) r.value = nearby.location?.label || ''; });
 $('#forgetLocation')?.addEventListener('click', () => { setLocation(null); $('#nearInput').value = ''; $('#nearStatus').textContent = 'Your location was forgotten.'; });
 $('#useLocation')?.addEventListener('click', () => { if (!navigator.geolocation) { $('#nearStatus').textContent = 'Location sharing is unavailable in this browser.'; return; } $('#nearStatus').textContent = 'Waiting for your location...'; navigator.geolocation.getCurrentPosition(async pos => { const loc = { lat: pos.coords.latitude, lon: pos.coords.longitude, label: 'Your location' }; await preparePlaces(); const nearest = places?.reduce((best, r) => { const d = kmBetween([loc.lat,loc.lon],[+r[3],+r[4]]); return !best || d < best.d ? {r,d} : best; }, null); if (nearest && nearest.d < 30) loc.label = `${nearest.r[1]} ${nearest.r[2]} ${nearest.r[0]}`; setLocation(loc); $('#nearStatus').textContent = 'Your location stays in this browser.'; }, () => { $('#nearStatus').textContent = 'Could not get your location. Enter a postcode or suburb instead.'; }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 }); });
-if (nearby.location && $('#nearControl')) { $('#nearControl').open = false; $('#nearInput').value = nearby.location.label || 'Saved location'; $('#radius').value = String(nearby.radius); $('#forgetLocation').hidden = false; const nearestOption = $('#sort')?.querySelector('[value="nearest"]'); if (nearestOption) nearestOption.hidden = false; preparePlaces(); }
+if (nearby.location && $('#nearControl')) { $('#nearControl').open = false; $('#nearInput').value = nearby.location.label || 'Saved location'; $('#radius').value = String(nearby.radius); $('#forgetLocation').hidden = false; const nearestOption = $('#sort')?.querySelector('[value="nearest"]'); if (nearestOption) nearestOption.hidden = false; }
 if ($('#radius')) $('#radius').value = String(nearby.radius);
-const STATES = ['NSW','VIC','QLD','WA','SA','TAS','ACT','NT'];
-const BANDS = { any: [0, Infinity], lt1: [0, 1000], lt15: [0, 1500], lt2: [0, 2000], b23: [2000, 3000], b34: [3000, 4000], gt4: [4000, Infinity], lt25: [0, 2500], gt25: [2500, Infinity] };
-const screenMatches = {
-  any: () => true,
-  '14': inches => inches > 0 && inches <= 14,
-  '15-16': inches => inches >= 15 && inches < 17,
-  '17': inches => inches >= 17
-};
 let currentPass = () => true; // the latest filter test, for buttons outside apply()
-function apply(push = true) {
+async function apply(push = true) {
   if (!hasCatalog) return;
-  const parsed = parseCommand(state.q, { gpus: searchGpus }), f = parsed.filters, [lo, hi] = BANDS[state.budget];
-  const fitsScreen = screenMatches[state.screen];
-  const allowed = cards.filter(c => !c.dataset.lr || lrPass(c));
-  if (lr.touched && state.sec !== 'all' && !allowed.some(c => inSec(c))) {
+  if (push) offset = 0;
+  const version = ++revision;
+  try {
+    index ||= loadIndex(catalog.dataset.index);
+    const list = await index;
+    if (version !== revision) return;
+    cards = lr.on ? [...list, ...access.rows.filter(lrPass)] : list;
+  } catch {
+    if (version === revision) { index = null; toast('Could not load the catalogue. Try again or use the page links.'); }
+    return;
+  }
+  if (lr.touched && state.sec !== 'all' && !cards.some(c => inSec(c))) {
     state.sec = 'all';
     state.sort = pageSort();
     push = true;
   }
-  const t = state.toggles, words = (f.q || (parsed.tokens?.length ? '' : state.q) || '').toLowerCase().split(/\s+/).filter(Boolean);
-  for (const c of cards) {
-    const distance = nearby.location && c.dataset.lat && c.dataset.lon ? kmBetween([nearby.location.lat, nearby.location.lon], [+c.dataset.lat, +c.dataset.lon]) : null;
-    c.dataset.distance = distance == null ? '' : String(distance);
-    const distanceLabel = c.querySelector('.near-distance');
-    if (distanceLabel) { distanceLabel.hidden = !nearby.location; distanceLabel.textContent = !nearby.location ? '' : distance == null ? (c.dataset.st || '') : `${c.dataset.llq === 'area' ? 'About ' : ''}${Math.round(distance)} km away${c.dataset.loc ? ' · ' + c.dataset.loc : ''}`; }
+  const t = state.toggles;
+  for (const d of cards) d.distance = distanceFrom(d, nearby.location);
+  const pass = currentPass = catalogPass(state, nearby, searchGpus);
+  if (gpuPick && scored()) {
+    liveCounts = new Map();
+    for (const d of cards) if (pass(d, true)) liveCounts.set(d.g, (liveCounts.get(d.g) || 0) + 1);
+    renderPicker();
   }
-  const pass = (c, ignoreGpu = false) => {
-    const p = +c.dataset.price, ram = +c.dataset.ram, inches = +c.dataset.screen || 0;
-    if (!inSec(c)) return false;
-    if (c.dataset.lr && !lrPass(c)) return false;
-    if (nearby.state !== 'all' && c.dataset.st !== nearby.state) return false;
-    if (nearby.location && nearby.radius < 4000 && (!c.dataset.distance || +c.dataset.distance > nearby.radius)) return false;
-    if (p < lo || p >= hi) return false;
-    if (state.source !== 'all' && c.dataset.src !== state.source) return false;
-    if (!fitsScreen(inches)) return false;
-    if (scored() && state.band !== 'any' && c.dataset.band !== state.band) return false;
-    if (!ignoreGpu && scored() && state.gpus.length && !state.gpus.includes(c.dataset.gpu)) return false;
-    if (scored() && state.vram && +c.dataset.vram < state.vram) return false;
-    if ((t.has('x3d') || f.x3dOnly) && !/x3d/i.test(c.dataset.cpu)) return false;
-    if (t.has('ram32') && ram < 32) return false;
-    if (t.has('tb1') && +c.dataset.storage < 1000) return false;
-    if (t.has('drops') && c.dataset.drops !== 'true') return false;
-    if (state.onlySet && !state.onlySet.has(c.dataset.id)) return false;
-    if (f.priceMax && p > f.priceMax) return false; if (f.priceMin && p < f.priceMin) return false; if (f.minRam && ram < f.minRam) return false;
-    if (f.gpus?.length && !f.gpus.includes(searchGpu(c.dataset.gpu))) return false;
-    if (words.length) {
-      const text = c.textContent.toLowerCase();
-      if (!words.every(word => text.includes(word))) return false;
-    }
-    return true;
-  };
-  currentPass = pass;
-  if (gpuPick && scored()) { liveCounts = new Map(); for (const c of cards) if (pass(c, true)) liveCounts.set(c.dataset.gpu, (liveCounts.get(c.dataset.gpu) || 0) + 1); renderPicker(); }
-  const sorted = [...cards].sort((a, b) => state.sort === 'nearest' ? (a.dataset.distance ? +a.dataset.distance : Infinity) - (b.dataset.distance ? +b.dataset.distance : Infinity) : state.sort === 'price' ? a.dataset.price - b.dataset.price : state.sort === 'perf' ? b.dataset.perf - a.dataset.perf || a.dataset.price - b.dataset.price : state.sort === 'under' ? (b.dataset.under === '' ? -1e9 : +b.dataset.under) - (a.dataset.under === '' ? -1e9 : +a.dataset.under) || a.dataset.price - b.dataset.price : state.sort === 'vsdiy' ? (a.dataset.vsdiy === '' ? Infinity : +a.dataset.vsdiy) - (b.dataset.vsdiy === '' ? Infinity : +b.dataset.vsdiy) : state.sort === 'newest' ? (Date.parse(b.dataset.created) || 0) - (Date.parse(a.dataset.created) || 0) : b.dataset.score - a.dataset.score || Number(a.classList.contains('is-extra')) - Number(b.classList.contains('is-extra')) || a.dataset.price - b.dataset.price);
-  let matched = 0;
-  let cardPosition = grid.firstElementChild, rowPosition = tableBody.firstElementChild;
-  for (const c of sorted) {
-    if (c !== cardPosition) grid.insertBefore(c, cardPosition);
-    cardPosition = c.nextElementSibling;
-    const ok = pass(c);
-    c.dataset.matches = String(ok);
-    if (ok) matched++;
-    c.hidden = !ok || matched > state.limit;
-    const row = rows.get(c.dataset.id);
-    if (row) {
-      if (row !== rowPosition) tableBody.insertBefore(row, rowPosition);
-      rowPosition = row.nextElementSibling;
-      row.hidden = c.hidden;
-    }
+  const sorted = catalogOrder(cards.filter(d => pass(d)), state.sort);
+  if (isHome) {
+    window.rwMatchingIds = new Set(sorted.map(d => d.id));
+    window.dispatchEvent(new Event('rw-results'));
   }
-  const table = $('[data-catalog-table]'); if (table) table.hidden = state.view !== 'table'; grid.hidden = state.view === 'table';
-  $('[data-shown]').textContent = Math.min(state.limit, matched); $('[data-empty]').hidden = matched > 0 || (nearby.location && nearby.radius < 4000); $('#moreRow').hidden = matched <= state.limit;
-  const missingCoords = cards.filter(c => inSec(c) && (!c.dataset.lr || lrPass(c)) && (!c.dataset.lat || !c.dataset.lon)).length;
+  const matched = sorted.length, visible = sorted.slice(offset, offset + state.limit);
+  const shown = offset ? `${offset + 1}–${offset + visible.length}` : visible.length;
+  const table = $('[data-catalog-table]');
+  grid.hidden = state.view === 'table';
+  table.hidden = !grid.hidden;
+  if (io) for (const el of $$('.deal-card', grid)) io.unobserve(el);
+  if (grid.hidden) {
+    grid.replaceChildren();
+    table.innerHTML = renderTable(visible, laptop);
+  } else {
+    table.replaceChildren();
+    grid.innerHTML = renderCards(visible, cards);
+    if (nearby.location) $$('.near-distance', grid).forEach((label, i) => {
+      const d = visible[i];
+      label.hidden = false;
+      label.textContent = d.distance == null ? d.st || '' : `${d.llq === 'area' ? 'About ' : ''}${Math.round(d.distance)} km away${d.loc ? ' · ' + d.loc : ''}`;
+    });
+  }
+  syncWatch();
+  const pager = $('[data-pages]');
+  if (pager) pager.hidden = !!(lr.on || nearby.location || nearby.state !== 'all' || state.q || state.onlySet || state.gpus.length || t.size ||
+    state.budget !== 'any' || state.source !== 'all' || state.screen !== 'any' || state.band !== 'any' || state.sec !== 'all' ||
+    state.vram || state.sort !== defaultSort || state.limit > PAGE || offset !== +catalog.dataset.offset);
+  $('[data-shown]').textContent = shown;
+  $('[data-empty]').hidden = matched > 0 || (!!nearby.location && nearby.radius < 4000);
+  $('#moreRow').hidden = matched <= offset + state.limit;
+  const missingCoords = cards.filter(c => inSec(c) && !c.ll).length;
   const unknownNote = $('#unknownLocationNote'); if (unknownNote) { unknownNote.hidden = !nearby.location || nearby.radius >= 4000 || !missingCoords; unknownNote.textContent = `${missingCoords} ${plural} with no clear location aren't shown in radius searches.`; }
-  const emptyNear = $('#nearEmpty'); if (emptyNear) { emptyNear.hidden = matched > 0 || !nearby.location || nearby.radius >= 4000; if (!emptyNear.hidden) { const savedRadius = nearby.radius, savedState = nearby.state; nearby.radius = 4000; nearby.state = 'all'; const candidates = cards.filter(c => c.dataset.distance && pass(c)); nearby.radius = savedRadius; nearby.state = savedState; const nearest = [...candidates].sort((a,b) => +a.dataset.distance - +b.dataset.distance)[0]; const next = RADII.find(r => r > nearby.radius && r < 4000); emptyNear.innerHTML = `No ${plural} within ${nearby.radius.toLocaleString('en-AU')} km match.${nearest ? ` Nearest match: ${Math.round(+nearest.dataset.distance)} km away in ${esc(nearest.dataset.loc || nearest.dataset.st)}.` : ''} ${next ? `<button type="button" data-widen="${next}">Widen to ${next.toLocaleString('en-AU')} km</button>` : ''}<button type="button" data-australia>All of Australia</button><button type="button" data-nearest-state>Try the nearest state</button>`; } }
-  const secCards = allowed.filter(c => inSec(c));
+  const emptyNear = $('#nearEmpty'); if (emptyNear) { emptyNear.hidden = matched > 0 || !nearby.location || nearby.radius >= 4000; if (!emptyNear.hidden) { const savedRadius = nearby.radius, savedState = nearby.state; nearby.radius = 4000; nearby.state = 'all'; const candidates = cards.filter(c => c.distance != null && pass(c)); nearby.radius = savedRadius; nearby.state = savedState; const nearest = [...candidates].sort((a,b) => +a.distance - +b.distance)[0]; const next = RADII.find(r => r > nearby.radius && r < 4000); emptyNear.innerHTML = `No ${plural} within ${nearby.radius.toLocaleString('en-AU')} km match.${nearest ? ` Nearest match: ${Math.round(+nearest.distance)} km away in ${esc(nearest.loc || nearest.st)}.` : ''} ${next ? `<button type="button" data-widen="${next}">Widen to ${next.toLocaleString('en-AU')} km</button>` : ''}<button type="button" data-australia>All of Australia</button><button type="button" data-nearest-state>Try the nearest state</button>`; } }
+  const secCards = cards.filter(c => inSec(c));
   if (lr.touched) {
     for (const b of tabButtons) {
-      const count = allowed.filter(c => inSec(c, b.dataset.secTab)).length;
+      const count = cards.filter(c => inSec(c, b.dataset.secTab)).length;
       b.querySelector('small').textContent = count;
       b.hidden = !count;
     }
     $('#secTabs').hidden = tabButtons.filter(b => !b.hidden).length < 3;
   }
   lrUi();
-  const stateCounts = Object.fromEntries(STATES.map(st => [st, secCards.filter(c => c.dataset.st === st).length]));
-  const chipKey = `${state.sec}|${lr.on}|${lr.pct}|${lr.count}`, chips = $('#stateChips'); if (chips && chips.dataset.key !== chipKey) chips.dataset.key = chipKey, chips.innerHTML = `<button type="button" data-state="all">All states <small>${secCards.length}</small></button>${Object.entries(stateCounts).map(([st,n]) => `<button type="button" data-state="${st}">${st} <small>${n}</small></button>`).join('')}`;
+  const chips = $('#stateChips');
+  const chipKey = [state.sec, lr.on, lr.pct, lr.count, secCards.length].join('|');
+  if (chips && chips.dataset.key !== chipKey) {
+    chips.dataset.key = chipKey;
+    chips.innerHTML = stateChips(secCards);
+  }
   $$('[data-state]').forEach(b => { b.classList.toggle('on', b.dataset.state === nearby.state); b.setAttribute('aria-pressed', String(b.dataset.state === nearby.state)); });
-  const moreLabel = $('.more-row small'); if (moreLabel) moreLabel.textContent = `${Math.min(state.limit, matched)} of ${matched} shown`;
-  const moreBar = $('.more-bar i'); if (moreBar) moreBar.style.width = `${matched ? Math.min(state.limit, matched) / matched * 100 : 0}%`;
+  const moreLabel = $('.more-row small'); if (moreLabel) moreLabel.textContent = `${shown} of ${matched} shown`;
+  const moreBar = $('.more-bar i'); if (moreBar) moreBar.style.width = `${matched ? (offset + visible.length) / matched * 100 : 0}%`;
   for (const [select, value] of [[budget, state.budget], [source, state.source], [screen, state.screen], [sort, state.sort], [vram, state.vram]]) {
     if (select) select.value = String(value);
   }
@@ -336,12 +326,13 @@ function apply(push = true) {
   const note = $('#secNote'); if (note) { note.textContent = SEC_TEXT[state.sec].note; note.hidden = !note.textContent; }
   const total = $('[data-total]'); if (total) total.textContent = matched;
   for (const el of [$('#bandSeg'), gpuPick, $('#vram')]) if (el) el.hidden = !scored();
-  if (scored()) { const counts = { any: secCards.length, Excellent: 0, Good: 0, Fair: 0, Skip: 0 }; for (const c of secCards) counts[c.dataset.band] = (counts[c.dataset.band] || 0) + 1; $$('[data-band-count]').forEach(n => { n.textContent = counts[n.dataset.bandCount] ?? 0; }); }
+  if (scored()) { const counts = { any: secCards.length, Excellent: 0, Good: 0, Fair: 0, Skip: 0 }; for (const c of secCards) counts[band(c)] = (counts[band(c)] || 0) + 1; $$('[data-band-count]').forEach(n => { n.textContent = counts[n.dataset.bandCount] ?? 0; }); }
   const hint = $('[data-empty-hint]'); if (hint) { let text = ''; if (!matched && scored() && gpuSel.model) { const s = catalogNow().find(x => x.brand === gpuSel.brand)?.series.find(x => x.name === gpuSel.series); const live = s?.models.filter(m => m[1] > 0).map(m => m[0]) || []; text = `No ${gpuSel.model} ${plural} are listed right now.${live.length ? ` In the same series: ${live.join(', ')}.` : ''}`; } hint.textContent = text; }
   if (isHome) $$('.r-dot').forEach(d => d.classList.toggle('is-dim', state.gpus.length > 0 && !state.gpus.includes(d.dataset.gpu)));
   $$('#bandSeg [data-band]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.band === state.band)));
   if (push) {
     const u = new URL(location.href);
+    if (!offset) u.pathname = catalog.dataset.index.slice(0, -'catalog.json'.length);
     const values = {
       q: state.q,
       budget: state.budget === 'any' ? '' : state.budget,
@@ -369,7 +360,7 @@ function apply(push = true) {
 if (hasCatalog) {
   toggleButtons.forEach(b => b.addEventListener('click', () => { const k = b.dataset.toggle; state.toggles.has(k) ? state.toggles.delete(k) : state.toggles.add(k); state.limit = PAGE; apply(); }));
   $('#stateChips')?.addEventListener('click', e => { const b = e.target.closest('[data-state]'); if (!b) return; nearby.state = b.dataset.state; state.limit = PAGE; apply(); });
-  $('#nearEmpty')?.addEventListener('click', e => { const widen = e.target.closest('[data-widen]'); if (widen) { nearby.radius = +widen.dataset.widen; $('#radius').value = String(nearby.radius); window.dispatchEvent(new CustomEvent('rw-radius-change', { detail: nearby })); apply(); } if (e.target.closest('[data-australia]')) { nearby.radius = 4000; $('#radius').value = '4000'; window.dispatchEvent(new CustomEvent('rw-radius-change', { detail: nearby })); apply(); } if (e.target.closest('[data-nearest-state]')) { const oldRadius=nearby.radius,oldState=nearby.state;nearby.radius=4000;nearby.state='all';const candidates=cards.filter(c=>c.dataset.distance&&currentPass(c));nearby.radius=oldRadius;nearby.state=oldState;const nearest=[...candidates].sort((a,b)=>+a.dataset.distance-+b.dataset.distance)[0];if(nearest){nearby.state=nearest.dataset.st;nearby.radius=4000;$('#radius').value='4000';apply();} } });
+  $('#nearEmpty')?.addEventListener('click', e => { const widen = e.target.closest('[data-widen]'); if (widen) { nearby.radius = +widen.dataset.widen; $('#radius').value = String(nearby.radius); window.dispatchEvent(new CustomEvent('rw-radius-change', { detail: nearby })); apply(); } if (e.target.closest('[data-australia]')) { nearby.radius = 4000; $('#radius').value = '4000'; window.dispatchEvent(new CustomEvent('rw-radius-change', { detail: nearby })); apply(); } if (e.target.closest('[data-nearest-state]')) { const oldRadius=nearby.radius,oldState=nearby.state;nearby.radius=4000;nearby.state='all';const candidates=cards.filter(c=>c.distance != null &&currentPass(c));nearby.radius=oldRadius;nearby.state=oldState;const nearest=[...candidates].sort((a,b)=>+a.distance-+b.distance)[0];if(nearest){nearby.state=nearest.st;nearby.radius=4000;$('#radius').value='4000';apply();} } });
   $$('#bandSeg [data-band]').forEach(b => b.addEventListener('click', () => { state.band = b.dataset.band; state.limit = PAGE; apply(); }));
   const views = $$('#viewSeg [data-view]');
   for (const b of views) b.addEventListener('click', () => {
@@ -403,7 +394,7 @@ if (hasCatalog) {
   const lrDialog = $('#lrDialog');
   $('#lrSwitch')?.addEventListener('click', () => { if (lr.on) lrSet(false); else if (lrDialog?.showModal) lrDialog.showModal(); else if (confirm('Show PCs from lower-rated sellers? Scams are more common among them. Pay only through eBay checkout.')) lrSet(true); });
   lrDialog?.addEventListener('click', e => { if (e.target.closest('[data-lr-cancel]')) lrDialog.close(); else if (e.target.closest('[data-lr-confirm]')) { lrDialog.close(); lrSet(true); } });
-  const lrSlide = () => { lr.pct = LR_PCT[+$('#lrPct').value] ?? 90; lr.count = LR_COUNT[+$('#lrCount').value] ?? 5; set('rw-lowrated', { pct: lr.pct, count: lr.count }); state.limit = PAGE; apply(false); if (lr.on) refreshBoards(); };
+  const lrSlide = () => { lr.pct = LR_PCT[+$('#lrPct').value] ?? 90; lr.count = LR_COUNT[+$('#lrCount').value] ?? 5; set('rw-lowrated', { pct: lr.pct, count: lr.count }); state.limit = PAGE; apply(false); };
   $('#lrPct')?.addEventListener('input', lrSlide); $('#lrCount')?.addEventListener('input', lrSlide);
   $('#secTabs')?.addEventListener('click', e => {
     const b = e.target.closest('[data-sec-tab]');
@@ -420,7 +411,10 @@ if (hasCatalog) {
     e.preventDefault();
     catalog.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
   });
-  apply(false);
+  if (nearby.location || ['budget','src','screen','gpu','sec','only','sort','vram','band','q','state'].some(key => params.has(key))) {
+    offset = 0;
+    apply(false);
+  }
 }
 
 document.addEventListener('keydown', e => { if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement?.tagName) && !e.ctrlKey && !e.metaKey) { e.preventDefault(); query?.focus(); } });
@@ -464,8 +458,9 @@ document.addEventListener('click', async e => {
   if (s) { const url = dealUrl(s.dataset.share); if (navigator.share) { try { await navigator.share({ title: document.title, url }); } catch {} } else toast(await copy(url) ? 'Link copied' : url); return; }
   const dc = e.target.closest('[data-discord]');
   if (dc) {
-    await loadDeals(); if (!dealsBySlug[dc.dataset.discord]) await loadUsed(); const d = dealsBySlug[dc.dataset.discord]; if (!d) return;
-    const lines = [`**${d.t}**`, d.sec === 'nogpu' || d.sec === 'vague' ? `${money(d.p)} · ${d.sec === 'nogpu' ? 'no graphics card' : 'vague specs, ask the seller for the exact parts'}` : `${money(d.p)} · deal score ${d.sc}/100 · ${d.vpk.toFixed(1)} perf per $1k`, `${d.g}${d.vr ? ' ' + d.vr + ' GB' : ''} · ${d.c}${d.ram ? ' · ' + d.ram : ''}${d.storage ? ' · ' + d.storage : ''}`];
+    await loadDeals(); if (!dealsBySlug[dc.dataset.discord]) await loadUsed(); const d = lookupSlug(dc.dataset.discord); if (!d) return;
+    const lines = [`**${d.t}**`, d.sec === 'nogpu' || d.sec === 'vague' ? `${offerPrice(d)} · ${d.sec === 'nogpu' ? 'no graphics card' : 'vague specs, ask the seller for the exact parts'}` : `${offerPrice(d)} · deal score ${d.sc}/100 · ${d.vpk.toFixed(1)} perf per $1k`, `${d.g}${d.vr ? ' ' + d.vr + ' GB' : ''} · ${d.c}${d.ram ? ' · ' + d.ram : ''}${d.storage ? ' · ' + d.storage : ''}`];
+    if (d.lr) lines.unshift('Lower-rated seller. Pay only through eBay checkout.');
     if (d.med && d.p < d.med) lines.push(`${money(d.med - d.p)} under the typical ${d.g} PC`);
     if (d.diy) lines.push(`Parts would cost about ${money(d.diy)}`);
     lines.push(`Breakdown: ${dealUrl(d.slug)}`);
@@ -490,7 +485,17 @@ function pinTabs() {
 }
 async function openPanel(slug, t = 'overview', fromHash = false) {
   if (!backdrop) return false;
-  await loadDeals().catch(() => null); if (!dealsBySlug?.[slug]) await loadUsed(); if (!dealsBySlug?.[slug]) await loadAll().catch(() => null); const d = dealsBySlug?.[slug]; if (!d) return false;
+  await loadDeals().catch(() => null);
+  if (!lookupSlug(slug)) await loadUsed();
+  if (fromHash && !lookupSlug(slug) && !access.active) {
+    if (!confirm(sellerWarning)) {
+      history.replaceState(history.state, '', location.pathname + location.search);
+      return false;
+    }
+    await access.accept();
+  }
+  const d = lookupSlug(slug);
+  if (!d) return false;
   if (!fromHash) opener = document.activeElement;
   current = d; tab = ['overview', 'parts', 'history'].includes(t) ? t : 'overview';
   renderPanel(); backdrop.hidden = false; document.body.classList.add('panel-open'); if (window.lenis) window.lenis.stop();
@@ -502,13 +507,32 @@ window.rwOpenDeal = slug => openPanel(slug);
 // Every listing (desktops, used, laptops) for the watch list and compare pages.
 let loadingAll = null;
 function loadAll() {
-  return loadingAll ||= Promise.all([loadDeals(), loadUsed(), loadLowRatedData()])
-    .then(([deals, used, low]) => [...deals, ...used, ...indexDeals(low)]);
+  return loadingAll ||= Promise.all([loadDeals(), loadUsed()]).then(([deals, used]) => [...deals, ...used].filter(d => !d.lr));
 }
-// Watched or compared PCs from lower-rated sellers still need their data on the watch list and compare pages.
-function loadLowRatedData() { return fetch('/desk-lowrated.json').then(r => r.ok ? r.json() : []).catch(() => []);
+const detail = $('[data-lr-detail]');
+if (detail) {
+  const content = $('[data-lr-content]');
+  detail.onclick = async () => {
+    if (access.active) {
+      hideRestricted();
+      content.hidden = true; content.replaceChildren();
+      detail.textContent = 'Show this listing';
+      return;
+    }
+    detail.disabled = true;
+    const d = (await access.accept()).find(item => item.slug === detail.dataset.lrDetail);
+    detail.disabled = false;
+    if (!d) { access.reset(); detail.textContent = 'Listing unavailable. Try again'; return; }
+    detail.textContent = 'Hide this listing';
+    content.innerHTML = '<h2>' + esc(d.t) + '</h2>' + breakdown(d, { byId: {} }, { mode: 'static' });
+    content.hidden = false;
+    syncWatch();
+  };
+  detail.disabled = false;
 }
-if ($('[data-shortlist]')) import('./shortlist.js').then(m => m.init({ watches, saveWatches: () => { set('rw-watch', watches); syncWatch(); }, sync: syncWatch, toast, loadAll, copy }));
+// A page restored from the back-forward cache starts with the warning again.
+window.addEventListener('pageshow', event => { if (event.persisted && access.active) location.reload(); });
+if ($('[data-shortlist]')) import('./shortlist.js').then(m => m.init({ watches, access, hideRestricted, sellerWarning, saveWatches: () => { set('rw-watch', watches); syncWatch(); }, sync: syncWatch, toast, loadAll, copy }));
 function closePanel() {
   if (!backdrop || backdrop.hidden) return;
   backdrop.classList.remove('is-open'); document.body.classList.remove('panel-open');
@@ -517,9 +541,8 @@ function closePanel() {
   if (opener && document.contains(opener)) opener.focus({ preventScroll: true });
 }
 document.addEventListener('click', async e => {
-  const o = e.target.closest('[data-open]');
-  if (o && e.target.closest('a[rel~="sponsored"]')) return;
-  if (o && backdrop && !e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) { e.preventDefault(); if (!(await openPanel(o.dataset.open))) location.href = o.href; return; }
+  const o = drawerTarget(e);
+  if (o && backdrop) { e.preventDefault(); if (!(await openPanel(o.dataset.open))) location.href = o.href; return; }
   if (e.target.closest('[data-close]') || e.target === backdrop) { closePanel(); return; }
   const t = e.target.closest('[data-tab]'); if (t && current) { tab = t.dataset.tab; renderPanel(); $(`[data-tab="${tab}"]`)?.focus(); history.replaceState(history.state, '', `#deal=${current.slug}${tab === 'overview' ? '' : '&tab=' + tab}`); }
 });

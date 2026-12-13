@@ -51,11 +51,11 @@ export function mergeStoreOffers(cards, originals) {
     for (const [webOffer, ebayOffer] of pairs) {
       if ([webOffer, ebayOffer].some(d => kept.has(d.id) || hidden.has(d.id))) continue;
       const [winner, other] = webOffer.p < ebayOffer.p ? [webOffer, ebayOffer] : [ebayOffer, webOffer];
-      const { id, slug, url, p, channel, seller, affiliate, configurable } = other;
+      const { id, slug, url, p, ship, channel, seller, affiliate, configurable } = other;
       const borrowed = winner.channel === 'web' && !winner.img && /^https:\/\/i\.ebayimg\.com\//i.test(other.img || '');
       kept.set(winner.id, {
         ...winner, img: borrowed ? other.img : winner.img,
-        also: { id, slug, url, p, channel, seller, affiliate, configurable },
+        also: { id, slug, url, p, ship, channel, seller, affiliate, configurable },
       });
       hidden.add(id);
     }

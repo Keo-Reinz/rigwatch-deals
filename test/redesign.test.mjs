@@ -133,9 +133,11 @@ test('v6 home build includes compact deal data and server-rendered sections and 
   assert.equal([...html.matchAll(/class="step"/g)].length, 4, 'the score story has four server-rendered steps');
   const renderedCards = [...html.matchAll(/<article\b[^>]*\bdata-deal(?:\s|=)[^>]*>/g)].map(([tag]) => tag);
   const usedDesk = JSON.parse(await fs.readFile('dist/desk-used.json', 'utf8'));
-  assert.equal(renderedCards.length, desk.filter(d => d.sec !== 'laptop').length + usedDesk.length, 'every compact desktop deal remains in the home HTML (laptops have their own pages)');
-  assert.ok(renderedCards.filter(tag => !/\shidden(?:\s|=|>)/.test(tag)).length <= 25, 'at most 25 cards are initially visible');
-  assert.ok(renderedCards.some(tag => /\shidden(?:\s|=|>)/.test(tag)), 'cards after the first page are server-rendered hidden');
+  const desktopCount = desk.filter(d => d.sec !== 'laptop').length + usedDesk.length;
+  assert.equal(renderedCards.length, Math.min(25, desktopCount));
+  assert.ok(renderedCards.every(tag => !/\shidden(?:\s|=|>)/.test(tag)));
+  assert.ok(!html.includes('data-table-row'));
+  if (desktopCount > 25) assert.ok(await fs.stat('dist/pcs/page/2/index.html'));
   assert.ok(await fs.stat('dist/vendor/gsap.min.js'));
   assert.ok(await fs.stat('dist/vendor/ScrollTrigger.min.js'));
   assert.ok(await fs.stat('dist/vendor/lenis.min.js'));

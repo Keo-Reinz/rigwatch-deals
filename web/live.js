@@ -54,23 +54,23 @@ export function noticesFor(events, { slug = null, watch = {} } = {}) {
   const mine = events.filter(e => slug && e[7] === slug);
   for (const e of mine.slice(0, 1)) {
     if (e[0] === 'r') out.push({ tone: 'warn', sticky: true, title: 'This PC is no longer listed', text: 'It has probably sold or the seller ended it. The closest matches are still on the site.', actions: [{ label: 'Find similar PCs', href: '/pcs/#all' }] });
-    else if (e[0] === 'd') out.push({ tone: 'good', title: `Price dropped to ${money(e[6])}`, text: `With delivery. It was ${money(e[5])}, so ${money(e[5] - e[6])} cheaper now.`, actions: [reload] });
-    else if (e[0] === 'u') out.push({ title: `Price went up to ${money(e[6])}`, text: `With delivery. It was ${money(e[5])}.`, actions: [reload] });
+    else if (e[0] === 'd') out.push({ tone: 'good', title: `Price dropped to ${money(e[6])}${e[11] ? ' plus delivery' : ''}`, text: `It was ${money(e[5])}, so ${money(e[5] - e[6])} cheaper now.`, actions: [reload] });
+    else if (e[0] === 'u') out.push({ title: `Price went up to ${money(e[6])}${e[11] ? ' plus delivery' : ''}`, text: `It was ${money(e[5])}.`, actions: [reload] });
   }
   const watched = events.filter(e => watch[e[2]] && e[7] !== slug && (e[0] === 'd' || e[0] === 'r'));
   for (const e of watched.slice(0, 2)) out.push(e[0] === 'd'
-    ? { tone: 'good', img: e[10], title: `Watched PC dropped to ${money(e[6])}`, text: `${e[3]} (was ${money(e[5])})`, actions: e[8] ? [{ label: 'View PC', href: `/deal/${e[7]}/` }] : [] }
+    ? { tone: 'good', img: e[10], title: `Watched PC dropped to ${money(e[6])}${e[11] ? ' plus delivery' : ''}`, text: `${e[3]} (was ${money(e[5])})`, actions: e[8] ? [{ label: 'View PC', href: `/deal/${e[7]}/` }] : [] }
     : { tone: 'warn', img: e[10], title: 'A watched PC is no longer listed', text: e[3], actions: [{ label: 'Watch list', href: '/watchlist/' }] });
   if (watched.length > 2) out.push({ title: `${plural(watched.length - 2, 'more change')} on your watch list`, actions: [{ label: 'Watch list', href: '/watchlist/' }] });
   const fresh = events.filter(e => e[0] === 'n' && e[8]).sort((a, b) => (b[9] || 0) - (a[9] || 0));
   const drops = events.filter(e => e[0] === 'd' && e[8] && !watch[e[2]] && e[7] !== slug);
   if (fresh.length === 1 && !drops.length) {
     const e = fresh[0];
-    out.push({ img: e[10], title: 'New PC just listed', text: `${e[3]} · ${money(e[6])}${e[9] ? ` · scores ${e[9]}/100` : ''}`, actions: [{ label: 'View PC', href: `/deal/${e[7]}/` }, reload] });
+    out.push({ img: e[10], title: 'New PC just listed', text: `${e[3]} · ${money(e[6])}${e[11] ? ' plus delivery' : ''}${e[9] ? ` · scores ${e[9]}/100` : ''}`, actions: [{ label: 'View PC', href: `/deal/${e[7]}/` }, reload] });
   } else if (fresh.length || drops.length) {
     const best = fresh[0];
     const head = [fresh.length && plural(fresh.length, 'new PC'), drops.length && plural(drops.length, 'price drop')].filter(Boolean).join(' and ');
-    out.push({ img: best?.[10], title: `${head} since you opened this page`, text: best ? `Best new one: ${best[3]} · ${money(best[6])}${best[9] ? ` · scores ${best[9]}/100` : ''}` : 'Prices are updated across the site.', actions: [{ label: 'See what changed', href: '/history/' }, reload] });
+    out.push({ img: best?.[10], title: `${head} since you opened this page`, text: best ? `Best new one: ${best[3]} · ${money(best[6])}${best[11] ? ' plus delivery' : ''}${best[9] ? ` · scores ${best[9]}/100` : ''}` : 'Prices are updated across the site.', actions: [{ label: 'See what changed', href: '/history/' }, reload] });
   }
   return out;
 }

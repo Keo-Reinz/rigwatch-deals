@@ -1,3 +1,4 @@
+import { DROP_WINDOW, isDrop } from './history.mjs';
 // History: a log of what changed on eBay Australia, worked out from the price history saved every refresh.
 // New listings, price drops and rises, and listings that stopped appearing (sold, ended or no longer meeting our checks).
 import { icon } from '../web/desk-render.js';
@@ -23,7 +24,14 @@ export function historyEvents(history, now = new Date(), days = 7, max = 3000) {
     if (rows[0].date > first) newPerRun.set(rows[0].date, [...(newPerRun.get(rows[0].date) || []), rows[0]]);
     for (let i = 1; i < rows.length; i++) {
       const a = price(rows[i - 1]), b = price(rows[i]);
-      if (Math.abs(a - b) >= 1) events.push([b < a ? 'd' : 'u', rows[i].date, id, rows[i].title, rows[i].gpu, a, b]);
+      if (Math.abs(a - b) < 1) continue;
+      const time = Date.parse(rows[i].date);
+      let low = Infinity;
+      for (let j = i - 1; j >= 0 && Date.parse(rows[j].date) >= time - DROP_WINDOW; j--) {
+        if (Date.parse(rows[j].date) < time) low = Math.min(low, price(rows[j]));
+      }
+      const type = b > a ? 'u' : isDrop(b, low) ? 'd' : 'c';
+      events.push([type, rows[i].date, id, rows[i].title, rows[i].gpu, a, b]);
     }
     const end = rows.at(-1);
     if (end.date < last) { const at = next.get(end.date) || last; gonePerRun.set(at, [...(gonePerRun.get(at) || []), ['r', at, id, end.title, end.gpu, price(end), null]]); }
@@ -42,10 +50,10 @@ export function historyEvents(history, now = new Date(), days = 7, max = 3000) {
 // Recent events for the live notices: [type, date, id, title, gpu, oldPrice, newPrice, slug, live, score, photo].
 // Bulk rows (search changes) are left out; so are listings that were never shown on the site.
 export function liveEvents(events, byId, since) {
-  return events.filter(e => e[1] >= since && e[0] !== 'b' && e[2]).map(e => {
+  return events.filter(e => e[1] >= since && e[0] !== 'b' && e[0] !== 'c' && e[2]).map(e => {
     const d = byId.get(e[2]);
     if (!d && e[0] !== 'r') return null;
-    return [e[0], e[1], e[2], String(e[3] || '').slice(0, 90), e[4] || '', e[5], e[6], d?.slug || slugOf(e[2]), !!d, d ? (d.rs?.[0] ?? (d.sc || null)) : null, d?.img || null];
+    return [e[0], e[1], e[2], String(e[3] || '').slice(0, 90), e[4] || '', e[5], e[6], d?.slug || slugOf(e[2]), !!d, d ? (d.rs?.[0] ?? (d.sc || null)) : null, d?.img || null, ...(d?.ship === null ? [true] : [])];
   }).filter(Boolean).slice(0, 150);
 }
 const slugOf = id => String(id).replace(/^v1\|/, '').replace(/\|0$/, '').replace(/[^A-Za-z0-9]+/g, '-'); // same as render.mjs dealSlug

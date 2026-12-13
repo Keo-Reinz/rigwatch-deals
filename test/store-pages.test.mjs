@@ -176,7 +176,7 @@ test('store websites join shared catalogs without changing eBay scores, with a m
     seenAt: date.toISOString(),
   } } } } };
   const [web] = storePageItems([store], state, date);
-  const raw = normaliseItem({ itemId: 'test-ebay', title, price: { value: 2000 }, condition: 'New', _fakeStore: 'Umart',
+  const raw = normaliseItem({ itemId: 'test-ebay', title, price: { value: 2000, currency: 'AUD' }, condition: 'New', _fakeStore: 'Umart', seller: { feedbackPercentage: 99, feedbackScore: 50 },
     image: { imageUrl: 'https://i.ebayimg.com/fixture.webp' }, itemWebUrl: 'https://www.ebay.com.au/itm/123456789012' }, date);
   const [ebay] = identifyEbayStores(scoreDeals([raw], [], date), [store]);
   const [scoredWeb] = scoreAlongside([web], [ebay], [], date);

@@ -54,7 +54,7 @@ function render() {
   const rows = sorted(list);
   const noun = state.sec === 'laptop' ? 'laptop' : 'PC'; $('#mpCount').textContent = state.picked ? `${state.picked.title} · ${rows.length} ${noun}${rows.length === 1 ? '' : 's'}` : `${rows.length} ${noun}${rows.length === 1 ? '' : 's'} in view`;
   $('#mpBack').hidden = !state.picked;
-  $('#mpRows').innerHTML = rows.slice(0, LIMIT).map(d => `<li><button type="button" data-slug="${esc(d.slug)}" data-ll="${d.ll ? esc(d.ll.join(',')) : ''}">${thumb(d)}<span class="mpg-row"><b class="mono">${money(d.p)}</b><span class="mpg-t">${esc(d.t)}</span><small>${esc(d.g || '')}${tag(d) ? ' · ' + esc(tag(d)) : ''} · ${esc(d.loc || d.st || '')}</small></span></button></li>`).join('')
+  $('#mpRows').innerHTML = rows.slice(0, LIMIT).map(d => `<li><button type="button" data-slug="${esc(d.slug)}" data-ll="${d.ll ? esc(d.ll.join(',')) : ''}">${thumb(d)}<span class="mpg-row"><b class="mono">${money(d.p) + (d.ship == null ? ' plus delivery' : '')}</b><span class="mpg-t">${esc(d.t)}</span><small>${esc(d.g || '')}${tag(d) ? ' · ' + esc(tag(d)) : ''} · ${esc(d.loc || d.st || '')}</small></span></button></li>`).join('')
     || '<li class="mpg-empty">No PCs here with these filters. Zoom out or change a filter.</li>';
   $('#mpMore').hidden = rows.length <= LIMIT;
   $('#mpMore').textContent = `Showing ${LIMIT} of ${rows.length}. Zoom in or filter to narrow it down.`;

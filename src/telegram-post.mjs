@@ -20,14 +20,14 @@ const short = (t, n = 90) => t.length > n ? t.slice(0, n - 1) + '…' : t;
 export function newDealText(d, base) {
   const why = d.rs?.[6] ? esc(d.rs[6]) : '';
   const specs = [d.g, d.c, d.ram, d.storage].filter(Boolean).map(esc).join(' · ');
-  return [`<b>New deal: Rigwatch Score ${score(d)}/100${d.rs?.[1] ? ` (${esc(d.rs[1])})` : ''}</b>`, `${esc(short(d.t, 120))}`, `<b>${money(d.p)}</b>${specs ? ' · ' + specs : ''}`,
+  return [`<b>New deal: Rigwatch Score ${score(d)}/100${d.rs?.[1] ? ` (${esc(d.rs[1])})` : ''}</b>`, `${esc(short(d.t, 120))}`, `<b>${money(d.p) + (d.ship == null ? ' plus delivery' : '')}</b>${specs ? ' · ' + specs : ''}`,
     why, d.diy ? `Parts bought separately: about ${money(d.diy)}.` : '', `Full breakdown: ${pageOf(base, d)}`].filter(Boolean).join('\n');
 }
 
 export function dailyText(deals, base, now) {
   const top = deals.filter(d => !d.sec && score(d) > 0).sort((a, b) => score(b) - score(a) || a.p - b.p).slice(0, 5);
   if (!top.length) return '';
-  const lines = top.map((d, i) => `${i + 1}. <b>${score(d)}/100 · ${money(d.p)}</b> · ${esc(d.g || 'PC')}\n<a href="${pageOf(base, d)}">${esc(short(d.t, 80))}</a>`);
+  const lines = top.map((d, i) => `${i + 1}. <b>${score(d)}/100 · ${money(d.p) + (d.ship == null ? ' plus delivery' : '')}</b> · ${esc(d.g || 'PC')}\n<a href="${pageOf(base, d)}">${esc(short(d.t, 80))}</a>`);
   return [`<b>Best-value gaming PCs right now</b> (${sydney(now, { day: 'numeric', month: 'long' })})`, ...lines, `Every PC on eBay Australia, scored every 45 minutes: ${base}/`].join('\n\n');
 }
 

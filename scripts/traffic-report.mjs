@@ -3,8 +3,7 @@
 // --check prints only whether each query works, never the numbers, because this repository's run logs are public.
 // Without --check it writes the report encrypted with config/traffic-public-key.pem to reports/traffic-<date>.enc,
 // so only the owner's private key (kept outside the repository) can read it. Read it with scripts/read-traffic.mjs.
-import fs from 'node:fs/promises';
-import crypto from 'node:crypto';
+import { writeReport } from './encrypted-report.mjs';
 
 const token = process.env.CF_ANALYTICS_TOKEN, domain = 'rigwatchdeals.com.au';
 const check = process.argv.includes('--check');
@@ -24,7 +23,7 @@ async function cf(path, body) {
 async function main() {
   if (!token) throw new Error('CF_ANALYTICS_TOKEN is not set');
   const results = {};
-  const step = async (name, fn) => { try { results[name] = await fn(); console.log(`${name}: ok`); } catch (e) { results[name] = null; console.log(`${name}: failed (${e.message})`); } };
+  const step = async (name, fn) => { try { results[name] = await fn(); console.log(`${name}: ok`); } catch { results[name] = null; console.log(`${name}: failed`); } };
   let zoneTag = process.env.CF_ZONE_ID || '';
   await step('zone lookup', async () => { if (zoneTag) return zoneTag; const z = await cf(`/zones?name=${domain}`); zoneTag = z[0]?.id; if (!zoneTag) throw new Error('zone not found'); return 'found'; });
   if (!zoneTag) { process.exitCode = 1; return; }
@@ -48,12 +47,7 @@ async function main() {
     '## All requests by country (last 7 days, includes bots)', '', ...Object.entries(countries).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([c, n]) => `- ${c}: ${n}`), '',
     '## Top pages (last 24 hours, human visitors)', '', ...(results['top pages (24 hours)'] || []).filter(r => !SCANNER.test(r.dimensions.clientRequestPath)).map(r => `- ${r.dimensions.clientRequestPath}: ${r.count}`), '',
     'Where visitors come from (referring sites) is not available on Cloudflare\'s free plan; Search Console shows Google searches.', ''];
-  const publicKey = await fs.readFile('config/traffic-public-key.pem', 'utf8');
-  const key = crypto.randomBytes(32), iv = crypto.randomBytes(12), cipher = crypto.createCipheriv('aes-256-gcm', key, iv);
-  const data = Buffer.concat([cipher.update(lines.join('\n'), 'utf8'), cipher.final()]);
-  const box = { v: 1, key: crypto.publicEncrypt({ key: publicKey, oaepHash: 'sha256' }, key).toString('base64'), iv: iv.toString('base64'), tag: cipher.getAuthTag().toString('base64'), data: data.toString('base64') };
-  await fs.mkdir('reports', { recursive: true });
-  await fs.writeFile(`reports/traffic-${today}.enc`, JSON.stringify(box));
-  console.log(`Wrote reports/traffic-${today}.enc (encrypted)`);
+  await writeReport('traffic', today, lines.join('\n'));
+  console.log('report written');
 }
-main().catch(e => { console.error(`Traffic report failed: ${e.message}`); process.exitCode = 1; });
+main().catch(() => { console.error('TRAFFIC_REPORT_FAILED'); process.exitCode = 1; });

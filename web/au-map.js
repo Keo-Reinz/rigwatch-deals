@@ -205,7 +205,7 @@ export function initMap(stage, getDeals, { onOpen, onPick, onView, fill } = {}) 
     const rows = [...items].sort((a, b) => unscored(a) - unscored(b) || scoreOf(b) - scoreOf(a) || a.p - b.p);
     const tag = d => d.sec === 'laptop' ? `${d.laptopUsed ? 'Used laptop' : 'Laptop'}${d.sc ? ' · score ' + d.sc : ''}` : d.sec === 'used' ? 'Used' : d.sec === 'nogpu' ? 'No graphics card' : d.sec === 'vague' ? 'Vague specs' : d.rs ? `Score ${d.rs[0]}` : '';
     list.innerHTML = `<header><b>${esc(title)}</b><span>${rows.length} PC${rows.length === 1 ? '' : 's'}</span><button type="button" data-close aria-label="Close list">×</button></header>
-      <ol>${rows.map(d => `<li><button type="button" data-slug="${esc(d.slug)}"><b class="mono">${money(d.p)}</b><span class="m-t">${esc(d.t)}</span><small>${esc(d.g || '')}${tag(d) ? ' · ' + esc(tag(d)) : ''}</small></button></li>`).join('')}</ol>`;
+      <ol>${rows.map(d => `<li><button type="button" data-slug="${esc(d.slug)}"><b class="mono">${money(d.p) + (d.ship == null ? ' plus delivery' : '')}</b><span class="m-t">${esc(d.t)}</span><small>${esc(d.g || '')}${tag(d) ? ' · ' + esc(tag(d)) : ''}</small></button></li>`).join('')}</ol>`;
     list.hidden = false;
   }
   const closeList = () => { list.hidden = true; active = null; draw(); };

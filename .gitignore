@@ -1,8 +1,14 @@
 node_modules/
 dist/
+dist-fixtures/
 .env
 .env.*
 .codex-run/
 .wrangler/
 *.log
-reports/latest.md
+reports/*
+!reports/traffic-????-??-??.enc
+!reports/clicks-????-??-??.enc
+*.pem
+!config/traffic-public-key.pem
+*.key

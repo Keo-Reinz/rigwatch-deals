@@ -8,7 +8,9 @@ The owner agreed to count presses of "go to the seller" links, with nothing stor
 - `functions/api/click.js` cleans those three values and writes one data point to Workers Analytics Engine
   (binding `CLICKS`, dataset `rigwatch_clicks`). Active since 9 Dec 2026 (the binding is in `wrangler.toml`). It stores no IP address, cookie or user
   agent. Without the binding it does nothing. Analytics Engine keeps data for about three months.
-- `scripts/click-report.mjs` and `.github/workflows/clicks.yml` (weekly, or run by hand) print totals by day, page
-  kind and item. They need the Cloudflare token to have **Account Analytics: Read** (added 9 Dec 2026).
+- The weekly or manual click job encrypts totals by day, page kind and item in `reports/clicks-<date>.enc`.
+  The Cloudflare token needs **Account Analytics: Read**. Public logs show status only.
+  Run `node scripts/read-traffic.mjs <private-key.pem> --clicks` privately to read the newest click report.
+  Omit the flag for traffic, or supply a specific encrypted file in its place.
 - The privacy page, About page and footers describe exactly this. Any change to what is sent needs the owner's OK
   and a matching privacy page change.

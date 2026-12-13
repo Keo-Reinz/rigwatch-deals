@@ -15,5 +15,5 @@ function count(e) {
   const body = JSON.stringify({ p: page, i: item, h: u.hostname.replace(/^www\./, '').slice(0, 60) });
   try { navigator.sendBeacon('/api/click', new Blob([body], { type: 'text/plain' })); } catch { /* counting is optional */ }
 }
-document.addEventListener('click', count, true);
+document.addEventListener('click', e => { if (e.button == null || e.button === 0) count(e); }, true);
 document.addEventListener('auxclick', e => { if (e.button === 1) count(e); }, true);

@@ -8,7 +8,7 @@ export const SOLD_BULK = 150;
 
 export function soldSnapshot(d) {
   return { id: d.id, slug: d.slug, t: String(d.t || '').slice(0, 140), g: d.g || '', vr: d.vr || null, c: d.c || '', ram: d.ram || '', storage: d.storage || '',
-    p: d.p, sc: d.rs?.[0] ?? d.sc ?? null, band: d.rs?.[1] || '', med: d.med || null, diy: d.diy || null, sec: d.sec || '' };
+    p: d.p, ship: d.ship, sc: d.rs?.[0] ?? d.sc ?? null, band: d.rs?.[1] || '', med: d.med || null, diy: d.diy || null, sec: d.sec || '' };
 }
 
 export function updateSold(prev = {}, liveDeals = [], now = new Date()) {

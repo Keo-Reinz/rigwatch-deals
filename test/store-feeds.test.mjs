@@ -51,7 +51,7 @@ test('links and photos must be https on the store\'s own domains', () => {
 
 test('store PCs are scored against eBay PCs without changing eBay scores', () => {
   const reliable = { feedbackPercentage: '99.5', feedbackScore: 900 };
-  const ebay = [1900, 2300, 2700].map((price, n) => normaliseItem({ itemId: `v1|50${n}|0`, title: `Gaming PC Ryzen 7 7700 RTX 5070 32GB DDR5 1TB SSD model ${n}`, price: { value: price }, condition: 'Brand New', seller: reliable }, now));
+  const ebay = [1900, 2300, 2700].map((price, n) => normaliseItem({ itemId: `v1|50${n}|0`, title: `Gaming PC Ryzen 7 7700 RTX 5070 32GB DDR5 1TB SSD model ${n}`, price: { value: price, currency: 'AUD' }, condition: 'Brand New', seller: reliable }, now));
   const ebayScored = scoreDeals(ebay, [], now);
   const { items } = retailListings(feedRows(csv), pccg, now);
   const scored = scoreRetail(items, ebayScored, [], now);

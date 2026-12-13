@@ -1,3 +1,5 @@
+import { priceTrend } from './history.mjs';
+import { delivered } from './analysis/delivered.mjs';
 import { parseSpecs } from './analysis/specs.mjs';
 import { GPUS } from './analysis/parts-data.mjs';
 import { analyseDeal } from './analysis/analysis.mjs';
@@ -42,7 +44,7 @@ export function scoreDeals(items, history = [], now = new Date(), livePrices = {
   const tierPrices = new Map();
   const cheapestByModel = new Map();
   for (const row of items) {
-    const paid = Number(row.price) + (Number.isFinite(Number(row.shipping)) ? Number(row.shipping) : 0);
+    const paid = delivered(row);
     if (!row.gpu || !(paid > 0)) continue;
     const key = `${priceGroup(row)}|${modelKey(row.title)}`;
     const seen = cheapestByModel.get(key);
@@ -60,7 +62,7 @@ export function scoreDeals(items, history = [], now = new Date(), livePrices = {
   }
   const historyByGpu = new Map();
   for (const row of history) {
-    if (row.gpu && Number(row.totalPrice ?? row.price) > 0 && new Date(row.checkedAt || row.date).getTime() >= since30) {
+    if (Date.parse(row.checkedAt || row.date) < +now && row.gpu && Number(row.totalPrice ?? row.price) > 0 && new Date(row.checkedAt || row.date).getTime() >= since30) {
       const byId = historyByGpu.get(row.gpu) || new Map();
       byId.set(row.id || row.title, Number(row.totalPrice ?? row.price)); historyByGpu.set(row.gpu, byId);
     }
@@ -70,12 +72,13 @@ export function scoreDeals(items, history = [], now = new Date(), livePrices = {
   }
   const recent = new Map();
   for (const entry of history) {
-    if (new Date(entry.date || entry.checkedAt).getTime() < now.getTime() - 90 * 86400000) continue;
-    const values = recent.get(entry.id) || [];
-    values.push(Number(entry.price)); recent.set(entry.id, values);
+    const time = Date.parse(entry.date || entry.checkedAt), value = Number(entry.totalPrice ?? delivered(entry));
+    if (!Number.isFinite(time) || !Number.isFinite(value) || value <= 0) continue;
+    if (!recent.has(entry.id)) recent.set(entry.id, new Map());
+    recent.get(entry.id).set(time, value);
   }
   const prepared = items.map(item => {
-    const totalPrice = Number(item.price) + (Number.isFinite(Number(item.shipping)) ? Number(item.shipping) : 0);
+    const totalPrice = delivered(item);
     const specs = item.specs?.gpu?.key ? item.specs : parseSpecs({ title: item.title, condition: item.condition, itemSpecifics: item.itemSpecifics });
     specs.gpu ||= parseSpecs({ title: item.gpu || item.title }).gpu;
     const detail = { ...item, specs, gpu: specs.gpu?.name || item.gpu, ram: specs.ram?.gb || item.ram || 0,
@@ -90,9 +93,6 @@ export function scoreDeals(items, history = [], now = new Date(), livePrices = {
   const bestLaptop = Math.max(1, ...prepared.filter(x => x.section === 'laptop' && !x.specs?.laptop?.used).map(x => x._value));
   const bestUsedLaptop = Math.max(1, ...prepared.filter(x => x.section === 'laptop' && x.specs?.laptop?.used).map(x => x._value));
   return prepared.map(item => {
-    const prior = recent.get(item.id) || [];
-    const lowest = prior.length ? Math.min(...prior) : Infinity;
-    const points = [...prior, Number(item.price)].filter(Number.isFinite);
     const qualityChips = partQuality(item.specs);
     const reasons = item.analysis.reasons;
     const flags = item.analysis.flags;
@@ -103,14 +103,11 @@ export function scoreDeals(items, history = [], now = new Date(), livePrices = {
     const sellerLabel = item.sellerLabel === 'Established seller' ? item.sellerLabel : undefined;
     delete safe.sellerLabel;
     return { ...safe, ...(sellerLabel ? { sellerLabel } : {}), score: Math.max(0, Math.min(100, Math.round(item._value / (item.section === 'laptop' ? (item.specs?.laptop?.used ? bestUsedLaptop : bestLaptop) : best) * 100))), gameScore: item.analysis.gameScore,
-      valuePer1k: item._value, reasons, flags, chips: qualityChips, checkThis: scamCheck({ ...item, specs: item.specs }, item.medianPrice),
+      valuePer1k: item._value, reasons, flags, chips: qualityChips, checkThis: scamCheck({ ...item, price: item.totalPrice }, item.medianPrice),
       performanceHint: performanceHint(item.specs), newPcComparison: newPcComparison(item, prepared), diyEstimate: diy,
-      priceHistory: points.slice(-12), lowestSeen: points.length ? Math.min(...points) : item.price,
-      drops: lowest < Infinity && item.price < lowest * 0.95,
-      dropPercent: lowest < Infinity ? Math.max(0, Math.round((1 - item.price / lowest) * 100)) : 0,
-      dropAmount: lowest < Infinity ? Math.max(0, Math.round(lowest - item.price)) : 0,
+      ...priceTrend(recent.get(item.id) || [], item.totalPrice, +now),
     };
-  }).sort((a, b) => b.score - a.score || a.price - b.price);
+  }).sort((a, b) => b.score - a.score || a.totalPrice - b.totalPrice);
 }
 
 export { median };

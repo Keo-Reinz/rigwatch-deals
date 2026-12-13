@@ -5,11 +5,11 @@ import { normaliseItem } from '../src/normalise.mjs';
 import { scoreDeals, scoreAlongside } from '../src/scorer.mjs';
 import { lowRatedListings, lowRatedRisk } from '../src/low-rated.mjs';
 import { compactDeals } from '../src/desk-data.mjs';
-import { lowRatedFragment } from '../src/home-deck.mjs';
+import { renderCards, renderTable } from '../web/catalog.js';
 import { dealDesk } from '../src/desk-page.mjs';
 
 const now = new Date('2026-12-09T00:00:00Z');
-const raw = (n, title, price, seller) => ({ itemId: `v1|90${n}|0`, title, price: { value: price }, condition: 'Brand New', seller });
+const raw = (n, title, price, seller) => ({ itemId: `v1|90${n}|0`, title, price: { value: price, currency: 'AUD' }, condition: 'Brand New', seller });
 const reliable = { feedbackPercentage: '99.5', feedbackScore: 900 };
 const weak = { feedbackPercentage: '93', feedbackScore: 12 };
 const pool = [
@@ -39,7 +39,7 @@ test('lower-rated listings are scored without changing the main scores', () => {
   assert.deepEqual(scoreDeals(kept, [], now).map(i => i.score), main.map(i => i.score));
 });
 
-test('risky lower-rated listings are kept with a high-risk notice instead of being dropped', () => {
+test('risk notices are available as a secondary warning', () => {
   assert.deepEqual(lowRatedRisk({ price: 2000, sellerRatings: 12, checkThis: [] }), []);
   assert.equal(lowRatedRisk({ price: 900, sellerRatings: 50, checkThis: ['Price is far below this GPU tier’s observed median; check this listing carefully.'] })[0][0], 'Price far below similar PCs');
   assert.equal(lowRatedRisk({ price: 3200, sellerRatings: 2, checkThis: [] })[0][0], 'New seller, expensive PC');
@@ -50,16 +50,18 @@ test('lower-rated cards are marked, and their pages carry a warning and stay out
   const kept = pool.map(r => normaliseItem(r, now)).filter(i => !i.excluded);
   const low = scoreAlongside(lowRatedListings(pool, kept, now), scoreDeals(kept, [], now), [], now);
   const d = { ...compactDeals(low, [])[0], seller: 'Lower-rated seller', lr: 1, chk: ['One or more key parts are not stated; check this with the seller.'] };
-  const html = lowRatedFragment([d]);
-  assert.match(html, /<template id="lrCards">/);
+  const html = renderCards([d], [d]);
+  assert.doesNotMatch(html, /data-table-row/);
   assert.match(html, /data-lr="1" data-spct="93" data-scount="12"/);
   assert.match(html, /Lower-rated seller/);
-  assert.match(html, /<tr data-table-row[^>]*data-lr="1"/);
+  assert.match(renderTable([d], false), /<tr data-table-row[^>]*data-lr="1"/);
   const page = dealDesk(d, [d], { refreshedAt: now.toISOString() }, 'https://rigwatchdeals.com.au');
   assert.match(page, /<meta name="robots" content="noindex">/);
   assert.match(page, /class="lr-alert"/);
   assert.match(page, /pay only through eBay checkout/i);
-  assert.match(page, /One or more key parts are not stated/);
+  assert.doesNotMatch(page, /One or more key parts are not stated|class="buy-bar"|data-watch=/);
+  assert.ok(!page.includes(d.t));
+  assert.match(page, /data-lr-detail/);
 });
 
 test('the built site only offers the switch when there are lower-rated listings, and keeps them out of the sitemap', () => {

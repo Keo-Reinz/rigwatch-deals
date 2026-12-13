@@ -1,6 +1,7 @@
+import { boxingDate } from './boxing-day.mjs';
 // Store-style home page: a rotating banner, big category tiles, a store carousel, product shelves,
 // a trust strip, tools and a range explorer. Built from the same live data as the deal desk.
-import { esc, money, icon, gpuColour, dealHref, hasListingPhoto, sellerChannel, sellerButton, sellerLinkAttrs, baseBuildNote } from '../web/desk-render.js';
+import { offerPrice, esc, money, icon, gpuColour, dealHref, hasListingPhoto, sellerChannel, sellerButton, sellerLinkAttrs, baseBuildNote } from '../web/desk-render.js';
 import { shell, telegramButton } from './shell.mjs';
 import { panelShell } from './home-deck.mjs';
 import { GAME_REQS } from '../web/game-reqs.js';
@@ -38,8 +39,7 @@ const head = (kick, title, sub = '', id = '') => `<header class="sf-head sf-rv"$
 // ---------- banner ----------
 function heroSlides({ deals, stores, pcsTotal, at, photos: usedPhotos }) {
   const pick = distinct(usedPhotos);
-  const month = new Date(at || Date.now()), m = month.getUTCMonth(), day = month.getUTCDate();
-  const boxing = m === 11 || (m === 0 && day <= 7);
+  const boxing = boxingDate(at).seasonal;
   const top = pick(deals);
   const saver = [...deals].filter(d => d.med && d.med - d.p >= 100 && d.p >= d.med * 0.6 && score(d) >= 70 && d.id !== top?.id).sort((a, b) => (b.med - b.p) - (a.med - a.p))[0];
   const ai = deals.filter(d => (d.vr || 0) >= 16), aiPick = pick(ai);
@@ -67,7 +67,7 @@ function heroSlides({ deals, stores, pcsTotal, at, photos: usedPhotos }) {
           <div class="sf-check-body">
             <p class="sf-check-title">${esc(saver.t)}</p>
             <div class="sf-check-row"><span>Typical for this spec</span><b>${money(saver.med)}</b></div>
-            <div class="sf-check-row is-now"><span>Listed today</span><b>${money(saver.p)}</b></div>
+            <div class="sf-check-row is-now"><span>Listed today</span><b>${offerPrice(saver)}</b></div>
             <div class="sf-check-bar" aria-hidden="true"><i style="--w:${typicalPct.toFixed(1)}%"></i><em></em></div>
             <div class="sf-check-save"><span>Under typical by</span><b data-count-to="${Math.round(gap)}" data-prefix="$">${money(gap)}</b></div>
           </div>
@@ -80,7 +80,7 @@ function heroSlides({ deals, stores, pcsTotal, at, photos: usedPhotos }) {
     slides.push({ key: "Today's best", c, html: `
       <div class="sf-copy">
         <p class="sf-kick">Today's best deal · Rigwatch Score ${s}</p>
-        <h2 class="sf-title">${esc(top.g)} gaming PC <em>for ${money(top.p)}</em></h2>
+        <h2 class="sf-title">${esc(top.g)} gaming PC <em>for ${offerPrice(top)}</em></h2>
         <p class="sf-lede">${esc(top.rs?.[6] || 'The highest-scoring gaming PC for sale in Australia right now.')}</p>
         <div class="sf-ctas"><a class="btn btn-accent sf-cta" href="${dealHref(top)}" data-open="${esc(top.slug)}">See the full breakdown</a><a class="btn sf-cta-2" href="/pcs/#all">All ${plural(pcsTotal, 'PC')}</a></div>
         <ul class="sf-facts">${[top.c, top.ram, top.storage].filter(Boolean).slice(0, 3).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
@@ -120,7 +120,7 @@ function heroSlides({ deals, stores, pcsTotal, at, photos: usedPhotos }) {
       </div>
       <div class="sf-visual">
         <div class="sf-vram"><p class="sf-vram-h">Graphics memory in today's ${plural(deals.length, 'PC')}</p>${vramRows.map(([label, n, hi], k) => `<div class="sf-vram-row${hi ? ' hi' : ''}" style="--k:${k}"><span>${label}</span><i><b style="--w:${(n / vramMax * 100).toFixed(1)}%"></b></i><em data-count-to="${n}">${n}</em></div>`).join('')}
-          <a class="sf-vram-pick" href="${dealHref(aiPick)}" data-open="${esc(aiPick.slug)}">${shot(aiPick)}<span><small>Best 16 GB+ PC today</small><b>${esc(aiPick.g)}${aiPick.vr ? ` ${aiPick.vr} GB` : ''} · ${money(aiPick.p)}</b></span>${ring(score(aiPick), bandC(aiPick))}</a>
+          <a class="sf-vram-pick" href="${dealHref(aiPick)}" data-open="${esc(aiPick.slug)}">${shot(aiPick)}<span><small>Best 16 GB+ PC today</small><b>${esc(aiPick.g)}${aiPick.vr ? ` ${aiPick.vr} GB` : ''} · ${offerPrice(aiPick)}</b></span>${ring(score(aiPick), bandC(aiPick))}</a>
         </div>
       </div>` });
   }
@@ -201,7 +201,7 @@ function prodCard(d, label = '') {
     <div class="sf-prod-body">
       <p class="sf-prod-spec"><i style="background:${gc}"></i>${specLine(d)}</p>
       <h3><a href="${dealHref(d)}" data-open="${esc(d.slug)}">${esc(d.t)}</a></h3>
-      <div class="sf-prod-price"><b>${money(d.p)}</b>${d.cond ? `<span class="sf-cond">${esc(d.cond)}</span>` : ''}</div>
+      <div class="sf-prod-price"><b>${offerPrice(d)}</b>${d.cond ? `<span class="sf-cond">${esc(d.cond)}</span>` : ''}</div>
       <p class="sf-prod-save ${gap >= 25 ? 'good' : gap <= -25 ? 'bad' : ''}">${gap >= 25 ? `${money(gap)} under typical (${money(d.med)})` : gap <= -25 ? `${money(-gap)} over typical (${money(d.med)})` : d.med ? 'About the typical price' : esc(band(d))}</p>
       ${baseBuildNote(d)}<div class="sf-prod-foot"><a class="sf-go" href="${dealHref(d)}" data-open="${esc(d.slug)}">Full breakdown<span aria-hidden="true">→</span></a>${d.url ? `<a class="sf-out" href="${esc(d.url)}" target="_blank" ${sellerLinkAttrs(d)} aria-label="${esc(sellerButton(d))}">${icon('out', 15)}</a>` : ''}</div>
     </div>

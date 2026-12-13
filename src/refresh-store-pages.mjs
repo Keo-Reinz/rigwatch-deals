@@ -172,7 +172,7 @@ export function storePageItems(stores, state, now = new Date()) {
         itemCreationDate: firstSeenAt || seenAt, condition: 'New', _fakeStore: store.name,
         _rigwatchCategory: row.kind === 'laptop' ? 'laptop' : 'desktop',
       };
-      const normal = normaliseItem(raw, new Date(seenAt));
+      const normal = normaliseItem(raw, new Date(seenAt), 'website');
       if (normal.excluded || !['full', 'laptop'].includes(normal.section)) continue;
       items.push({
         ...finishRetail(normal, raw, store), affiliate: false, storeSlug: store.slug, stock,

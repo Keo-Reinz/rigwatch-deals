@@ -41,8 +41,8 @@ test('details cache stores extracted facts but never the description or member d
 
 test('detail selection prioritises passing listings, then eligible second chance, under budget; cache prunes after seven days', async () => {
   const now = new Date('2026-12-06T00:00:00Z');
-  const passing = { itemId: 'kept', title: 'Gaming desktop Ryzen 7 7800X3D RTX 5070', price: { value: 2000 }, condition: 'New', _fakeStore: 'Store', itemCreationDate: '2026-12-05' };
-  const rescue = { itemId: 'rescue', title: 'Gaming desktop RTX 5070', price: { value: 2000 }, condition: 'New', seller: { feedbackPercentage: '99.2%', feedbackScore: 1000 }, itemCreationDate: '2026-12-06' };
+  const passing = { itemId: 'kept', title: 'Gaming desktop Ryzen 7 7800X3D RTX 5070', price: { value: 2000, currency: 'AUD' }, condition: 'New', _fakeStore: 'Store', seller: { feedbackPercentage: 99, feedbackScore: 50 }, itemCreationDate: '2026-12-05' };
+  const rescue = { itemId: 'rescue', title: 'Gaming desktop RTX 5070', price: { value: 2000, currency: 'AUD' }, condition: 'New', seller: { feedbackPercentage: '99.2%', feedbackScore: 1000 }, itemCreationDate: '2026-12-06' };
   const candidates = selectDetailCandidates([rescue, passing], {}, 1, now);
   assert.deepEqual(candidates.items.map(x => x.itemId), ['kept']);
   assert.equal(candidates.kept, 1); assert.equal(candidates.secondChance, 0);
@@ -89,8 +89,8 @@ test('a vague eBay RAM field keeps the type the title states', () => {
 test('gaming laptops whose title does not name the graphics chip get a second chance at details', () => {
   const now = new Date('2026-12-09T00:00:00Z');
   const seller = { feedbackPercentage: '99.5', feedbackScore: 900 };
-  const unnamed = { itemId: 'v1|lap1|0', title: 'ASUS TUF Gaming F15 i7-12700H 16GB 512GB 144Hz Laptop', price: { value: 1500 }, condition: 'New', seller, itemCreationDate: '2026-12-08', _rigwatchCategory: 'laptop' };
-  const office = { itemId: 'v1|lap2|0', title: 'HP 250 G9 i5 8GB 256GB Laptop', price: { value: 700 }, condition: 'New', seller, itemCreationDate: '2026-12-08', _rigwatchCategory: 'laptop' };
+  const unnamed = { itemId: 'v1|lap1|0', title: 'ASUS TUF Gaming F15 i7-12700H 16GB 512GB 144Hz Laptop', price: { value: 1500, currency: 'AUD' }, condition: 'New', seller, itemCreationDate: '2026-12-08', _rigwatchCategory: 'laptop' };
+  const office = { itemId: 'v1|lap2|0', title: 'HP 250 G9 i5 8GB 256GB Laptop', price: { value: 700, currency: 'AUD' }, condition: 'New', seller, itemCreationDate: '2026-12-08', _rigwatchCategory: 'laptop' };
   const picked = selectDetailCandidates([unnamed, office], {}, 5, now, { laptop: true });
   assert.deepEqual(picked.items.map(x => x.itemId), ['v1|lap1|0']);
   assert.equal(picked.secondChance, 1); assert.equal(picked.calls, 1);
@@ -128,9 +128,9 @@ test('listing details are read 20 at a time, with descriptions, and fall back to
 test('lower-rated sellers\' vague desktops get their details read after the normal listings', () => {
   const now = new Date('2026-12-09T00:00:00Z');
   const good = { feedbackPercentage: '99.5', feedbackScore: 900 }, fresh = { feedbackPercentage: '100', feedbackScore: 2 };
-  const normal = { itemId: 'v1|d1|0', title: 'Gaming PC Ryzen 7 7800X3D RTX 4070 Super 32GB', price: { value: 2500 }, condition: 'New', seller: good, itemCreationDate: '2026-12-08' };
-  const vague = { itemId: 'v1|d2|0', title: 'Aftershock PC - Custom Built Desktop PC', price: { value: 5200 }, condition: 'Used', seller: fresh, itemCreationDate: '2026-12-08' };
-  const named = { itemId: 'v1|d3|0', title: 'Gaming PC Ryzen 5 5600 RTX 3060 16GB', price: { value: 900 }, condition: 'Used', seller: fresh, itemCreationDate: '2026-12-08' };
+  const normal = { itemId: 'v1|d1|0', title: 'Gaming PC Ryzen 7 7800X3D RTX 4070 Super 32GB', price: { value: 2500, currency: 'AUD' }, condition: 'New', seller: good, itemCreationDate: '2026-12-08' };
+  const vague = { itemId: 'v1|d2|0', title: 'Aftershock PC - Custom Built Desktop PC', price: { value: 2500, currency: 'AUD' }, condition: 'Used', seller: fresh, itemCreationDate: '2026-12-08' };
+  const named = { itemId: 'v1|d3|0', title: 'Gaming PC Ryzen 5 5600 RTX 3060 16GB', price: { value: 900, currency: 'AUD' }, condition: 'Used', seller: fresh, itemCreationDate: '2026-12-08' };
   const picked = selectDetailCandidates([vague, named, normal], {}, 5, now);
   assert.deepEqual(picked.items.map(x => x.itemId), ['v1|d1|0', 'v1|d2|0']);
   assert.equal(picked.lowRated, 1);

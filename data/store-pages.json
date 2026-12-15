@@ -1077,29 +1077,6 @@
           "seenAt": "2026-12-15T06:32:41.537Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
-        "https://www.ple.com.au/products/684295/ple-wisp-rx-9070-xt-prebuilt-ready-to-go-gaming-pc": {
-          "row": {
-            "url": "https://www.ple.com.au/products/684295/ple-wisp-rx-9070-xt-prebuilt-ready-to-go-gaming-pc",
-            "title": "PLE Wisp RX 9070 XT Prebuilt Ready To Go Gaming PC",
-            "price": 3249,
-            "wasPrice": 4329,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {
-              "CPU": "AMD Ryzen 5 7500F",
-              "Memory": "32GB (2 x 16GB)",
-              "Graphics Card": "RX 9070 XT 16GB",
-              "Storage": "1TB SSD",
-              "Motherboard": "B850",
-              "Case": "GamerChief"
-            },
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": null,
-          "seenAt": "2026-12-14T07:44:50.172Z",
-          "firstSeenAt": "2026-12-12T13:27:35.390Z"
-        },
         "https://www.ple.com.au/products/687986/gigabyte-aero-x16-4wh-16-165hz-ryzen-9-ai-465-rtx-5070-16gb1tb-win-11-gaming-notebook-space-gray": {
           "row": {
             "url": "https://www.ple.com.au/products/687986/gigabyte-aero-x16-4wh-16-165hz-ryzen-9-ai-465-rtx-5070-16gb1tb-win-11-gaming-notebook-space-gray",
@@ -2060,78 +2037,6 @@
           },
           "seenAt": "2026-12-15T06:32:41.537Z",
           "firstSeenAt": "2026-12-14T07:44:50.172Z"
-        },
-        "https://www.ple.com.au/products/689312/ple-opal-rx-9070-gre-prebuilt-ready-to-go-gaming-pc": {
-          "row": {
-            "url": "https://www.ple.com.au/products/689312/ple-opal-rx-9070-gre-prebuilt-ready-to-go-gaming-pc",
-            "title": "PLE Opal RX 9070 GRE Prebuilt Ready To Go Gaming PC",
-            "price": 2799,
-            "wasPrice": 3304,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {
-              "CPU": "AMD Ryzen 7 7800X3D",
-              "Memory": "16GB (2 x 8GB)",
-              "Graphics Card": "RX 9070 GRE 12GB",
-              "Storage": "1TB SSD",
-              "Motherboard": "B850",
-              "Case": "Antec Flux M - Mini Tower mATX Case (Black)"
-            },
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {},
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-14T07:44:50.172Z",
-          "firstSeenAt": "2026-12-14T07:44:50.172Z"
-        },
-        "https://www.ple.com.au/products/686002/ple-orbit-rx-9060-xt-prebuilt-ready-to-go-gaming-pc": {
-          "row": {
-            "url": "https://www.ple.com.au/products/686002/ple-orbit-rx-9060-xt-prebuilt-ready-to-go-gaming-pc",
-            "title": "PLE Orbit RX 9060 XT Prebuilt Ready To Go Gaming PC",
-            "price": 2199,
-            "wasPrice": 3044,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {
-              "CPU": "AMD Ryzen 5 7500F",
-              "Memory": "16GB (2 x 8GB)",
-              "Graphics Card": "RX 9060 XT 16GB",
-              "Storage": "1TB SSD",
-              "Motherboard": "B650",
-              "Case": "GamerChief"
-            },
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": null,
-          "seenAt": "2026-12-14T07:44:50.172Z",
-          "firstSeenAt": "2026-12-14T07:44:50.172Z"
-        },
-        "https://www.ple.com.au/products/679599/gigabyte-gaming-a16-pro-dxh-16-165hz-core-7-240h-rtx-5070-ti-32gb1tb-win-11-notebook": {
-          "row": {
-            "url": "https://www.ple.com.au/products/679599/gigabyte-gaming-a16-pro-dxh-16-165hz-core-7-240h-rtx-5070-ti-32gb1tb-win-11-notebook",
-            "title": "Gigabyte GAMING A16 PRO (DXH) - 16\" 165Hz, Core 7 240H, RTX 5070 Ti, 32GB/1TB - Win 11 Notebook",
-            "price": 3649,
-            "wasPrice": null,
-            "stock": "out-of-stock",
-            "image": "",
-            "parts": {
-              "CPU": "Intel Core 7 240H",
-              "Storage": "1TB NVMe PCIe Gen4 SSD",
-              "Display Size": "16\"",
-              "Graphics Card": "RTX 5070 Ti",
-              "Memory": "32GB DDR5"
-            },
-            "kind": "laptop",
-            "configurable": false
-          },
-          "detail": null,
-          "seenAt": "2026-12-14T07:44:57.696Z",
-          "firstSeenAt": "2026-12-14T07:44:57.696Z"
         }
       },
       "attemptedAt": "2026-12-15T06:32:31.194Z"
@@ -2657,35 +2562,6 @@
             "stock": "in-stock"
           },
           "seenAt": "2026-12-15T06:33:56.333Z",
-          "firstSeenAt": "2026-12-12T13:29:37.270Z"
-        },
-        "https://www.umart.com.au/product/g5-intel-i5-12400f-intel-arc-b580-12g-gaming-pc-62226-96876": {
-          "row": {
-            "url": "https://www.umart.com.au/product/g5-intel-i5-12400f-intel-arc-b580-12g-gaming-pc-62226-96876",
-            "title": "G5 Intel i5 12400F Intel Arc B580 12G Gaming PC 62226",
-            "price": 1499,
-            "wasPrice": 1749,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {
-              "CPU": "Intel Core i5 12400F",
-              "Motherboard": "H610M WiFi mATX",
-              "Graphics Card": "Intel Arc B580",
-              "CPU Cooler": "Air Cooler",
-              "Storage": "1TB NVMe SSD",
-              "Memory": "16G (2x8G) DDR4",
-              "Power Supply": "650W Bronze ATX",
-              "Case": "DeepCool CC350 4F Mid Tower mATX"
-            },
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-14T07:46:05.837Z",
           "firstSeenAt": "2026-12-12T13:29:37.270Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-5600-geforce-rtx-5060-ti-8g-gaming-pc-62164-96774": {
@@ -3324,64 +3200,6 @@
           "seenAt": "2026-12-15T06:34:13.464Z",
           "firstSeenAt": "2026-12-12T13:29:54.367Z"
         },
-        "https://www.umart.com.au/product/g9-ryzen-9-9950x3d-geforce-rtx-5080-gaming-workstation-pc-powered-by-gigabyte-61615-95852": {
-          "row": {
-            "url": "https://www.umart.com.au/product/g9-ryzen-9-9950x3d-geforce-rtx-5080-gaming-workstation-pc-powered-by-gigabyte-61615-95852",
-            "title": "G9 Ryzen 9 9950X3D GeForce RTX 5080 Gaming & Workstation PC - Powered by Gigabyte 61615",
-            "price": 7799,
-            "wasPrice": null,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {
-              "CPU": "Ryzen 9 9950X3D",
-              "Motherboard": "Gigabyte X870E Aero X3D Dark Wood ATX",
-              "Graphics Card": "Gigabyte Aorus GeForce RTX 5080 Master 16G",
-              "CPU Cooler": "360mm AIO",
-              "Storage": "2TB NVMe SSD",
-              "Memory": "64GB (2x32GB) DDR5",
-              "Power Supply": "Gigabyte Aorus Elite 1000W 80+ Platinum ATX",
-              "Case": "Lian Li LanCool 217 Mid-Tower E-ATX"
-            },
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-14T07:46:05.837Z",
-          "firstSeenAt": "2026-12-12T13:30:01.188Z"
-        },
-        "https://www.umart.com.au/product/g7-ryzen-7-5800x3d-radeon-rx-9070-gaming-pc-62040-96614": {
-          "row": {
-            "url": "https://www.umart.com.au/product/g7-ryzen-7-5800x3d-radeon-rx-9070-gaming-pc-62040-96614",
-            "title": "G7 Ryzen 7 5800X3D Radeon RX 9070 Gaming PC 62040",
-            "price": 2799,
-            "wasPrice": 3299,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {
-              "CPU": "Ryzen 7 5800X3D",
-              "Motherboard": "B550 ATX",
-              "Graphics Card": "AMD Radeon RX 9070",
-              "CPU Cooler": "360mm AIO LCD",
-              "Storage": "1TB NVMe SSD",
-              "Memory": "32GB (2x16GB) DDR4",
-              "Power Supply": "750W Gold ATX",
-              "Case": "DeepCool CG530 4F TG ATX"
-            },
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-14T07:46:28.900Z",
-          "firstSeenAt": "2026-12-12T13:30:01.188Z"
-        },
         "https://www.umart.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5070-gaming-pc-62525-97448": {
           "row": {
             "url": "https://www.umart.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5070-gaming-pc-62525-97448",
@@ -3917,22 +3735,6 @@
           "seenAt": "2026-12-15T06:34:44.045Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
-        "https://www.umart.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5080-astral-gaming-pc-powered-by-asus-61738-95972": {
-          "row": {
-            "url": "https://www.umart.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5080-astral-gaming-pc-powered-by-asus-61738-95972",
-            "title": "G7 Intel Ultra 7 270K GeForce RTX 5080 Astral Gaming PC - Powered by ASUS 61738",
-            "price": 5699,
-            "wasPrice": null,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": null,
-          "seenAt": "2026-12-14T07:46:52.839Z",
-          "firstSeenAt": "2026-12-12T13:30:25.219Z"
-        },
         "https://www.umart.com.au/product/g5-ryzen-7-5800x3d-radeon-rx-9060-xt-16g-gaming-pc-61748-96033": {
           "row": {
             "url": "https://www.umart.com.au/product/g5-ryzen-7-5800x3d-radeon-rx-9060-xt-16g-gaming-pc-61748-96033",
@@ -3995,22 +3797,6 @@
           },
           "detail": null,
           "seenAt": "2026-12-15T06:34:44.045Z",
-          "firstSeenAt": "2026-12-12T13:30:25.219Z"
-        },
-        "https://www.umart.com.au/product/g7-ryzen-7-9800x3d-radeon-rx-9070-xt-gaming-pc-61877-96292": {
-          "row": {
-            "url": "https://www.umart.com.au/product/g7-ryzen-7-9800x3d-radeon-rx-9070-xt-gaming-pc-61877-96292",
-            "title": "G7 Ryzen 7 9800X3D Radeon RX 9070 XT Gaming PC 61877",
-            "price": 4699,
-            "wasPrice": null,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": null,
-          "seenAt": "2026-12-14T07:46:52.839Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-radeon-rx-9070-gaming-pc-62459-97383": {
@@ -4369,35 +4155,6 @@
             "stock": "in-stock"
           },
           "seenAt": "2026-12-15T06:35:57.704Z",
-          "firstSeenAt": "2026-12-12T13:31:37.671Z"
-        },
-        "https://www.msy.com.au/product/g5-intel-i5-12400f-intel-arc-b580-12g-gaming-pc-62226-96876": {
-          "row": {
-            "url": "https://www.msy.com.au/product/g5-intel-i5-12400f-intel-arc-b580-12g-gaming-pc-62226-96876",
-            "title": "G5 Intel i5 12400F Intel Arc B580 12G Gaming PC 62226",
-            "price": 1499,
-            "wasPrice": 1749,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {
-              "CPU": "Intel Core i5 12400F",
-              "Motherboard": "H610M WiFi mATX",
-              "Graphics Card": "Intel Arc B580",
-              "CPU Cooler": "Air Cooler",
-              "Storage": "1TB NVMe SSD",
-              "Memory": "16G (2x8G) DDR4",
-              "Power Supply": "650W Bronze ATX",
-              "Case": "DeepCool CC350 4F Mid Tower mATX"
-            },
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-14T07:48:07.382Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-5600-geforce-rtx-5060-ti-8g-gaming-pc-62164-96774": {
@@ -5036,64 +4793,6 @@
           "seenAt": "2026-12-15T06:36:15.131Z",
           "firstSeenAt": "2026-12-12T13:31:54.786Z"
         },
-        "https://www.msy.com.au/product/g9-ryzen-9-9950x3d-geforce-rtx-5080-gaming-workstation-pc-powered-by-gigabyte-61615-95852": {
-          "row": {
-            "url": "https://www.msy.com.au/product/g9-ryzen-9-9950x3d-geforce-rtx-5080-gaming-workstation-pc-powered-by-gigabyte-61615-95852",
-            "title": "G9 Ryzen 9 9950X3D GeForce RTX 5080 Gaming & Workstation PC - Powered by Gigabyte 61615",
-            "price": 7799,
-            "wasPrice": null,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {
-              "CPU": "Ryzen 9 9950X3D",
-              "Motherboard": "Gigabyte X870E Aero X3D Dark Wood ATX WiFi/Bluetooth",
-              "Graphics Card": "Gigabyte Aorus GeForce RTX 5080 Master 16G",
-              "CPU Cooler": "360mm AIO",
-              "Storage": "2TB NVMe SSD",
-              "Memory": "64GB (2x32GB) DDR5 6000MHz",
-              "Power Supply": "Gigabyte Aorus Elite 1000W 80+ Platinum ATX",
-              "Case": "Lian Li LanCool 217 Mid-Tower E-ATX"
-            },
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-14T07:48:07.382Z",
-          "firstSeenAt": "2026-12-12T13:32:01.605Z"
-        },
-        "https://www.msy.com.au/product/g7-ryzen-7-5800x3d-radeon-rx-9070-gaming-pc-62040-96614": {
-          "row": {
-            "url": "https://www.msy.com.au/product/g7-ryzen-7-5800x3d-radeon-rx-9070-gaming-pc-62040-96614",
-            "title": "G7 Ryzen 7 5800X3D Radeon RX 9070 Gaming PC 62040",
-            "price": 2799,
-            "wasPrice": 3299,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {
-              "CPU": "Ryzen 7 5800X3D",
-              "Motherboard": "B550 ATX",
-              "Graphics Card": "AMD Radeon RX 9070",
-              "CPU Cooler": "360mm AIO LCD",
-              "Storage": "1TB NVMe SSD",
-              "Memory": "32GB (2x16GB) DDR4",
-              "Power Supply": "750W Gold ATX",
-              "Case": "DeepCool CG530 4F TG ATX"
-            },
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-14T07:48:30.274Z",
-          "firstSeenAt": "2026-12-12T13:32:01.605Z"
-        },
         "https://www.msy.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5070-gaming-pc-62525-97448": {
           "row": {
             "url": "https://www.msy.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5070-gaming-pc-62525-97448",
@@ -5629,22 +5328,6 @@
           "seenAt": "2026-12-15T06:36:45.550Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
-        "https://www.msy.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5080-astral-gaming-pc-powered-by-asus-61738-95972": {
-          "row": {
-            "url": "https://www.msy.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5080-astral-gaming-pc-powered-by-asus-61738-95972",
-            "title": "G7 Intel Ultra 7 270K GeForce RTX 5080 Astral Gaming PC - Powered by ASUS 61738",
-            "price": 5699,
-            "wasPrice": null,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": null,
-          "seenAt": "2026-12-14T07:48:55.437Z",
-          "firstSeenAt": "2026-12-12T13:32:25.552Z"
-        },
         "https://www.msy.com.au/product/g5-ryzen-7-5800x3d-radeon-rx-9060-xt-16g-gaming-pc-61748-96033": {
           "row": {
             "url": "https://www.msy.com.au/product/g5-ryzen-7-5800x3d-radeon-rx-9060-xt-16g-gaming-pc-61748-96033",
@@ -5707,22 +5390,6 @@
           },
           "detail": null,
           "seenAt": "2026-12-15T06:36:45.550Z",
-          "firstSeenAt": "2026-12-12T13:32:25.552Z"
-        },
-        "https://www.msy.com.au/product/g7-ryzen-7-9800x3d-radeon-rx-9070-xt-gaming-pc-61877-96292": {
-          "row": {
-            "url": "https://www.msy.com.au/product/g7-ryzen-7-9800x3d-radeon-rx-9070-xt-gaming-pc-61877-96292",
-            "title": "G7 Ryzen 7 9800X3D Radeon RX 9070 XT Gaming PC 61877",
-            "price": 4699,
-            "wasPrice": null,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": null,
-          "seenAt": "2026-12-14T07:48:55.437Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-radeon-rx-9070-gaming-pc-62459-97383": {

@@ -119827,7 +119827,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-14"
+    "lastSeen": "2026-12-15"
   },
   "v1|128058939403|0": {
     "itemId": "v1|128058939403|0",
@@ -241579,6 +241579,124 @@
       "wifi": {
         "value": true,
         "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-15"
+  },
+  "v1|187771713592|0": {
+    "itemId": "v1|187771713592|0",
+    "title": "HP Victus 16.1\" Gaming Laptop i7 32GB 1TB RTX4060 W11H Excellent Refurbished",
+    "condition": "Excellent - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Colour",
+        "value": "Silver"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920x1080"
+      },
+      {
+        "name": "Model",
+        "value": "91V91PA"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows"
+      },
+      {
+        "name": "Processor",
+        "value": "13th Gen Intel Core i7-13700HX"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32GB DDR5"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16.1\""
+      },
+      {
+        "name": "Series",
+        "value": "Victus"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD"
+      },
+      {
+        "name": "UPC",
+        "value": "197498742496"
+      }
+    ],
+    "price": {
+      "value": "1766.45",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/187771713592?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FXmtGPg6J3%2Bd%2FYBE7XmiH5NKPLStAR%2FNb%2BywzfxAsLPq4jTs1MZCDaVIrcl6fLp93wWaNu%2BQvq5w4okuClXM6igfRgSn4LMqoauROx2ZEUewwPGdxCn2jSd95%2FeKt23Eba1pmlwv4c9YFyykMN4yLIIUOqju83rpGAESHuYGx4rmCsq4LCqLw926430r67J1A%3D",
+    "itemCreationDate": "2025-11-24T06:09:33.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Auburn",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13700HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13700HX",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
       }
     },
     "factsVersion": 2,

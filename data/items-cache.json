@@ -241702,6 +241702,255 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-15"
   },
+  "v1|128252212685|0": {
+    "itemId": "v1|128252212685|0",
+    "title": "Gaming Mini-ITX PC - AMD Ryzen 5 8500G  - 16GB DDR5 - 2TB SSD",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB"
+      }
+    ],
+    "price": {
+      "value": "1102.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128252212685",
+    "itemCreationDate": "2026-12-15T08:15:39.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Leppington",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "ryzen 5 8500g",
+        "name": "Ryzen 5 8500G",
+        "refName": "Ryzen 5 8500G",
+        "brand": "AMD",
+        "perf": 52,
+        "cores": 6,
+        "socket": "AM5",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 8500G",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "motherboard": {
+        "chipset": "B650E",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "Mini-ITX",
+        "wifi": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-15"
+  },
+  "v1|307050153008|0": {
+    "itemId": "v1|307050153008|0",
+    "title": "ASUS ProArt P16 16in 4K OLED Touch Ryzen AI 9 HX 370 64GB 2TB RTX 5080 W11P",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Features",
+        "value": "Touchscreen"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Notebook"
+      },
+      {
+        "name": "GPU",
+        "value": "GeForce RTX™ 5080"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "H7606WW-SE009X"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "64GB+"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "3840 x 2400"
+      },
+      {
+        "name": "Model",
+        "value": "H7606WW"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD"
+      },
+      {
+        "name": "Processor Model",
+        "value": "Ryzen™ AI 9 HX 370"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.1GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "9637.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307050153008?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FgHbj361sNqeCg9nt04wLGeHXPO9qG9W3AbKO7CI0QGO%2Bkoezz6bgIxRMYJLX9zfiKZmRpdn3IkFu3IeaxNB66A4KNext%2FjByjJNuVbfk1Sta8xt0EZqLZSD8B2SR4B%2Fem8pEVgDWsJI9mJ%2BmmhqMUU66OZ2A63F1Q%2BsocFac7WHBpClwQfSUu1kg7BWdWxVc%3D",
+    "itemCreationDate": "2026-07-08T14:59:29.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 370,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "hx",
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-15"
+  },
   "__groups": {
     "227598870364": {
       "items": [

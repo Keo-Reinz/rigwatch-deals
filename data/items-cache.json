@@ -136300,7 +136300,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-13"
+    "lastSeen": "2026-12-16"
   },
   "v1|128221533696|0": {
     "itemId": "v1|128221533696|0",
@@ -239649,6 +239649,1777 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-16"
   },
+  "v1|880211310666|0": {
+    "itemId": "v1|880211310666|0",
+    "title": "ASUS ROG Strix RTX 4090 24GB Ryzen 9 7950X3D PC 64GB DDR5 X670E 1600W Noctua PSU",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 9 7950X3D"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "ROG CROSSHAIR X670E HERO"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4090"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Beige"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Full Tower"
+      },
+      {
+        "name": "Series",
+        "value": "Republic of Gamers"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "ASUS ROG Crosshair X670E Hero"
+      },
+      {
+        "name": "Model",
+        "value": "Custom"
+      },
+      {
+        "name": "Connectivity",
+        "value": "DisplayPort, HDMI, USB-C, USB 3.0, USB 2.0"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter"
+      }
+    ],
+    "price": {
+      "value": "10210.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/880211310666",
+    "itemCreationDate": "2026-12-16T10:35:10.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Coffs Harbour",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4090",
+        "name": "RTX 4090",
+        "brand": "NVIDIA",
+        "vram": 24,
+        "perf": 100,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 9 7950x3d",
+        "name": "Ryzen 9 7950X3D",
+        "refName": "Ryzen 9 7950X3D",
+        "brand": "AMD",
+        "perf": 89,
+        "cores": 16,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 9 7950X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 1600,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "rog strix",
+        "source": "title"
+      },
+      "motherboard": {
+        "chipset": "X670E",
+        "socket": "AM5",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "model": "ASUS ROG Strix RTX 4090 24GB Ryzen 9 7950X3D PC 64GB",
+        "name": "ASUS ROG Strix RTX 4090 24GB Ryzen 9 7950X3D PC 64GB",
+        "source": "title"
+      },
+      "cooler": {
+        "type": "air",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|900174178459|0": {
+    "itemId": "v1|900174178459|0",
+    "title": "Lenovo 21XJ002WAU P14S G7 U7-366H VP, 14.5\" WUXGA TOUCH, 1TB, 32GB, WWAN, RTX PR",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "6224.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900174178459",
+    "itemCreationDate": "2026-12-16T08:59:56.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sydney",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 7 366H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 7 366H",
+        "unknown": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 5,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|198871907722|0": {
+    "itemId": "v1|198871907722|0",
+    "title": "Asus ROG G615LR STRIX G16 Ultra 9 275HX 32GB RAM 2TB SSD RTX5070Ti 16\" 2.5K  W11",
+    "condition": "Certified - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Ultra 9 275HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16\" 2.5K Non Touch(2560 x 1600) 16:10 IPS 240Hz 3ms"
+      },
+      {
+        "name": "Model",
+        "value": "G615LR-S5088W"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2TB PCIe® 4.0 NVMe™ M.2 Performance SSD"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "SSD Only"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA®GeForce RTX 5070Ti Laptop GPU 12GB GDDR7"
+      },
+      {
+        "name": "Features",
+        "value": "10/100 LAN Card, Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, Double Screen"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Type",
+        "value": "ROG Strix G16"
+      },
+      {
+        "name": "Colour",
+        "value": "Eclipse Grey"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "QHD+ 16:10 (2560 x 1600, WQXGA)"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "24 Core (8P + 16E) 2.7~5.4 GHz 24 Theads"
+      },
+      {
+        "name": "MPN",
+        "value": "G615LR-S5088W"
+      },
+      {
+        "name": "Series",
+        "value": "Asus ROG Strix G16"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      }
+    ],
+    "price": {
+      "value": "4199.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198871907722",
+    "itemCreationDate": "2026-12-16T06:28:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Rowville",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 615,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "glr",
+        "source": "title"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|128253935762|0": {
+    "itemId": "v1|128253935762|0",
+    "title": "White Thermaltake Gaming-Desktop PC Ryzen 5600 GT, 16 GB 3600 RAM, 1TB ssd",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5600 GT"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon(TM) Graphics"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Thermaltake"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "ASUS PRIME B550M-A WIFI II"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "Custom Built"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD"
+      }
+    ],
+    "price": {
+      "value": "1232.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128253935762",
+    "itemCreationDate": "2026-12-16T06:06:18.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Colonel Light Gardens",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "ryzen 5 5600",
+        "name": "Ryzen 5 5600",
+        "refName": "Ryzen 5 5600",
+        "brand": "AMD",
+        "perf": 55,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": "Thermaltake",
+        "budgetBrand": false,
+        "atx31": true,
+        "series": "toughpower",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "ASUS PRIME B550M-A WIFI II",
+        "name": "ASUS PRIME B550M-A WIFI II",
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "model": "Thermaltake Snow Edition TH120 V2 AIO white liquid CPU",
+        "name": "Thermaltake Snow Edition TH120 V2 AIO white liquid CPU",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      },
+      "case": {
+        "value": "Thermaltake View 170 ARGB case in white",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|128253921576|0": {
+    "itemId": "v1|128253921576|0",
+    "title": "White Thermaltake Gaming-Desktop PC Ryzen 5500 GT, 16 GB 3600 RAM, 1TB (2 x 500)",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5500GT"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon(TM) Graphics"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Thermaltake"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "ASUS PRIME B550M-A WIFI II"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "Custom Built"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD"
+      }
+    ],
+    "price": {
+      "value": "972.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128253921576",
+    "itemCreationDate": "2026-12-16T05:57:03.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Colonel Light Gardens",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": "Thermaltake",
+        "budgetBrand": false,
+        "atx31": true,
+        "series": "toughpower",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "ASUS PRIME B550M-A WIFI II",
+        "name": "ASUS PRIME B550M-A WIFI II",
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": "sata",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      },
+      "case": {
+        "value": "Thermaltake View 170 ARGB case in white",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|227649030031|0": {
+    "itemId": "v1|227649030031|0",
+    "title": "Lenovo Legion 5i OLED Gen 10 15.1\" - i7-14700HX - 24GB RAM - 512GB - RTX 5050",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-14700HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "24 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "83LYX00VR1"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.50 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Series",
+        "value": "Legion"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Model",
+        "value": "Lenovo Legion 5i OLED Gen 10"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Features",
+        "value": "Wi-Fi"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1850.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227649030031",
+    "itemCreationDate": "2026-12-06T06:30:16.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Adelaide",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-14700HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-14700HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 24,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|168800777959|0": {
+    "itemId": "v1|168800777959|0",
+    "title": " M6 Ultra Gaming Mini PC Ryzen 7640HS (Beats 6800H/ 7430U)",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Total Usb Ports",
+        "value": "5"
+      },
+      {
+        "name": "Specific uses for product",
+        "value": "Business / Education / Home / Office / School, Digital Signage /"
+      },
+      {
+        "name": "Graphics coprocessor",
+        "value": "AMD Radeon 760M, 8 cores, up to 2600MHz"
+      },
+      {
+        "name": "Personal computer design type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "Memory storage capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Display Resolution Maximum",
+        "value": "7680 x 4320 Pixels"
+      },
+      {
+        "name": "CPU model",
+        "value": "AMD R Series"
+      },
+      {
+        "name": "Operating System",
+        "value": "11 OS"
+      },
+      {
+        "name": "Screen Size",
+        "value": "75 Inches"
+      },
+      {
+        "name": "Color",
+        "value": "Dark Gray"
+      },
+      {
+        "name": "Cache size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Human-Interface Input",
+        "value": "Buttons"
+      },
+      {
+        "name": "Cache Memory Installed Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.3 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "GMKtec"
+      },
+      {
+        "name": "Type",
+        "value": "see description"
+      },
+      {
+        "name": "CPU speed",
+        "value": "4.3 GHz"
+      },
+      {
+        "name": "Graphics Card Ram",
+        "value": "200 MB"
+      },
+      {
+        "name": "Graphics card description",
+        "value": "Integrated"
+      },
+      {
+        "name": "Additional Features",
+        "value": "DDR5 SO-DIMM RAM, Dual 2.5GbE Ethernet Ports, Auto Power On, Dual"
+      },
+      {
+        "name": "Item Dimensions",
+        "value": "10 x 10 x 10 centimetres"
+      },
+      {
+        "name": "Power Consumption",
+        "value": "45 Watts"
+      },
+      {
+        "name": "Item Weight",
+        "value": "1.5 kg"
+      },
+      {
+        "name": "Resolution",
+        "value": "4k"
+      }
+    ],
+    "price": {
+      "value": "1499.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/168800777959",
+    "itemCreationDate": "2026-10-18T10:39:05.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Braybrook",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 7640HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 7640HS",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 3,
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|960319074188|0": {
+    "itemId": "v1|960319074188|0",
+    "title": "Lenovo Legion Pro 5 Gaming Laptop RTX 5070 Ti Ultra 9 275HX 32GB OLED (As New)",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Interl Core Ultra 9 275HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5070 Ti - 12GB"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1440"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "3799.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960319074188",
+    "itemCreationDate": "2026-12-16T12:59:07.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Cowra",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 5070 Ti Laptop GPU",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": null,
+        "mobile": true,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|227659722465|0": {
+    "itemId": "v1|227659722465|0",
+    "title": "Lenovo LOQ 15AHP10 15.6\" Gaming Laptop Ryzen 7 250 RTX 5060 32GB 1TB SSD 144Hz",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 250"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "83JGX017R1"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.10 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "LOQ"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "1850.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227659722465",
+    "itemCreationDate": "2026-12-13T05:41:34.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Adelaide",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|227652234824|0": {
+    "itemId": "v1|227652234824|0",
+    "title": "Lenovo LOQ 15IRX9 15.6\" Gaming Laptop i7-13650HX RTX 4050 24GB RAM 512GB 144Hz",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-13650HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "24 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "83DVX026R1"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.90 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "LOQ"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "1300.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227652234824",
+    "itemCreationDate": "2026-12-08T08:18:40.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Adelaide",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13650HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13650HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 24,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|227649126650|0": {
+    "itemId": "v1|227649126650|0",
+    "title": "Lenovo LOQ Gaming Laptop - i7-13650HX - RTX 4050 - 24GB RAM - 512GB SSD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-13650HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "24 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "83DVX023R1"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.90 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Silver"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Series",
+        "value": "LOQ"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Model",
+        "value": "LOQ Gaming Laptop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Wi-Fi"
+      },
+      {
+        "name": "Battery Health",
+        "value": "100%"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1350.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227649126650",
+    "itemCreationDate": "2026-12-06T08:42:55.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Adelaide",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13650HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13650HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 24,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|168930301002|0": {
+    "itemId": "v1|168930301002|0",
+    "title": "HP OMEN TRANSCEND 14 Gaming Laptop Ultra 9 14-FB0030TX 32GB / 1TB +HyperX EXTRAS",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 9 185H Processor"
+      },
+      {
+        "name": "Screen Size",
+        "value": "14 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Model",
+        "value": "HP Omen Transcend 14"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2750.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/168930301002",
+    "itemCreationDate": "2026-12-16T05:15:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Pagewood",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4070",
+        "name": "RTX 4070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 51,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 185H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 185H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|236841950211|0": {
+    "itemId": "v1|236841950211|0",
+    "title": "MSI STEALTH 16 AI+ B3WI-010AU Stealth 16 AI+ B3W 16\" Copilot+ PC Gaming Notebook",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Processor",
+        "value": "No Applicable"
+      },
+      {
+        "name": "Screen Size",
+        "value": "No Applicable"
+      },
+      {
+        "name": "MPN",
+        "value": "STEALTH 16 AI+ B3WI-010AU"
+      }
+    ],
+    "price": {
+      "value": "6583.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/236841950211",
+    "itemCreationDate": "2026-05-28T01:38:37.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sydney",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 386H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 386H",
+        "unknown": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "warrantyMonths": {
+        "value": 24,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
   "__groups": {
     "227598870364": {
       "items": [
@@ -337609,863 +339380,6 @@
         }
       ],
       "fetchedAt": "2026-12-07T02:47:37.786Z"
-    },
-    "377603909045": {
-      "items": [
-        {
-          "itemId": "v1|377603909045|645879008542",
-          "localizedAspects": [
-            {
-              "name": "Color",
-              "value": "16GB RAM 256GB SSD"
-            },
-            {
-              "name": "Memory Capacity",
-              "value": "16 GB"
-            },
-            {
-              "name": "Processor",
-              "value": "See Description"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "See Description"
-            },
-            {
-              "name": "Item Length",
-              "value": "See Description"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "See Description"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "See Description"
-            },
-            {
-              "name": "System",
-              "value": "Windows 11"
-            },
-            {
-              "name": "Form Factor",
-              "value": "See Description"
-            },
-            {
-              "name": "BT",
-              "value": "BT5.2"
-            },
-            {
-              "name": "Release Year",
-              "value": "See Description"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "None"
-            },
-            {
-              "name": "Item Height",
-              "value": "See Description"
-            },
-            {
-              "name": "Processor Model",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "1TB"
-            },
-            {
-              "name": "Features",
-              "value": "See Description"
-            },
-            {
-              "name": "Operating System",
-              "value": "See Description"
-            },
-            {
-              "name": "Item Width",
-              "value": "See Description"
-            },
-            {
-              "name": "Screen Size",
-              "value": "See Description"
-            },
-            {
-              "name": "SSD",
-              "value": "M.2 NGFF SATA"
-            },
-            {
-              "name": "Use",
-              "value": "Multimedia"
-            },
-            {
-              "name": "Bundle:",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Model Number",
-              "value": "Mini Pc Computer"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "See Description"
-            },
-            {
-              "name": "Brand",
-              "value": "Branded"
-            },
-            {
-              "name": "Series",
-              "value": "See Description"
-            },
-            {
-              "name": "Type",
-              "value": "PC Portable Computer"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "See Description"
-            },
-            {
-              "name": "CPU2",
-              "value": "Intel i9-10980HK"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "See Description"
-            },
-            {
-              "name": "CPU1",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Ethernet",
-              "value": "10/100/1000Mbps"
-            },
-            {
-              "name": "WIFI",
-              "value": "Wifi6"
-            }
-          ],
-          "price": {
-            "value": "685.99",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/377603909045?var=645879008542"
-        },
-        {
-          "itemId": "v1|377603909045|645879008543",
-          "localizedAspects": [
-            {
-              "name": "Color",
-              "value": "32GB RAM 2TB SSD"
-            },
-            {
-              "name": "Memory Capacity",
-              "value": "16 GB"
-            },
-            {
-              "name": "Processor",
-              "value": "See Description"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "See Description"
-            },
-            {
-              "name": "Item Length",
-              "value": "See Description"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "See Description"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "See Description"
-            },
-            {
-              "name": "System",
-              "value": "Windows 11"
-            },
-            {
-              "name": "Form Factor",
-              "value": "See Description"
-            },
-            {
-              "name": "BT",
-              "value": "BT5.2"
-            },
-            {
-              "name": "Release Year",
-              "value": "See Description"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "None"
-            },
-            {
-              "name": "Item Height",
-              "value": "See Description"
-            },
-            {
-              "name": "Processor Model",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "1TB"
-            },
-            {
-              "name": "Features",
-              "value": "See Description"
-            },
-            {
-              "name": "Operating System",
-              "value": "See Description"
-            },
-            {
-              "name": "Item Width",
-              "value": "See Description"
-            },
-            {
-              "name": "Screen Size",
-              "value": "See Description"
-            },
-            {
-              "name": "SSD",
-              "value": "M.2 NGFF SATA"
-            },
-            {
-              "name": "Use",
-              "value": "Multimedia"
-            },
-            {
-              "name": "Bundle:",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Model Number",
-              "value": "Mini Pc Computer"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "See Description"
-            },
-            {
-              "name": "Brand",
-              "value": "Branded"
-            },
-            {
-              "name": "Series",
-              "value": "See Description"
-            },
-            {
-              "name": "Type",
-              "value": "PC Portable Computer"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "See Description"
-            },
-            {
-              "name": "CPU2",
-              "value": "Intel i9-10980HK"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "See Description"
-            },
-            {
-              "name": "CPU1",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Ethernet",
-              "value": "10/100/1000Mbps"
-            },
-            {
-              "name": "WIFI",
-              "value": "Wifi6"
-            }
-          ],
-          "price": {
-            "value": "955.99",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/377603909045?var=645879008543"
-        },
-        {
-          "itemId": "v1|377603909045|645879008544",
-          "localizedAspects": [
-            {
-              "name": "Color",
-              "value": "16GB RAM 1TB SSD"
-            },
-            {
-              "name": "Memory Capacity",
-              "value": "16 GB"
-            },
-            {
-              "name": "Processor",
-              "value": "See Description"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "See Description"
-            },
-            {
-              "name": "Item Length",
-              "value": "See Description"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "See Description"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "See Description"
-            },
-            {
-              "name": "System",
-              "value": "Windows 11"
-            },
-            {
-              "name": "Form Factor",
-              "value": "See Description"
-            },
-            {
-              "name": "BT",
-              "value": "BT5.2"
-            },
-            {
-              "name": "Release Year",
-              "value": "See Description"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "None"
-            },
-            {
-              "name": "Item Height",
-              "value": "See Description"
-            },
-            {
-              "name": "Processor Model",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "1TB"
-            },
-            {
-              "name": "Features",
-              "value": "See Description"
-            },
-            {
-              "name": "Operating System",
-              "value": "See Description"
-            },
-            {
-              "name": "Item Width",
-              "value": "See Description"
-            },
-            {
-              "name": "Screen Size",
-              "value": "See Description"
-            },
-            {
-              "name": "SSD",
-              "value": "M.2 NGFF SATA"
-            },
-            {
-              "name": "Use",
-              "value": "Multimedia"
-            },
-            {
-              "name": "Bundle:",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Model Number",
-              "value": "Mini Pc Computer"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "See Description"
-            },
-            {
-              "name": "Brand",
-              "value": "Branded"
-            },
-            {
-              "name": "Series",
-              "value": "See Description"
-            },
-            {
-              "name": "Type",
-              "value": "PC Portable Computer"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "See Description"
-            },
-            {
-              "name": "CPU2",
-              "value": "Intel i9-10980HK"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "See Description"
-            },
-            {
-              "name": "CPU1",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Ethernet",
-              "value": "10/100/1000Mbps"
-            },
-            {
-              "name": "WIFI",
-              "value": "Wifi6"
-            }
-          ],
-          "price": {
-            "value": "765.99",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/377603909045?var=645879008544"
-        },
-        {
-          "itemId": "v1|377603909045|645879008545",
-          "localizedAspects": [
-            {
-              "name": "Color",
-              "value": "16GB RAM 512GB SSD"
-            },
-            {
-              "name": "Memory Capacity",
-              "value": "16 GB"
-            },
-            {
-              "name": "Processor",
-              "value": "See Description"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "See Description"
-            },
-            {
-              "name": "Item Length",
-              "value": "See Description"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "See Description"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "See Description"
-            },
-            {
-              "name": "System",
-              "value": "Windows 11"
-            },
-            {
-              "name": "Form Factor",
-              "value": "See Description"
-            },
-            {
-              "name": "BT",
-              "value": "BT5.2"
-            },
-            {
-              "name": "Release Year",
-              "value": "See Description"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "None"
-            },
-            {
-              "name": "Item Height",
-              "value": "See Description"
-            },
-            {
-              "name": "Processor Model",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "1TB"
-            },
-            {
-              "name": "Features",
-              "value": "See Description"
-            },
-            {
-              "name": "Operating System",
-              "value": "See Description"
-            },
-            {
-              "name": "Item Width",
-              "value": "See Description"
-            },
-            {
-              "name": "Screen Size",
-              "value": "See Description"
-            },
-            {
-              "name": "SSD",
-              "value": "M.2 NGFF SATA"
-            },
-            {
-              "name": "Use",
-              "value": "Multimedia"
-            },
-            {
-              "name": "Bundle:",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Model Number",
-              "value": "Mini Pc Computer"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "See Description"
-            },
-            {
-              "name": "Brand",
-              "value": "Branded"
-            },
-            {
-              "name": "Series",
-              "value": "See Description"
-            },
-            {
-              "name": "Type",
-              "value": "PC Portable Computer"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "See Description"
-            },
-            {
-              "name": "CPU2",
-              "value": "Intel i9-10980HK"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "See Description"
-            },
-            {
-              "name": "CPU1",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Ethernet",
-              "value": "10/100/1000Mbps"
-            },
-            {
-              "name": "WIFI",
-              "value": "Wifi6"
-            }
-          ],
-          "price": {
-            "value": "765.99",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/377603909045?var=645879008545"
-        },
-        {
-          "itemId": "v1|377603909045|645879008546",
-          "localizedAspects": [
-            {
-              "name": "Color",
-              "value": "16GB RAM 2TB SSD"
-            },
-            {
-              "name": "Memory Capacity",
-              "value": "16 GB"
-            },
-            {
-              "name": "Processor",
-              "value": "See Description"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "See Description"
-            },
-            {
-              "name": "Item Length",
-              "value": "See Description"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "See Description"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "See Description"
-            },
-            {
-              "name": "System",
-              "value": "Windows 11"
-            },
-            {
-              "name": "Form Factor",
-              "value": "See Description"
-            },
-            {
-              "name": "BT",
-              "value": "BT5.2"
-            },
-            {
-              "name": "Release Year",
-              "value": "See Description"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "None"
-            },
-            {
-              "name": "Item Height",
-              "value": "See Description"
-            },
-            {
-              "name": "Processor Model",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "1TB"
-            },
-            {
-              "name": "Features",
-              "value": "See Description"
-            },
-            {
-              "name": "Operating System",
-              "value": "See Description"
-            },
-            {
-              "name": "Item Width",
-              "value": "See Description"
-            },
-            {
-              "name": "Screen Size",
-              "value": "See Description"
-            },
-            {
-              "name": "SSD",
-              "value": "M.2 NGFF SATA"
-            },
-            {
-              "name": "Use",
-              "value": "Multimedia"
-            },
-            {
-              "name": "Bundle:",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Model Number",
-              "value": "Mini Pc Computer"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "See Description"
-            },
-            {
-              "name": "Brand",
-              "value": "Branded"
-            },
-            {
-              "name": "Series",
-              "value": "See Description"
-            },
-            {
-              "name": "Type",
-              "value": "PC Portable Computer"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "See Description"
-            },
-            {
-              "name": "CPU2",
-              "value": "Intel i9-10980HK"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "See Description"
-            },
-            {
-              "name": "CPU1",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Ethernet",
-              "value": "10/100/1000Mbps"
-            },
-            {
-              "name": "WIFI",
-              "value": "Wifi6"
-            }
-          ],
-          "price": {
-            "value": "795.99",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/377603909045?var=645879008546"
-        },
-        {
-          "itemId": "v1|377603909045|645879008547",
-          "localizedAspects": [
-            {
-              "name": "Color",
-              "value": "32GB RAM 1TB SSD"
-            },
-            {
-              "name": "Memory Capacity",
-              "value": "16 GB"
-            },
-            {
-              "name": "Processor",
-              "value": "See Description"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "See Description"
-            },
-            {
-              "name": "Item Length",
-              "value": "See Description"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "See Description"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "See Description"
-            },
-            {
-              "name": "System",
-              "value": "Windows 11"
-            },
-            {
-              "name": "Form Factor",
-              "value": "See Description"
-            },
-            {
-              "name": "BT",
-              "value": "BT5.2"
-            },
-            {
-              "name": "Release Year",
-              "value": "See Description"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "None"
-            },
-            {
-              "name": "Item Height",
-              "value": "See Description"
-            },
-            {
-              "name": "Processor Model",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "1TB"
-            },
-            {
-              "name": "Features",
-              "value": "See Description"
-            },
-            {
-              "name": "Operating System",
-              "value": "See Description"
-            },
-            {
-              "name": "Item Width",
-              "value": "See Description"
-            },
-            {
-              "name": "Screen Size",
-              "value": "See Description"
-            },
-            {
-              "name": "SSD",
-              "value": "M.2 NGFF SATA"
-            },
-            {
-              "name": "Use",
-              "value": "Multimedia"
-            },
-            {
-              "name": "Bundle:",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Model Number",
-              "value": "Mini Pc Computer"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "See Description"
-            },
-            {
-              "name": "Brand",
-              "value": "Branded"
-            },
-            {
-              "name": "Series",
-              "value": "See Description"
-            },
-            {
-              "name": "Type",
-              "value": "PC Portable Computer"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "See Description"
-            },
-            {
-              "name": "CPU2",
-              "value": "Intel i9-10980HK"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "See Description"
-            },
-            {
-              "name": "CPU1",
-              "value": "Intel N150"
-            },
-            {
-              "name": "Ethernet",
-              "value": "10/100/1000Mbps"
-            },
-            {
-              "name": "WIFI",
-              "value": "Wifi6"
-            }
-          ],
-          "price": {
-            "value": "799.99",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/377603909045?var=645879008547"
-        }
-      ],
-      "fetchedAt": "2026-12-07T02:47:38.105Z"
     },
     "336833761858": {
       "items": [

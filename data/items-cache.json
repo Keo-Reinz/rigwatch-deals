@@ -241420,6 +241420,288 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-16"
   },
+  "v1|267874144035|0": {
+    "itemId": "v1|267874144035|0",
+    "title": "Alienware Aurora R13 i9-12900KF 64GB DDR5 2TB SSD + 2TB HDD RTX 3090 Win11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Alienware"
+      },
+      {
+        "name": "Connectivity",
+        "value": "Ethernet"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3090"
+      },
+      {
+        "name": "Model",
+        "value": "Alienware Aurora R13"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i9 12th Gen."
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.2 GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Series",
+        "value": "Aurora"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "5199.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/267874144035",
+    "itemCreationDate": "2026-12-16T15:37:21.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Hallam",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3090",
+        "name": "RTX 3090",
+        "brand": "NVIDIA",
+        "vram": 24,
+        "perf": 55,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i9 12900k",
+        "name": "Core i9-12900KF",
+        "refName": "Core i9-12900K",
+        "brand": "Intel",
+        "perf": 76,
+        "cores": 16,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i9-12900KF",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 2000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|127880441795|0": {
+    "itemId": "v1|127880441795|0",
+    "title": "15.6'' Asus TUF Gaming A15 Laptop FA507R AMD R7 6800H 512GB SSD 16GB RAM RTX3070",
+    "condition": "Very Good - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 6000 Series"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3070"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.20 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS TUF"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2022"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "TUF A15"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "3D Camera, Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, Widescreen Display"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "1085.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/127880441795?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8HAZSdlch2GulGJZ%2B53g78qWODqgou5AP3QxLXIhsZHfQl70u4BXe8Q2WeAoL703%2Fm2Jk2mDw2qmQBmLzIqgZQcotHfW0kkd5DiaJQOnQs9sA%2Bj6jJiB%2FZMMmNXUNprLf%2B%2BQ7XYUNvUh4dwhOURl35FAR%2BlujB5Q0HAMbE0M5ehBJ8EWWi4GsHQMpB8X1p0y8%3D",
+    "itemCreationDate": "2026-05-23T07:37:04.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Melbourne",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3070",
+        "name": "RTX 3070",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 39,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 6800H",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 6800H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
   "__groups": {
     "227598870364": {
       "items": [

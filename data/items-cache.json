@@ -241702,6 +241702,358 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-16"
   },
+  "v1|198873083607|0": {
+    "itemId": "v1|198873083607|0",
+    "title": "G7 Intel Ultra 7 270K GeForce RTX 5080 Gaming PC 61966",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "61966"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "6163.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198873083607",
+    "itemCreationDate": "2026-12-16T18:22:44.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 7 270k plus",
+        "name": "Core Ultra 7 270K",
+        "refName": "Core Ultra 7 270K Plus",
+        "brand": "Intel",
+        "perf": 83,
+        "cores": 24,
+        "socket": "LGA1851",
+        "tdp": 125,
+        "approximate": true,
+        "label": "Core Ultra 7 270K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "Z890",
+        "socket": "LGA1851",
+        "tier": 3,
+        "formFactor": "ATX",
+        "wifi": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|407438114453|0": {
+    "itemId": "v1|407438114453|0",
+    "title": "MSI Claw A1M Handheld Gaming PC Intel Core Ultra 5 135H 16GB 512GB SSD Win 11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Type",
+        "value": "All-in-One"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Model",
+        "value": "msi claw"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Office, Workstation"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "580.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/407438114453?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8EGSpw4OMNC7eNDW2ECEtmF9Bs487ZlMpQ8z9eDRJjNjzBrqpIgD29WVxFRenTq3jTNm8T2BtYyBjcKttVFxtEZ1kguFU6PA%2B5QSZamb6CaOWf92IxHDGo%2FKuJjbzzHZxywzTN6IgnK0cruQLVp0HVqFqknnSRjywZ6gSZDeBDa046FAmDh3VJlglutc6RkP4%3D",
+    "itemCreationDate": "2026-12-16T20:19:56.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Footscray",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 5 135H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 5 135H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": true,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|267874459121|0": {
+    "itemId": "v1|267874459121|0",
+    "title": "Ryzen 7 7700 with RTX 4060 8GB MINI ITX Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 2.0, HDMI, USB 3.1, USB 3.0, USB-C, DisplayPort, RJ-45, USB 3.2"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Office"
+      },
+      {
+        "name": "Case Material",
+        "value": "Steel"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4060"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      }
+    ],
+    "price": {
+      "value": "2298.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/267874459121",
+    "itemCreationDate": "2026-12-16T20:05:47.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "AUCTION"
+    ],
+    "itemLocation": {
+      "city": "Broadview",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 7700",
+        "name": "Ryzen 7 7700",
+        "refName": "Ryzen 7 7700",
+        "brand": "AMD",
+        "perf": 75,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 7 7700",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "Mini-ITX",
+        "wifi": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Allied Gaming ITX",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
   "__groups": {
     "227598870364": {
       "items": [
@@ -291060,2173 +291412,6 @@
         }
       ],
       "fetchedAt": "2026-12-07T02:47:30.657Z"
-    },
-    "236263912609": {
-      "items": [
-        {
-          "itemId": "v1|236263912609|536827651073",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "AZZA Spectra"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651073"
-        },
-        {
-          "itemId": "v1|236263912609|536827651074",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "AZZA Spectra White"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651074"
-        },
-        {
-          "itemId": "v1|236263912609|536827651075",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "SilverStone FARA 515X"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651075"
-        },
-        {
-          "itemId": "v1|236263912609|536827651076",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "AZZA Fighter"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651076"
-        },
-        {
-          "itemId": "v1|236263912609|536827651077",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Antec Dapper Dark Phantom"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651077"
-        },
-        {
-          "itemId": "v1|236263912609|536827651078",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "SilverStone LD04 ARGB"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651078"
-        },
-        {
-          "itemId": "v1|236263912609|536827651079",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Antec CX200M Elite White"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651079"
-        },
-        {
-          "itemId": "v1|236263912609|536827651080",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Deepcool MATREXX 40"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651080"
-        },
-        {
-          "itemId": "v1|236263912609|536827651081",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Antec VSK-4000B-U3"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651081"
-        },
-        {
-          "itemId": "v1|236263912609|536827651082",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "SilverStone Fara H1M"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651082"
-        },
-        {
-          "itemId": "v1|236263912609|536827651083",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Thermaltake H330"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651083"
-        },
-        {
-          "itemId": "v1|236263912609|536827651084",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Deepcool MACUBE 110"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651084"
-        },
-        {
-          "itemId": "v1|236263912609|536827651085",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "AZZA Forest"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651085"
-        },
-        {
-          "itemId": "v1|236263912609|536827651086",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Antec NX500M"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651086"
-        },
-        {
-          "itemId": "v1|236263912609|536827651087",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Thermaltake Black Versa H25"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651087"
-        },
-        {
-          "itemId": "v1|236263912609|536827651088",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Okinos Walnut"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651088"
-        },
-        {
-          "itemId": "v1|236263912609|536827651089",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Okinos Cypress"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651089"
-        },
-        {
-          "itemId": "v1|236263912609|536827651090",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "CX500M Black"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651090"
-        },
-        {
-          "itemId": "v1|236263912609|536827651091",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "CX500M White"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651091"
-        },
-        {
-          "itemId": "v1|236263912609|536827651092",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Thermaltake H18"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651092"
-        },
-        {
-          "itemId": "v1|236263912609|536827651093",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "AZZA Torrent"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651093"
-        },
-        {
-          "itemId": "v1|236263912609|536827651094",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Gamemax Diamond Black"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651094"
-        },
-        {
-          "itemId": "v1|236263912609|536827651095",
-          "localizedAspects": [
-            {
-              "name": "Case Options",
-              "value": "Gamemax Diamond White"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 7 7700X"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "RAM Size",
-              "value": "32 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "3D CAD, Casual Computing, Engineering Coding, Gaming, Graphic Design, Industrial, Music Production, Office, Video Editing, Workstation"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "GPU",
-              "value": "NVIDIA GeForce RTX 5060"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Upto 5.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "AMD"
-            },
-            {
-              "name": "Series",
-              "value": "AMD Ryzen"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Tower"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "AMD 600 Series"
-            },
-            {
-              "name": "Release Year",
-              "value": "2025"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "128 GB"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "3 Years"
-            },
-            {
-              "name": "Model",
-              "value": "AMD Ryzen 7700X 32GB DDR5 RAM NVIDIA RTX 5060 OC SSD"
-            },
-            {
-              "name": "Connectivity",
-              "value": "HDMI, USB 3.0, USB 3.1, DisplayPort, RJ-45, USB 3.2, USB-A"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "RGB Lighting, Gaming PC, Office PC, 3D CAD, Adobe Creative, Ultra Fast NVMe SSD Speed, Windows 11, RTX 5060, Computer Programming, Graphic Design, Home PC, Professionally Built, Music Production"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            }
-          ],
-          "price": {
-            "value": "2899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/236263912609?var=536827651095"
-        }
-      ],
-      "fetchedAt": "2026-12-07T02:47:30.945Z"
     },
     "336119114542": {
       "items": [

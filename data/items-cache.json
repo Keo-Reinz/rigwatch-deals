@@ -193,7 +193,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-15"
+    "lastSeen": "2026-12-16"
   },
   "v1|920058210690|0": {
     "itemId": "v1|920058210690|0",
@@ -27274,7 +27274,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-14"
+    "lastSeen": "2026-12-16"
   },
   "v1|335580879027|0": {
     "itemId": "v1|335580879027|0",
@@ -60911,7 +60911,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-15"
+    "lastSeen": "2026-12-16"
   },
   "v1|236878119237|0": {
     "itemId": "v1|236878119237|0",
@@ -80357,7 +80357,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-15"
+    "lastSeen": "2026-12-16"
   },
   "v1|234691308283|0": {
     "itemId": "v1|234691308283|0",
@@ -158101,7 +158101,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-15"
+    "lastSeen": "2026-12-16"
   },
   "v1|227410919292|0": {
     "itemId": "v1|227410919292|0",
@@ -160513,7 +160513,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-15"
+    "lastSeen": "2026-12-16"
   },
   "v1|227399269101|0": {
     "itemId": "v1|227399269101|0",
@@ -238826,6 +238826,824 @@
       "wifi": {
         "value": true,
         "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|801047768503|0": {
+    "itemId": "v1|801047768503|0",
+    "title": "MSI Katana GF76 12UE 17in i7-12700H 24GB RTX 3060 954GB SSD W11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 12th Gen."
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "MPN",
+        "value": "Katana GF76 12UE"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "954 GB"
+      },
+      {
+        "name": "Item Length",
+        "value": "0"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3060 Laptop GPU"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Release Year",
+        "value": "2022"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "0"
+      },
+      {
+        "name": "Item Height",
+        "value": "0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "954 GB"
+      },
+      {
+        "name": "Features",
+        "value": "Bluetooth"
+      },
+      {
+        "name": "Item Width",
+        "value": "0"
+      },
+      {
+        "name": "Screen Size",
+        "value": "17 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "24 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.70 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Series",
+        "value": "Katana"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "MSI Katana GF76 12UE"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI"
+      },
+      {
+        "name": "Battery Health",
+        "value": "97%"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Item Weight",
+        "value": "0"
+      }
+    ],
+    "price": {
+      "value": "873.90",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/801047768503?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8K1PaYEIL0MzhwXubq%2BueVpXPn2xlNitouEKKNgCJxnysLPwIvUokM3M2wVE8%2FgNZrDXxPRirOi1LaIUAfWxb%2Fo%2FcKO8WOlCMn5U9%2BYNiB%2BC4QGz9WCGfOTwCf0MyMsUJGVqgnNd4U1VUvrBjjIQlSI%2FZ488UFR5OFne5u1ly1XjP54uxL3sabH5z0vlK2rfg%3D",
+    "itemCreationDate": "2026-12-16T03:14:14.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "New Town",
+      "stateOrProvince": "TAS",
+      "postalCode": "7***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060",
+        "name": "RTX 3060",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 25,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-12700H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-12700H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 24,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 954,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|820487201384|0": {
+    "itemId": "v1|820487201384|0",
+    "title": "Lian Li Gaming PC with 13900k, 64GB 5600mhz ram, 1TB Kingston SSD.",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i9 13th Gen."
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Office, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.90 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom build"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "Custom build"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Gigabyte Z690 Aero D"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Model",
+        "value": "Custom Build PC"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2402.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/820487201384",
+    "itemCreationDate": "2026-12-16T04:44:16.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Stanthorpe",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "core i9 13900k",
+        "name": "Core i9-13900K",
+        "refName": "Core i9-13900K",
+        "brand": "Intel",
+        "perf": 84,
+        "cores": 24,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i9-13900K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 1000,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "dark power",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "Z690",
+        "socket": "LGA1700",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "model": "Gigabyte Z690 Aero D",
+        "name": "Gigabyte Z690 Aero D",
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 280,
+        "model": "Arctic Freezer 3 280mm AIO",
+        "name": "Arctic Freezer 3 280mm AIO",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|287800924650|0": {
+    "itemId": "v1|287800924650|0",
+    "title": "Alienware 16 Aurora Gaming Laptop AC1625 Intel Core 7- RTX 5050- 512GB- 16GB RAM",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Alienware"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core 7 - 240H 10"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      }
+    ],
+    "price": {
+      "value": "2399.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/287800924650",
+    "itemCreationDate": "2026-12-16T03:24:00.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Fulham Gardens",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|227322483501|0": {
+    "itemId": "v1|227322483501|0",
+    "title": "Asus TUF Gaming A16 16\" FHD Laptop, Ryzen 9, 16GB RAM, 1TB SSD, RTX 5060,...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16.0 Inch"
+      },
+      {
+        "name": "Model",
+        "value": "FA608PM-RV053W"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "MPN",
+        "value": "FA608PM-RV053W"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "UPC",
+        "value": "04711636051941"
+      }
+    ],
+    "price": {
+      "value": "3794.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227322483501",
+    "itemCreationDate": "2026-04-30T01:08:39.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 7940HX",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 7940HX",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|227573864813|0": {
+    "itemId": "v1|227573864813|0",
+    "title": "Asus ROG Strix G16 16\" WQXGA Laptop, Ryzen 9-8940HX, 16GB RAM, 1TB SSD, RTX...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16.0 Inch"
+      },
+      {
+        "name": "Model",
+        "value": "G614PP-TS161W"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "MPN",
+        "value": "G614PP-TS161W"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      }
+    ],
+    "price": {
+      "value": "5090.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227573864813",
+    "itemCreationDate": "2026-10-19T09:24:36.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 8940HX",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 8940HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|227329689859|0": {
+    "itemId": "v1|227329689859|0",
+    "title": "Asus TUF Gaming A16 16\" FHD 165Hz IPS Laptop, Ryzen 9, 64GB RAM, 2TB SSD, RTX...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16.0 Inch"
+      },
+      {
+        "name": "Model",
+        "value": "FA608PM-RV053W-CTO-64G2T"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2TB"
+      },
+      {
+        "name": "MPN",
+        "value": "FA608PM-RV053W-CTO-64G2T"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "UPC",
+        "value": "00290088944710"
+      }
+    ],
+    "price": {
+      "value": "4702.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227329689859",
+    "itemCreationDate": "2026-05-04T16:38:33.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 7940HX",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 7940HX",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-16"
+  },
+  "v1|227329689833|0": {
+    "itemId": "v1|227329689833|0",
+    "title": "Asus TUF Gaming A16 16\" FHD 165Hz IPS Laptop, Ryzen 9, 32GB RAM, 1TB SSD, RTX...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16.0 Inch"
+      },
+      {
+        "name": "Model",
+        "value": "FA608PM-RV053W-CTO-32G"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "MPN",
+        "value": "FA608PM-RV053W-CTO-32G"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "UPC",
+        "value": "00290088927003"
+      }
+    ],
+    "price": {
+      "value": "3794.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227329689833",
+    "itemCreationDate": "2026-05-04T16:38:30.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 7940HX",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 7940HX",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
       }
     },
     "factsVersion": 2,

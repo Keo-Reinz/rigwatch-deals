@@ -1,8 +1,790 @@
 {
   "stores": {
     "centrecom": {
-      "products": {},
-      "attemptedAt": "2026-12-16T14:12:28.327Z"
+      "products": {
+        "https://www.centrecom.com.au/centre-com-epeius-core-i5-14400-rtx-3060-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-epeius-core-i5-14400-rtx-3060-gaming-pc-with-windows-11",
+            "title": "Centre Com Epeius Core i5-14400 RTX 3060 Gaming PC with Windows 11",
+            "price": 2399,
+            "wasPrice": 2599,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0265433_thumb.jpeg",
+            "parts": {
+              "CPU": "i5-14400",
+              "Graphics Card": "RTX 3060",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": {
+            "parts": {
+              "CPU": "Intel 14th Gen Core i5-14400 10 Cores 16 Threads 4.7GHz Processor",
+              "Motherboard": "ASUS TUF GAMING B760 PLUS WIFI LGA1700 DDR5 ATX Motherboard",
+              "Graphics Card": "Palit GeForce RTX 3060 Infinity 2 OC 12GB GDDR6 Graphics Card",
+              "Memory": "PNY XLR8 32GB (2 x 16GB) DDR5 5600MHz CL46 Desktop RAM",
+              "Storage": "PNY CS2241 1TB M.2 NVMe PCIe Gen 4 SSD"
+            },
+            "image": "https://cdn1.centrecom.com.au/images/upload/0265433_0.jpeg",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-cratos-ryzen-7-5700x-rtx-3060-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-cratos-ryzen-7-5700x-rtx-3060-gaming-pc-with-windows-11",
+            "title": "Centre Com Cratos Ryzen 7 5700X RTX 3060 Gaming PC with Windows 11",
+            "price": 2199,
+            "wasPrice": 2499,
+            "stock": "in-stock",
+            "image": "https://cdn0.centrecom.com.au/images/upload/0266376_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7 5700X",
+              "Graphics Card": "RTX 3060",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-glaucus-core-ultra-5-plus-250k-rtx-3060-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-glaucus-core-ultra-5-plus-250k-rtx-3060-gaming-pc-with-windows-11",
+            "title": "Centre Com Glaucus Core Ultra 5 250K Plus RTX 3060 Gaming PC with Windows 11",
+            "price": 2499,
+            "wasPrice": 2699,
+            "stock": "in-stock",
+            "image": "https://cdn3.centrecom.com.au/images/upload/0266731_thumb.jpeg",
+            "parts": {
+              "Graphics Card": "RTX 3060",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-pierides-ryzen-5-7500x3d-geforce-rtx-3060-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-pierides-ryzen-5-7500x3d-geforce-rtx-3060-gaming-pc-with-windows-11",
+            "title": "Centre Com Pierides Ryzen 5 7500X3D GeForce RTX 3060 Gaming PC with Windows 11",
+            "price": 2399,
+            "wasPrice": 2599,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0261565_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 5 7500X3D",
+              "Graphics Card": "RTX 3060",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-rhea-intel-ultra-plus-7-270k-rtx-5060-ti-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-rhea-intel-ultra-plus-7-270k-rtx-5060-ti-gaming-pc-with-windows-11",
+            "title": "Centre Com Rhea Ultra 7 270K Plus RTX 5060 Ti Gaming PC with Windows 11",
+            "price": 3399,
+            "wasPrice": 3699,
+            "stock": "in-stock",
+            "image": "https://cdn3.centrecom.com.au/images/upload/0266375_thumb.jpeg",
+            "parts": {
+              "Graphics Card": "RTX 5060 Ti",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-cerberus-ryzen-7-5700x-rtx-5070-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-cerberus-ryzen-7-5700x-rtx-5070-gaming-pc-with-windows-11",
+            "title": "Centre Com Cerberus Ryzen 7 5700X RTX 5070 Gaming PC with Windows 11",
+            "price": 2999,
+            "wasPrice": 3299,
+            "stock": "in-stock",
+            "image": "https://cdn2.centrecom.com.au/images/upload/0266734_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7 5700X",
+              "Graphics Card": "RTX 5070",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-hephaestus-ryzen-5-7500x3d-rtx-5060-ti-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-hephaestus-ryzen-5-7500x3d-rtx-5060-ti-gaming-pc-with-windows-11",
+            "title": "Centre Com Hephaestus Ryzen 5 7500X3D RTX 5060 Ti Gaming PC with Windows 11",
+            "price": 2699,
+            "wasPrice": 2899,
+            "stock": "in-stock",
+            "image": "https://cdn0.centrecom.com.au/images/upload/0266004_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 5 7500X3D",
+              "Graphics Card": "RTX 5060 Ti",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-rhea-i9-14900kf-rtx-5070-ti-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-rhea-i9-14900kf-rtx-5070-ti-gaming-pc-with-windows-11",
+            "title": "Centre Com Rhea i9-14900KF RTX 5070 Ti Gaming PC with Windows 11",
+            "price": 4499,
+            "wasPrice": 4699,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0261621_thumb.jpeg",
+            "parts": {
+              "CPU": "i9-14900KF",
+              "Graphics Card": "RTX 5070 Ti",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-eteocles-ryzen-7-5700x-rx-9060-xt-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-eteocles-ryzen-7-5700x-rx-9060-xt-gaming-pc-with-windows-11",
+            "title": "Centre Com Eteocles Ryzen 7 5700X RX 9060 XT Gaming PC with Windows 11",
+            "price": 2299,
+            "wasPrice": 2599,
+            "stock": "in-stock",
+            "image": "https://cdn2.centrecom.com.au/images/upload/0266730_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7 5700X",
+              "Graphics Card": "RX 9060 XT",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-chrysaor-ryzen-7-5700x-rtx-5060-ti-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-chrysaor-ryzen-7-5700x-rtx-5060-ti-gaming-pc-with-windows-11",
+            "title": "Centre Com Chrysaor Ryzen 7 5700X RTX 5060 Ti Gaming PC with Windows 11",
+            "price": 2299,
+            "wasPrice": 2499,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0266733_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7 5700X",
+              "Graphics Card": "RTX 5060 Ti",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-nightforge-ryzen-7-5700x-rtx-3060-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-nightforge-ryzen-7-5700x-rtx-3060-gaming-pc-with-windows-11",
+            "title": "Centre Com Nightforge Ryzen 7 5700X RTX 3060 12GB Gaming PC with Windows 11",
+            "price": 2199,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0263337_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7 5700X",
+              "Graphics Card": "RTX 3060",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-arctic-zero-ii-ryzen-7-7800x3d-rx-9070-xt-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-arctic-zero-ii-ryzen-7-7800x3d-rx-9070-xt-gaming-pc-with-windows-11",
+            "title": "Centre Com Arctic Zero II Ryzen 7 7800X3D RX 9070 XT Gaming PC with Windows 11",
+            "price": 3799,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0267389_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7 7800X3D",
+              "Graphics Card": "RX 9070 XT",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-battlemage-ryzen-5-7500f-arc-b580-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-battlemage-ryzen-5-7500f-arc-b580-gaming-pc-with-windows-11",
+            "title": "Centre Com Battlemage Ryzen 5 7500F ARC B580 12G Gaming PC with Windows 11",
+            "price": 2299,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0268097_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 5 7500F",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-infinity-ii-ryzen-7-7800x3d-rtx-5070-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-infinity-ii-ryzen-7-7800x3d-rtx-5070-gaming-pc-with-windows-11",
+            "title": "Centre Com Infinity II Ryzen 7 7800X3D RTX 5070 Gaming PC with Windows 11",
+            "price": 3899,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn2.centrecom.com.au/images/upload/0267390_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7 7800X3D",
+              "Graphics Card": "RTX 5070",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-shadowstrike-ryzen-5-9500f-rtx-5060-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-shadowstrike-ryzen-5-9500f-rtx-5060-gaming-pc-with-windows-11",
+            "title": "Centre Com ShadowStrike Ryzen 5 9500F RTX 5060 Gaming PC with Windows 11",
+            "price": 2499,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0267393_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 5 9500F",
+              "Graphics Card": "RTX 5060",
+              "Memory": "16GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-icebox-ryzen-5-5600-arc-b580-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-icebox-ryzen-5-5600-arc-b580-gaming-pc-with-windows-11",
+            "title": "Centre Com Icebox Ryzen 5 5600 ARC B580 12G Gaming PC with Windows 11",
+            "price": 1799,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn3.centrecom.com.au/images/upload/0267391_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 5 5600",
+              "Memory": "16GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-stealth-ryzen-5-9500f-rx-9070-gre-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-stealth-ryzen-5-9500f-rx-9070-gre-gaming-pc-with-windows-11",
+            "title": "Centre Com Stealth Ryzen 5 9500F RX 9070 GRE Gaming PC with Windows 11",
+            "price": 2999,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn2.centrecom.com.au/images/upload/0266402_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 5 9500F",
+              "Graphics Card": "RX 9070 GRE",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-eagle-ice-ii-ryzen5-7500f-rtx-5060-ti-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-eagle-ice-ii-ryzen5-7500f-rtx-5060-ti-gaming-pc-with-windows-11",
+            "title": "Centre Com Eagle Ice II Ryzen 5 7500F RTX 5060 Ti Gaming PC with Windows 11",
+            "price": 2499,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn3.centrecom.com.au/images/upload/0261615_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen5 7500F",
+              "Graphics Card": "RTX 5060 Ti",
+              "Memory": "16GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-raven-ultra-5-250kf-rtx-5070-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-raven-ultra-5-250kf-rtx-5070-gaming-pc-with-windows-11",
+            "title": "Centre Com Raven Ultra 5 250KF RTX 5070 Gaming PC with Windows 11",
+            "price": 3799,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn0.centrecom.com.au/images/upload/0266696_thumb.jpeg",
+            "parts": {
+              "Graphics Card": "RTX 5070",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-phantom-intel-ultra-5-225f-rtx-3060-12g-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-phantom-intel-ultra-5-225f-rtx-3060-12g-gaming-pc-with-windows-11",
+            "title": "Centre Com Phantom Intel Ultra 5 225F RTX 3060 Gaming PC with Windows 11",
+            "price": 1999,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn3.centrecom.com.au/images/upload/0266027_thumb.jpeg",
+            "parts": {
+              "Graphics Card": "RTX 3060",
+              "Memory": "16GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-amphion-ryzen-7-7800x3d-rtx-5070-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-amphion-ryzen-7-7800x3d-rtx-5070-gaming-pc-with-windows-11",
+            "title": "Centre Com Amphion Ryzen 7 7800X3D RTX 5070 Gaming PC with Windows 11",
+            "price": 3599,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn3.centrecom.com.au/images/upload/0266379_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7 7800X3D",
+              "Graphics Card": "RTX 5070",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-infinity-iii-ryzen7-9800x3d-rtx-5070-ti-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-infinity-iii-ryzen7-9800x3d-rtx-5070-ti-gaming-pc-with-windows-11",
+            "title": "Centre Com Infinity III Ryzen 7 9800X3D RTX 5070 Ti Gaming PC with Windows 11",
+            "price": 4799,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn0.centrecom.com.au/images/upload/0267388_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7 9800X3D",
+              "Graphics Card": "RTX 5070 Ti",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-master-ii-ryzen-7-7800x3d-rx-9070-gre-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-master-ii-ryzen-7-7800x3d-rx-9070-gre-gaming-pc-with-windows-11",
+            "title": "Centre Com Master II Ryzen 7 7800X3D RX 9070 GRE Gaming PC with Windows 11",
+            "price": 3199,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn2.centrecom.com.au/images/upload/0267394_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7 7800X3D",
+              "Graphics Card": "RX 9070 GRE",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-aurora-ryzen-5-7600-rtx-5070-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-aurora-ryzen-5-7600-rtx-5070-gaming-pc-with-windows-11",
+            "title": "Centre Com Aurora Ryzen 5 7600 RTX 5070 Gaming PC with Windows 11",
+            "price": 3399,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0264313_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 5 7600",
+              "Graphics Card": "RTX 5070",
+              "Memory": "32GB",
+              "Storage": "1TB NVMe"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-stealthcore-ryzen-5-7500f-rtx-5050-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-stealthcore-ryzen-5-7500f-rtx-5050-gaming-pc-with-windows-11",
+            "title": "Centre Com StealthCore Ryzen 5 7500F RTX 5050 Gaming PC with Windows 11",
+            "price": 1899,
+            "wasPrice": 1999,
+            "stock": "in-stock",
+            "image": "https://cdn0.centrecom.com.au/images/upload/0266404_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 5 7500F",
+              "Graphics Card": "RTX 5050",
+              "Memory": "16GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-black-evo-iv-ryzen-5-7500f-rtx-5070-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-black-evo-iv-ryzen-5-7500f-rtx-5070-gaming-pc-with-windows-11",
+            "title": "Centre Com Black EVO IV Ryzen 5 7500F RTX 5070 Gaming PC with Windows 11",
+            "price": 3199,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn0.centrecom.com.au/images/upload/0261616_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 5 7500F",
+              "Graphics Card": "RTX 5070",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-blacknova-ryzen-5-9500f-rtx-5060-ti-amd-ryzen-5-9500f-rtx-5060-ti-ddr5-32gb-1tb-ssd-wifi-w11h": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-blacknova-ryzen-5-9500f-rtx-5060-ti-amd-ryzen-5-9500f-rtx-5060-ti-ddr5-32gb-1tb-ssd-wifi-w11h",
+            "title": "Centre Com BlackNova Ryzen 5 9500F RTX 5060 Ti Gaming PC with Windows 11",
+            "price": 2999,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0266401_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 5 9500F",
+              "Graphics Card": "RTX 5060 Ti",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-pilot-v2-ryzen-7-7800x3d-rtx-5070-ti-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-pilot-v2-ryzen-7-7800x3d-rtx-5070-ti-gaming-pc-with-windows-11",
+            "title": "Centre Com Pilot V2 Ryzen 7 7800X3D RTX 5070 Ti Gaming PC with Windows 11",
+            "price": 4399,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0255485_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7 7800X3D",
+              "Graphics Card": "RTX 5070 Ti",
+              "Memory": "32GB",
+              "Storage": "1TB SSD"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-vortex-intel-ultra-5-250kf-rtx-5060-ti-intel-ultra-5-250kf-rtx-5060-ti-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-vortex-intel-ultra-5-250kf-rtx-5060-ti-intel-ultra-5-250kf-rtx-5060-ti-gaming-pc-with-windows-11",
+            "title": "Centre Com Vortex Intel Ultra 5 250KF RTX 5060 Ti Gaming PC with Windows 11",
+            "price": 2799,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn0.centrecom.com.au/images/upload/0266028_thumb.jpeg",
+            "parts": {
+              "Graphics Card": "RTX 5060 Ti",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-coeus-core-ultra-plus-270k-rtx-5070-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-coeus-core-ultra-plus-270k-rtx-5070-gaming-pc-with-windows-11",
+            "title": "Centre Com Coeus Core Ultra Plus 270K RTX 5070 Gaming PC with Windows 11",
+            "price": 3899,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn2.centrecom.com.au/images/upload/0261618_thumb.jpeg",
+            "parts": {
+              "CPU": "Core Ultra Plus 270K",
+              "Graphics Card": "RTX 5070",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-aqua-ii-ultra-5-250k-rtx-5070-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-aqua-ii-ultra-5-250k-rtx-5070-gaming-pc-with-windows-11",
+            "title": "Centre Com Aqua II Ultra 5 250K RTX 5070 Gaming PC with Windows 11",
+            "price": 3599,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn2.centrecom.com.au/images/upload/0256958_thumb.jpeg",
+            "parts": {
+              "Graphics Card": "RTX 5070",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/centre-com-adrastus-core-ultra-245k-rtx-5050-gaming-pc-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/centre-com-adrastus-core-ultra-245k-rtx-5050-gaming-pc-with-windows-11",
+            "title": "Centre Com Adrastus Core Ultra 245K RTX 5050 Gaming PC with Windows 11",
+            "price": 1999,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn2.centrecom.com.au/images/upload/0258878_thumb.jpeg",
+            "parts": {
+              "CPU": "Core Ultra 245K",
+              "Graphics Card": "RTX 5050",
+              "Memory": "16GB",
+              "Storage": "NVMe"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:48.437Z",
+          "firstSeenAt": "2026-12-16T18:22:48.437Z"
+        },
+        "https://www.centrecom.com.au/lenovo-legion-tower-5-30agb10-7800x3d-rtx-5070-ti-gaming-pc": {
+          "row": {
+            "url": "https://www.centrecom.com.au/lenovo-legion-tower-5-30agb10-7800x3d-rtx-5070-ti-gaming-pc",
+            "title": "Lenovo Legion Tower 5 Ryzen 7 7800X3D 64GB RAM 2TB RTX 5070 Ti Gaming Desktop PC",
+            "price": 5299,
+            "wasPrice": 5999,
+            "stock": "in-stock",
+            "image": "https://cdn2.centrecom.com.au/images/upload/0256558_thumb.png",
+            "parts": {
+              "Graphics Card": "RTX 5070 Ti",
+              "Memory": "64GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:56.280Z",
+          "firstSeenAt": "2026-12-16T18:22:56.280Z"
+        },
+        "https://www.centrecom.com.au/lenovo-loq-tower-26adr10-ryzen-7-8745hx-rtx-5050-16gb-512gb-ssd-desktop": {
+          "row": {
+            "url": "https://www.centrecom.com.au/lenovo-loq-tower-26adr10-ryzen-7-8745hx-rtx-5050-16gb-512gb-ssd-desktop",
+            "title": "Lenovo LOQ Tower 26ADR10 Ryzen 7 8745HX RTX 5050 16GB 512GB SSD Gaming Desktop with Windows 11",
+            "price": 1899,
+            "wasPrice": 1999,
+            "stock": "in-stock",
+            "image": "https://cdn2.centrecom.com.au/images/upload/0248966_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7",
+              "Graphics Card": "RTX 5050",
+              "Memory": "16GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:56.280Z",
+          "firstSeenAt": "2026-12-16T18:22:56.280Z"
+        },
+        "https://www.centrecom.com.au/lenovo-loq-tower-26adr10-ryzen-7-16gb-ram-512gb-rtx-5060-ti-pc-desktop-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/lenovo-loq-tower-26adr10-ryzen-7-16gb-ram-512gb-rtx-5060-ti-pc-desktop-with-windows-11",
+            "title": "Lenovo LOQ Tower 26ADR10 Ryzen 7 16GB RAM 512GB RTX 5060 Ti PC Desktop with Windows 11",
+            "price": 2099,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn3.centrecom.com.au/images/upload/0234347_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7 8745HX",
+              "Graphics Card": "RTX 5060 Ti"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:56.280Z",
+          "firstSeenAt": "2026-12-16T18:22:56.280Z"
+        },
+        "https://www.centrecom.com.au/asus-rog-nuc-16-core-ultra-9-290hx-plus-rtx-5080-32gb-2tb-ssd-mini-pc": {
+          "row": {
+            "url": "https://www.centrecom.com.au/asus-rog-nuc-16-core-ultra-9-290hx-plus-rtx-5080-32gb-2tb-ssd-mini-pc",
+            "title": "ASUS ROG NUC 16 Core Ultra 9 290HX Plus 32GB RAM 2TB SSD RTX 5080 Mini Gaming PC",
+            "price": 6399,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0266189_thumb.png",
+            "parts": {
+              "Graphics Card": "RTX 5080",
+              "Memory": "32GB",
+              "Storage": "2TB NVMe"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:56.280Z",
+          "firstSeenAt": "2026-12-16T18:22:56.280Z"
+        },
+        "https://www.centrecom.com.au/lenovo-loq-tower-26adr10-ryzen-7-16gb-ram-512gb-rtx-5060-gaming-desktop-with-windows-11": {
+          "row": {
+            "url": "https://www.centrecom.com.au/lenovo-loq-tower-26adr10-ryzen-7-16gb-ram-512gb-rtx-5060-gaming-desktop-with-windows-11",
+            "title": "Lenovo LOQ Tower 26ADR10 Ryzen 7 16GB RAM 512GB RTX 5060 Gaming Desktop with Windows 11",
+            "price": 1799,
+            "wasPrice": 1999,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0235201_thumb.jpeg",
+            "parts": {
+              "CPU": "Ryzen 7",
+              "Graphics Card": "RTX 5060"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:56.280Z",
+          "firstSeenAt": "2026-12-16T18:22:56.280Z"
+        },
+        "https://www.centrecom.com.au/asus-rog-nuc-16-edition-20-rnuc16jnk9x8ada4-mini-gaming-pc": {
+          "row": {
+            "url": "https://www.centrecom.com.au/asus-rog-nuc-16-edition-20-rnuc16jnk9x8ada4-mini-gaming-pc",
+            "title": "ASUS ROG NUC 16 Edition 20 Core Ultra 9 290HX Plus 64GB 2TB SSD RTX 5090 Mini Gaming PC - 20th Anniv...",
+            "price": 7999,
+            "wasPrice": 8999,
+            "stock": "in-stock",
+            "image": "https://cdn1.centrecom.com.au/images/upload/0253517_thumb.jpeg",
+            "parts": {
+              "Graphics Card": "RTX 5090",
+              "Memory": "64GB",
+              "Storage": "2TB SSD"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:56.280Z",
+          "firstSeenAt": "2026-12-16T18:22:56.280Z"
+        },
+        "https://www.centrecom.com.au/lenovo-legion-tower-7i-90y600byam-ultra-7-rtx-5080-gaming-pc": {
+          "row": {
+            "url": "https://www.centrecom.com.au/lenovo-legion-tower-7i-90y600byam-ultra-7-rtx-5080-gaming-pc",
+            "title": "Lenovo Legion Tower 7i Gen 10 Core Ultra 7 270K Plus 32GB RAM 1TB RTX 5080 Gaming PC",
+            "price": 5899,
+            "wasPrice": null,
+            "stock": "in-stock",
+            "image": "https://cdn0.centrecom.com.au/images/upload/0256568_thumb.png",
+            "parts": {
+              "Graphics Card": "RTX 5080",
+              "Memory": "32GB"
+            },
+            "kind": "pc",
+            "configurable": false
+          },
+          "detail": null,
+          "seenAt": "2026-12-16T18:22:56.280Z",
+          "firstSeenAt": "2026-12-16T18:22:56.280Z"
+        }
+      },
+      "attemptedAt": "2026-12-16T18:22:39.503Z"
     },
     "ple": {
       "products": {
@@ -30,7 +812,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688657/ple-apex-rtx-5080-prebuilt-ready-to-go-gaming-pc": {
@@ -84,7 +866,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/686867/ple-aqua-rx-9060-prebuilt-ready-to-go-gaming-pc": {
@@ -111,7 +893,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687013/ple-arcane-b580-prebuilt-ready-to-go-gaming-pc": {
@@ -138,7 +920,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688650/ple-arctic-rx-9050-prebuilt-ready-to-go-gaming-pc": {
@@ -165,7 +947,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688297/ple-ares-rtx-5080-prebuilt-ready-to-go-gaming-pc": {
@@ -192,7 +974,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688656/ple-ash-rtx-5050-budget-prebuilt-ready-to-go-gaming-pc": {
@@ -219,7 +1001,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687881/ple-beacon-rtx-5060-ti-prebuilt-ready-to-go-gaming-pc": {
@@ -246,7 +1028,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688201/ple-blaze-rtx-5060-ti-prebuilt-ready-to-go-gaming-pc": {
@@ -273,7 +1055,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688460/ple-blizzard-rx-9070-gre-prebuilt-ready-to-go-gaming-pc": {
@@ -300,7 +1082,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687520/ple-carbon-rtx-5060-prebuilt-ready-to-go-gaming-pc": {
@@ -327,7 +1109,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688655/ple-cauldron-rtx-5070-ti-prebuilt-ready-to-go-gaming-pc": {
@@ -354,7 +1136,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687151/ple-celestial-rtx-5080-prebuilt-ready-to-go-gaming-pc": {
@@ -381,7 +1163,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/689088/ple-eclipse-rtx-5080-prebuilt-ready-to-go-gaming-pc": {
@@ -408,7 +1190,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688300/ple-edge-rx-9050-prebuilt-ready-to-go-gaming-pc": {
@@ -435,7 +1217,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688457/ple-elite-rtx-5060-prebuilt-ready-to-go-gaming-pc": {
@@ -462,14 +1244,14 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687512/ple-flare-rtx-5080-prebuilt-ready-to-go-gaming-pc": {
           "row": {
             "url": "https://www.ple.com.au/products/687512/ple-flare-rtx-5080-prebuilt-ready-to-go-gaming-pc",
             "title": "PLE Flare RTX 5080 Prebuilt Ready To Go Gaming PC",
-            "price": 4399,
+            "price": 4199,
             "wasPrice": 5628,
             "stock": "in-stock",
             "image": "",
@@ -489,7 +1271,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688196/ple-forge-rtx-5080-prebuilt-ready-to-go-gaming-pc": {
@@ -516,7 +1298,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/686881/ple-frost-rtx-5060-prebuilt-ready-to-go-gaming-pc": {
@@ -543,7 +1325,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688459/ple-glacier-rtx-5060-ti-prebuilt-ready-to-go-gaming-pc": {
@@ -570,7 +1352,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688234/ple-helix-rtx-5060-prebuilt-ready-to-go-gaming-pc": {
@@ -597,14 +1379,14 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687771/ple-ivory-rtx-5050-prebuilt-ready-to-go-gaming-pc": {
           "row": {
             "url": "https://www.ple.com.au/products/687771/ple-ivory-rtx-5050-prebuilt-ready-to-go-gaming-pc",
             "title": "PLE Ivory RTX 5050 Prebuilt Ready To Go Gaming PC",
-            "price": 1599,
+            "price": 1449,
             "wasPrice": 1775,
             "stock": "in-stock",
             "image": "",
@@ -624,7 +1406,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687430/ple-luna-rtx-5080-prebuilt-ready-to-go-gaming-pc": {
@@ -651,7 +1433,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687014/ple-mint-rtx-5070-prebuilt-ready-to-go-gaming-pc": {
@@ -678,7 +1460,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688458/ple-octane-rx-9050-prebuilt-ready-to-go-gaming-pc": {
@@ -705,7 +1487,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688233/ple-orbit-rtx-5060-ti-prebuilt-ready-to-go-gaming-pc": {
@@ -732,7 +1514,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687770/ple-pearl-rtx-5050-prebuilt-ready-to-go-gaming-pc": {
@@ -759,7 +1541,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687758/ple-phoenix-rtx-5080-prebuilt-ready-to-go-gaming-pc": {
@@ -786,7 +1568,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688804/ple-pulse-rx-9060-xt-prebuilt-ready-to-go-gaming-pc": {
@@ -813,7 +1595,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687516/ple-quantum-rtx-5090-prebuilt-ready-to-go-gaming-pc": {
@@ -840,7 +1622,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/689086/ple-retro-rtx-5070-prebuilt-ready-to-go-gaming-pc": {
@@ -867,14 +1649,14 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687517/ple-rogue-rtx-5060-prebuilt-ready-to-go-gaming-pc": {
           "row": {
             "url": "https://www.ple.com.au/products/687517/ple-rogue-rtx-5060-prebuilt-ready-to-go-gaming-pc",
             "title": "PLE Rogue RTX 5060 Prebuilt Ready To Go Gaming PC",
-            "price": 1899,
+            "price": 1499,
             "wasPrice": 2104,
             "stock": "in-stock",
             "image": "",
@@ -894,7 +1676,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687876/ple-scout-rtx-5060-prebuilt-ready-to-go-gaming-pc": {
@@ -921,7 +1703,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688654/ple-shadow-rx-9070-xt-prebuilt-ready-to-go-gaming-pc": {
@@ -948,14 +1730,14 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687012/ple-strike-rtx-5060-prebuilt-ready-to-go-gaming-pc": {
           "row": {
             "url": "https://www.ple.com.au/products/687012/ple-strike-rtx-5060-prebuilt-ready-to-go-gaming-pc",
             "title": "PLE Strike RTX 5060 Prebuilt Ready To Go Gaming PC",
-            "price": 1999,
+            "price": 1699,
             "wasPrice": 2479,
             "stock": "in-stock",
             "image": "",
@@ -975,7 +1757,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688806/ple-tide-rtx-5060-prebuilt-ready-to-go-gaming-pc": {
@@ -1002,7 +1784,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688299/ple-topaz-rtx-5070-prebuilt-ready-to-go-gaming-pc": {
@@ -1029,7 +1811,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/682771/ple-trident-rtx-5090-prebuilt-ready-to-go-gaming-pc": {
@@ -1056,14 +1838,14 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688940/ple-warp-rx-9070-gre-prebuilt-ready-to-go-gaming-pc": {
           "row": {
             "url": "https://www.ple.com.au/products/688940/ple-warp-rx-9070-gre-prebuilt-ready-to-go-gaming-pc",
             "title": "PLE Warp RX 9070 GRE Prebuilt Ready To Go Gaming PC",
-            "price": 3299,
+            "price": 2999,
             "wasPrice": 3954,
             "stock": "in-stock",
             "image": "",
@@ -1078,8 +1860,12 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "detail": {
+            "parts": {},
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/686125/ple-wave-rtx-5060-ti-prebuilt-ready-to-go-gaming-pc": {
@@ -1101,8 +1887,12 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "detail": {
+            "parts": {},
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/687986/gigabyte-aero-x16-4wh-16-165hz-ryzen-9-ai-465-rtx-5070-16gb1tb-win-11-gaming-notebook-space-gray": {
@@ -1123,8 +1913,12 @@
             "kind": "laptop",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:13:01.593Z",
+          "detail": {
+            "parts": {},
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/687982/gigabyte-gaming-a16-3vh-16-165hz-ryzen-7-260-rtx-5060-16gb512gb-win-11-gaming-notebook-black-steel": {
@@ -1145,8 +1939,12 @@
             "kind": "laptop",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:13:01.593Z",
+          "detail": {
+            "parts": {},
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/687985/gigabyte-aero-x16-4wh-16-165hz-ryzen-9-ai-465-rtx-5070-16gb1tb-win-11-gaming-notebook-lunar-white": {
@@ -1167,8 +1965,12 @@
             "kind": "laptop",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:13:01.593Z",
+          "detail": {
+            "parts": {},
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/687981/gigabyte-aero-x16-1vh-16-165hz-ryzen-7-ai-350-rtx-5060-16gb512gb-win-11-gaming-notebook-lunar-white": {
@@ -1190,7 +1992,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/682970/msi-cyborg-15-b13w-156-144hz-i5-13420h-rtx-5050-16gb512gb-win-11-gaming-notebook": {
@@ -1211,8 +2013,12 @@
             "kind": "laptop",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:13:01.593Z",
+          "detail": {
+            "parts": {},
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/688189/msi-crosshair-16-max-hx-e2wgxk-16-oled-165hz-ultra-7-255hx-rtx-5070-16gb1tb-win-11-gaming-notebook": {
@@ -1234,7 +2040,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.593Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/676379/asus-rog-strix-g16-g614-16-165hz-ryzen-9-8940hx-rtx-5060-16gb1tb-win-11-gaming-notebook": {
@@ -1256,7 +2062,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/676376/asus-tuf-gaming-f16-fx608-16-165hz-i7-14650hx-rtx-5070-16gb1tb-win-11-notebook": {
@@ -1278,7 +2084,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.593Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/688185/msi-crosshair-16-max-hx-e2wgxk-16-165hz-oled-ultra-9-275hx-rtx-5070-16gb1tb-win-11-gaming-notebook": {
@@ -1300,7 +2106,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.593Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/672666/asus-gaming-v16-v3607-16-core-7-240h-rtx-4050-16gb512gb-win-11-home-ai-notebook": {
@@ -1322,7 +2128,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.593Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/688182/msi-raider-16-max-hx-b2wj-16-oled-240hz-ultra-9-290hx-plus-rtx-5090-32gb2tb-win-11-gaming-notebook": {
@@ -1344,7 +2150,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.593Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/688179/msi-cyborg-15-black-edition-a13veo-156-144hz-i7-13620h-rtx-4050-16gb512gb-win-11-gaming-notebook": {
@@ -1366,7 +2172,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/688178/msi-cyborg-15-black-edition-a13veo-156-144hz-i5-13420h-rtx-4050-16gb512gb-win-11-gaming-notebook": {
@@ -1388,7 +2194,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/688177/msi-cyborg-15-max-c2wg-156-144hz-core-7-240h-rtx-5070-16gb512gb-win-11-gaming-notebook": {
@@ -1410,7 +2216,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/688176/msi-cyborg-15-c13w-156-144hz-i7-13620h-rtx-5060-16gb512gb-win-11-gaming-notebook": {
@@ -1432,7 +2238,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/688175/msi-cyborg-15-c13w-156-144hz-i5-13420h-rtx-5050-16gb512gb-win-11-gaming-notebook": {
@@ -1454,7 +2260,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/688174/msi-cyborg-15-max-c2wg-156-144hz-core-7-240h-rtx-5070-16gb512gb-win-11-gaming-notebook": {
@@ -1476,7 +2282,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/685369/gigabyte-aorus-master-16-gen-2-6zj-16-oled-240hz-ryzen-9-9955hx3d-rtx-5090-32gb1tb-win-11-gaming-notebook": {
@@ -1498,7 +2304,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/685368/gigabyte-gaming-a16-5th-16-165hz-ryzen-7-170-rtx-5050-16gb512gb-win-11-gaming-notebook": {
@@ -1520,7 +2326,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/682910/asus-tuf-gaming-a16-16-144hz-ryzen-7-170-rtx-4050-16gb512gb-win-11-gaming-notebook": {
@@ -1542,7 +2348,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/682909/asus-tuf-gaming-a15-156-144hz-ryzen-7-170-rtx-3050-16gb512gb-win-11-gaming-notebook": {
@@ -1564,7 +2370,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/679598/gigabyte-gaming-a16-pro-dyh-16-165hz-core-7-240h-rtx-5080-32gb1tb-win-11-notebook": {
@@ -1586,7 +2392,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/675564/gigabyte-aero-x16-1wh-16-165hz-ryzen-ai-7-350-rtx-5070-16gb1tb-win-11-gaming-notebook-white": {
@@ -1608,7 +2414,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/688181/msi-raider-16-max-hx-b2wh-16-oled-240hz-ultra-9-290hx-plus-rtx-5070-ti-16gb1tb-win-11-gaming-notebook": {
@@ -1630,7 +2436,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.593Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/688180/msi-raider-16-max-hx-b2wi-16-oled-240hz-ultra-9-290hx-plus-rtx-5080-32gb2tb-win-11-gaming-notebook": {
@@ -1652,7 +2458,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.593Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/687984/gigabyte-gaming-a16-3vh-16-165hz-ryzen-7-260-rtx-5060-16gb1tb-win-11-gaming-notebook-black-steel": {
@@ -1674,7 +2480,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/687496/asus-rog-strix-g16-g615-16-25k-300hz-core-ultra-9-290hx-plus-rtx-5070-16gb1tb-win-11-gaming-notebook": {
@@ -1696,7 +2502,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/686062/asus-rog-zephyrus-g16-gu606-16-25k-oled-240hz-ultra-9-386h-rtx-5090-64gb2tb-win-11-gaming-notebook": {
@@ -1718,7 +2524,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/686061/asus-rog-strix-scar-18-g835-18-4k-240hz-ultra-9-290hx-rtx-5090-64gb1tb-win-11-gaming-notebook": {
@@ -1740,7 +2546,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/686060/asus-rog-strix-scar-18-g835-18-25k-240hz-ultra-9-290hx-rtx-5080-32gb1tb-win-11-gaming-notebook": {
@@ -1762,7 +2568,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/686059/asus-rog-zephyrus-g16-gu606-16-25k-oled-240hz-ultra-9-386h-rtx-5080-32gb1tb-win-11-gaming-notebook": {
@@ -1784,7 +2590,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/686058/asus-rog-strix-g16-g614-16-165hz-ryzen-9-890hx-rtx-5070-ti-16gb512gb-win-11-gaming-notebook": {
@@ -1806,7 +2612,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/685370/gigabyte-aorus-master-16-gen-2-6yj-16-oled-240hz-ryzen-9-9955hx3d-rtx-5080-32gb1tb-win-11-gaming-notebook": {
@@ -1828,7 +2634,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/685366/gigabyte-aero-x16-3th-16-165hz-ryzen-7-260-rtx-5050-16gb512gb-win-11-gaming-notebook-space-grey": {
@@ -1850,7 +2656,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/685365/gigabyte-aero-x16-3th-16-165hz-ryzen-7-260-rtx-5050-16gb512gb-win-11-gaming-notebook-lunar-white": {
@@ -1872,7 +2678,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/685364/gigabyte-aero-x16-3vh-16-165hz-ryzen-7-260-rtx-5060-16gb512gb-win-11-gaming-notebook-space-grey": {
@@ -1894,7 +2700,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/684922/asus-rog-zephyrus-duo-gx651-dual-16-3k-oled-120hz-touch-ultra-9-386h-rtx-5070-ti-32gb1tb-win-11-gaming-notebook": {
@@ -1916,7 +2722,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/684921/asus-rog-zephyrus-duo-gx651-dual-16-3k-oled-120hz-touch-ultra-9-386h-rtx-5090-64gb2tb-win-11-gaming-notebook": {
@@ -1938,7 +2744,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/682912/asus-rog-strix-g16-16-165hz-ryzen-9-8940hx-rtx-5080-32gb1tb-win-11-gaming-notebook": {
@@ -1960,7 +2766,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/675565/gigabyte-aero-x16-1wh-16-165hz-ryzen-ai-7-350-rtx-5070-16gb1tb-win-11-gaming-notebook-grey": {
@@ -1982,7 +2788,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.594Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-12T13:27:43.388Z"
         },
         "https://www.ple.com.au/products/687518/ple-aura-rx-9060-xt-prebuilt-ready-to-go-gaming-pc": {
@@ -2036,7 +2842,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-14T07:44:50.172Z"
         },
         "https://www.ple.com.au/products/689193/ple-ingot-rtx-3060-prebuilt-ready-to-go-gaming-pc": {
@@ -2063,7 +2869,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-14T07:44:50.172Z"
         },
         "https://www.ple.com.au/products/688943/ple-anchor-rx-9050-prebuilt-ready-to-go-gaming-pc": {
@@ -2090,7 +2896,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-16T02:42:30.364Z"
         },
         "https://www.ple.com.au/products/688805/ple-ace-rtx-3050-prebuilt-ready-to-go-gaming-pc": {
@@ -2117,7 +2923,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-16T14:12:54.817Z"
         },
         "https://www.ple.com.au/products/688652/ple-blackout-rx-9070-xt-prebuilt-ready-to-go-gaming-pc": {
@@ -2144,7 +2950,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.817Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-16T14:12:54.817Z"
         },
         "https://www.ple.com.au/products/689312/ple-opal-rx-9070-gre-prebuilt-ready-to-go-gaming-pc": {
@@ -2171,7 +2977,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-16T14:12:54.818Z"
         },
         "https://www.ple.com.au/products/685285/ple-void-rtx-5080-prebuilt-ready-to-go-gaming-pc": {
@@ -2198,7 +3004,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:12:54.818Z",
+          "seenAt": "2026-12-16T18:23:21.901Z",
           "firstSeenAt": "2026-12-16T14:12:54.818Z"
         },
         "https://www.ple.com.au/products/679599/gigabyte-gaming-a16-pro-dxh-16-165hz-core-7-240h-rtx-5070-ti-32gb1tb-win-11-notebook": {
@@ -2220,11 +3026,11 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:13:01.593Z",
+          "seenAt": "2026-12-16T18:23:29.469Z",
           "firstSeenAt": "2026-12-16T14:13:01.593Z"
         }
       },
-      "attemptedAt": "2026-12-16T14:12:44.799Z"
+      "attemptedAt": "2026-12-16T18:23:11.941Z"
     },
     "evatech": {
       "products": {
@@ -2259,7 +3065,7 @@
             "image": "https://evatech.com.au/img/p/8/6/3/8/1/86381.webp",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:00.354Z",
+          "seenAt": "2026-12-16T18:24:25.680Z",
           "firstSeenAt": "2026-12-12T13:28:39.661Z"
         },
         "https://evatech.com.au/custom-pc/240476/": {
@@ -2293,7 +3099,7 @@
             "image": "https://evatech.com.au/img/p/8/4/6/6/2/84662.webp",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:00.354Z",
+          "seenAt": "2026-12-16T18:24:25.680Z",
           "firstSeenAt": "2026-12-12T13:28:39.661Z"
         },
         "https://evatech.com.au/custom-pc/241824/": {
@@ -2322,7 +3128,7 @@
             "image": "https://evatech.com.au/img/p/8/5/7/4/4/85744.webp",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:00.354Z",
+          "seenAt": "2026-12-16T18:24:25.680Z",
           "firstSeenAt": "2026-12-12T13:28:39.661Z"
         },
         "https://evatech.com.au/custom-pc/241821/": {
@@ -2356,7 +3162,7 @@
             "image": "https://evatech.com.au/img/p/8/5/7/1/5/85715.webp",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:00.354Z",
+          "seenAt": "2026-12-16T18:24:25.680Z",
           "firstSeenAt": "2026-12-12T13:28:39.661Z"
         },
         "https://evatech.com.au/custom-pc/241768/": {
@@ -2390,7 +3196,7 @@
             "image": "https://evatech.com.au/img/p/8/5/7/8/1/85781.webp",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:00.354Z",
+          "seenAt": "2026-12-16T18:24:25.680Z",
           "firstSeenAt": "2026-12-12T13:28:39.661Z"
         },
         "https://evatech.com.au/custom-pc/240548/": {
@@ -2418,7 +3224,7 @@
             "image": "https://evatech.com.au/img/p/8/4/7/6/5/84765.webp",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:00.354Z",
+          "seenAt": "2026-12-16T18:24:25.680Z",
           "firstSeenAt": "2026-12-12T13:28:39.661Z"
         },
         "https://evatech.com.au/custom-pc/241766/": {
@@ -2449,11 +3255,11 @@
             "image": "https://evatech.com.au/img/p/8/5/7/2/5/85725.webp",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:00.354Z",
+          "seenAt": "2026-12-16T18:24:25.680Z",
           "firstSeenAt": "2026-12-12T13:28:39.661Z"
         }
       },
-      "attemptedAt": "2026-12-16T14:13:51.610Z"
+      "attemptedAt": "2026-12-16T18:24:16.993Z"
     },
     "umart": {
       "products": {
@@ -2461,8 +3267,8 @@
           "row": {
             "url": "https://www.umart.com.au/product/customizable-gigabyte-pc-72693",
             "title": "Customizable Gigabyte PC",
-            "price": 1992,
-            "wasPrice": 2091.5,
+            "price": 1907,
+            "wasPrice": 2006.5,
             "stock": "in-stock",
             "image": "",
             "parts": {},
@@ -2474,7 +3280,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:29:37.269Z"
         },
         "https://www.umart.com.au/product/customizable-asus-pc-1-72721": {
@@ -2494,15 +3300,15 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:29:37.269Z"
         },
         "https://www.umart.com.au/product/customizable-msi-pc-1-76726": {
           "row": {
             "url": "https://www.umart.com.au/product/customizable-msi-pc-1-76726",
             "title": "Customizable MSI PC -1",
-            "price": 2127,
-            "wasPrice": 2226.5,
+            "price": 2068,
+            "wasPrice": 2167.5,
             "stock": "in-stock",
             "image": "",
             "parts": {},
@@ -2514,7 +3320,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:29:37.269Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-7600x-radeon-rx-9060-xt-16g-gaming-pc-60675-93719": {
@@ -2543,7 +3349,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:29:37.269Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-7500f-radeon-rx-9070-gaming-pc-62033-96611": {
@@ -2572,7 +3378,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:29:37.269Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5080-gaming-pc-61934-96466": {
@@ -2601,7 +3407,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:29:37.269Z"
         },
         "https://www.umart.com.au/product/g5-intel-i5-14600k-geforce-rtx-5070-ti-gaming-pc-62069-96659": {
@@ -2630,7 +3436,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.399Z",
           "firstSeenAt": "2026-12-12T13:29:37.269Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5070-ti-gaming-pc-62199-96866": {
@@ -2659,7 +3465,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:29:37.269Z"
         },
         "https://www.umart.com.au/product/g9-ryzen-7-9800x3d-geforce-rtx-5080-gaming-pc-60083-92368": {
@@ -2688,7 +3494,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:29:37.269Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-5500-geforce-rtx-3060-12g-gaming-pc-62249-96900": {
@@ -2717,7 +3523,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:29:37.270Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5080-gaming-pc-62078-96667": {
@@ -2746,7 +3552,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:29:37.270Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-5600-geforce-rtx-5060-ti-8g-gaming-pc-62164-96774": {
@@ -2775,7 +3581,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:29:37.270Z"
         },
         "https://www.umart.com.au/product/g5-intel-i5-14600k-geforce-rtx-5070-gaming-pc-62034-96613": {
@@ -2804,7 +3610,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.399Z",
           "firstSeenAt": "2026-12-12T13:29:37.270Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-5600-geforce-rtx-3060-12g-gaming-pc-62248-96899": {
@@ -2833,7 +3639,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:29:37.270Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-5800x3d-geforce-rtx-5070-gaming-pc-62030-96596": {
@@ -2862,7 +3668,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.399Z",
           "firstSeenAt": "2026-12-12T13:29:37.270Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-5800x3d-radeon-rx-9070-gaming-pc-61875-96290": {
@@ -2891,7 +3697,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:29:37.270Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-5800x3d-geforce-rtx-5070-ti-gaming-pc-62068-96657": {
@@ -2920,7 +3726,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:29:37.270Z"
         },
         "https://www.umart.com.au/product/dell-pro-slim-i7-14700t-512gb-ssd-16gb-ram-w11p-desktop-pc-ctoc715-qcs1250-au-96285": {
@@ -2946,7 +3752,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-retro-pro-i5-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-ca-4l1-00sqwa-02-94399": {
@@ -2973,7 +3779,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-retro-pro-amd-ryzen-5-7500f-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-ca-4l2-00sqwa-02-94398": {
@@ -3001,7 +3807,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-horizon-pro-v2-intel-i5-14600kf-rtx-5070-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-snow-edition-ca-4q1-00d6wa-a3-90056": {
@@ -3029,7 +3835,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-gaming-system-infinity-xtreme-v7-intel-i7-14700f-rtx-5080-1tb-ssd-32gb-ram-w11h-gaming-desktop-pc-snow-edition-ca-4j1-00d6wa-07-97364": {
@@ -3057,7 +3863,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-gaming-system-infinity-pro-v7-ryzen-5-7500f-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-desktop-pc-snow-edition-ca-4j2-00d6wa-a7-97329": {
@@ -3085,7 +3891,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-gaming-system-infinity-pro-v7-i5-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-desktop-pc-black-ca-4j1-00d1wa-a7-97328": {
@@ -3112,7 +3918,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-gaming-system-retro-xtreme-amd-7800x3d-rtx-5080-2tb-ssd-32gb-ram-w11h-gaming-pc-with-retro-360-lcd-ca-4l2-00sqwa-03-94615": {
@@ -3141,7 +3947,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-gaming-system-retro-xtreme-intel-i7-14700f-rtx-5080-b760-wifi-2tb-ssd-32gb-ram-w11h-gaming-pc-with-retro-360-lcd-ca-4l1-00sqwa-03-94611": {
@@ -3170,7 +3976,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-nomad-pro-intel-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-hydrangea-blue-ca-4n1-00sfwa-01-92252": {
@@ -3198,7 +4004,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-nomad-pro-intel-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-black-ca-4n1-00s1wa-01-92142": {
@@ -3226,7 +4032,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-horizon-pro-v2-ryzen-5-7600-geforce-rtx-5070-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-snow-edition-ca-4q2-00d6wa-a3-90055": {
@@ -3254,7 +4060,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-horizon-xtreme-v2-ryzen-7-7800x3d-rtx-5080-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-snow-edition-ca-4q2-00d6wa-a2-90031": {
@@ -3282,7 +4088,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-genesis-ultimate-v5-ryzen-5-5600xt-rtx-5060-1tb-ssd-16gb-ram-w11h-gaming-desktop-pc-black-ca-4y2-00d1wa-05-90027": {
@@ -3310,7 +4116,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-horizon-pro-v2-ryzen-5-7600-geforce-rtx-5070-2tb-ssd-32gb-ram-w11h-desktop-gaming-pc-black-ca-4q2-00d1wa-a3-87409": {
@@ -3338,7 +4144,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-horizon-xtreme-v2-ryzen-7-7800x3d-rtx-5080-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-black-ca-4q2-00d1wa-a2-83808": {
@@ -3366,7 +4172,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-horizon-pro-v2-ti-i7-14700f-rtx-5070-ti-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-ca-4q1-00d1wa-ti-83144": {
@@ -3394,7 +4200,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-horizon-pro-v2-ti-ryzen-7-7800x3d-rtx-5070-ti-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-ca-4q2-00d1wa-ti-83143": {
@@ -3422,7 +4228,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-nomad-pro-intel-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-bubble-pink-ca-4n1-00sawa-01-83048": {
@@ -3450,7 +4256,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/msi-cyborg-15-max-c2wg-15-6in-fhd-ips-144hz-core-7-240h-rtx-5070-512gb-ssd-16gb-ram-w11h-gaming-laptop-cyborg-15-max-c2wg-244au-94738": {
@@ -3474,7 +4280,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:27.215Z",
+          "seenAt": "2026-12-16T18:24:52.477Z",
           "firstSeenAt": "2026-12-12T13:29:54.367Z"
         },
         "https://www.umart.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5070-gaming-pc-62525-97448": {
@@ -3489,8 +4295,21 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "detail": {
+            "parts": {
+              "CPU": "Intel Core Ultra 7 270K",
+              "Motherboard": "B860 mATX WiFi/Bluetooth",
+              "Graphics Card": "GeForce RTX 5070 12G",
+              "CPU Cooler": "Air Cooler",
+              "Storage": "1TB NVMe SSD",
+              "Memory": "32GB (2x16GB) DDR5 6000MHz",
+              "Power Supply": "750W Gold ATX",
+              "Case": "Lian Li DAN-A3 Mesh mATX Case - Black Beech Wood VYROKX Edition"
+            },
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g5-intel-i5-14600k-geforce-rtx-5060-ti-16g-gaming-pc-60698-93757": {
@@ -3519,7 +4338,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5070-ti-gaming-pc-62067-96656": {
@@ -3534,8 +4353,21 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "detail": {
+            "parts": {
+              "CPU": "Intel Core Ultra 7 270K",
+              "Motherboard": "B860 ATX WiFi/Bluetooth",
+              "Graphics Card": "GeForce RTX 5070 Ti 16G",
+              "CPU Cooler": "360mm AIO",
+              "Storage": "1TB NVMe SSD",
+              "Memory": "32GB (2x16GB) DDR5 6000MHz",
+              "Power Supply": "750W Gold ATX",
+              "Case": "Ocypus Gamma C74 Mid Tower ATX"
+            },
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-7500f-geforce-rtx-5060-ti-16g-gaming-pc-62452-97365": {
@@ -3550,8 +4382,21 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "detail": {
+            "parts": {
+              "CPU": "Ryzen 5 7500F",
+              "Motherboard": "B650 mATX WiFi/Bluetooth",
+              "Graphics Card": "GeForce RTX 5060 Ti 16G",
+              "CPU Cooler": "Air Cooler",
+              "Storage": "1TB NVMe SSD",
+              "Memory": "16GB (2x8GB) DDR5 6000MHz",
+              "Power Supply": "650W Bronze ATX",
+              "Case": "Lian Li DAN-A3 Mesh mATX Case - Beech Wood VYROKX Edition"
+            },
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-5500-radeon-rx-9050-8g-gaming-pc-62024-96585": {
@@ -3567,7 +4412,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-5700x-geforce-rtx-5060-ti-8g-gaming-pc-62167-96775": {
@@ -3582,8 +4427,21 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "detail": {
+            "parts": {
+              "CPU": "Ryzen 7 5700X",
+              "Motherboard": "B550M WiFi mATX WiFi/Bluetooth",
+              "Graphics Card": "GeForce RTX 5060 Ti 8G",
+              "CPU Cooler": "360mm AIO",
+              "Storage": "1TB NVMe SSD",
+              "Memory": "32GB (2x16GB) DDR4 3200MHz",
+              "Power Supply": "650W Bronze ATX",
+              "Case": "Antec FLUX M TG Compact mATX"
+            },
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5070-gaming-pc-62027-96587": {
@@ -3612,7 +4470,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g5-intel-i3-14100-geforce-rtx-3050-gaming-pc-61760-96061": {
@@ -3628,7 +4486,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g9-ryzen-7-9800x3d-geforce-rtx-5080-gaming-pc-61075-94355": {
@@ -3644,7 +4502,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g5-intel-i5-14600k-geforce-rtx-5060-ti-8g-gaming-pc-62443-97361": {
@@ -3660,7 +4518,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g9-ryzen-9-9950x3d-geforce-rtx-5080-cod-mw4-limited-edition-gaming-pc-powered-by-msi-62186-96817": {
@@ -3676,7 +4534,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5070-gaming-pc-62160-96862": {
@@ -3692,7 +4550,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g5-intel-ultra-250kf-geforce-rtx-5060-ti-16g-gaming-pc-62526-97449": {
@@ -3708,7 +4566,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-5500-geforce-rtx-3050-gaming-pc-61953-96447": {
@@ -3724,7 +4582,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5080-gaming-pc-60565-93400": {
@@ -3740,7 +4598,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-radeon-rx-9070-xt-gaming-pc-60676-93725": {
@@ -3769,7 +4627,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5070-ti-gaming-pc-59908-91900": {
@@ -3785,7 +4643,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-7500f-radeon-rx-9060-xt-16g-gaming-pc-62077-96776": {
@@ -3801,7 +4659,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-12T13:30:01.188Z"
         },
         "https://www.umart.com.au/product/thermaltake-genesis-ultimate-v5-ryzen-5-5600xt-rtx-5060-1tb-ssd-16gb-ram-w11h-gaming-desktop-pc-snow-ca-4y2-00d6wa-05-90028": {
@@ -3817,7 +4675,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:41.948Z",
+          "seenAt": "2026-12-16T18:25:07.008Z",
           "firstSeenAt": "2026-12-12T13:30:08.495Z"
         },
         "https://www.umart.com.au/product/thermaltake-nomad-pro-intel-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-snow-ca-4n1-00s6wa-01-92254": {
@@ -3833,7 +4691,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:41.948Z",
+          "seenAt": "2026-12-16T18:25:07.008Z",
           "firstSeenAt": "2026-12-12T13:30:08.495Z"
         },
         "https://www.umart.com.au/product/thermaltake-gaming-system-core-xtreme-v2-ryzen-7-9800x3d-rtx-5080-2tb-ssd-64gb-ram-w11h-desktop-gaming-pc-ca-4c2-00d1wa-02-82327": {
@@ -3861,7 +4719,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:18.116Z",
+          "seenAt": "2026-12-16T18:24:43.132Z",
           "firstSeenAt": "2026-12-12T13:30:08.495Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-7500f-geforce-rtx-5060-ti-16g-gaming-pc-61154-94489": {
@@ -3877,7 +4735,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5070-ti-gaming-pc-61933-96420": {
@@ -3893,7 +4751,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g7-intel-ultra-270k-geforce-rtx-5070-gaming-pc-powered-by-asus-62266-96925": {
@@ -3909,7 +4767,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g5-intel-i5-14600k-geforce-rtx-5060-gaming-pc-60837-93896": {
@@ -3925,7 +4783,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g5-intel-ultra-5-245kf-geforce-rtx-5070-gaming-pc-61211-94660": {
@@ -3941,7 +4799,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-7500f-radeon-rx-9070-gre-gaming-pc-62172-96777": {
@@ -3957,7 +4815,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5070-ti-gaming-pc-61538-95495": {
@@ -3973,7 +4831,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-radeon-rx-9070-xt-gaming-pc-61599-95572": {
@@ -3989,7 +4847,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-7-5800x3d-radeon-rx-9060-xt-16g-gaming-pc-61748-96033": {
@@ -4005,7 +4863,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g5-intel-ultra-5-245k-geforce-rtx-5060-gaming-pc-powered-by-gigabyte-61530-95441": {
@@ -4021,7 +4879,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-5-7600x-radeon-rx-9070-gaming-pc-61532-95447": {
@@ -4037,7 +4895,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g5-intel-i5-14400f-geforce-rtx-5060-gaming-pc-60437-93175": {
@@ -4053,7 +4911,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-12T13:30:25.219Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-radeon-rx-9070-gaming-pc-62459-97383": {
@@ -4082,7 +4940,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-14T07:46:05.837Z"
         },
         "https://www.umart.com.au/product/g5-ryzen-7-5800x3d-geforce-rtx-5070-gaming-pc-powered-by-msi-61480-95320": {
@@ -4097,8 +4955,21 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "detail": {
+            "parts": {
+              "CPU": "Ryzen 7 5800X3D",
+              "Motherboard": "MSI B550M PRO-VDH WiFi mATX WiFi/Bluetooth",
+              "Graphics Card": "MSI GeForce RTX 5070 12G Shadow 2X",
+              "CPU Cooler": "360mm AIO",
+              "Storage": "1TB NVMe SSD",
+              "Memory": "32GB (2x16GB) DDR4 3200MHz",
+              "Power Supply": "750W Gold ATX",
+              "Case": "Antec FLUX M TG Compact mATX"
+            },
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-14T07:46:28.900Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-7800x3d-radeon-rx-9070-xt-gaming-pc-61878-96293": {
@@ -4114,7 +4985,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:14:58.053Z",
+          "seenAt": "2026-12-16T18:25:23.213Z",
           "firstSeenAt": "2026-12-14T07:46:52.839Z"
         },
         "https://www.umart.com.au/product/g9-ryzen-9-9950x3d-geforce-rtx-5080-gaming-workstation-pc-powered-by-gigabyte-61615-95852": {
@@ -4143,7 +5014,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-16T02:43:46.280Z"
         },
         "https://www.umart.com.au/product/g7-ryzen-7-5800x3d-radeon-rx-9070-gaming-pc-62040-96614": {
@@ -4172,7 +5043,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-16T02:43:46.280Z"
         },
         "https://www.umart.com.au/product/g5-intel-i5-12400f-intel-arc-b580-12g-gaming-pc-62226-96876": {
@@ -4187,8 +5058,21 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:14:34.245Z",
+          "detail": {
+            "parts": {
+              "CPU": "Intel Core i5 12400F",
+              "Motherboard": "H610M WiFi mATX WiFi/Bluetooth",
+              "Graphics Card": "Intel Arc B580 12G",
+              "CPU Cooler": "Air Cooler",
+              "Storage": "1TB NVMe SSD",
+              "Memory": "16G (2x8G) DDR4 3200MHz",
+              "Power Supply": "650W Bronze ATX",
+              "Case": "DeepCool CC350 4F Mid Tower mATX"
+            },
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:24:59.222Z",
           "firstSeenAt": "2026-12-16T02:44:10.430Z"
         },
         "https://www.umart.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5080-gaming-pc-61966-96467": {
@@ -4217,11 +5101,11 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:14:11.020Z",
+          "seenAt": "2026-12-16T18:24:35.398Z",
           "firstSeenAt": "2026-12-16T14:14:11.020Z"
         }
       },
-      "attemptedAt": "2026-12-16T14:14:00.354Z"
+      "attemptedAt": "2026-12-16T18:24:25.681Z"
     },
     "msy": {
       "products": {
@@ -4229,8 +5113,8 @@
           "row": {
             "url": "https://www.msy.com.au/product/customizable-gigabyte-pc-72693",
             "title": "Customizable Gigabyte PC",
-            "price": 1992,
-            "wasPrice": 2091.5,
+            "price": 1907,
+            "wasPrice": 2006.5,
             "stock": "in-stock",
             "image": "",
             "parts": {},
@@ -4242,7 +5126,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/customizable-asus-pc-1-72721": {
@@ -4262,15 +5146,15 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/customizable-msi-pc-1-76726": {
           "row": {
             "url": "https://www.msy.com.au/product/customizable-msi-pc-1-76726",
             "title": "Customizable MSI PC -1",
-            "price": 2127,
-            "wasPrice": 2226.5,
+            "price": 2068,
+            "wasPrice": 2167.5,
             "stock": "in-stock",
             "image": "",
             "parts": {},
@@ -4282,7 +5166,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-7600x-radeon-rx-9060-xt-16g-gaming-pc-60675-93719": {
@@ -4311,7 +5195,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-7500f-radeon-rx-9070-gaming-pc-62033-96611": {
@@ -4340,7 +5224,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5080-gaming-pc-61934-96466": {
@@ -4369,7 +5253,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g5-intel-i5-14600k-geforce-rtx-5070-ti-gaming-pc-62069-96659": {
@@ -4398,7 +5282,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5070-ti-gaming-pc-62199-96866": {
@@ -4427,7 +5311,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g9-ryzen-7-9800x3d-geforce-rtx-5080-gaming-pc-60083-92368": {
@@ -4456,7 +5340,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-5500-geforce-rtx-3060-12g-gaming-pc-62249-96900": {
@@ -4485,7 +5369,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5080-gaming-pc-62078-96667": {
@@ -4514,7 +5398,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-5600-geforce-rtx-5060-ti-8g-gaming-pc-62164-96774": {
@@ -4543,7 +5427,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g5-intel-i5-14600k-geforce-rtx-5070-gaming-pc-62034-96613": {
@@ -4572,7 +5456,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-5600-geforce-rtx-3060-12g-gaming-pc-62248-96899": {
@@ -4601,7 +5485,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-5800x3d-geforce-rtx-5070-gaming-pc-62030-96596": {
@@ -4630,7 +5514,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-5800x3d-radeon-rx-9070-gaming-pc-61875-96290": {
@@ -4659,7 +5543,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-5800x3d-geforce-rtx-5070-ti-gaming-pc-62068-96657": {
@@ -4688,7 +5572,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
         "https://www.msy.com.au/product/dell-pro-slim-i7-14700t-512gb-ssd-16gb-ram-w11p-desktop-pc-ctoc715-qcs1250-au-96285": {
@@ -4714,7 +5598,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-retro-pro-i5-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-ca-4l1-00sqwa-02-94399": {
@@ -4741,7 +5625,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-retro-pro-amd-ryzen-5-7500f-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-ca-4l2-00sqwa-02-94398": {
@@ -4769,7 +5653,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-horizon-pro-v2-intel-i5-14600kf-rtx-5070-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-snow-edition-ca-4q1-00d6wa-a3-90056": {
@@ -4797,7 +5681,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-gaming-system-infinity-xtreme-v7-intel-i7-14700f-rtx-5080-1tb-ssd-32gb-ram-w11h-gaming-desktop-pc-snow-edition-ca-4j1-00d6wa-07-97364": {
@@ -4825,7 +5709,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-gaming-system-infinity-pro-v7-ryzen-5-7500f-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-desktop-pc-snow-edition-ca-4j2-00d6wa-a7-97329": {
@@ -4853,7 +5737,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-gaming-system-infinity-pro-v7-i5-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-desktop-pc-black-ca-4j1-00d1wa-a7-97328": {
@@ -4880,7 +5764,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-gaming-system-retro-xtreme-amd-7800x3d-rtx-5080-2tb-ssd-32gb-ram-w11h-gaming-pc-with-retro-360-lcd-ca-4l2-00sqwa-03-94615": {
@@ -4909,7 +5793,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-gaming-system-retro-xtreme-intel-i7-14700f-rtx-5080-b760-wifi-2tb-ssd-32gb-ram-w11h-gaming-pc-with-retro-360-lcd-ca-4l1-00sqwa-03-94611": {
@@ -4938,7 +5822,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-nomad-pro-intel-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-hydrangea-blue-ca-4n1-00sfwa-01-92252": {
@@ -4966,7 +5850,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-nomad-pro-intel-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-black-ca-4n1-00s1wa-01-92142": {
@@ -4994,7 +5878,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-horizon-pro-v2-ryzen-5-7600-geforce-rtx-5070-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-snow-edition-ca-4q2-00d6wa-a3-90055": {
@@ -5022,7 +5906,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-horizon-xtreme-v2-ryzen-7-7800x3d-rtx-5080-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-snow-edition-ca-4q2-00d6wa-a2-90031": {
@@ -5050,7 +5934,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-genesis-ultimate-v5-ryzen-5-5600xt-rtx-5060-1tb-ssd-16gb-ram-w11h-gaming-desktop-pc-black-ca-4y2-00d1wa-05-90027": {
@@ -5078,7 +5962,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-horizon-pro-v2-ryzen-5-7600-geforce-rtx-5070-2tb-ssd-32gb-ram-w11h-desktop-gaming-pc-black-ca-4q2-00d1wa-a3-87409": {
@@ -5106,7 +5990,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-horizon-xtreme-v2-ryzen-7-7800x3d-rtx-5080-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-black-ca-4q2-00d1wa-a2-83808": {
@@ -5134,7 +6018,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-horizon-pro-v2-ti-i7-14700f-rtx-5070-ti-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-ca-4q1-00d1wa-ti-83144": {
@@ -5162,7 +6046,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-horizon-pro-v2-ti-ryzen-7-7800x3d-rtx-5070-ti-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-ca-4q2-00d1wa-ti-83143": {
@@ -5190,7 +6074,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-nomad-pro-intel-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-bubble-pink-ca-4n1-00sawa-01-83048": {
@@ -5218,7 +6102,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/msi-cyborg-15-max-c2wg-15-6in-fhd-ips-144hz-core-7-240h-rtx-5070-512gb-ssd-16gb-ram-w11h-gaming-laptop-cyborg-15-max-c2wg-244au-94738": {
@@ -5242,7 +6126,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:28.314Z",
+          "seenAt": "2026-12-16T18:26:53.858Z",
           "firstSeenAt": "2026-12-12T13:31:54.786Z"
         },
         "https://www.msy.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5070-gaming-pc-62525-97448": {
@@ -5257,8 +6141,21 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "detail": {
+            "parts": {
+              "CPU": "Intel Core Ultra 7 270K",
+              "Motherboard": "B860 mATX WiFi/Bluetooth",
+              "Graphics Card": "GeForce RTX 5070 12G",
+              "CPU Cooler": "Air Cooler",
+              "Storage": "1TB NVMe SSD",
+              "Memory": "32GB (2x16GB) DDR5 6000MHz",
+              "Power Supply": "750W Gold ATX",
+              "Case": "Lian Li DAN-A3 Mesh mATX Case - Black Beech Wood VYROKX Edition"
+            },
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.605Z"
         },
         "https://www.msy.com.au/product/g5-intel-i5-14600k-geforce-rtx-5060-ti-16g-gaming-pc-60698-93757": {
@@ -5287,7 +6184,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.605Z"
         },
         "https://www.msy.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5070-ti-gaming-pc-62067-96656": {
@@ -5302,8 +6199,21 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "detail": {
+            "parts": {
+              "CPU": "Intel Core Ultra 7 270K",
+              "Motherboard": "B860 ATX WiFi/Bluetooth",
+              "Graphics Card": "GeForce RTX 5070 Ti 16G",
+              "CPU Cooler": "360mm AIO",
+              "Storage": "1TB NVMe SSD",
+              "Memory": "32GB (2x16GB) DDR5 6000MHz",
+              "Power Supply": "750W Gold ATX",
+              "Case": "Ocypus Gamma C74 Mid Tower ATX"
+            },
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.605Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-7500f-geforce-rtx-5060-ti-16g-gaming-pc-62452-97365": {
@@ -5318,8 +6228,21 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "detail": {
+            "parts": {
+              "CPU": "Ryzen 5 7500F",
+              "Motherboard": "B650 mATX WiFi/Bluetooth",
+              "Graphics Card": "GeForce RTX 5060 Ti 16G",
+              "CPU Cooler": "Air Cooler",
+              "Storage": "1TB NVMe SSD",
+              "Memory": "16GB (2x8GB) DDR5 6000MHz",
+              "Power Supply": "650W Bronze ATX",
+              "Case": "Lian Li DAN-A3 Mesh mATX Case - Beech Wood VYROKX Edition"
+            },
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-5500-radeon-rx-9050-8g-gaming-pc-62024-96585": {
@@ -5335,7 +6258,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-5700x-geforce-rtx-5060-ti-8g-gaming-pc-62167-96775": {
@@ -5350,8 +6273,21 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "detail": {
+            "parts": {
+              "CPU": "Ryzen 7 5700X",
+              "Motherboard": "B550M WiFi mATX WiFi/Bluetooth",
+              "Graphics Card": "GeForce RTX 5060 Ti 8G",
+              "CPU Cooler": "360mm AIO",
+              "Storage": "1TB NVMe SSD",
+              "Memory": "32GB (2x16GB) DDR4 3200MHz",
+              "Power Supply": "650W Bronze ATX",
+              "Case": "Antec FLUX M TG Compact mATX"
+            },
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5070-gaming-pc-62027-96587": {
@@ -5380,7 +6316,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g5-intel-i3-14100-geforce-rtx-3050-gaming-pc-61760-96061": {
@@ -5396,7 +6332,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.133Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g9-ryzen-7-9800x3d-geforce-rtx-5080-gaming-pc-61075-94355": {
@@ -5412,7 +6348,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g5-intel-i5-14600k-geforce-rtx-5060-ti-8g-gaming-pc-62443-97361": {
@@ -5428,7 +6364,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g9-ryzen-9-9950x3d-geforce-rtx-5080-cod-mw4-limited-edition-gaming-pc-powered-by-msi-62186-96817": {
@@ -5444,7 +6380,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5070-gaming-pc-62160-96862": {
@@ -5460,7 +6396,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g5-intel-ultra-250kf-geforce-rtx-5060-ti-16g-gaming-pc-62526-97449": {
@@ -5476,7 +6412,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-5500-geforce-rtx-3050-gaming-pc-61953-96447": {
@@ -5492,7 +6428,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5080-gaming-pc-60565-93400": {
@@ -5508,7 +6444,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-radeon-rx-9070-xt-gaming-pc-60676-93725": {
@@ -5537,7 +6473,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5070-ti-gaming-pc-59908-91900": {
@@ -5553,7 +6489,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.133Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-7500f-radeon-rx-9060-xt-16g-gaming-pc-62077-96776": {
@@ -5569,7 +6505,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-12T13:32:01.606Z"
         },
         "https://www.msy.com.au/product/thermaltake-genesis-ultimate-v5-ryzen-5-5600xt-rtx-5060-1tb-ssd-16gb-ram-w11h-gaming-desktop-pc-snow-ca-4y2-00d6wa-05-90028": {
@@ -5585,7 +6521,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:42.896Z",
+          "seenAt": "2026-12-16T18:27:08.287Z",
           "firstSeenAt": "2026-12-12T13:32:08.971Z"
         },
         "https://www.msy.com.au/product/thermaltake-nomad-pro-intel-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-snow-ca-4n1-00s6wa-01-92254": {
@@ -5601,7 +6537,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:42.896Z",
+          "seenAt": "2026-12-16T18:27:08.287Z",
           "firstSeenAt": "2026-12-12T13:32:08.971Z"
         },
         "https://www.msy.com.au/product/thermaltake-gaming-system-core-xtreme-v2-ryzen-7-9800x3d-rtx-5080-2tb-ssd-64gb-ram-w11h-desktop-gaming-pc-ca-4c2-00d1wa-02-82327": {
@@ -5629,7 +6565,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:19.185Z",
+          "seenAt": "2026-12-16T18:26:44.244Z",
           "firstSeenAt": "2026-12-12T13:32:08.971Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-7500f-geforce-rtx-5060-ti-16g-gaming-pc-61154-94489": {
@@ -5645,7 +6581,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.133Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5070-ti-gaming-pc-61933-96420": {
@@ -5661,7 +6597,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.134Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g7-intel-ultra-270k-geforce-rtx-5070-gaming-pc-powered-by-asus-62266-96925": {
@@ -5677,7 +6613,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.134Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g5-intel-i5-14600k-geforce-rtx-5060-gaming-pc-60837-93896": {
@@ -5693,7 +6629,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.134Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g5-intel-ultra-5-245kf-geforce-rtx-5070-gaming-pc-61211-94660": {
@@ -5709,7 +6645,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.134Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-7500f-radeon-rx-9070-gre-gaming-pc-62172-96777": {
@@ -5725,7 +6661,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.134Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-geforce-rtx-5070-ti-gaming-pc-61538-95495": {
@@ -5741,7 +6677,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.134Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-radeon-rx-9070-xt-gaming-pc-61599-95572": {
@@ -5757,7 +6693,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.134Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-7-5800x3d-radeon-rx-9060-xt-16g-gaming-pc-61748-96033": {
@@ -5773,7 +6709,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.133Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g5-intel-ultra-5-245k-geforce-rtx-5060-gaming-pc-powered-by-gigabyte-61530-95441": {
@@ -5789,7 +6725,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.134Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-5-7600x-radeon-rx-9070-gaming-pc-61532-95447": {
@@ -5805,7 +6741,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.134Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g5-intel-i5-14400f-geforce-rtx-5060-gaming-pc-60437-93175": {
@@ -5821,7 +6757,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.134Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-12T13:32:25.552Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-radeon-rx-9070-gaming-pc-62459-97383": {
@@ -5850,7 +6786,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-14T07:48:07.382Z"
         },
         "https://www.msy.com.au/product/g5-ryzen-7-5800x3d-geforce-rtx-5070-gaming-pc-powered-by-msi-61480-95320": {
@@ -5865,8 +6801,21 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "detail": {
+            "parts": {
+              "CPU": "Ryzen 7 5800X3D",
+              "Motherboard": "MSI B550M PRO-VDH WiFi mATX WiFi/Bluetooth",
+              "Graphics Card": "MSI GeForce RTX 5070 12G Shadow 2X",
+              "CPU Cooler": "360mm AIO",
+              "Storage": "1TB NVMe SSD",
+              "Memory": "32GB (2x16GB) DDR4 3200MHz",
+              "Power Supply": "750W Gold ATX",
+              "Case": "Antec FLUX M TG Compact mATX"
+            },
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-14T07:48:30.274Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-7800x3d-radeon-rx-9070-xt-gaming-pc-61878-96293": {
@@ -5882,7 +6831,7 @@
             "configurable": false
           },
           "detail": null,
-          "seenAt": "2026-12-16T14:16:59.133Z",
+          "seenAt": "2026-12-16T18:27:24.375Z",
           "firstSeenAt": "2026-12-14T07:48:55.437Z"
         },
         "https://www.msy.com.au/product/g9-ryzen-9-9950x3d-geforce-rtx-5080-gaming-workstation-pc-powered-by-gigabyte-61615-95852": {
@@ -5911,7 +6860,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-16T02:45:48.085Z"
         },
         "https://www.msy.com.au/product/g7-ryzen-7-5800x3d-radeon-rx-9070-gaming-pc-62040-96614": {
@@ -5940,7 +6889,7 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-16T02:45:48.085Z"
         },
         "https://www.msy.com.au/product/g5-intel-i5-12400f-intel-arc-b580-12g-gaming-pc-62226-96876": {
@@ -5955,8 +6904,21 @@
             "kind": "pc",
             "configurable": false
           },
-          "detail": null,
-          "seenAt": "2026-12-16T14:16:35.070Z",
+          "detail": {
+            "parts": {
+              "CPU": "Intel Core i5 12400F",
+              "Motherboard": "H610M WiFi mATX WiFi/Bluetooth",
+              "Graphics Card": "Intel Arc B580 12G",
+              "CPU Cooler": "Air Cooler",
+              "Storage": "1TB NVMe SSD",
+              "Memory": "16G (2x8G) DDR4 3200MHz",
+              "Power Supply": "650W Bronze ATX",
+              "Case": "DeepCool CC350 4F Mid Tower mATX"
+            },
+            "image": "",
+            "stock": "in-stock"
+          },
+          "seenAt": "2026-12-16T18:27:00.389Z",
           "firstSeenAt": "2026-12-16T02:46:11.825Z"
         },
         "https://www.msy.com.au/product/g7-intel-ultra-7-270k-geforce-rtx-5080-gaming-pc-61966-96467": {
@@ -5985,11 +6947,11 @@
             "image": "",
             "stock": "in-stock"
           },
-          "seenAt": "2026-12-16T14:16:11.281Z",
+          "seenAt": "2026-12-16T18:26:36.556Z",
           "firstSeenAt": "2026-12-16T14:16:11.281Z"
         }
       },
-      "attemptedAt": "2026-12-16T14:16:01.456Z"
+      "attemptedAt": "2026-12-16T18:26:26.802Z"
     }
   }
 }

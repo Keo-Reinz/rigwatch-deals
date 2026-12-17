@@ -171210,7 +171210,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-17"
   },
   "v1|227025079405|0": {
     "itemId": "v1|227025079405|0",
@@ -242990,6 +242990,1647 @@
         "source": "description",
         "activated": null,
         "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-17"
+  },
+  "v1|327484814724|0": {
+    "itemId": "v1|327484814724|0",
+    "title": "Gaming PC Full Package - GTA VI Ready - AMD - GIGABYTE - MSI - ALL PARTS ARE NEW",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "4TB"
+      },
+      {
+        "name": "Item Length",
+        "value": "40CM - 15IN"
+      },
+      {
+        "name": "GPU",
+        "value": "GIGABYTE GeForce RTX 3060 GAMING OC (rev.2.0) 12GB GDDR6 Graphics"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Item Height",
+        "value": "50CM - 19IN"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "8TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter, Dust Shield, RGB Lighting, Virtual Reality Ready"
+      },
+      {
+        "name": "Item Width",
+        "value": "20CM - 8IN"
+      },
+      {
+        "name": "Screen Size",
+        "value": "24 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.2GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "GIGABYTE B560M"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "256 GB"
+      },
+      {
+        "name": "Model",
+        "value": "ANTEC AX85"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB 3.1, USB-C, DisplayPort, USB 3.2, USB-A"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "6209.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/327484814724?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FWtM4rTKaVwVo8DF3UXuCt7zLomOe4Imq5RAzKnMp15Sm90ZVlYn7u8D2Obtq0KrMKjNvuVXQFfryrofx%2BiPsTM%2FS0Y6U9YWp%2BAN7KmQ7uO8AC%2FnnqkeAc8zAZaY0XGnN5ym2I7YzGY8AeqtVycZALpniwT8TY1nA6PkXp9fLflkr--u%2BsOB1S3q684EXop1Q%3D",
+    "itemCreationDate": "2026-11-30T10:43:11.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Bethanga",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060",
+        "name": "RTX 3060",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 25,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 7 9800x3d",
+        "name": "Ryzen 7 9800X3D",
+        "refName": "Ryzen 7 9800X3D",
+        "brand": "AMD",
+        "perf": 100,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 9800X3D",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 8000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 4000,
+          "kind": "hdd",
+          "interface": "sata",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-17"
+  },
+  "v1|137751332795|0": {
+    "itemId": "v1|137751332795|0",
+    "title": "ROG Strix Gaming PC Computer Ryzen 5*512GB SSD*16GB+GPU*WINDOWS 11Pro*WiFi*RGB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 3600X 6-Core Processor"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Custom Bundle",
+        "value": "No"
+      },
+      {
+        "name": "MPN",
+        "value": "Gaming"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB SSD"
+      },
+      {
+        "name": "Item Length",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1660 Ti"
+      },
+      {
+        "name": "Colour",
+        "value": "RGB"
+      },
+      {
+        "name": "HardDrive",
+        "value": "512 GB SSD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "PC"
+      },
+      {
+        "name": "Release Year",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "N/"
+      },
+      {
+        "name": "Item Height",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "OpticalDrive",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB SSd"
+      },
+      {
+        "name": "Features",
+        "value": "Gaming"
+      },
+      {
+        "name": "Item Width",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Warranty",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Screen Size",
+        "value": "None"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB RAM"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.80 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS ROG"
+      },
+      {
+        "name": "Graphics",
+        "value": "NVIDIA Geforce"
+      },
+      {
+        "name": "Series",
+        "value": "ROG Strix G10DK_G 10DK"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB RGB"
+      },
+      {
+        "name": "Model",
+        "value": "ROG Strix G10DK_G 10DK"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB-C"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "770.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/137751332795",
+    "itemCreationDate": "2026-09-21T22:15:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Parramatta",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 ti",
+        "name": "GTX 1660 Ti",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-17"
+  },
+  "v1|137722108144|0": {
+    "itemId": "v1|137722108144|0",
+    "title": "LEGION Gaming Ryzen 7*1TB SSD*32GB DDR5*RTX 3070*165Hz*WINDOWS 11Pro*Like NEW*RG",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 75800H with Radeon Graphics"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Custom Bundle",
+        "value": "No"
+      },
+      {
+        "name": "MPN",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB SSD NVME"
+      },
+      {
+        "name": "Item Length",
+        "value": "Lenovo"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3070 Laptop GPU"
+      },
+      {
+        "name": "Colour",
+        "value": "Grey"
+      },
+      {
+        "name": "Release Year",
+        "value": "Gaming Lenovo"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "N"
+      },
+      {
+        "name": "Item Height",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB SSD"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "10/100 LAN Card, Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, Widescreen Display, Wi-Fi"
+      },
+      {
+        "name": "Item Width",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "16 Core 3.20GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Series",
+        "value": "Legion"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1600 165Hz"
+      },
+      {
+        "name": "Model",
+        "value": "82N6"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB-C"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Item Weight",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "1890.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/137722108144?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2F0pMtuog2%2FTaGB4vpEIsNYbmbgZEgg6hiZcdG%2FdjRySP1nw5WSxoDqUvv0Y7wgPf1QoX69zUsRhNmoujC57X4gAb6D9sW8gpOAyUneEKpQno9cDfqcjVHd9Sv88786QtwElcFDd2a%2B6aJfHZ5Tt3MUGt1Ci%2FBoZ6OOJQa%2FaG1fYy1mUXnKUWmBHrP3BNlzFoU%3D",
+    "itemCreationDate": "2026-09-12T22:45:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Parramatta",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3070",
+        "name": "RTX 3070",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 39,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 5800H",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 5800H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-17"
+  },
+  "v1|137561298560|0": {
+    "itemId": "v1|137561298560|0",
+    "title": "2026 ASUS RGB Gaming 3D PC intel®Core™i7*14th GEN*32G+RX 6800 XT[16GB]*PRP$6,222",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "intel®Core™i7-14700"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Custom Bundle",
+        "value": "PC-Gaming lCD-Gaming Mouse & Keyboard"
+      },
+      {
+        "name": "MPN",
+        "value": "Gaming"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB nVme SSD"
+      },
+      {
+        "name": "Item Length",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "GPU",
+        "value": "Radeon RX 6800 XT [ 16 GB Dedicated GPU ]"
+      },
+      {
+        "name": "Colour",
+        "value": "RGB-White-Black"
+      },
+      {
+        "name": "HardDrive",
+        "value": "2TB nVme SSD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "PC"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "PC"
+      },
+      {
+        "name": "Item Height",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "OpticalDrive",
+        "value": "N/"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB nVme SSD"
+      },
+      {
+        "name": "Features",
+        "value": "Gaming"
+      },
+      {
+        "name": "Item Width",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Warranty",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Screen Size",
+        "value": "None"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB DDR5 RGB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "maximum turbo frequency of up to 5.4 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS Gaming 3D RGB"
+      },
+      {
+        "name": "Graphics",
+        "value": "ATi-Radeon RX 6800 XT [16 GB Dedicate GPU]"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS TOP Gaming"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "ASuS Prime Z690"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "Maximum Supported RAM 256 GB"
+      },
+      {
+        "name": "Model",
+        "value": "DESKTOP S95D9R8"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB-C, RGB, Display-Port"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "2950.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/137561298560?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2B3%2F3QVzzlKeubh3jZQxAqnyI6SsSQeoJBWc9omTY9eKveOEtZrVZMT%2F4sN9iwcuFnZqwQSpNOjqbwgDp2ZfDm2trkpd%2BDuxfXrVz8XCG%2FsI4fI%2FMg1itY16fgKoy6axo7XO0LNHKd%2BnmU3mDVchRfX5BoEHGOhlKMitXUigJLkvIZ0c6QVJaVfHU5GzeHDO0o%3D",
+    "itemCreationDate": "2026-08-01T23:15:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Parramatta",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 6800 xt",
+        "name": "RX 6800 XT",
+        "brand": "AMD",
+        "vram": 16,
+        "perf": 48,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": "MSI",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "agf",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "Z690",
+        "socket": "LGA1700",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "model": "ASuS Prime Z690",
+        "name": "ASuS Prime Z690",
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "model": "ARCTIC Liquid Freezer III Pro 360 A-RGB CPU Coole",
+        "name": "ARCTIC Liquid Freezer III Pro 360 A-RGB CPU Coole",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "specifics"
+        },
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-17"
+  },
+  "v1|137561297405|0": {
+    "itemId": "v1|137561297405|0",
+    "title": "MSI Gaming PC Computer Intel®Core™i5*256GB SSD+1TB*16GB+GPU*WINDOWS 11Pr*WiFi*RG",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "i5"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Custom Bundle",
+        "value": "No"
+      },
+      {
+        "name": "MPN",
+        "value": "Gaming"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "256 GB SSD"
+      },
+      {
+        "name": "Item Length",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 960"
+      },
+      {
+        "name": "Colour",
+        "value": "RGB"
+      },
+      {
+        "name": "HardDrive",
+        "value": "1 TB"
+      },
+      {
+        "name": "Form Factor",
+        "value": "PC"
+      },
+      {
+        "name": "Release Year",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "N/"
+      },
+      {
+        "name": "Item Height",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "OpticalDrive",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Features",
+        "value": "Gaming"
+      },
+      {
+        "name": "Item Width",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Warranty",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Screen Size",
+        "value": "None"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB RGB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.00 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI ENTHUSIAST Gaming"
+      },
+      {
+        "name": "Graphics",
+        "value": "NVIDIA GeForce GTX 960 GPu"
+      },
+      {
+        "name": "Series",
+        "value": "MSI EN THUSIAST GAMING"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB RGB"
+      },
+      {
+        "name": "Model",
+        "value": "MS-7A62"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "740.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/137561297405?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FfSDbqr0p1Bna1HCsbmLr%2FVkFSxPw6ux5E339rhGapW7IwnljwTTq9fsf9mixSWQOsWd5weKPMq4sfJpb%2F6HySiLK4CkdJjwStenviY8WENTY64piin0bZYuiZxga8KWZ41A69XCbwEI7BRkrHS%2Btuv%2B82QEd3WeuULI5GLpofcqjOIi2Y0SucrDnkPYCW1lc%3D",
+    "itemCreationDate": "2026-07-31T22:15:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Parramatta",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "title",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-17"
+  },
+  "v1|307015329901|0": {
+    "itemId": "v1|307015329901|0",
+    "title": "ASUS ROG Zephyrus G16 16in 2.5K OLED 240Hz Ultra 9 386H 32GB 1TB RTX 5070 W11H",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB-A, USB-C, HDMI"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Notebook"
+      },
+      {
+        "name": "GPU",
+        "value": "RTX 5070"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "GU606AP-TB002W"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "2 Years Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "32GB"
+      },
+      {
+        "name": "Model",
+        "value": "ROG Zephyrus G16"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel"
+      },
+      {
+        "name": "Processor Model",
+        "value": "Intel Core Ultra 9 386H"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "6374.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307015329901?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2B0wVx4%2FJIZnsCPMQ0%2BlflSvFas%2F8YBhCWaoaq%2BEIz3wFBjl1SqAOCIBX35klAnA68DktO%2FCWFeC0JzVcdvio57W9MMgBbcW2fpD0LHI%2BKWK8YvFyEKUsd3QonL29w%2FMDbDrzWYOxU6W2zE8AP1awDs%2BxClV1IU8YezovPNhTjBSeFgrZvCeacT%2FBfGjUzVqog%3D",
+    "itemCreationDate": "2026-06-21T08:36:26.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 386H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 386H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 250,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-17"
+  },
+  "v1|137324998176|0": {
+    "itemId": "v1|137324998176|0",
+    "title": "2026 ASUS Gaming 3D PC intel®Core™i7*14th GEN*64GB+RX6800 XT[16GB] GPU*PRP$6,700",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "intel®Core™i7-14700"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Custom Bundle",
+        "value": "PC-Gaming lCD-Gaming Mouse & Keyboard"
+      },
+      {
+        "name": "MPN",
+        "value": "Gaming"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB nVme SSD"
+      },
+      {
+        "name": "Item Length",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "GPU",
+        "value": "Radeon RX 6800 XT [ 16 GB Dedicated GPU ]"
+      },
+      {
+        "name": "Colour",
+        "value": "RGB-White-Black"
+      },
+      {
+        "name": "HardDrive",
+        "value": "2TB nVme SSD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "PC"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "Yes"
+      },
+      {
+        "name": "Item Height",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "OpticalDrive",
+        "value": "N/"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB nVme SSD"
+      },
+      {
+        "name": "Features",
+        "value": "Gaming"
+      },
+      {
+        "name": "Item Width",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Warranty",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Screen Size",
+        "value": "None"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "maximum turbo frequency of up to 5.4 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS Gaming 3D RGB"
+      },
+      {
+        "name": "Graphics",
+        "value": "ATi-Radeon RX 6800 XT [16 GB Dedicate GPU]"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS TOP Gaming"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "ASuS Prime Z690"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "Maximum Supported RAM 256 GB"
+      },
+      {
+        "name": "Model",
+        "value": "DESKTOP S95D9R8"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB-C, RGB, Display-Port"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "3300.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/137324998176?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BDyTCUFCESbwUQ1OpHftDx1IvGmR8WbRVsd6g2XyS8IDegh7z%2BEWBa88Ym%2F5gNyfYMZWjFlIeDymoaX%2FlnaXYSYS2pPI4NfY1DFLhWPraSksnWcxHPjkutS6RvOpfqp4bERQtnWT4hPMTIUj8K0QLUm%2BvlBmJtJPvxUsRYrV3759Aeu2ox7Ci5GsBCJauFbJs%3D",
+    "itemCreationDate": "2026-05-20T21:00:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Parramatta",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 6800 xt",
+        "name": "RX 6800 XT",
+        "brand": "AMD",
+        "vram": 16,
+        "perf": 48,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": "MSI",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "agf",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "Z690",
+        "socket": "LGA1700",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "model": "ASuS Prime Z690",
+        "name": "ASuS Prime Z690",
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "model": "ARCTIC Liquid Freezer III Pro 360 A-RGB CPU Coole",
+        "name": "ARCTIC Liquid Freezer III Pro 360 A-RGB CPU Coole",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "specifics"
+        },
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-17"
+  },
+  "v1|307014170630|0": {
+    "itemId": "v1|307014170630|0",
+    "title": "ASUS TUF Gaming A16 Laptop 16in FHD+ 165Hz R9 8940HX 16GB 1TB RTX 5060 8GB W11H",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB-A"
+      },
+      {
+        "name": "Features",
+        "value": "Backlight"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Notebook"
+      },
+      {
+        "name": "GPU",
+        "value": "RTX 5060"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "FA608PM-RV053W"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16GB"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1200"
+      },
+      {
+        "name": "Model",
+        "value": "TUF Gaming A16"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD"
+      },
+      {
+        "name": "Processor Model",
+        "value": "Ryzen 9 8940HX"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.3 GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "3510.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307014170630?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8VdkTV9Ea%2BQ2cyurXgROrmnYYhSAtCO7wGOuIpBGct7j7NhAa2ajeoel7K3LBZojqDzlkKnYwB2dN01YdbujHkF351XJQw9%2BQPVoh7Y%2BEMiSWoBvC2rjHpwUDWRnCOlf8B1mA8YaFsyY3luyF6vuo7Nu75pcIR9cQHkcShsenQUMxLWHM1hE6VAZFbSzkakvk%3D",
+    "itemCreationDate": "2026-06-20T17:14:44.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 8940HX",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 8940HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 370,
+        "rating": null,
+        "brand": "TUF",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "hx",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 4000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-17"
+  },
+  "v1|306504733986|0": {
+    "itemId": "v1|306504733986|0",
+    "title": "ROG Flow Z13 Gaming Laptop - Ryzen AI MAX+ 395, 32GB RAM, 1TB SSD, 13.4\" 2.5K",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Features",
+        "value": "Touchscreen"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon™ 8060S"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "2 Years Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "32GB"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1600"
+      },
+      {
+        "name": "Model",
+        "value": "ROG Flow Z13"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen™ AI MAX+ 395"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.1GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "13.4 in"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS ROG"
+      }
+    ],
+    "price": {
+      "value": "5394.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/306504733986?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8se8X0ccfVO1z7rYpu7jw7WlBfFNSqfh9hnaIO2EMvT%2F0YoG01RCjmFPWtJxVoXOCU9zxEPvdxLujQ6zf7v4XDFU0qBn6hKXjkNH4F5Z9lqgeQxLlw28a2Hfo%2FFX86lW1fdEHCLyUoRD40MgHQFN1MwIXgAMb8wK4h547Hk4UmzSAQCSjtLqKLTRbe23KqT%2BQ%3D",
+    "itemCreationDate": "2025-09-18T12:58:35.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 7600",
+        "name": "RX 7600",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 30,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "specifics"
       },
       "wifi": {
         "value": true,
@@ -390569,473 +392210,6 @@
         }
       ],
       "fetchedAt": "2026-12-07T08:10:11.608Z"
-    },
-    "227610726914": {
-      "items": [
-        {
-          "itemId": "v1|227610726914|526799277828",
-          "localizedAspects": [
-            {
-              "name": "CPU",
-              "value": "AMD Ryzen 5 3500U"
-            },
-            {
-              "name": "Color",
-              "value": "Black With Keyaboard and Mouse"
-            },
-            {
-              "name": "Brand",
-              "value": "Blackview"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "Casual Computing, Gaming, Workstation, Industrial, Office, Graphic Design, Engineering Coding"
-            },
-            {
-              "name": "Series",
-              "value": "Blackview MP50"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Mini Pc"
-            },
-            {
-              "name": "Model",
-              "value": "MP50 3500U"
-            },
-            {
-              "name": "RAM Size",
-              "value": "16 GB"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 5 3500U"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "Max 2 TB(not included)"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "GPU",
-              "value": "Radeon™ Vega 8 Graphics"
-            },
-            {
-              "name": "Features",
-              "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Ultra-Slim, VESA Mount, With Keyboard and Mouse"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "up to 3.70 GHz"
-            },
-            {
-              "name": "Connectivity",
-              "value": "Bluetooth 4.2, USB 2.0 Type A, HDMI, RJ45, DC Jack, Phone Jack, WiFi 2.4+5G, WIFI 5.0, USB 3.0 Type-A"
-            },
-            {
-              "name": "MPN",
-              "value": "MP50 3500U"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "Colour",
-              "value": "Silver,Black"
-            },
-            {
-              "name": "Release Year",
-              "value": "2026"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "Radeon™ Vega 8 Graphics"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "2 Years"
-            },
-            {
-              "name": "Item Height",
-              "value": "33mm"
-            },
-            {
-              "name": "Item Length",
-              "value": "100mm"
-            },
-            {
-              "name": "Item Width",
-              "value": "100mm"
-            },
-            {
-              "name": "Plug",
-              "value": "EU Plug"
-            },
-            {
-              "name": "Power Consumption",
-              "value": "15W"
-            },
-            {
-              "name": "CPU Cores",
-              "value": "4"
-            },
-            {
-              "name": "Processor Thread",
-              "value": "8 Threads"
-            },
-            {
-              "name": "Memory Type",
-              "value": "SO DIMM DDR4,2666MHz"
-            },
-            {
-              "name": "Cache",
-              "value": "4 MB L3 Cache"
-            },
-            {
-              "name": "WIFI",
-              "value": "IEEE 802.11 a, b/g, n, ac (wifi 5)"
-            },
-            {
-              "name": "Bluetooth",
-              "value": "Support Bluetooth 4.2"
-            },
-            {
-              "name": "Country/Region of Manufacture",
-              "value": "China"
-            }
-          ],
-          "price": {
-            "value": "489.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/227610726914?var=526799277828&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FRlT%2Bz5AGiYyIH29bDf80ZrGFwyPA1WvMrKVFTtxzvlgHpUp62iaaMdoRybKfaeZzE4du0WUzHaqpQ0%2BCfOlePVpIV7bG1IgBEkIb03K6WTgmmmptSS6pqoKtYy%2Bs2zZFcRsCcTQK2QYfKXzIhUQcBhVgSk4C0nK%2Ft54kQCNq3ugq8Aup7ASWbrynDknD6WIU%3D"
-        },
-        {
-          "itemId": "v1|227610726914|526799277829",
-          "localizedAspects": [
-            {
-              "name": "CPU",
-              "value": "AMD Ryzen 5 3500U"
-            },
-            {
-              "name": "Color",
-              "value": "Silver With Keyaboard and Mouse"
-            },
-            {
-              "name": "Brand",
-              "value": "Blackview"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "Casual Computing, Gaming, Workstation, Industrial, Office, Graphic Design, Engineering Coding"
-            },
-            {
-              "name": "Series",
-              "value": "Blackview MP50"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Mini Pc"
-            },
-            {
-              "name": "Model",
-              "value": "MP50 3500U"
-            },
-            {
-              "name": "RAM Size",
-              "value": "16 GB"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 5 3500U"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "Max 2 TB(not included)"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "GPU",
-              "value": "Radeon™ Vega 8 Graphics"
-            },
-            {
-              "name": "Features",
-              "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Ultra-Slim, VESA Mount, With Keyboard and Mouse"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "up to 3.70 GHz"
-            },
-            {
-              "name": "Connectivity",
-              "value": "Bluetooth 4.2, USB 2.0 Type A, HDMI, RJ45, DC Jack, Phone Jack, WiFi 2.4+5G, WIFI 5.0, USB 3.0 Type-A"
-            },
-            {
-              "name": "MPN",
-              "value": "MP50 3500U"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "Colour",
-              "value": "Silver,Black"
-            },
-            {
-              "name": "Release Year",
-              "value": "2026"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "Radeon™ Vega 8 Graphics"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "2 Years"
-            },
-            {
-              "name": "Item Height",
-              "value": "33mm"
-            },
-            {
-              "name": "Item Length",
-              "value": "100mm"
-            },
-            {
-              "name": "Item Width",
-              "value": "100mm"
-            },
-            {
-              "name": "Plug",
-              "value": "EU Plug"
-            },
-            {
-              "name": "Power Consumption",
-              "value": "15W"
-            },
-            {
-              "name": "CPU Cores",
-              "value": "4"
-            },
-            {
-              "name": "Processor Thread",
-              "value": "8 Threads"
-            },
-            {
-              "name": "Memory Type",
-              "value": "SO DIMM DDR4,2666MHz"
-            },
-            {
-              "name": "Cache",
-              "value": "4 MB L3 Cache"
-            },
-            {
-              "name": "WIFI",
-              "value": "IEEE 802.11 a, b/g, n, ac (wifi 5)"
-            },
-            {
-              "name": "Bluetooth",
-              "value": "Support Bluetooth 4.2"
-            },
-            {
-              "name": "Country/Region of Manufacture",
-              "value": "China"
-            }
-          ],
-          "price": {
-            "value": "459.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/227610726914?var=526799277829&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FRlT%2Bz5AGiYyIH29bDf80ZrGFwyPA1WvMrKVFTtxzvlgHpUp62iaaMdoRybKfaeZzE4du0WUzHaqpQ0%2BCfOlePVpIV7bG1IgBEkIb03K6WTgmmmptSS6pqoKtYy%2Bs2zZFcRsCcTQK2QYfKXzIhUQcBhVgSk4C0nK%2Ft54kQCNq3ugq8Aup7ASWbrynDknD6WIU%3D"
-        },
-        {
-          "itemId": "v1|227610726914|526799277830",
-          "localizedAspects": [
-            {
-              "name": "CPU",
-              "value": "AMD Ryzen 7 3700U"
-            },
-            {
-              "name": "Color",
-              "value": "Black With Keyaboard and Mouse"
-            },
-            {
-              "name": "Brand",
-              "value": "Blackview"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "Casual Computing, Gaming, Workstation, Industrial, Office, Graphic Design, Engineering Coding"
-            },
-            {
-              "name": "Series",
-              "value": "Blackview MP50"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Mini Pc"
-            },
-            {
-              "name": "Model",
-              "value": "MP50 3500U"
-            },
-            {
-              "name": "RAM Size",
-              "value": "16 GB"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 5 3500U"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "Max 2 TB(not included)"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "GPU",
-              "value": "Radeon™ Vega 8 Graphics"
-            },
-            {
-              "name": "Features",
-              "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Ultra-Slim, VESA Mount, With Keyboard and Mouse"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "up to 3.70 GHz"
-            },
-            {
-              "name": "Connectivity",
-              "value": "Bluetooth 4.2, USB 2.0 Type A, HDMI, RJ45, DC Jack, Phone Jack, WiFi 2.4+5G, WIFI 5.0, USB 3.0 Type-A"
-            },
-            {
-              "name": "MPN",
-              "value": "MP50 3500U"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "Colour",
-              "value": "Silver,Black"
-            },
-            {
-              "name": "Release Year",
-              "value": "2026"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "Radeon™ Vega 8 Graphics"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "2 Years"
-            },
-            {
-              "name": "Item Height",
-              "value": "33mm"
-            },
-            {
-              "name": "Item Length",
-              "value": "100mm"
-            },
-            {
-              "name": "Item Width",
-              "value": "100mm"
-            },
-            {
-              "name": "Plug",
-              "value": "EU Plug"
-            },
-            {
-              "name": "Power Consumption",
-              "value": "15W"
-            },
-            {
-              "name": "CPU Cores",
-              "value": "4"
-            },
-            {
-              "name": "Processor Thread",
-              "value": "8 Threads"
-            },
-            {
-              "name": "Memory Type",
-              "value": "SO DIMM DDR4,2666MHz"
-            },
-            {
-              "name": "Cache",
-              "value": "4 MB L3 Cache"
-            },
-            {
-              "name": "WIFI",
-              "value": "IEEE 802.11 a, b/g, n, ac (wifi 5)"
-            },
-            {
-              "name": "Bluetooth",
-              "value": "Support Bluetooth 4.2"
-            },
-            {
-              "name": "Country/Region of Manufacture",
-              "value": "China"
-            }
-          ],
-          "price": {
-            "value": "569.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/227610726914?var=526799277830&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FRlT%2Bz5AGiYyIH29bDf80ZrGFwyPA1WvMrKVFTtxzvlgHpUp62iaaMdoRybKfaeZzE4du0WUzHaqpQ0%2BCfOlePVpIV7bG1IgBEkIb03K6WTgmmmptSS6pqoKtYy%2Bs2zZFcRsCcTQK2QYfKXzIhUQcBhVgSk4C0nK%2Ft54kQCNq3ugq8Aup7ASWbrynDknD6WIU%3D"
-        }
-      ],
-      "fetchedAt": "2026-12-07T08:12:26.907Z"
     },
     "880071295035": {
       "items": [

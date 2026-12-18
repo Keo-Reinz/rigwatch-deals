@@ -241749,6 +241749,121 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-18"
   },
+  "v1|206777086722|0": {
+    "itemId": "v1|206777086722|0",
+    "title": "Dell 7820 WS Tower 2x Intel Xeon Gold 8C 128GB RAM 1Tb M.2 RTX 3090 W11 WiFi BT",
+    "condition": "Very Good - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Dell"
+      },
+      {
+        "name": "Hard Drive Capacity GB",
+        "value": "1024"
+      },
+      {
+        "name": "Hard Drive Capacity TB",
+        "value": "8.000000"
+      },
+      {
+        "name": "Model",
+        "value": "Precision 7820"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Xeon Gold 6244@ 3.6Ghz 8 Core/ 16 Threads, 4.4 GHz Boost"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.600000"
+      },
+      {
+        "name": "RAM Size",
+        "value": "128"
+      },
+      {
+        "name": "Screen Size",
+        "value": "0"
+      },
+      {
+        "name": "Storage Capacity",
+        "value": "0"
+      },
+      {
+        "name": "Type",
+        "value": "Precision 7820"
+      }
+    ],
+    "price": {
+      "value": "4990.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/206777086722",
+    "itemCreationDate": "2026-12-18T11:52:03.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Yatala",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3090",
+        "name": "RTX 3090",
+        "brand": "NVIDIA",
+        "vram": 24,
+        "perf": 55,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 128,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 950,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-18"
+  },
   "__groups": {
     "227598870364": {
       "items": [

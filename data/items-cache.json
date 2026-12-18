@@ -242645,6 +242645,164 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-18"
   },
+  "v1|840232613650|0": {
+    "itemId": "v1|840232613650|0",
+    "title": "Asus TUF Gaming F16 FX607VJ Intel Core 5 210H 16GB RAM 512GB SSD RTX3050 6GB 16\"",
+    "condition": "Certified - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16\" (1920 x 1200, WUXGA) Non Touch 144Hz"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Features",
+        "value": "10/100 LAN Card, Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "SSD Only"
+      },
+      {
+        "name": "Type",
+        "value": "TUF GAMING F16"
+      },
+      {
+        "name": "Colour",
+        "value": "Mecha Grey"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1200"
+      },
+      {
+        "name": "Series",
+        "value": "TUF GAMING F16"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Graphic Design"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel® Core™ 5 Processor 210H"
+      },
+      {
+        "name": "MPN",
+        "value": "FX607VJ-RL054W"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512GB PCIe® 4.0 NVMe™ M.2 SSD"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA® GeForce RTX™ 3050 Laptop GPU 6GB GDDR6"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.2 GHz (12MB Cache, up to 4.8 GHz, 8 cores, 12 Threads)"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Model",
+        "value": "FX607VJ-RL054W"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      }
+    ],
+    "price": {
+      "value": "1095.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/840232613650",
+    "itemCreationDate": "2026-12-18T23:35:17.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Rowville",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": null,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-18"
+  },
   "__groups": {
     "227598870364": {
       "items": [

@@ -45590,7 +45590,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-17"
+    "lastSeen": "2026-12-18"
   },
   "v1|840136107076|0": {
     "itemId": "v1|840136107076|0",
@@ -113380,7 +113380,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-18"
   },
   "v1|128058939403|0": {
     "itemId": "v1|128058939403|0",
@@ -241235,6 +241235,515 @@
         "source": "specifics",
         "activated": null,
         "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-18"
+  },
+  "v1|227144232181|0": {
+    "itemId": "v1|227144232181|0",
+    "title": "GMR Pulse RTX 5060Ti Gaming PC - (Ryzen 5 5600X | 32GB RAM | RTX 5060Ti 16GB...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "GMR"
+      },
+      {
+        "name": "Model",
+        "value": "GMR-PULSE-02-5060TI"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5600X 6 Core Processor (6 Cores/12 Threads)"
+      },
+      {
+        "name": "MPN",
+        "value": "GMR-PULSE-02-5060TI"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "UPC",
+        "value": "00290088873386"
+      }
+    ],
+    "price": {
+      "value": "3299.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227144232181",
+    "itemCreationDate": "2025-12-23T23:32:33.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060 ti",
+        "name": "RTX 5060 Ti",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 44,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600X",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "ASUS PRIME B550M-A WIFI II Mainboard",
+        "name": "ASUS PRIME B550M-A WIFI II Mainboard",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-18"
+  },
+  "v1|960325287884|0": {
+    "itemId": "v1|960325287884|0",
+    "title": "MONSTER 👹 gaming/trading PC.  Newly built, Check specs",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core LGA 1851 265KF 5.50 Ghz CPU Processor"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Quad (4) Screens (24/24/24/27 inch)"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Engineering Coding, Gaming, Graphic Design, Industrial, Office, Workstation, Casual Computing, trading"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "4TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.5 Ghz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Series",
+        "value": "LGA 1851 ATX"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, DisplayPort"
+      },
+      {
+        "name": "Features",
+        "value": "Tempered Glass Side Panel"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "6 TB"
+      },
+      {
+        "name": "Case Material",
+        "value": "Tempered Glass"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "4066.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960325287884?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BYysIs1udBraOAcIMmW4ve6JPh80L13IenpoqHZJVY2dqpYWPX9MJWYynekvVmd5hmEhjx0tTQn9Nlvi1niH4Dcf%2FYHboZIepFT7Mf7rmEaYLPjhgSVFcaBWhKNRSo19mJ11j20y%2ByxVjGwXSQmJ7vRY6%2Fnd1tHIlF6yumd2GvG9HbRo80mX%2BHDdtQUYg4MGY%3D",
+    "itemCreationDate": "2026-12-18T05:21:52.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Newstead",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-18"
+  },
+  "v1|138015357843|0": {
+    "itemId": "v1|138015357843|0",
+    "title": "GMKtec Mini PC Gaming M7 Ultra Ryzen 7 PRO 6850U 32GB DDR5 RAM 1TB Ryzen 7 32+1T",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "GMKtec"
+      },
+      {
+        "name": "MPN",
+        "value": "6b23bdb453fce3a8d9e1b7ba"
+      },
+      {
+        "name": "Set name",
+        "value": "32+1T"
+      },
+      {
+        "name": "Processor description",
+        "value": "Ryzen 7 6850U"
+      },
+      {
+        "name": "Package Dimensions",
+        "value": "30 x 18.5 x 12 inches; 1.81 kg"
+      },
+      {
+        "name": "Item model number",
+        "value": "GMKtec NUCBOX M7 Ultra"
+      },
+      {
+        "name": "Date First Available",
+        "value": "14 09M 2026"
+      },
+      {
+        "name": "Screen Resolution",
+        "value": "3840 x 2160"
+      },
+      {
+        "name": "Max Screen Resolution",
+        "value": "7680x4320"
+      },
+      {
+        "name": "Processor",
+        "value": "4900 MHz amd_ryzen_7"
+      },
+      {
+        "name": "RAM",
+        "value": "32 GB DDR5"
+      },
+      {
+        "name": "Memory Speed",
+        "value": "4800 MHz"
+      },
+      {
+        "name": "Hard Drive",
+        "value": "1 TB SSD"
+      },
+      {
+        "name": "Graphics Coprocessor",
+        "value": "AMD Radeon 680M 12 Cores Graphics Card"
+      },
+      {
+        "name": "Chipset Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Card Description",
+        "value": "Integrated"
+      },
+      {
+        "name": "Wireless Type",
+        "value": "802.11ax"
+      },
+      {
+        "name": "Number of USB 2.0 Ports",
+        "value": "2"
+      },
+      {
+        "name": "Series",
+        "value": "NUCBOX M7"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Color",
+        "value": "Black(M7,32+1T)"
+      },
+      {
+        "name": "Processor Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Number of Processors",
+        "value": "8"
+      },
+      {
+        "name": "Computer Memory Type",
+        "value": "DDR5 RAM"
+      },
+      {
+        "name": "Flash Memory Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Hard Drive Interface",
+        "value": "PCIE x 16"
+      },
+      {
+        "name": "Hard Drive Rotational Speed",
+        "value": "7200"
+      },
+      {
+        "name": "Specific Uses For Product",
+        "value": "Education, Everyday Use, Multimedia"
+      },
+      {
+        "name": "Personal Computer Design Type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "Additional Features",
+        "value": "High-end processor, Large RAM, Fast SSD, USB4.0, High-resolution"
+      },
+      {
+        "name": "Hard Disk Description",
+        "value": "SSD"
+      },
+      {
+        "name": "Hardware Interface",
+        "value": "DisplayPort, Ethernet, HDMI, USB, USB Type C"
+      },
+      {
+        "name": "Item Weight",
+        "value": "3.98 pounds"
+      },
+      {
+        "name": "Video Output Interface",
+        "value": "HDMI, DisplayPort"
+      },
+      {
+        "name": "Hard Disk Interface",
+        "value": "PCIE x 16"
+      },
+      {
+        "name": "Style Name",
+        "value": "Minimalist"
+      },
+      {
+        "name": "EU Spare Part Availability Duration",
+        "value": "1 Years"
+      },
+      {
+        "name": "Cooling Method",
+        "value": "Air"
+      },
+      {
+        "name": "Compatible Devices",
+        "value": "Headphone, Keyboard, Monitor, Mouse, Printer, Projector, Speaker,"
+      },
+      {
+        "name": "Power Plug Type",
+        "value": "Moulded 2-pin BS 4573 UK Shaver plug"
+      },
+      {
+        "name": "Security Features",
+        "value": "Windows Security Features"
+      }
+    ],
+    "price": {
+      "value": "2586.28",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/138015357843?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FgOla%2BtJzhAUUkD6MNEsSl9j1SquWKUv27IoPZfBh1cMCX6GAUnr1y1jx%2Ffb4DvUWEsFD76%2Bqe6AfIdoacKu9zHslyquf96wEFFfHGMlhAlkv9ipkBgtjIHvvSyIEZGZpSQKQOwg7RWXwaOelWxSGcm67qCsRnbB6vWxYgfWMpMOQQxVdZdFOnBSGY7AJwvWk%3D",
+    "itemCreationDate": "2026-12-18T06:21:58.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Adelaide",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1050 ti",
+        "name": "GTX 1050 Ti",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 6.5,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 6850U",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 6850U",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "specifics"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 3,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
       }
     },
     "factsVersion": 2,

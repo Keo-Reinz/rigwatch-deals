@@ -242414,6 +242414,237 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-18"
   },
+  "v1|198877615032|0": {
+    "itemId": "v1|198877615032|0",
+    "title": "G7 Intel Ultra 7 270K GeForce RTX 5070 Ti Gaming PC 62504",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "62504"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "5043.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198877615032",
+    "itemCreationDate": "2026-12-18T18:18:06.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 7 270k plus",
+        "name": "Core Ultra 7 270K",
+        "refName": "Core Ultra 7 270K Plus",
+        "brand": "Intel",
+        "perf": 83,
+        "cores": 24,
+        "socket": "LGA1851",
+        "tdp": 125,
+        "approximate": true,
+        "label": "Core Ultra 7 270K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": 6000,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B860",
+        "socket": "LGA1851",
+        "tier": 1,
+        "formFactor": "ATX",
+        "wifi": true,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-18"
+  },
+  "v1|198877614945|0": {
+    "itemId": "v1|198877614945|0",
+    "title": "G5 Intel Ultra 5 250K GeForce RTX 5070 Gaming PC 61972",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "61972"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "4147.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198877614945",
+    "itemCreationDate": "2026-12-18T18:18:03.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 5 250k plus",
+        "name": "Core Ultra 5 250K",
+        "refName": "Core Ultra 5 250K Plus",
+        "brand": "Intel",
+        "perf": 79,
+        "cores": 18,
+        "socket": "LGA1851",
+        "tdp": 125,
+        "approximate": true,
+        "label": "Core Ultra 5 250K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": 6000,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B860",
+        "socket": "LGA1851",
+        "tier": 1,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "air",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-18"
+  },
   "__groups": {
     "227598870364": {
       "items": [

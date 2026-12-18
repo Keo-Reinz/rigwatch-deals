@@ -241864,6 +241864,110 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-18"
   },
+  "v1|267875863244|0": {
+    "itemId": "v1|267875863244|0",
+    "title": "gaming pc",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "i7"
+      },
+      {
+        "name": "RAM Size",
+        "value": "24 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      }
+    ],
+    "price": {
+      "value": "530.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/267875863244",
+    "itemCreationDate": "2026-12-18T12:56:29.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Batemans Bay",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 580",
+        "name": "RX 580",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 10,
+        "approximate": false,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-4790K",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-4790K",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 24,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": null,
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 240,
+        "model": "thermaltake 650w psu 256g nvme for snappy response 500",
+        "name": "thermaltake 650w psu 256g nvme for snappy response 500",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 256,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-18"
+  },
   "__groups": {
     "227598870364": {
       "items": [

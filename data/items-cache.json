@@ -241902,6 +241902,108 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-19"
   },
+  "v1|407442902311|0": {
+    "itemId": "v1|407442902311|0",
+    "title": "Acer Predator Tower Gaming Desktop PC Black RGB Dedicated Graphics 3.20GHz",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "Acer Predator"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Model",
+        "value": "Predator"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-A"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.20 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "738.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/407442902311?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BGD7v9PwLxw9WkyXTUQrB3LoXlEViXwKpKIqO%2FXHhMPz0d4zf4uemfIrnUWCwRIGl3a4kCfi9DWTOeJZXfaUfgixPVDY3cypbi%2FbElkm0uBZH8cFuK0IGOAKozJRS62HJhc6UfVaDpL3nyMABz5%2F6rsNrBtB9ArfHi%2BHfHMoArgEHD0lhLxSYU8vRicPMwijw%3D",
+    "itemCreationDate": "2026-12-19T01:13:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Plumpton",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2060 super",
+        "name": "RTX 2060 Super",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 22,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-19"
+  },
   "__groups": {
     "227598870364": {
       "items": [

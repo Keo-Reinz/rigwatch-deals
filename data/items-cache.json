@@ -241323,6 +241323,974 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-20"
   },
+  "v1|900183509983|0": {
+    "itemId": "v1|900183509983|0",
+    "title": "Acer Predator Orion 7000 Core i9-12900K 16GB 512GB SSD+2TB HDD RTX 3080 PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "DG.E2TSA.002"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      }
+    ],
+    "price": {
+      "value": "2499.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900183509983",
+    "itemCreationDate": "2026-12-20T05:38:26.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3080",
+        "name": "RTX 3080",
+        "brand": "NVIDIA",
+        "vram": 10,
+        "perf": 48,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i9 12900k",
+        "name": "Core i9-12900K",
+        "refName": "Core i9-12900K",
+        "brand": "Intel",
+        "perf": 76,
+        "cores": 16,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i9-12900K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 800,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 2000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-20"
+  },
+  "v1|900183509913|0": {
+    "itemId": "v1|900183509913|0",
+    "title": "Acer Predator Orion 3000 Core i7-13700 16GB 512GB SSD+1TB HDD RTX 3070 Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "DG.BK4SA.002"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      }
+    ],
+    "price": {
+      "value": "1519.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900183509913",
+    "itemCreationDate": "2026-12-20T05:38:20.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3070",
+        "name": "RTX 3070",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 39,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i7 13700k",
+        "name": "Core i7-13700",
+        "refName": "Core i7-13700K",
+        "brand": "Intel",
+        "perf": 81,
+        "cores": 16,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i7-13700",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 500,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-20"
+  },
+  "v1|820503853185|0": {
+    "itemId": "v1|820503853185|0",
+    "title": "X8 AI Mini PC AMD Ryzen 9 AI HX 470 32GB(2x16GB)DDR5 1TB SSD Mini Gaming PC",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Specific uses for product",
+        "value": "Business, Education,AI Creation, Video Editing, Programming, 3D R"
+      },
+      {
+        "name": "Graphics coprocessor",
+        "value": "AMD Radeon 890m (3100MHz)"
+      },
+      {
+        "name": "Cache size",
+        "value": "24 MB"
+      },
+      {
+        "name": "Personal computer design type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "Colour",
+        "value": "Silver2"
+      },
+      {
+        "name": "Brand",
+        "value": "Reatan"
+      },
+      {
+        "name": "Memory storage capacity",
+        "value": "32 GB"
+      },
+      {
+        "name": "Type",
+        "value": "X8 AI Mini PC"
+      },
+      {
+        "name": "CPU speed",
+        "value": "3.3 GHz"
+      },
+      {
+        "name": "CPU model",
+        "value": "Ryzen 9"
+      },
+      {
+        "name": "Graphics card description",
+        "value": "Integrated"
+      },
+      {
+        "name": "Operating System",
+        "value": "OS 11 Pro"
+      }
+    ],
+    "price": {
+      "value": "2999.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/820503853185",
+    "itemCreationDate": "2026-12-20T05:13:09.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Corio",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 8000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-20"
+  },
+  "v1|900183509852|0": {
+    "itemId": "v1|900183509852|0",
+    "title": "Acer Predator Helios Neo 16S Core Ultra 9 275HX 32GB 1TB SSD RTX 5070 Ti Laptop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "NH.QX7SA.002"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 9 275HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "2449.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900183509852",
+    "itemCreationDate": "2026-12-20T05:38:15.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 5070 Ti Laptop GPU",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": null,
+        "mobile": true,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-20"
+  },
+  "v1|900183509757|0": {
+    "itemId": "v1|900183509757|0",
+    "title": "Acer Predator Helios Neo 16S Core Ultra 9 275HX 32GB 1TB SSD RTX 5060 16\" Laptop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "NH.QX9SA.003"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 9 275HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "2069.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900183509757",
+    "itemCreationDate": "2026-12-20T05:38:08.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-20"
+  },
+  "v1|900183509695|0": {
+    "itemId": "v1|900183509695|0",
+    "title": "Acer Predator Helios 18 Core Ultra 9 275HX 96GB 1TB+1TB SSD RTX 5080 18\" Laptop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "NH.QVYSA.006"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 9 275HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "18 in"
+      }
+    ],
+    "price": {
+      "value": "4999.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900183509695",
+    "itemCreationDate": "2026-12-20T05:38:03.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 96,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-20"
+  },
+  "v1|900183509621|0": {
+    "itemId": "v1|900183509621|0",
+    "title": "Acer Predator Helios 16 Core i7-14700HX 32GB 1TB SSD RTX 4070 16\" Laptop PH16-72",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "NH.QNXSA.002"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-14700HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "2019.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900183509621",
+    "itemCreationDate": "2026-12-20T05:37:57.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4070",
+        "name": "RTX 4070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 51,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-14700HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-14700HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-20"
+  },
+  "v1|900183509400|0": {
+    "itemId": "v1|900183509400|0",
+    "title": "Acer Nitro V 16S Core 7 240H 32GB 1TB SSD RTX 5060 16\" Laptop ANV16S-71",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "NH.QXCSA.003"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core 7 240H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "1619.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900183509400",
+    "itemCreationDate": "2026-12-20T05:37:38.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-20"
+  },
+  "v1|900183508970|0": {
+    "itemId": "v1|900183508970|0",
+    "title": "Acer Nitro V 15 Core 5 210H 16GB 1TB SSD RTX 5050 15.6\" Laptop ANV15-52",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "NH.QZ9SA.00A"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core 5 210H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      }
+    ],
+    "price": {
+      "value": "1179.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900183508970",
+    "itemCreationDate": "2026-12-20T05:37:26.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-20"
+  },
+  "v1|900183507585|0": {
+    "itemId": "v1|900183507585|0",
+    "title": "Acer Aspire 7 Core i5-13420H 16GB 512GB SSD RTX 3050 15.6\" Laptop A715-59G",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "NH.QX6SA.003"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i5-13420H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      }
+    ],
+    "price": {
+      "value": "889.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900183507585",
+    "itemCreationDate": "2026-12-20T05:35:50.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-13420H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-13420H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-20"
+  },
+  "v1|900183507202|0": {
+    "itemId": "v1|900183507202|0",
+    "title": "Acer Aspire 14 Core Ultra 7 155H 16GB 512GB SSD RTX 3050 14\" Laptop A14-71GM",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "NX.J6YSA.001"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 7 155H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "14 in"
+      }
+    ],
+    "price": {
+      "value": "1089.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900183507202",
+    "itemCreationDate": "2026-12-20T05:35:15.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 7 155H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 7 155H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-20"
+  },
   "__groups": {
     "227598870364": {
       "items": [

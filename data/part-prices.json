@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-20T11:58:49.725Z",
-  "cursor": 118,
+  "checkedAt": "2026-12-21T09:18:26.946Z",
+  "cursor": 58,
   "exact": {
     "gpu": {
       "rtx 5060 ti/16gb/dual gb2062d graphics ne7506t019p1 palit": {
@@ -9,7 +9,7 @@
           859
         ],
         "seen": 2,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "rtx 5060 ti/16gb/gigabyte oc windforce": {
         "prices": [
@@ -17,16 +17,16 @@
           981.69
         ],
         "seen": 2,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "rtx 5060 ti/16gb/dual palit": {
         "prices": [
-          1027.47,
-          1027.52,
-          1027.52
+          1092.71,
+          1092.76,
+          1092.76
         ],
         "seen": 3,
-        "checkedAt": "2026-12-17T21:22:31.904Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "rtx 5060 ti/16gb/gigabyte windforce": {
         "prices": [
@@ -35,7 +35,7 @@
           1111.93
         ],
         "seen": 3,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "rtx 5060 ti/16gb/edge gpu oc twin white zotac": {
         "prices": [
@@ -52,7 +52,7 @@
           1137.96
         ],
         "seen": 3,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "rtx 5060 ti/16gb/gigabyte oc": {
         "prices": [
@@ -61,7 +61,7 @@
           1151.31
         ],
         "seen": 3,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "rtx 5050/dual led palit rgb": {
         "prices": [
@@ -77,7 +77,7 @@
           649
         ],
         "seen": 2,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "rtx 5050/edge oc twin zotac": {
         "prices": [
@@ -86,7 +86,7 @@
           599.95
         ],
         "seen": 3,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "rtx 5050/3x dp dual graphics hdmi palit rgb": {
         "prices": [
@@ -94,7 +94,7 @@
           649
         ],
         "seen": 2,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "rtx 3060/1320 2 4 e infinity mhz oc palit pci": {
         "prices": [
@@ -103,7 +103,7 @@
           629
         ],
         "seen": 3,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "rtx 5060 ti/8gb/dual gb2062d graphics ne7506t019p1 palit": {
         "prices": [
@@ -185,17 +185,26 @@
         ],
         "seen": 2,
         "checkedAt": "2026-12-20T11:58:49.725Z"
+      },
+      "rtx 5060 ti/16gb/aero gigabyte oc": {
+        "prices": [
+          971,
+          1138.14,
+          1138.19
+        ],
+        "seen": 4,
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       }
     },
     "cpu": {
       "amd ryzen 9 9950x3d2": {
         "prices": [
           1295,
-          1362.7,
+          1300.3,
           1449
         ],
         "seen": 5,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 7 7700x3d": {
         "prices": [
@@ -204,7 +213,7 @@
           569.47
         ],
         "seen": 5,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 9 9950x3d": {
         "prices": [
@@ -213,7 +222,7 @@
           1112.26
         ],
         "seen": 6,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 9 9900x3d": {
         "prices": [
@@ -222,7 +231,7 @@
           919
         ],
         "seen": 9,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 7 9850x3d": {
         "prices": [
@@ -230,26 +239,26 @@
           780,
           810.14
         ],
-        "seen": 9,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "seen": 10,
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 7 9800x3d": {
         "prices": [
           585,
           600,
-          647
+          658
         ],
-        "seen": 34,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "seen": 33,
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 7 7800x3d": {
         "prices": [
           425,
-          449,
-          479
+          479,
+          479.95
         ],
-        "seen": 36,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "seen": 37,
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 5 7500x3d": {
         "prices": [
@@ -257,16 +266,16 @@
           518.26
         ],
         "seen": 2,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 9 9950x": {
         "prices": [
           899,
           919,
-          999
+          958
         ],
-        "seen": 5,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "seen": 6,
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 9 9900x": {
         "prices": [
@@ -275,7 +284,7 @@
           768.9
         ],
         "seen": 5,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 7 9700x": {
         "prices": [
@@ -283,17 +292,17 @@
           479,
           479
         ],
-        "seen": 20,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "seen": 21,
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 5 9600x": {
         "prices": [
-          324,
+          320,
           329,
           333
         ],
-        "seen": 21,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "seen": 22,
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 5 9600": {
         "prices": [
@@ -302,7 +311,7 @@
           367
         ],
         "seen": 5,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 9 7900x": {
         "prices": [
@@ -311,7 +320,7 @@
           724.9
         ],
         "seen": 3,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 7 7700x": {
         "prices": [
@@ -320,7 +329,7 @@
           439
         ],
         "seen": 21,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 7 7700": {
         "prices": [
@@ -329,7 +338,7 @@
           399.9
         ],
         "seen": 5,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 5 7600x": {
         "prices": [
@@ -338,7 +347,7 @@
           329
         ],
         "seen": 9,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 5 7600": {
         "prices": [
@@ -347,7 +356,7 @@
           325
         ],
         "seen": 7,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 5 7500f": {
         "prices": [
@@ -356,7 +365,7 @@
           229
         ],
         "seen": 7,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "intel core i5 14400f": {
         "prices": [
@@ -400,7 +409,7 @@
           155
         ],
         "seen": 2,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "amd ryzen 5 5500f": {
         "prices": [
@@ -409,7 +418,7 @@
           196.77
         ],
         "seen": 3,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "intel core ultra 7 270k plus": {
         "prices": [
@@ -539,7 +548,7 @@
           247.05
         ],
         "seen": 4,
-        "checkedAt": "2026-12-19T14:22:06.083Z"
+        "checkedAt": "2026-12-21T09:18:26.946Z"
       },
       "intel core i7 12700k": {
         "prices": [

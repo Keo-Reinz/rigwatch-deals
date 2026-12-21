@@ -18755,7 +18755,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-21"
   },
   "v1|257476436147|0": {
     "itemId": "v1|257476436147|0",
@@ -19470,7 +19470,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-21"
   },
   "v1|397786755013|0": {
     "itemId": "v1|397786755013|0",
@@ -19578,7 +19578,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-21"
   },
   "v1|267620694627|0": {
     "itemId": "v1|267620694627|0",
@@ -20238,7 +20238,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-21"
   },
   "v1|366297100946|0": {
     "itemId": "v1|366297100946|0",
@@ -21399,7 +21399,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-21"
   },
   "v1|157445679076|0": {
     "itemId": "v1|157445679076|0",
@@ -24788,7 +24788,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-21"
   },
   "v1|335584897381|0": {
     "itemId": "v1|335584897381|0",
@@ -110263,7 +110263,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-21"
   },
   "v1|147215705757|0": {
     "itemId": "v1|147215705757|0",
@@ -238630,6 +238630,156 @@
         "source": "description",
         "activated": null,
         "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-21"
+  },
+  "v1|307171669191|0": {
+    "itemId": "v1|307171669191|0",
+    "title": "Asus ROG Zephyrus G14 GU405 14in 3K 120Hz Core Ultra 9 RTX Gaming Laptop",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Notebook"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA Graphics with 16GB VRAM"
+      },
+      {
+        "name": "Internet Connectivity",
+        "value": "Wifi"
+      },
+      {
+        "name": "MPN",
+        "value": "GU405AW-SY018W"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "2 Years Manufacturer's Warranty"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "32GB"
+      },
+      {
+        "name": "Model",
+        "value": "2880 x 1800"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel"
+      },
+      {
+        "name": "Processor Model",
+        "value": "Intel Core Ultra 9 386H"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.9 GHz"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Screen Size",
+        "value": "14in"
+      }
+    ],
+    "price": {
+      "value": "7257.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307171669191?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BMelfjrSaJrsq%2FqHNupiHnQ0nZwQyWQkhUGumK%2B1HopFcKd0zw1nJ03fJHaoBUJXWuDuCv7kcYB4oARJ2SqPzUDqBPhXaP0AdB1Y%2FZpo0khAZDPy1Ql2fg2pAgrW2yVhBmyOzGIKzVOj90nslh7qey1J8eHZCsi8dCTmlA1GM0aq2ir5O9yUf0pfEM6XhEtVo%3D",
+    "itemCreationDate": "2026-09-10T08:07:18.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wolli Creek",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 5080 Laptop GPU",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": null,
+        "mobile": true,
+        "source": "description"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 386H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 386H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 250,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 24,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
       }
     },
     "factsVersion": 2,

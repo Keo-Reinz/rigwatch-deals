@@ -240394,6 +240394,235 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-22"
   },
+  "v1|117578606004|0": {
+    "itemId": "v1|117578606004|0",
+    "title": "MSI GF63 Thin 12UDX 15.6in i5-12450H 16GB 512GB SSD RTX 3050 Win11",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i5 12th Gen."
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "GF63 12UDX"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "~2.0 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Series",
+        "value": "GF63 Thin"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2022"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Model",
+        "value": "MSI GF63 12UDX"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB-C, HDMI, USB 3.2"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Built-in Webcam, Wi-Fi, Bluetooth"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "634.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117578606004?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2F1J6jQSXyL5Uo6rnnl2taetrvxAUsKOlY8tKi1B7Xtu6dXlc2jrPMeXXe%2BNIU0y8k4eyh8il8mGnQbSMST%2FKcQ%2F7wQ6F694EBpr%2BP4SgoZklNAqQ6BJO%2FwSou%2Fv7u2hpDAx3XEZtXhDRxgiwu4qvT6eJQV%2Bd6GaLbgX6oCE7Lk4pMz%2B53pAV2sk07SyYoKGog%3D",
+    "itemCreationDate": "2026-12-22T21:53:23.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Albion park",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-12450H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-12450H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-22"
+  },
+  "v1|147665075517|0": {
+    "itemId": "v1|147665075517|0",
+    "title": "Lenovo LOQ 15AHP9 15.6\" AMD Ryzen 7 8845HS GeForce RTX 4050 1TB 16GB Good 90%",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6\""
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 8845HS"
+      },
+      {
+        "name": "Graphics Card",
+        "value": "GeForce RTX 4050"
+      },
+      {
+        "name": "Storage Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "Memory",
+        "value": "16GB"
+      },
+      {
+        "name": "Grade",
+        "value": "Good"
+      },
+      {
+        "name": "Battery",
+        "value": "90%"
+      }
+    ],
+    "price": {
+      "value": "1199.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/147665075517",
+    "itemCreationDate": "2026-11-03T22:49:49.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Truganina",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 8845HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 8845HS",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-22"
+  },
   "__groups": {
     "336825283508": {
       "items": [

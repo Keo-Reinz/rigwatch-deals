@@ -239108,336 +239108,241 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-22"
   },
-  "__groups": {
-    "227598870364": {
-      "items": [
+  "v1|940186578578|0": {
+    "itemId": "v1|940186578578|0",
+    "title": "Gaming PC - Ryzen 7950X3D | RX 9070 Nitro+ | 32GB DDR5 | MSI X670E | 1TB Gen4",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "3500.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/940186578578",
+    "itemCreationDate": "2026-12-22T08:00:35.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Craigieburn",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 9070",
+        "name": "RX 9070",
+        "brand": "AMD",
+        "vram": 16,
+        "perf": 64,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 9 7950x3d",
+        "name": "Ryzen 9 7950X3D",
+        "refName": "Ryzen 9 7950X3D",
+        "brand": "AMD",
+        "perf": 89,
+        "cores": 16,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 9 7950X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "pure power",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "X670E",
+        "socket": "AM5",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "model": "MSI X670E",
+        "name": "MSI X670E",
+        "source": "title"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "model": "Thermalright Aqua Elite 360 V6 ARGB Black AIO CPU Coole",
+        "name": "Thermalright Aqua Elite 360 V6 ARGB Black AIO CPU Coole",
+        "source": "description"
+      },
+      "storage": [
         {
-          "itemId": "v1|227598870364|526775453455",
-          "localizedAspects": [
-            {
-              "name": "CPU",
-              "value": "Intel® Core™ i3-1215U"
-            },
-            {
-              "name": "RAM+ROM",
-              "value": "16GB+512GB"
-            },
-            {
-              "name": "Brand",
-              "value": "Blackview"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "Casual Computing, Gaming, Workstation, Industrial, Office, Graphic Design"
-            },
-            {
-              "name": "Series",
-              "value": "Blackview MP100 Pro"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Mini Pc"
-            },
-            {
-              "name": "Model",
-              "value": "MP100 Pro"
-            },
-            {
-              "name": "RAM Size",
-              "value": "16 GB(Max 64GB)"
-            },
-            {
-              "name": "Processor",
-              "value": "Intel® Alder Lake  i3-1215U"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "512 GB SSD"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "GPU",
-              "value": "Intel® UHD Graphics for 12th Gen Intel® Processors"
-            },
-            {
-              "name": "Features",
-              "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Ultra-Slim, VESA Mount"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Up to 4.40 GHz"
-            },
-            {
-              "name": "Connectivity",
-              "value": "Bluetooth 5.2, DisplayPort, HDMI, USB-C, RJ-45, 5.5/2.1mm DC Jack, 3.5mm Phone Jack, WiFi 2.4+5G, WIFI 6.0, USB 3.2"
-            },
-            {
-              "name": "MPN",
-              "value": "MP100 PRO"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "64 GB"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "Colour",
-              "value": "Black"
-            },
-            {
-              "name": "Release Year",
-              "value": "2026"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "Intel® UHD Graphics for 12th Gen Intel® Processors"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "2 Years"
-            },
-            {
-              "name": "Item Height",
-              "value": "1.65in"
-            },
-            {
-              "name": "Item Length",
-              "value": "5.81in"
-            },
-            {
-              "name": "Item Width",
-              "value": "5.81in"
-            },
-            {
-              "name": "WIFI Protocol",
-              "value": "IEEE 802.11 a, b/g, n, ac,ax"
-            },
-            {
-              "name": "Bluetooth Protocol",
-              "value": "Support Bluetooth 5.2"
-            },
-            {
-              "name": "Ethernet",
-              "value": "10M/100M/1000M Self-adaption"
-            },
-            {
-              "name": "CPU Cores",
-              "value": "6 cores"
-            },
-            {
-              "name": "CPU Threads",
-              "value": "8 threads"
-            },
-            {
-              "name": "Cache",
-              "value": "10 MB Intel® Smart Cache"
-            },
-            {
-              "name": "Power Consumption",
-              "value": "28W"
-            },
-            {
-              "name": "Memory Model",
-              "value": "SODIMM  DDR4"
-            },
-            {
-              "name": "Theme",
-              "value": "Birthday gifts, Christmas gifts, Halloween gifts"
-            },
-            {
-              "name": "Country/Region of Manufacture",
-              "value": "China"
-            }
-          ],
-          "price": {
-            "value": "839.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/227598870364?var=526775453455&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9m1Qkj8Q863oEPEWa4enRgZySY8o1kpoWcW8AZKptUYlMwD3nEDB3NLnzHMDLVQN9K9Q9qvK1iyqu8EAdzy7QYsYJlnOP%2FwFXLB5IP1Cus40RqHn%2Bi6wIQzAxOP%2BvkR2NorYYzOLgjOh0H3GR6q2K86fN8QfrPzGGyXkwxHcENQJVEh4vk2EBE5PSAfZtKzz0%3D"
-        },
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "title"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-22"
+  },
+  "v1|128264145927|0": {
+    "itemId": "v1|128264145927|0",
+    "title": "vintage Am5x86-P75-S @ 133MHz gaming computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "."
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "399.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/128264145927",
+    "itemCreationDate": "2026-12-22T07:17:55.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Frankston",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-22"
+  },
+  "v1|820511756202|0": {
+    "itemId": "v1|820511756202|0",
+    "title": "HP Envy 17-CE100 Gaming Laptop 17.3 with 32 GB RAM 512 SSD 4 GB Graphics",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "HP Envy 17-CE100 Gaming Laptop"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 10th Gen."
+      },
+      {
+        "name": "Screen Size",
+        "value": "17.3"
+      },
+      {
+        "name": "Model",
+        "value": "HP Envy 17-CE100 Gaming Laptop"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, Touchscreen"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce MX250"
+      }
+    ],
+    "price": {
+      "value": "799.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/820511756202",
+    "itemCreationDate": "2026-12-22T07:21:29.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Parramatta",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-10510U",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-10510U",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR4",
+        "speed": 3200,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
         {
-          "itemId": "v1|227598870364|526775453456",
-          "localizedAspects": [
-            {
-              "name": "CPU",
-              "value": "Intel® Core™ i5-12450H"
-            },
-            {
-              "name": "RAM+ROM",
-              "value": "16GB+512GB"
-            },
-            {
-              "name": "Brand",
-              "value": "Blackview"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "Casual Computing, Gaming, Workstation, Industrial, Office, Graphic Design"
-            },
-            {
-              "name": "Series",
-              "value": "Blackview MP100 Pro"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Mini Pc"
-            },
-            {
-              "name": "Model",
-              "value": "MP100 Pro"
-            },
-            {
-              "name": "RAM Size",
-              "value": "16 GB(Max 64GB)"
-            },
-            {
-              "name": "Processor",
-              "value": "Intel® Alder Lake  i3-1215U"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "512 GB SSD"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "GPU",
-              "value": "Intel® UHD Graphics for 12th Gen Intel® Processors"
-            },
-            {
-              "name": "Features",
-              "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Ultra-Slim, VESA Mount"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "Up to 4.40 GHz"
-            },
-            {
-              "name": "Connectivity",
-              "value": "Bluetooth 5.2, DisplayPort, HDMI, USB-C, RJ-45, 5.5/2.1mm DC Jack, 3.5mm Phone Jack, WiFi 2.4+5G, WIFI 6.0, USB 3.2"
-            },
-            {
-              "name": "MPN",
-              "value": "MP100 PRO"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "64 GB"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "Colour",
-              "value": "Black"
-            },
-            {
-              "name": "Release Year",
-              "value": "2026"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "Intel® UHD Graphics for 12th Gen Intel® Processors"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "2 Years"
-            },
-            {
-              "name": "Item Height",
-              "value": "1.65in"
-            },
-            {
-              "name": "Item Length",
-              "value": "5.81in"
-            },
-            {
-              "name": "Item Width",
-              "value": "5.81in"
-            },
-            {
-              "name": "WIFI Protocol",
-              "value": "IEEE 802.11 a, b/g, n, ac,ax"
-            },
-            {
-              "name": "Bluetooth Protocol",
-              "value": "Support Bluetooth 5.2"
-            },
-            {
-              "name": "Ethernet",
-              "value": "10M/100M/1000M Self-adaption"
-            },
-            {
-              "name": "CPU Cores",
-              "value": "6 cores"
-            },
-            {
-              "name": "CPU Threads",
-              "value": "8 threads"
-            },
-            {
-              "name": "Cache",
-              "value": "10 MB Intel® Smart Cache"
-            },
-            {
-              "name": "Power Consumption",
-              "value": "28W"
-            },
-            {
-              "name": "Memory Model",
-              "value": "SODIMM  DDR4"
-            },
-            {
-              "name": "Theme",
-              "value": "Birthday gifts, Christmas gifts, Halloween gifts"
-            },
-            {
-              "name": "Country/Region of Manufacture",
-              "value": "China"
-            }
-          ],
-          "price": {
-            "value": "899.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/227598870364?var=526775453456&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9m1Qkj8Q863oEPEWa4enRgZySY8o1kpoWcW8AZKptUYlMwD3nEDB3NLnzHMDLVQN9K9Q9qvK1iyqu8EAdzy7QYsYJlnOP%2FwFXLB5IP1Cus40RqHn%2Bi6wIQzAxOP%2BvkR2NorYYzOLgjOh0H3GR6q2K86fN8QfrPzGGyXkwxHcENQJVEh4vk2EBE5PSAfZtKzz0%3D"
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
         }
       ],
-      "fetchedAt": "2026-12-07T02:47:23.861Z"
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
     },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-22"
+  },
+  "__groups": {
     "336825283508": {
       "items": [
         {
@@ -384261,311 +384166,6 @@
         }
       ],
       "fetchedAt": "2026-12-07T10:01:01.542Z"
-    },
-    "336913049403": {
-      "items": [
-        {
-          "itemId": "v1|336913049403|546197821334",
-          "localizedAspects": [
-            {
-              "name": "Color",
-              "value": "Black With Keyaboard and Mouse"
-            },
-            {
-              "name": "Brand",
-              "value": "Blackview"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "Casual Computing, Gaming, Workstation, Industrial, Office, Graphic Design, Engineering Coding"
-            },
-            {
-              "name": "Series",
-              "value": "Blackview MP50"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Mini Pc"
-            },
-            {
-              "name": "Model",
-              "value": "MP50 3500U"
-            },
-            {
-              "name": "RAM Size",
-              "value": "16 GB"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 5 3500U"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "Max 2 TB(not included)"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "GPU",
-              "value": "Radeon™ Vega 8 Graphics"
-            },
-            {
-              "name": "Features",
-              "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Ultra-Slim, VESA Mount, With Keyboard and Mouse"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "up to 3.70 GHz"
-            },
-            {
-              "name": "Connectivity",
-              "value": "Bluetooth 4.2, USB 2.0 Type A, HDMI, RJ45, DC Jack, Phone Jack, WiFi 2.4+5G, WIFI 5.0, USB 3.0 Type-A"
-            },
-            {
-              "name": "MPN",
-              "value": "MP50 3500U"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "Colour",
-              "value": "Silver,Black"
-            },
-            {
-              "name": "Release Year",
-              "value": "2026"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "Radeon™ Vega 8 Graphics"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "2 Years"
-            },
-            {
-              "name": "Item Height",
-              "value": "33mm"
-            },
-            {
-              "name": "Item Length",
-              "value": "100mm"
-            },
-            {
-              "name": "Item Width",
-              "value": "100mm"
-            },
-            {
-              "name": "Plug",
-              "value": "EU Plug"
-            },
-            {
-              "name": "Power Consumption",
-              "value": "15W"
-            },
-            {
-              "name": "CPU Cores",
-              "value": "4"
-            },
-            {
-              "name": "Processor Thread",
-              "value": "8 Threads"
-            },
-            {
-              "name": "Memory Type",
-              "value": "SO DIMM DDR4,2666MHz"
-            },
-            {
-              "name": "Cache",
-              "value": "4 MB L3 Cache"
-            },
-            {
-              "name": "WIFI",
-              "value": "IEEE 802.11 a, b/g, n, ac (wifi 5)"
-            },
-            {
-              "name": "Bluetooth",
-              "value": "Support Bluetooth 4.2"
-            },
-            {
-              "name": "Country/Region of Manufacture",
-              "value": "China"
-            }
-          ],
-          "price": {
-            "value": "489.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/336913049403?var=546197821334&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BskyUUzQW4rqkeL8QWPDqvYI0KhXULec24PD8vT1W8lGZ88DfPD99NKXYzTKAItCv0nAw0%2FUn20x4YnZJUq%2FHNqNWN71ageXQwDF2PPfLJ6laanX7qnv8ZbcDZY%2FyRMhY12hjEEMMPCuL62b3qM9K%2FihCJBIpP7PPm5CY9DnLSuHG6ivCic1cvS5MOeSi7w3o%3D"
-        },
-        {
-          "itemId": "v1|336913049403|546197821335",
-          "localizedAspects": [
-            {
-              "name": "Color",
-              "value": "Silver With Keyaboard and Mouse"
-            },
-            {
-              "name": "Brand",
-              "value": "Blackview"
-            },
-            {
-              "name": "Type",
-              "value": "Desktop"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "Casual Computing, Gaming, Workstation, Industrial, Office, Graphic Design, Engineering Coding"
-            },
-            {
-              "name": "Series",
-              "value": "Blackview MP50"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Mini Pc"
-            },
-            {
-              "name": "Model",
-              "value": "MP50 3500U"
-            },
-            {
-              "name": "RAM Size",
-              "value": "16 GB"
-            },
-            {
-              "name": "Processor",
-              "value": "AMD Ryzen 5 3500U"
-            },
-            {
-              "name": "Storage Type",
-              "value": "SSD (Solid State Drive)"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "Max 2 TB(not included)"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "GPU",
-              "value": "Radeon™ Vega 8 Graphics"
-            },
-            {
-              "name": "Features",
-              "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Ultra-Slim, VESA Mount, With Keyboard and Mouse"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "up to 3.70 GHz"
-            },
-            {
-              "name": "Connectivity",
-              "value": "Bluetooth 4.2, USB 2.0 Type A, HDMI, RJ45, DC Jack, Phone Jack, WiFi 2.4+5G, WIFI 5.0, USB 3.0 Type-A"
-            },
-            {
-              "name": "MPN",
-              "value": "MP50 3500U"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "512 GB"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Integrated/On-Board Graphics"
-            },
-            {
-              "name": "Colour",
-              "value": "Silver,Black"
-            },
-            {
-              "name": "Release Year",
-              "value": "2026"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "Radeon™ Vega 8 Graphics"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "2 Years"
-            },
-            {
-              "name": "Item Height",
-              "value": "33mm"
-            },
-            {
-              "name": "Item Length",
-              "value": "100mm"
-            },
-            {
-              "name": "Item Width",
-              "value": "100mm"
-            },
-            {
-              "name": "Plug",
-              "value": "EU Plug"
-            },
-            {
-              "name": "Power Consumption",
-              "value": "15W"
-            },
-            {
-              "name": "CPU Cores",
-              "value": "4"
-            },
-            {
-              "name": "Processor Thread",
-              "value": "8 Threads"
-            },
-            {
-              "name": "Memory Type",
-              "value": "SO DIMM DDR4,2666MHz"
-            },
-            {
-              "name": "Cache",
-              "value": "4 MB L3 Cache"
-            },
-            {
-              "name": "WIFI",
-              "value": "IEEE 802.11 a, b/g, n, ac (wifi 5)"
-            },
-            {
-              "name": "Bluetooth",
-              "value": "Support Bluetooth 4.2"
-            },
-            {
-              "name": "Country/Region of Manufacture",
-              "value": "China"
-            }
-          ],
-          "price": {
-            "value": "459.00",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/336913049403?var=546197821335&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BskyUUzQW4rqkeL8QWPDqvYI0KhXULec24PD8vT1W8lGZ88DfPD99NKXYzTKAItCv0nAw0%2FUn20x4YnZJUq%2FHNqNWN71ageXQwDF2PPfLJ6laanX7qnv8ZbcDZY%2FyRMhY12hjEEMMPCuL62b3qM9K%2FihCJBIpP7PPm5CY9DnLSuHG6ivCic1cvS5MOeSi7w3o%3D"
-        }
-      ],
-      "fetchedAt": "2026-12-07T10:10:06.968Z"
     },
     "287319044592": {
       "items": [

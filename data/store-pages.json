@@ -627,33 +627,6 @@
           "seenAt": "2026-12-22T00:25:45.718Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
-        "https://www.ple.com.au/products/687770/ple-pearl-rtx-5050-prebuilt-ready-to-go-gaming-pc": {
-          "row": {
-            "url": "https://www.ple.com.au/products/687770/ple-pearl-rtx-5050-prebuilt-ready-to-go-gaming-pc",
-            "title": "PLE Pearl RTX 5050 Prebuilt Ready To Go Gaming PC",
-            "price": 1499,
-            "wasPrice": 2039,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {
-              "CPU": "AMD Ryzen 5 5600",
-              "Memory": "16GB (2 x 8GB)",
-              "Graphics Card": "RTX 5050 8GB",
-              "Storage": "500GB SSD",
-              "Motherboard": "B550",
-              "Case": "GamerChief Mesh G40 (White)"
-            },
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {},
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-21T00:47:35.328Z",
-          "firstSeenAt": "2026-12-12T13:27:35.390Z"
-        },
         "https://www.ple.com.au/products/687758/ple-phoenix-rtx-5080-prebuilt-ready-to-go-gaming-pc": {
           "row": {
             "url": "https://www.ple.com.au/products/687758/ple-phoenix-rtx-5080-prebuilt-ready-to-go-gaming-pc",
@@ -841,33 +814,6 @@
             "stock": "in-stock"
           },
           "seenAt": "2026-12-22T00:25:45.718Z",
-          "firstSeenAt": "2026-12-12T13:27:35.390Z"
-        },
-        "https://www.ple.com.au/products/687012/ple-strike-rtx-5060-prebuilt-ready-to-go-gaming-pc": {
-          "row": {
-            "url": "https://www.ple.com.au/products/687012/ple-strike-rtx-5060-prebuilt-ready-to-go-gaming-pc",
-            "title": "PLE Strike RTX 5060 Prebuilt Ready To Go Gaming PC",
-            "price": 1699,
-            "wasPrice": 2479,
-            "stock": "out-of-stock",
-            "image": "",
-            "parts": {
-              "CPU": "Intel Core i5 14400",
-              "Memory": "16GB (2 x 8GB)",
-              "Graphics Card": "RTX 5060 8GB",
-              "Storage": "1TB SSD",
-              "Motherboard": "H610",
-              "Case": "FSP M220 ARGB Mid Tower Case (Black)"
-            },
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {},
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-21T00:47:35.328Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
         "https://www.ple.com.au/products/688806/ple-tide-rtx-5060-prebuilt-ready-to-go-gaming-pc": {
@@ -2130,32 +2076,6 @@
           },
           "seenAt": "2026-12-22T00:25:45.718Z",
           "firstSeenAt": "2026-12-16T14:12:54.818Z"
-        },
-        "https://www.ple.com.au/products/679599/gigabyte-gaming-a16-pro-dxh-16-165hz-core-7-240h-rtx-5070-ti-32gb1tb-win-11-notebook": {
-          "row": {
-            "url": "https://www.ple.com.au/products/679599/gigabyte-gaming-a16-pro-dxh-16-165hz-core-7-240h-rtx-5070-ti-32gb1tb-win-11-notebook",
-            "title": "Gigabyte GAMING A16 PRO (DXH) - 16\" 165Hz, Core 7 240H, RTX 5070 Ti, 32GB/1TB - Win 11 Notebook",
-            "price": 3649,
-            "wasPrice": null,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {
-              "CPU": "Intel Core 7 240H",
-              "Storage": "1TB NVMe PCIe Gen4 SSD",
-              "Display Size": "16\"",
-              "Graphics Card": "RTX 5070 Ti",
-              "Memory": "32GB DDR5"
-            },
-            "kind": "laptop",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {},
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-21T00:47:42.818Z",
-          "firstSeenAt": "2026-12-16T14:13:01.593Z"
         },
         "https://www.ple.com.au/products/689311/ple-nova-rx-9070-xt-prebuilt-ready-to-go-gaming-pc": {
           "row": {

@@ -240344,6 +240344,148 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-23"
   },
+  "v1|267880659419|0": {
+    "itemId": "v1|267880659419|0",
+    "title": "Ryzen 7 7700 with RTX 4060 8GB MINI ITX Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 2.0, HDMI, USB 3.1, USB 3.0, USB-C, DisplayPort, RJ-45, USB 3.2"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Office"
+      },
+      {
+        "name": "Case Material",
+        "value": "Steel"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4060"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      }
+    ],
+    "price": {
+      "value": "2298.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/267880659419",
+    "itemCreationDate": "2026-12-23T20:05:55.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "AUCTION"
+    ],
+    "itemLocation": {
+      "city": "Broadview",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 7700",
+        "name": "Ryzen 7 7700",
+        "refName": "Ryzen 7 7700",
+        "brand": "AMD",
+        "perf": 75,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 7 7700",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "Mini-ITX",
+        "wifi": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Allied Gaming ITX",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-23"
+  },
   "__groups": {
     "336825283508": {
       "items": [
@@ -385629,467 +385771,6 @@
         }
       ],
       "fetchedAt": "2026-12-07T10:36:45.873Z"
-    },
-    "287286846546": {
-      "items": [
-        {
-          "itemId": "v1|287286846546|589251791834",
-          "localizedAspects": [
-            {
-              "name": "Options",
-              "value": "16GB RAM"
-            },
-            {
-              "name": "Processor",
-              "value": "i7-12700T"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Dedicated Graphics"
-            },
-            {
-              "name": "MPN",
-              "value": "Elite mini 800 G9"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "256 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "Graphic Design, Industrial, Workstation"
-            },
-            {
-              "name": "GPU",
-              "value": "Nvidia RTX 3050 ti 4GB"
-            },
-            {
-              "name": "Colour",
-              "value": "Black"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Mini Pc"
-            },
-            {
-              "name": "Release Year",
-              "value": "2022"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "6 Months"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "256 GB"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "USb-C"
-            },
-            {
-              "name": "Screen Size",
-              "value": "NA"
-            },
-            {
-              "name": "RAM Size",
-              "value": "16 or 32GB DDR5 RAM"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "1.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "HP"
-            },
-            {
-              "name": "Series",
-              "value": "HP Elite Mini"
-            },
-            {
-              "name": "Type",
-              "value": "Mini Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "HP"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "64 GB"
-            },
-            {
-              "name": "Model",
-              "value": "Elite Mini 800 G9"
-            },
-            {
-              "name": "Connectivity",
-              "value": "Mini DisplayPort, RJ-45"
-            },
-            {
-              "name": "Storage Type",
-              "value": "NVMe (Non-Volatile Memory Express)"
-            },
-            {
-              "name": "Country of Origin",
-              "value": "China"
-            }
-          ],
-          "price": {
-            "value": "949.99",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/287286846546?var=589251791834"
-        },
-        {
-          "itemId": "v1|287286846546|589251791835",
-          "localizedAspects": [
-            {
-              "name": "Options",
-              "value": "16GB RAM + VESA Bracket"
-            },
-            {
-              "name": "Processor",
-              "value": "i7-12700T"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Dedicated Graphics"
-            },
-            {
-              "name": "MPN",
-              "value": "Elite mini 800 G9"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "256 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "Graphic Design, Industrial, Workstation"
-            },
-            {
-              "name": "GPU",
-              "value": "Nvidia RTX 3050 ti 4GB"
-            },
-            {
-              "name": "Colour",
-              "value": "Black"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Mini Pc"
-            },
-            {
-              "name": "Release Year",
-              "value": "2022"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "6 Months"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "256 GB"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "USb-C"
-            },
-            {
-              "name": "Screen Size",
-              "value": "NA"
-            },
-            {
-              "name": "RAM Size",
-              "value": "16 or 32GB DDR5 RAM"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "1.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "HP"
-            },
-            {
-              "name": "Series",
-              "value": "HP Elite Mini"
-            },
-            {
-              "name": "Type",
-              "value": "Mini Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "HP"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "64 GB"
-            },
-            {
-              "name": "Model",
-              "value": "Elite Mini 800 G9"
-            },
-            {
-              "name": "Connectivity",
-              "value": "Mini DisplayPort, RJ-45"
-            },
-            {
-              "name": "Storage Type",
-              "value": "NVMe (Non-Volatile Memory Express)"
-            },
-            {
-              "name": "Country of Origin",
-              "value": "China"
-            }
-          ],
-          "price": {
-            "value": "964.99",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/287286846546?var=589251791835"
-        },
-        {
-          "itemId": "v1|287286846546|589251791836",
-          "localizedAspects": [
-            {
-              "name": "Options",
-              "value": "32GB RAM"
-            },
-            {
-              "name": "Processor",
-              "value": "i7-12700T"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Dedicated Graphics"
-            },
-            {
-              "name": "MPN",
-              "value": "Elite mini 800 G9"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "256 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "Graphic Design, Industrial, Workstation"
-            },
-            {
-              "name": "GPU",
-              "value": "Nvidia RTX 3050 ti 4GB"
-            },
-            {
-              "name": "Colour",
-              "value": "Black"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Mini Pc"
-            },
-            {
-              "name": "Release Year",
-              "value": "2022"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "6 Months"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "256 GB"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "USb-C"
-            },
-            {
-              "name": "Screen Size",
-              "value": "NA"
-            },
-            {
-              "name": "RAM Size",
-              "value": "16 or 32GB DDR5 RAM"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "1.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "HP"
-            },
-            {
-              "name": "Series",
-              "value": "HP Elite Mini"
-            },
-            {
-              "name": "Type",
-              "value": "Mini Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "HP"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "64 GB"
-            },
-            {
-              "name": "Model",
-              "value": "Elite Mini 800 G9"
-            },
-            {
-              "name": "Connectivity",
-              "value": "Mini DisplayPort, RJ-45"
-            },
-            {
-              "name": "Storage Type",
-              "value": "NVMe (Non-Volatile Memory Express)"
-            },
-            {
-              "name": "Country of Origin",
-              "value": "China"
-            }
-          ],
-          "price": {
-            "value": "1069.99",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/287286846546?var=589251791836"
-        },
-        {
-          "itemId": "v1|287286846546|589251791837",
-          "localizedAspects": [
-            {
-              "name": "Options",
-              "value": "32GB RAM + VESA Bracket"
-            },
-            {
-              "name": "Processor",
-              "value": "i7-12700T"
-            },
-            {
-              "name": "Graphics Processing Type",
-              "value": "Dedicated Graphics"
-            },
-            {
-              "name": "MPN",
-              "value": "Elite mini 800 G9"
-            },
-            {
-              "name": "SSD Capacity",
-              "value": "256 GB"
-            },
-            {
-              "name": "Most Suitable For",
-              "value": "Graphic Design, Industrial, Workstation"
-            },
-            {
-              "name": "GPU",
-              "value": "Nvidia RTX 3050 ti 4GB"
-            },
-            {
-              "name": "Colour",
-              "value": "Black"
-            },
-            {
-              "name": "Form Factor",
-              "value": "Mini Pc"
-            },
-            {
-              "name": "Release Year",
-              "value": "2022"
-            },
-            {
-              "name": "Manufacturer Warranty",
-              "value": "6 Months"
-            },
-            {
-              "name": "Hard Drive Capacity",
-              "value": "256 GB"
-            },
-            {
-              "name": "Operating System",
-              "value": "Windows 11 Pro"
-            },
-            {
-              "name": "Features",
-              "value": "USb-C"
-            },
-            {
-              "name": "Screen Size",
-              "value": "NA"
-            },
-            {
-              "name": "RAM Size",
-              "value": "16 or 32GB DDR5 RAM"
-            },
-            {
-              "name": "Processor Speed",
-              "value": "1.40 GHz"
-            },
-            {
-              "name": "Brand",
-              "value": "HP"
-            },
-            {
-              "name": "Series",
-              "value": "HP Elite Mini"
-            },
-            {
-              "name": "Type",
-              "value": "Mini Desktop"
-            },
-            {
-              "name": "Motherboard Model",
-              "value": "HP"
-            },
-            {
-              "name": "Maximum RAM Capacity",
-              "value": "64 GB"
-            },
-            {
-              "name": "Model",
-              "value": "Elite Mini 800 G9"
-            },
-            {
-              "name": "Connectivity",
-              "value": "Mini DisplayPort, RJ-45"
-            },
-            {
-              "name": "Storage Type",
-              "value": "NVMe (Non-Volatile Memory Express)"
-            },
-            {
-              "name": "Country of Origin",
-              "value": "China"
-            }
-          ],
-          "price": {
-            "value": "1084.99",
-            "currency": "AUD"
-          },
-          "itemWebUrl": "https://www.ebay.com.au/itm/287286846546?var=589251791837"
-        }
-      ],
-      "fetchedAt": "2026-12-07T10:36:46.181Z"
     },
     "227274704147": {
       "items": [

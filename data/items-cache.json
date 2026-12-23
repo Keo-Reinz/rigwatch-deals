@@ -239590,6 +239590,190 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-23"
   },
+  "v1|257912208403|0": {
+    "itemId": "v1|257912208403|0",
+    "title": "MSI RTX 4050 i7 DDR5 1TB 16” SummitFlip Laptop A13VET i7-1360P W11 Pro",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 13th Gen."
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "MPN",
+        "value": "Summit E16Flip A13VET"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing"
+      },
+      {
+        "name": "Item Length",
+        "value": "26.2 cm"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "954 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4050 Laptop GPU"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Release Year",
+        "value": "2023"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Item Height",
+        "value": "12.3 cm"
+      },
+      {
+        "name": "FCC ID",
+        "value": "R-41232939"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "954 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Webcam, Wi-Fi"
+      },
+      {
+        "name": "Item Width",
+        "value": "0.8 cm"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.20 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Series",
+        "value": "MSI Summit"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1600"
+      },
+      {
+        "name": "Model",
+        "value": "MSI Summit E16Flip A13VET"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Battery Health",
+        "value": "75-79%"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Item Weight",
+        "value": "1.7 kg"
+      }
+    ],
+    "price": {
+      "value": "1145.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257912208403",
+    "itemCreationDate": "2026-12-23T09:58:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Oakleigh",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-1360P",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-1360P",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-23"
+  },
   "__groups": {
     "336825283508": {
       "items": [

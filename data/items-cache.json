@@ -236434,6 +236434,879 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-24"
   },
+  "v1|307350652399|0": {
+    "itemId": "v1|307350652399|0",
+    "title": "9850X3D | RX 9070 | 32gb DDR5 Highend gaming pc",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "9070 GRE"
+      }
+    ],
+    "price": {
+      "value": "2922.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307350652399",
+    "itemCreationDate": "2026-12-24T05:16:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Hillside",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 9070",
+        "name": "RX 9070",
+        "brand": "AMD",
+        "vram": 16,
+        "perf": 64,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 9850x3d",
+        "name": "Ryzen 7 9850X3D",
+        "refName": "Ryzen 7 9850X3D",
+        "brand": "AMD",
+        "perf": 102,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": true,
+        "label": "Ryzen 7 9850X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B850",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "Gigabyte B850M FORCE WiFi 6E",
+        "name": "Gigabyte B850M FORCE WiFi 6E",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": true,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Lian Li LANCOOL 207 with Front LCD Display",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-24"
+  },
+  "v1|880232261049|0": {
+    "itemId": "v1|880232261049|0",
+    "title": "ASUS TUF Gaming F16 16\" 165Hz i5-13450HX RTX 5050 8GB 16GB DDR5 1TB SSD Boxed",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i5 13th Gen."
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "FX608JH-RV026W"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.40 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Grey"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Series",
+        "value": "TUF Gaming"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1200"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS TUF Gaming F16"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C, Gigabit Ethernet, USB 3.2"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, Wi-Fi"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1449.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/880232261049",
+    "itemCreationDate": "2026-12-24T06:06:15.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Carlingford",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-13450HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-13450HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 280,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-24"
+  },
+  "v1|206788001347|0": {
+    "itemId": "v1|206788001347|0",
+    "title": "Custom Gaming /Desktop PC / Dual Boot RTX 2080S + Crypto Mining Computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Ryzen 5 3600"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Asus 2080 Super Graphics Card"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Item Length",
+        "value": "42.8cm"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Office"
+      },
+      {
+        "name": "GPU",
+        "value": "Asus 2080 Super"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Power Supply",
+        "value": "750 Watts"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mid Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Mid Tower"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Gigabyte B450 Gaming X"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "Item Height",
+        "value": "49.2cm"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, DisplayPort"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10 Pro + HiveOs"
+      },
+      {
+        "name": "Storage Type",
+        "value": "512GB M.2 + 120GB SSD"
+      },
+      {
+        "name": "Item Width",
+        "value": "22cm"
+      }
+    ],
+    "price": {
+      "value": "960.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/206788001347?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FJVZADTJpa9Rt7qVj6KIrqD6GPU%2FwsRfVInsQLzkBdgLo%2Fd74hL6fGfGlhdJCbamK1V7Lx50n4Uar9AAaUFHhs%2F9mXiqCEDFrQ4sNTRFbnzYYGOGIQi0%2BVBUX0JFmBZagMPhaLy61jHNOr2eAFvOS6%2BKAEOMcwUbSgyvKwKI7DdEocVTE7QbMwTzPmMmuO54g%3D",
+    "itemCreationDate": "2026-12-24T03:47:46.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "BRISBANE,QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 2080",
+        "name": "RTX 2080",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 29,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "specifics"
+      },
+      "motherboard": {
+        "chipset": "B450",
+        "socket": "AM4",
+        "tier": 1,
+        "formFactor": null,
+        "wifi": false,
+        "model": "Gigabyte B450 Gaming X",
+        "name": "Gigabyte B450 Gaming X",
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": null,
+          "source": "specifics"
+        },
+        {
+          "gb": 120,
+          "kind": "ssd",
+          "interface": null,
+          "source": "specifics"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-24"
+  },
+  "v1|168945499258|0": {
+    "itemId": "v1|168945499258|0",
+    "title": "Lenovo LOQ 15IRX9 15.6\" FHD | i7-13650HX | 16GB RAM | 512GB SSD | RTX 4050 - A9",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel i7-13650HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15\""
+      },
+      {
+        "name": "Memory",
+        "value": "16GB"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Graphics Card",
+        "value": "GeForce RTX 4050"
+      },
+      {
+        "name": "GPU",
+        "value": "RTX 4050"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.60 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1080"
+      },
+      {
+        "name": "Battery",
+        "value": "90%"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Capacity",
+        "value": "512GB"
+      }
+    ],
+    "price": {
+      "value": "999.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/168945499258",
+    "itemCreationDate": "2026-12-24T03:24:35.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Menai",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13650HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13650HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-24"
+  },
+  "v1|336958533680|0": {
+    "itemId": "v1|336958533680|0",
+    "title": "Custom/Whitebox Ryzen 5 3.60GHz 16GB 1TB SSD Radeon RGB Win 11 Tower",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "E490KHNNS001252700647"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom/Whitebox"
+      },
+      {
+        "name": "Series",
+        "value": "Custom/Whitebox"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "Custom/Whitebox"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 3.0, USB-C"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1050.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/336958533680?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BR%2F8U6QMoLbiILEd%2BPoTxu5jGGOBKPhNYbI8lM%2Bf4SzTwDuSkSKK4fTxOAWi3q4azr8HKGTOLewayarYxiPX9kuzFiTR6srGaXn08D3iA5%2BCbqCrFGtJmqZkNhnCItEZnTUT1cBBJiL6%2BKhhBSyHREZ5sOViNCA3GsLjstBq%2BNa8DpuFh54Q3agot10ItVnlI%3D",
+    "itemCreationDate": "2026-12-24T04:08:31.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Bendigo",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-24"
+  },
+  "v1|227675944744|0": {
+    "itemId": "v1|227675944744|0",
+    "title": "Lenovo Legion Pro 5i 16IAX10H 16\" OLED Gaming Laptop Ultra 9 32GB RTX 5070 Ti",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 9 275HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "83LUX00LR1"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5070 Ti"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.40 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Series",
+        "value": "Legion"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1600"
+      },
+      {
+        "name": "Model",
+        "value": "Legion Pro 5i"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "3429.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227675944744",
+    "itemCreationDate": "2026-12-24T08:25:02.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Adelaide",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 300,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-24"
+  },
   "__groups": {
     "336825283508": {
       "items": [

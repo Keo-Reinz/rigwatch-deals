@@ -196114,7 +196114,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-23"
+    "lastSeen": "2026-12-24"
   },
   "v1|358715562572|0": {
     "itemId": "v1|358715562572|0",
@@ -198880,7 +198880,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-23"
+    "lastSeen": "2026-12-24"
   },
   "v1|366848940624|0": {
     "itemId": "v1|366848940624|0",
@@ -236156,6 +236156,279 @@
         "speed": null,
         "sticks": null,
         "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-24"
+  },
+  "v1|227675612177|0": {
+    "itemId": "v1|227675612177|0",
+    "title": "Asus TUF Gaming A14 FA401GM 14\" 2.5K IPS 165Hz Laptop, Ryzen AI 9 465, 16GB...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "14.0 Inch"
+      },
+      {
+        "name": "Model",
+        "value": "FA401GM-RG031W-CTO-4T"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "4TB"
+      },
+      {
+        "name": "MPN",
+        "value": "FA401GM-RG031W-CTO-4T"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      }
+    ],
+    "price": {
+      "value": "3254.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227675612177",
+    "itemCreationDate": "2026-12-24T02:12:43.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 4000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 4000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-24"
+  },
+  "v1|227675612155|0": {
+    "itemId": "v1|227675612155|0",
+    "title": "Asus TUF Gaming A14 FA401GM 14\" 2.5K IPS 165Hz Laptop, Ryzen AI 9 465, 16GB...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "14.0 Inch"
+      },
+      {
+        "name": "Model",
+        "value": "FA401GM-RG031W-CTO-2T"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2TB"
+      },
+      {
+        "name": "MPN",
+        "value": "FA401GM-RG031W-CTO-2T"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      }
+    ],
+    "price": {
+      "value": "2930.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227675612155",
+    "itemCreationDate": "2026-12-24T02:12:40.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-24"
+  },
+  "v1|227675612125|0": {
+    "itemId": "v1|227675612125|0",
+    "title": "Asus TUF Gaming A14 FA401GM 14\" 2.5K IPS 165Hz Laptop, Ryzen AI 9 465, 16GB...",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Asus"
+      },
+      {
+        "name": "Processor",
+        "value": "Not Available"
+      },
+      {
+        "name": "Screen Size",
+        "value": "14.0 Inch"
+      },
+      {
+        "name": "Model",
+        "value": "FA401GM-RG031W-CTO-1T"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB"
+      },
+      {
+        "name": "MPN",
+        "value": "FA401GM-RG031W-CTO-1T"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      }
+    ],
+    "price": {
+      "value": "2660.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/227675612125",
+    "itemCreationDate": "2026-12-24T02:12:38.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Northmead",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
       }
     },
     "factsVersion": 2,

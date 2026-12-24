@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-23T05:50:07.103Z",
-  "cursor": 57,
+  "checkedAt": "2026-12-24T02:55:06.532Z",
+  "cursor": 117,
   "exact": {
     "gpu": {
       "rtx 5060 ti/16gb/dual gb2062d graphics ne7506t019p1 palit": {
@@ -107,7 +107,7 @@
           859
         ],
         "seen": 2,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "rtx 5060 ti/8gb/gigabyte oc windforce": {
         "prices": [
@@ -123,7 +123,7 @@
           1649
         ],
         "seen": 2,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "rx 9070 xt/amd pulse sapphire": {
         "prices": [
@@ -140,7 +140,7 @@
           917
         ],
         "seen": 2,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "rx 9060 xt/16gb/edition oc swift xfx": {
         "prices": [
@@ -148,7 +148,7 @@
           959
         ],
         "seen": 2,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "rx 9060 xt/16gb/edition fan oc swift triple white xfx": {
         "prices": [
@@ -172,7 +172,7 @@
           1759
         ],
         "seen": 2,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "rx 9050/450w amd edition graphics swift xfx xfx": {
         "prices": [
@@ -180,7 +180,7 @@
           569
         ],
         "seen": 2,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "rtx 5060 ti/16gb/aero gigabyte oc": {
         "prices": [
@@ -370,7 +370,7 @@
           269
         ],
         "seen": 11,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "intel core i5 14400": {
         "prices": [
@@ -379,7 +379,7 @@
           458
         ],
         "seen": 4,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "amd ryzen 5 5600": {
         "prices": [
@@ -387,8 +387,8 @@
           211,
           215
         ],
-        "seen": 9,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "seen": 10,
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "intel core i5 12400f": {
         "prices": [
@@ -397,7 +397,7 @@
           237
         ],
         "seen": 5,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "amd ryzen 5 5500": {
         "prices": [
@@ -420,10 +420,10 @@
         "prices": [
           459,
           459,
-          469
+          459
         ],
-        "seen": 9,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "seen": 10,
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "amd ryzen 7 5700x": {
         "prices": [
@@ -431,8 +431,8 @@
           289,
           297
         ],
-        "seen": 6,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "seen": 5,
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "intel core i9 14900k": {
         "prices": [
@@ -441,16 +441,16 @@
           909
         ],
         "seen": 5,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "amd ryzen 7 5800x3d": {
         "prices": [
           499,
           569,
-          579
+          594
         ],
-        "seen": 5,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "seen": 4,
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "intel core i5 14600k": {
         "prices": [
@@ -467,16 +467,16 @@
           540.03
         ],
         "seen": 4,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "amd ryzen 5 8600g": {
         "prices": [
+          299,
           360.8,
-          448,
-          469
+          448
         ],
-        "seen": 3,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "seen": 4,
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "intel core i7 14700k": {
         "prices": [
@@ -489,11 +489,11 @@
       "intel core ultra 9 285k": {
         "prices": [
           799,
-          1059,
-          1099
+          799,
+          1059
         ],
-        "seen": 4,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "seen": 5,
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "intel core ultra 7 265f": {
         "prices": [
@@ -501,7 +501,7 @@
           680.85
         ],
         "seen": 2,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "intel core ultra 7 265": {
         "prices": [
@@ -509,7 +509,7 @@
           728.21
         ],
         "seen": 2,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "intel core ultra 5 250k plus": {
         "prices": [
@@ -518,7 +518,7 @@
           319
         ],
         "seen": 12,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "intel core i3 14100f": {
         "prices": [
@@ -561,7 +561,7 @@
           299
         ],
         "seen": 7,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       }
     },
     "ram": {
@@ -571,7 +571,7 @@
           447.7
         ],
         "seen": 2,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "corsair/vengeance/DDR4/32/2/3200/rgb/16/": {
         "prices": [
@@ -579,7 +579,7 @@
           419
         ],
         "seen": 2,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       },
       "gskill/trident z neo/DDR4/32/2/3600/rgb/18/": {
         "prices": [
@@ -588,7 +588,7 @@
           449
         ],
         "seen": 3,
-        "checkedAt": "2026-12-22T07:06:29.125Z"
+        "checkedAt": "2026-12-24T02:55:06.532Z"
       }
     }
   }

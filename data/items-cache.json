@@ -237307,6 +237307,62 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-24"
   },
+  "v1|407454203736|0": {
+    "itemId": "v1|407454203736|0",
+    "title": "Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Custom/Whitebox"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, Liquid Cooling"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.80 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "424.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/407454203736",
+    "itemCreationDate": "2026-12-24T10:12:56.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Wollert",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-24"
+  },
   "__groups": {
     "336825283508": {
       "items": [

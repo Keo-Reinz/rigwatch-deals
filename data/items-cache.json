@@ -235490,6 +235490,190 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-25"
   },
+  "v1|920291375541|0": {
+    "itemId": "v1|920291375541|0",
+    "title": "KAMRUI E3B Mini Gaming PC AMD Ryzen 5 7430U（Up to 4.3GHz）16GB LPDDR4X 512GB SSD",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      },
+      {
+        "name": "Brand",
+        "value": "KAMRUI"
+      },
+      {
+        "name": "Type",
+        "value": "All-in-One"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen™ 5 7430U"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "UP TO 4.30 GHz"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon Graphics"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2T( not include)"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter, Built-in Bluetooth Adapter, 16GB DDR4 RAM, 4K UHD, Dual WIFI, 6M Cache, Slim, VESA Mount, Dust Shield, MAC, TINY, MICRO PC, APPLE, ACER, ASUS, NUC"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Graphic Design, Industrial, Office, Workstation"
+      },
+      {
+        "name": "Series",
+        "value": "E3B"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "5 Years"
+      },
+      {
+        "name": "Model",
+        "value": "Intel"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, Micro-USB, USB 3.0, USB 3.1, TYPE-C"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "UPC",
+        "value": "797495886812"
+      }
+    ],
+    "price": {
+      "value": "629.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/920291375541",
+    "itemCreationDate": "2026-12-25T08:45:31.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Regents Park",
+      "stateOrProvince": "NSW Australia",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 5 7430U",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 5 7430U",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 256,
+          "kind": "nvme",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 4000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 60,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-25"
+  },
   "__groups": {
     "336825283508": {
       "items": [

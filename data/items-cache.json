@@ -193474,7 +193474,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-25"
+    "lastSeen": "2026-12-26"
   },
   "v1|366848940624|0": {
     "itemId": "v1|366848940624|0",
@@ -233974,6 +233974,161 @@
       "wifi": {
         "value": true,
         "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-26"
+  },
+  "v1|168949747754|0": {
+    "itemId": "v1|168949747754|0",
+    "title": "Thermaltake Black RGB Gaming Desktop Tower PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Thermaltake"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "MPN",
+        "value": "Thermaltake"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "1570.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/168949747754",
+    "itemCreationDate": "2026-12-26T14:04:53.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "AUCTION"
+    ],
+    "itemLocation": {
+      "city": "Nerang",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-26"
+  },
+  "v1|267882785868|0": {
+    "itemId": "v1|267882785868|0",
+    "title": "Functioning Alienware 13 R3 Laptop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Alienware"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i5-7300HQ"
+      },
+      {
+        "name": "Screen Size",
+        "value": "13.3 in"
+      },
+      {
+        "name": "Model",
+        "value": "Alienware 13 R3"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1050 Ti"
+      },
+      {
+        "name": "Colour",
+        "value": "Silver"
+      }
+    ],
+    "price": {
+      "value": "450.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/267882785868",
+    "itemCreationDate": "2026-12-26T09:42:04.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "AUCTION"
+    ],
+    "itemLocation": {
+      "city": "Surfers Paradise",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1050 ti",
+        "name": "GTX 1050 Ti",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 6.5,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i5-7300HQ",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i5-7300HQ",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 715,
+          "kind": "nvme",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
       }
     },
     "factsVersion": 2,

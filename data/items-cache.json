@@ -234134,6 +234134,226 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-26"
   },
+  "v1|138028096827|0": {
+    "itemId": "v1|138028096827|0",
+    "title": "2026 ASUS Gaming 3D PC intel®Core™i7*14th GEN*64GB+RX6800 XT[16GB] GPU*PRP$6,700",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "intel®Core™i7-14700"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Custom Bundle",
+        "value": "PC-Gaming lCD-Gaming Mouse & Keyboard"
+      },
+      {
+        "name": "MPN",
+        "value": "Gaming"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB nVme SSD"
+      },
+      {
+        "name": "Item Length",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "GPU",
+        "value": "Radeon RX 6800 XT [ 16 GB Dedicated GPU ]"
+      },
+      {
+        "name": "Colour",
+        "value": "RGB-White-Black"
+      },
+      {
+        "name": "HardDrive",
+        "value": "2TB nVme SSD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "PC"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "Yes"
+      },
+      {
+        "name": "Item Height",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "OpticalDrive",
+        "value": "N/"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB nVme SSD"
+      },
+      {
+        "name": "Features",
+        "value": "Gaming"
+      },
+      {
+        "name": "Item Width",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Warranty",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Screen Size",
+        "value": "None"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "maximum turbo frequency of up to 5.4 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS Gaming 3D RGB"
+      },
+      {
+        "name": "Graphics",
+        "value": "ATi-Radeon RX 6800 XT [16 GB Dedicate GPU]"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS TOP Gaming"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "ASuS Prime Z690"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "Maximum Supported RAM 256 GB"
+      },
+      {
+        "name": "Model",
+        "value": "DESKTOP S95D9R8"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 3.0, USB-C, RGB, Display-Port"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "3300.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/138028096827?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8LRxt0GiZwrcH2cCN3BiXja1zC2oQ3gGXgHDgLbFrIs65%2B63HoT70TI4BeWAad0twrZZaxZ9W1og2L%2B2T8YaPhJazzMba674OS85stg7u7YgClhN72CwEo2al8sOukYh0vrpTnDQE05A8zG%2Bu5z3k10kuRv7Otx29hcJWKanRS%2BLyyKi7uTSrT7LKTtcL3n4g%3D",
+    "itemCreationDate": "2026-12-26T21:00:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Parramatta",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 6800 xt",
+        "name": "RX 6800 XT",
+        "brand": "AMD",
+        "vram": 16,
+        "perf": 48,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": "MSI",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "agf",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "Z690",
+        "socket": "LGA1700",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "model": "ASuS Prime Z690",
+        "name": "ASuS Prime Z690",
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "model": "ARCTIC Liquid Freezer III Pro 360 A-RGB CPU Coole",
+        "name": "ARCTIC Liquid Freezer III Pro 360 A-RGB CPU Coole",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "specifics"
+        },
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-26"
+  },
   "__groups": {
     "336825283508": {
       "items": [

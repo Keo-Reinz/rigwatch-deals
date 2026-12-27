@@ -232015,6 +232015,1412 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-27"
   },
+  "v1|960355546197|0": {
+    "itemId": "v1|960355546197|0",
+    "title": "Gaming PC | i7 | 16GB | GTX 750ti 2GB | SSD | HD ",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "349.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960355546197",
+    "itemCreationDate": "2026-12-27T06:34:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Wollstonecraft",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core i7-2600",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-2600",
+        "unknown": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 120,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
+  "v1|801087601614|0": {
+    "itemId": "v1|801087601614|0",
+    "title": "Gaming PC RX 9060 XT 8GB | Ryzen 5 5600XT | 16GB DDR4 | 500GB NVMe | Wi-Fi",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5600XT 3.7 GHz 6-Core Processor \tAMD Ryzen 5 5600X"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "Item Length",
+        "value": "20"
+      },
+      {
+        "name": "GPU",
+        "value": "PowerColor Reaper Radeon RX 9060 XT 8 GB Video Card \tPowerColor R"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom, Whitebox"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "Gigabyte B550M DS3H AC R2 Micro ATX AM4 Motherboard \tGigabyte B55"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Item Height",
+        "value": "35"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Dust Shield, RGB Lighting"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "Item Width",
+        "value": "42"
+      }
+    ],
+    "price": {
+      "value": "1408.46",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/801087601614",
+    "itemCreationDate": "2026-12-27T06:13:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Seddon",
+      "stateOrProvince": "Vic",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 9060 xt",
+        "name": "RX 9060 XT",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 42,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600XT",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600XT",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 550,
+        "rating": null,
+        "brand": "FSP",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "model": "Gigabyte B550M DS3H AC R2 Micro ATX AM4 Motherboard Gigab",
+        "name": "Gigabyte B550M DS3H AC R2 Micro ATX AM4 Motherboard Gigab",
+        "source": "specifics"
+      },
+      "cooler": {
+        "type": "stock",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "title"
+        },
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      },
+      "case": {
+        "value": "Gamdias AURA GC10M BK ARGB (Black)",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
+  "v1|801087582286|0": {
+    "itemId": "v1|801087582286|0",
+    "title": "Gaming PC RX 9060 XT 8GB | Ryzen 5 5600XT | 16GB DDR4 | 500GB NVMe | Wi-Fi",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5600XT 3.7 GHz 6-Core Processor \tAMD Ryzen 5 5600XT"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Office"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "Item Length",
+        "value": "20"
+      },
+      {
+        "name": "GPU",
+        "value": "ASRock Steel Legend OC Radeon RX 9060 XT 8 GB Video Card \tASRock"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.70 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom, Whitebox"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "128 GB"
+      },
+      {
+        "name": "Item Height",
+        "value": "35"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB-C, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "Item Width",
+        "value": "44"
+      }
+    ],
+    "price": {
+      "value": "1408.46",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/801087582286",
+    "itemCreationDate": "2026-12-27T06:04:00.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Seddon",
+      "stateOrProvince": "Vic",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 9060 xt",
+        "name": "RX 9060 XT",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 42,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600x",
+        "name": "Ryzen 5 5600XT",
+        "refName": "Ryzen 5 5600X",
+        "brand": "AMD",
+        "perf": 56,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600XT",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 550,
+        "rating": null,
+        "brand": "FSP",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "Gigabyte B550M DS3H AC R2 Micro-ATX (AM4",
+        "name": "Gigabyte B550M DS3H AC R2 Micro-ATX (AM4",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "stock",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "title"
+        },
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      },
+      "case": {
+        "value": "Gamdias AURA GC10M WH ARGB (White)",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
+  "v1|257919170983|0": {
+    "itemId": "v1|257919170983|0",
+    "title": "NZXT White Custom Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "NZXT"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      }
+    ],
+    "price": {
+      "value": "894.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/257919170983",
+    "itemCreationDate": "2026-12-27T05:51:10.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sunshine West",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 6500 xt",
+        "name": "RX 6500 XT",
+        "brand": "AMD",
+        "vram": 4,
+        "perf": 12,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "NZXT White case",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
+  "v1|900200781072|0": {
+    "itemId": "v1|900200781072|0",
+    "title": "HP OMEN 45L Gaming Desktop i7 12700K, 32GB, Nvidia 3080 RTX, 1TB + 2TB SSD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7 12th Gen."
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3080"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.60 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Series",
+        "value": "HP OMEN"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "HP Omen"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "4 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2488.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900200781072",
+    "itemCreationDate": "2026-12-27T05:45:31.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Concord",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3080",
+        "name": "RTX 3080",
+        "brand": "NVIDIA",
+        "vram": 10,
+        "perf": 48,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i7 12700k",
+        "name": "Core i7-12700K",
+        "refName": "Core i7-12700K",
+        "brand": "Intel",
+        "perf": 73,
+        "cores": 12,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i7-12700K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 800,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "Z690",
+        "socket": "LGA1700",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
+  "v1|880239075804|0": {
+    "itemId": "v1|880239075804|0",
+    "title": "Asus ROG G700 G700TF-07265F280W DESKTOP PC Ultra 7 265F 32GB RAM 1TB SSD RTX5070",
+    "condition": "Certified - Refurbished",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Engineering Coding, Gaming, Graphic Design, Serious Gaming"
+      },
+      {
+        "name": "Series",
+        "value": "ROG G700 (2025)"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32GB DDR5"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "SSD Only"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Transparent Side Panel"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB-C, DisplayPort"
+      },
+      {
+        "name": "Screen Size",
+        "value": "None"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB SSD"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "32GB"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel® Core™ Ultra 7 Processor 265F"
+      },
+      {
+        "name": "MPN",
+        "value": "G700TF-07265F280W"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA® GeForce RTX™ 5070 PRIME 12GB GDDR7 : 3xDP, 1x HDMI"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.4GHz (30MB Cache, up to 5.3GHz, 20 cores, 20 Threads)"
+      },
+      {
+        "name": "Model",
+        "value": "G700TF-07265F280W"
+      }
+    ],
+    "price": {
+      "value": "3399.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/880239075804",
+    "itemCreationDate": "2026-12-27T05:00:30.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Rowville",
+      "stateOrProvince": "Victoria",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 7 265",
+        "name": "Core Ultra 7 265F",
+        "refName": "Core Ultra 7 265",
+        "brand": "Intel",
+        "perf": 77,
+        "cores": 20,
+        "socket": "LGA1851",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Core Ultra 7 265F",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 700,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "g",
+        "source": "title"
+      },
+      "motherboard": {
+        "chipset": "B860",
+        "socket": "LGA1851",
+        "tier": 1,
+        "formFactor": null,
+        "wifi": false,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
+  "v1|880238979489|0": {
+    "itemId": "v1|880238979489|0",
+    "title": "GAMING PC - Ryzen 7 7700X AM5 PC | 16GB DDR5 6000 | NEW CPU, B - Premium build",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Features",
+        "value": "Liquid Cooling, RGB Lighting"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "1250.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/880238979489",
+    "itemCreationDate": "2026-12-27T04:08:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Artarmon",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "ryzen 7 7700x",
+        "name": "Ryzen 7 7700X",
+        "refName": "Ryzen 7 7700X",
+        "brand": "AMD",
+        "perf": 76,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 105,
+        "approximate": false,
+        "label": "Ryzen 7 7700X",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 6000,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "rmx",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "ASUS B650M Wi-Fi board",
+        "name": "ASUS B650M Wi-Fi board",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        },
+        {
+          "gb": 3000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
+  "v1|117583409409|0": {
+    "itemId": "v1|117583409409|0",
+    "title": "Alienware Aurora 16X AC16251 Core Ultra 7 16GB 954GB SSD RTX 5060",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 7"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16-17 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "954 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5060 Laptop GPU"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.40 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Alienware"
+      },
+      {
+        "name": "Series",
+        "value": "Aurora"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2026"
+      },
+      {
+        "name": "Model",
+        "value": "Alienware 16X Aurora AC16251"
+      },
+      {
+        "name": "Connectivity",
+        "value": "Bluetooth"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "954 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Bluetooth"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1923.26",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117583409409",
+    "itemCreationDate": "2026-12-27T03:20:53.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Eagleby",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 954,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
+  "v1|820530093645|0": {
+    "itemId": "v1|820530093645|0",
+    "title": "Allied Tomcat A 16\" Gaming Laptop RTX 3080 Ryzen 9 5900HX 32GB RAM 1TB SSD 165Hz",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 9 5900HX"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Item Length",
+        "value": "28.6 cm"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3080"
+      },
+      {
+        "name": "Colour",
+        "value": "Grey"
+      },
+      {
+        "name": "Release Year",
+        "value": "2021"
+      },
+      {
+        "name": "Item Height",
+        "value": "2.73 cm"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Webcam, Bluetooth, Wi-Fi"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Item Width",
+        "value": "36 cm"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.30 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Allied Gaming"
+      },
+      {
+        "name": "Series",
+        "value": "Allied Tomcat-A"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 × 1600"
+      },
+      {
+        "name": "Model",
+        "value": "Tomcat-A 16"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C, USB-A, Ethernet (RJ-45), 3.5 mm Audio Jack, HDMI, USB 3.0, USB-C, Mini DisplayPort, Ethernet, Wi-Fi, Bluetoot"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe SSD"
+      },
+      {
+        "name": "Item Weight",
+        "value": "2.3 kg"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Australia"
+      }
+    ],
+    "price": {
+      "value": "2300.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/820530093645?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9w9leJBipedowAmgTzKVp3Or3%2FiaXBoDTCRc7nk2z8tgV3tYtK%2F2BJYC8y%2BVh4sseGB4QFC64%2FXX5Tr0n%2BVXXasYyLgiAmnZbk6i4oTSiYYVB2W8Is19IjfXtNKU6MeQq8a4%2FRUPb%2FGhnUSD1ONQGtFRMRhEpcVWyAGFBCM%2FpUrueMtI2ASsqmxEZVAqkDrpQ%3D",
+    "itemCreationDate": "2026-12-27T04:14:21.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Melbourne",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 3080 Laptop GPU",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": null,
+        "mobile": true,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 5900HX",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 5900HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
+  "v1|900200481450|0": {
+    "itemId": "v1|900200481450|0",
+    "title": "ASUS TUF Gaming Laptop 17\" Ryzen 7 6800H, 16GB, Nvidia RTX 3070 8GB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 6000 Series"
+      },
+      {
+        "name": "Screen Size",
+        "value": "17 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS TUF Gaming A17"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, IPS Panel"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 3070"
+      }
+    ],
+    "price": {
+      "value": "1188.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900200481450",
+    "itemCreationDate": "2026-12-27T02:49:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Concord",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3070",
+        "name": "RTX 3070",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 39,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 6800H",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 6800H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 3,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
   "__groups": {
     "336825283508": {
       "items": [

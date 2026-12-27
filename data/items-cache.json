@@ -192061,7 +192061,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-26"
+    "lastSeen": "2026-12-27"
   },
   "v1|820465734879|0": {
     "itemId": "v1|820465734879|0",
@@ -231907,6 +231907,109 @@
       "wifi": {
         "value": true,
         "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
+  "v1|307354548334|0": {
+    "itemId": "v1|307354548334|0",
+    "title": "MSI Stealth 14 A1V 14” Ultra 7 Gaming Laptop RTX 4070 + 1TB SSD + 64GB DDR5 RAM",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Series",
+        "value": "MSI Stealth"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Processor",
+        "value": "Ultra 7 155"
+      },
+      {
+        "name": "Screen Size",
+        "value": "14 in"
+      },
+      {
+        "name": "Model",
+        "value": "MSI Stealth 14 AI Studio A1V"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Casual Computing"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "1899.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/307354548334",
+    "itemCreationDate": "2026-12-27T01:20:22.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Calamvale",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 4070 Laptop GPU",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": null,
+        "mobile": true,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 7 155",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 7 155",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
       }
     },
     "factsVersion": 2,

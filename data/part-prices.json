@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-26T15:56:40.942Z",
-  "cursor": 53,
+  "checkedAt": "2026-12-27T11:57:42.120Z",
+  "cursor": 113,
   "exact": {
     "gpu": {
       "rtx 5060 ti/16gb/dual gb2062d graphics ne7506t019p1 palit": {
@@ -107,7 +107,7 @@
           859
         ],
         "seen": 2,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "rtx 5060 ti/8gb/gigabyte oc windforce": {
         "prices": [
@@ -123,7 +123,7 @@
           1649
         ],
         "seen": 2,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "rx 9070 xt/amd pulse sapphire": {
         "prices": [
@@ -140,7 +140,7 @@
           917
         ],
         "seen": 2,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "rx 9060 xt/16gb/edition oc swift xfx": {
         "prices": [
@@ -148,7 +148,7 @@
           959
         ],
         "seen": 2,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "rx 9060 xt/16gb/edition fan oc swift triple white xfx": {
         "prices": [
@@ -172,7 +172,7 @@
           1759
         ],
         "seen": 2,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "rx 9050/450w amd edition graphics swift xfx xfx": {
         "prices": [
@@ -369,8 +369,8 @@
           249,
           269
         ],
-        "seen": 11,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "seen": 10,
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "intel core i5 14400": {
         "prices": [
@@ -379,7 +379,7 @@
           458
         ],
         "seen": 4,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "amd ryzen 5 5600": {
         "prices": [
@@ -388,7 +388,7 @@
           215
         ],
         "seen": 10,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "intel core i5 12400f": {
         "prices": [
@@ -397,7 +397,7 @@
           237
         ],
         "seen": 5,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "amd ryzen 5 5500": {
         "prices": [
@@ -405,7 +405,7 @@
           155
         ],
         "seen": 2,
-        "checkedAt": "2026-12-26T15:56:40.942Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "amd ryzen 5 5500f": {
         "prices": [
@@ -414,7 +414,7 @@
           196.77
         ],
         "seen": 3,
-        "checkedAt": "2026-12-26T15:56:40.942Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "intel core ultra 7 270k plus": {
         "prices": [
@@ -423,16 +423,16 @@
           459
         ],
         "seen": 10,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "amd ryzen 7 5700x": {
         "prices": [
           269,
           276.3,
-          289
+          297
         ],
         "seen": 5,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "intel core i9 14900k": {
         "prices": [
@@ -441,16 +441,16 @@
           909
         ],
         "seen": 5,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "amd ryzen 7 5800x3d": {
         "prices": [
           569,
-          594,
+          606,
           651.4
         ],
         "seen": 3,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "intel core i5 14600k": {
         "prices": [
@@ -467,7 +467,7 @@
           540.03
         ],
         "seen": 4,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "amd ryzen 5 8600g": {
         "prices": [
@@ -493,7 +493,7 @@
           1059
         ],
         "seen": 5,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "intel core ultra 7 265f": {
         "prices": [
@@ -501,7 +501,7 @@
           680.85
         ],
         "seen": 2,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "intel core ultra 7 265": {
         "prices": [
@@ -509,7 +509,7 @@
           728.21
         ],
         "seen": 2,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "intel core ultra 5 250k plus": {
         "prices": [
@@ -518,7 +518,7 @@
           319
         ],
         "seen": 12,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       },
       "intel core i3 14100f": {
         "prices": [
@@ -560,7 +560,7 @@
           299
         ],
         "seen": 7,
-        "checkedAt": "2026-12-25T19:27:34.288Z"
+        "checkedAt": "2026-12-27T11:57:42.120Z"
       }
     },
     "ram": {

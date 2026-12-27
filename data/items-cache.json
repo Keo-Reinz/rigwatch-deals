@@ -233728,6 +233728,148 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-27"
   },
+  "v1|940197776581|0": {
+    "itemId": "v1|940197776581|0",
+    "title": "OFFERS💥INTEL CORE I7, ASUS ROG 8GB RX GPU, 16GB RAM, 700W PS, SSD/HD, GAMING PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core I7"
+      },
+      {
+        "name": "Screen Size",
+        "value": "ASUS ROG 8GB Graphics Card"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Casual Computing, Engineering Coding, Graphic Design, Industrial, Office, Workstation"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD RX580 8GB"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "INTEL CORE I7"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, DisplayPort, RJ-45, USB-A"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Wi-Fi Adapter, RGB Lighting"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "962.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/940197776581",
+    "itemCreationDate": "2026-12-27T10:31:10.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "AUCTION"
+    ],
+    "itemLocation": {
+      "city": "Taylors Lakes",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 580",
+        "name": "RX 580",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 10,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 700,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 500,
+          "kind": "hdd",
+          "interface": "sata",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
   "__groups": {
     "336825283508": {
       "items": [

@@ -233870,6 +233870,490 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-27"
   },
+  "v1|336801787742|0": {
+    "itemId": "v1|336801787742|0",
+    "title": "Asus V16 16in WUXGA 144Hz IPS, Intel Core 7 240H, NVIDIA RTX 4050 6GB, 16GB RAM ",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core 7"
+      },
+      {
+        "name": "Display Technology",
+        "value": "IPS"
+      },
+      {
+        "name": "Specific Uses For Product",
+        "value": "Gaming"
+      },
+      {
+        "name": "Item Dimensions L x W x Thickness",
+        "value": "35.7L x 25.1W x 2.2Th centimetres"
+      },
+      {
+        "name": "RAM Memory Technology",
+        "value": "DDR5"
+      },
+      {
+        "name": "Keyboard Description",
+        "value": "Gaming"
+      },
+      {
+        "name": "Graphics Ram Type",
+        "value": "GDDR6"
+      },
+      {
+        "name": "Video Output",
+        "value": "HDMI"
+      },
+      {
+        "name": "Wireless Compability",
+        "value": "802.11ax"
+      },
+      {
+        "name": "Model name",
+        "value": "Gaming V16"
+      },
+      {
+        "name": "CPU Model Speed Maximum",
+        "value": "5.2 GHz"
+      },
+      {
+        "name": "Processor Brand",
+        "value": "Intel"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Ultra-Portable"
+      },
+      {
+        "name": "Display Resolution Maximum",
+        "value": "1920_x_1200 pixels"
+      },
+      {
+        "name": "Display Type",
+        "value": "IPS"
+      },
+      {
+        "name": "Number of Ports",
+        "value": "1"
+      },
+      {
+        "name": "CPU model",
+        "value": "Intel Core 7"
+      },
+      {
+        "name": "Video Processor",
+        "value": "Intel"
+      },
+      {
+        "name": "Webcam Capability",
+        "value": "No"
+      },
+      {
+        "name": "Hard disk description",
+        "value": "SSD"
+      },
+      {
+        "name": "Built-In Media",
+        "value": "power adapter"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Display Refresh Rate in Hertz",
+        "value": "144"
+      },
+      {
+        "name": "Bluetooth support?",
+        "value": "No"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 Inches"
+      },
+      {
+        "name": "RAM memory installed size",
+        "value": "16 GB"
+      },
+      {
+        "name": "CPU Model Generation",
+        "value": "7th Gen"
+      },
+      {
+        "name": "Total Number of HDMI Ports",
+        "value": "1"
+      },
+      {
+        "name": "Human-Interface Input",
+        "value": "Touch Pad"
+      },
+      {
+        "name": "Model Number",
+        "value": "V3607VU-RP036W"
+      },
+      {
+        "name": "Operating System Family",
+        "value": "Windows"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.5 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Memory Storage Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Graphics Card Ram",
+        "value": "6 GB"
+      },
+      {
+        "name": "Optical Storage Device",
+        "value": "no optical drive"
+      },
+      {
+        "name": "Hard disk size",
+        "value": "512 GB"
+      },
+      {
+        "name": "Special feature",
+        "value": "Advanced Display, Next-Gen Processing, and High-End Graphics"
+      },
+      {
+        "name": "Processor Count",
+        "value": "1"
+      },
+      {
+        "name": "CPU Model Number",
+        "value": "240H"
+      },
+      {
+        "name": "Model",
+        "value": "V3607VU-RP036W"
+      },
+      {
+        "name": "Graphics card description",
+        "value": "Dedicated"
+      },
+      {
+        "name": "Native Resolution",
+        "value": "1920 x 1200 pixels"
+      },
+      {
+        "name": "Item Weight",
+        "value": "3 kg"
+      },
+      {
+        "name": "Resolution",
+        "value": "1920 x 1200"
+      }
+    ],
+    "price": {
+      "value": "2712.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/336801787742",
+    "itemCreationDate": "2026-09-19T11:09:05.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Lambton",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
+  "v1|336771069904|0": {
+    "itemId": "v1|336771069904|0",
+    "title": "STGAubron Gaming PC Computer Desktop,AMD Ryzen 5 5500 up to 4.2GHz, Radeon RX 58",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Specific uses for product",
+        "value": "Gaming,Streaming,Video Editing,Studying,Business"
+      },
+      {
+        "name": "Compatible Devices",
+        "value": "External Storage Drive, Gaming Controller, Keyboard, Monitor, Mou"
+      },
+      {
+        "name": "Graphics Card Interface",
+        "value": "PCI Express"
+      },
+      {
+        "name": "RAM Memory Technology",
+        "value": "DDR4"
+      },
+      {
+        "name": "Graphics Ram Type",
+        "value": "GDDR5"
+      },
+      {
+        "name": "RAM Memory Installed",
+        "value": "16 GB"
+      },
+      {
+        "name": "Graphics coprocessor",
+        "value": "AMD Radeon RX 580 8G GDDR5"
+      },
+      {
+        "name": "Hard Disk Description",
+        "value": "SSD"
+      },
+      {
+        "name": "Video Output",
+        "value": "HDMI, Display"
+      },
+      {
+        "name": "Wireless Compability",
+        "value": "802.11ax"
+      },
+      {
+        "name": "CPU Model Speed Maximum",
+        "value": "4.2 GHz"
+      },
+      {
+        "name": "Memory storage capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Display Resolution Maximum",
+        "value": "3840x2160"
+      },
+      {
+        "name": "Processor Series",
+        "value": "Ryzen 5"
+      },
+      {
+        "name": "Display Type",
+        "value": "External Display (UHD)"
+      },
+      {
+        "name": "Set name",
+        "value": "Ryzen 5/RX 580"
+      },
+      {
+        "name": "CPU model",
+        "value": "Ryzen 5"
+      },
+      {
+        "name": "Processor Socket",
+        "value": "Socket AM4"
+      },
+      {
+        "name": "Power Plug Type",
+        "value": "Type A - 2 pin (North American)"
+      },
+      {
+        "name": "RAM Type",
+        "value": "DDR4 SDRAM"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Security Features",
+        "value": "Windows Defender, Windows Hello"
+      },
+      {
+        "name": "Video Output Interface",
+        "value": "HDMI, DisplayPort"
+      },
+      {
+        "name": "RAM memory installed size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Color",
+        "value": "Black"
+      },
+      {
+        "name": "Graphics Description",
+        "value": "Dedicated"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.6 GHz"
+      },
+      {
+        "name": "Aspect Ratio",
+        "value": "16:9"
+      },
+      {
+        "name": "Brand",
+        "value": "STGAubron"
+      },
+      {
+        "name": "Type",
+        "value": "Gaming PC"
+      },
+      {
+        "name": "CPU speed",
+        "value": "3.6 GHz"
+      },
+      {
+        "name": "Ram Memory Maximum Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Hard Disk Interface",
+        "value": "Serial ATA"
+      },
+      {
+        "name": "Graphics Card Ram",
+        "value": "8 GB"
+      },
+      {
+        "name": "Wireless Technology",
+        "value": "Wi-Fi"
+      },
+      {
+        "name": "Processor Count",
+        "value": "6"
+      },
+      {
+        "name": "Graphics card description",
+        "value": "Dedicated"
+      },
+      {
+        "name": "Hardware Interface",
+        "value": "Bluetooth 5, DisplayPort, HDMI, USB"
+      },
+      {
+        "name": "Style Name",
+        "value": "Ryzen 5/RX 580"
+      },
+      {
+        "name": "Additional Features",
+        "value": "RGB Gaming Mouse & Keyboard, 1 Year parts & labor, Free lifetime"
+      },
+      {
+        "name": "Item Dimensions",
+        "value": "46.2 x 39.6 x 22.4 centimetres"
+      },
+      {
+        "name": "Memory Speed",
+        "value": "2666 MHz"
+      },
+      {
+        "name": "Item Weight",
+        "value": "9.93 kg"
+      },
+      {
+        "name": "Connectivity Technology",
+        "value": "Bluetooth"
+      },
+      {
+        "name": "Resolution",
+        "value": "1920 x 1080"
+      }
+    ],
+    "price": {
+      "value": "2385.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/336771069904",
+    "itemCreationDate": "2026-08-31T11:49:06.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Lambton",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 580",
+        "name": "RX 580",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 10,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-27"
+  },
   "__groups": {
     "336825283508": {
       "items": [

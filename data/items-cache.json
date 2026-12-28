@@ -231019,6 +231019,137 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-28"
   },
+  "v1|407461177525|0": {
+    "itemId": "v1|407461177525|0",
+    "title": "Ryzen 5 7500F RTX 4060 Ti 16GB Gaming PC 16GB DDR5 6000MHz 2TB NVMe SSD WiFi 6E",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "6000 MHz"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom, Whitebox"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "1999.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/407461177525",
+    "itemCreationDate": "2026-12-28T07:06:31.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Melbourne",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060 ti",
+        "name": "RTX 4060 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 39,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 7500f",
+        "name": "Ryzen 5 7500F",
+        "refName": "Ryzen 5 7500F",
+        "brand": "AMD",
+        "perf": 69,
+        "cores": 6,
+        "socket": "AM5",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 7500F",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 6000,
+        "sticks": null,
+        "source": "title"
+      },
+      "motherboard": {
+        "chipset": "X670",
+        "socket": "AM5",
+        "tier": 3,
+        "formFactor": null,
+        "wifi": false,
+        "model": "MSI RTX 4060 Ti 16GB graphics card",
+        "name": "MSI RTX 4060 Ti 16GB graphics card",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "title"
+        },
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      },
+      "case": {
+        "value": "ASUS TUF Gaming Tempered Glass Case with Carry Han",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
   "__groups": {
     "336825283508": {
       "items": [

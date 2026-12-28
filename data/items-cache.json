@@ -15513,7 +15513,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
   },
   "v1|227391997955|0": {
     "itemId": "v1|227391997955|0",
@@ -126392,7 +126392,7 @@
       ]
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
   },
   "v1|366585140236|0": {
     "itemId": "v1|366585140236|0",
@@ -127130,7 +127130,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
   },
   "v1|800254559849|0": {
     "itemId": "v1|800254559849|0",
@@ -188485,7 +188485,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
   },
   "v1|820465734879|0": {
     "itemId": "v1|820465734879|0",
@@ -209896,7 +209896,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-22"
+    "lastSeen": "2026-12-28"
   },
   "v1|198878517290|0": {
     "itemId": "v1|198878517290|0",
@@ -231436,6 +231436,190 @@
       "country": "AU"
     },
     "facts": {},
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|900203221640|0": {
+    "itemId": "v1|900203221640|0",
+    "title": "Acer Predator Orion 3000 PO3-667 Core Ultra 7 265F 32GB 1TB+2TB RTX 5070 Desktop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "DG.E64SA.004"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      }
+    ],
+    "price": {
+      "value": "2999.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900203221640",
+    "itemCreationDate": "2026-12-28T04:17:18.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 7 265",
+        "name": "Core Ultra 7 265F",
+        "refName": "Core Ultra 7 265",
+        "brand": "Intel",
+        "perf": 77,
+        "cores": 20,
+        "socket": "LGA1851",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Core Ultra 7 265F",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|900203220115|0": {
+    "itemId": "v1|900203220115|0",
+    "title": "Acer Predator Orion 3000 PO3-660 Core Ultra 7 265F 32GB 1TB+2TB RTX 5070 Desktop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "DG.E4KSA.002"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      }
+    ],
+    "price": {
+      "value": "2799.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900203220115",
+    "itemCreationDate": "2026-12-28T04:16:58.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core ultra 7 265",
+        "name": "Core Ultra 7 265F",
+        "refName": "Core Ultra 7 265",
+        "brand": "Intel",
+        "perf": 77,
+        "cores": 20,
+        "socket": "LGA1851",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Core Ultra 7 265F",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 2000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
     "factsVersion": 2,
     "lastSeen": "2026-12-28"
   },

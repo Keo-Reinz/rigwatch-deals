@@ -131144,7 +131144,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
   },
   "v1|407096607910|0": {
     "itemId": "v1|407096607910|0",
@@ -229625,6 +229625,1383 @@
           "gb": 512,
           "kind": "ssd",
           "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|960358601501|0": {
+    "itemId": "v1|960358601501|0",
+    "title": "M10 Plus Mini Gaming PC AMD Ryzen 7 7735H 24GB DDR5 1TB SSD Compact",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "CPU model",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "CPU speed",
+        "value": "4.75 GHz"
+      },
+      {
+        "name": "Cache size",
+        "value": "20 MB"
+      },
+      {
+        "name": "Graphics card description",
+        "value": "Integrated"
+      },
+      {
+        "name": "Graphics coprocessor",
+        "value": "AMD Radeon 680M"
+      },
+      {
+        "name": "Memory storage capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Specific uses for product",
+        "value": "function(f) {var _np=(window.P._namespace(\"DetailPageProductOverv"
+      },
+      {
+        "name": "Personal computer design type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "Operating System",
+        "value": "OS Pro"
+      },
+      {
+        "name": "UPC",
+        "value": "744111687940"
+      }
+    ],
+    "price": {
+      "value": "1201.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960358601501?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FENI4ZH2ncAfgJTb0%2B5FQ7fKJcJVtsj770AOV8TLJ7ioHMVo%2BnwVnVz%2FiTgkJ3nvLi%2BC0ZfmDaQ61tuASTC21j%2FouPt9I6dgeyZjr6eAs1yVj9Fsok%2FDHCzJeGdImeOns8Je%2FS2gk7h5cF9TmnpXPObfB%2B3Ib1TDcR84HLTUhG25iJExon5btS6gEs5D7%2F0Q4%3D",
+    "itemCreationDate": "2026-12-28T03:57:55.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Middleton Grange",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 7735H",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 7735H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 24,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "warrantyMonths": {
+        "value": 36,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|960358590650|0": {
+    "itemId": "v1|960358590650|0",
+    "title": "X8 AI Mini PC Ryzen 9 HX 470 32GB DDR5 1TB SSD Gaming Computer",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Operating System",
+        "value": "OS 11 Pro"
+      },
+      {
+        "name": "Specific Uses For Product",
+        "value": "Business, Education,AI Creation, Video Editing, Programming, 3D R"
+      },
+      {
+        "name": "Personal Computer Design Type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "Color",
+        "value": "Silver2"
+      },
+      {
+        "name": "Hard Disk Description",
+        "value": "SSD"
+      },
+      {
+        "name": "Hardware Interface",
+        "value": "PCIE x 16"
+      },
+      {
+        "name": "Item Weight",
+        "value": "1.66 kg"
+      },
+      {
+        "name": "Video Output Interface",
+        "value": "DisplayPort, HDMI, USB4 (Thunderbolt 4 Compatible)"
+      },
+      {
+        "name": "Hard Disk Interface",
+        "value": "PCIE x 4"
+      },
+      {
+        "name": "Style Name",
+        "value": "Minimalist"
+      },
+      {
+        "name": "Cooling Method",
+        "value": "Air"
+      },
+      {
+        "name": "Power Plug Type",
+        "value": "No Plug"
+      },
+      {
+        "name": "Cache Memory Installed Size",
+        "value": "24 MB"
+      },
+      {
+        "name": "Memory Storage Capacity",
+        "value": "32 GB"
+      },
+      {
+        "name": "RAM Memory Installed",
+        "value": "32 GB"
+      },
+      {
+        "name": "RAM Memory Technology",
+        "value": "DDR5"
+      },
+      {
+        "name": "Ram Memory Maximum Size",
+        "value": "256 GB"
+      },
+      {
+        "name": "Memory Speed",
+        "value": "4800 MHz"
+      },
+      {
+        "name": "RAM Type",
+        "value": "DDR5 RAM"
+      },
+      {
+        "name": "Memory Clock Speed",
+        "value": "4800 MHz"
+      },
+      {
+        "name": "Processor Series",
+        "value": "Ryzen 9"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.3 GHz"
+      },
+      {
+        "name": "Processor Socket",
+        "value": "FP8"
+      },
+      {
+        "name": "Processor Count",
+        "value": "1"
+      },
+      {
+        "name": "CPU Model Speed Maximum",
+        "value": "5.2 GHz"
+      },
+      {
+        "name": "Number of Component Outputs",
+        "value": "4"
+      },
+      {
+        "name": "Human-Interface Input",
+        "value": "Keyboard"
+      },
+      {
+        "name": "Model Number",
+        "value": "X8"
+      },
+      {
+        "name": "Model Name",
+        "value": "X8-Neo Mini Gaming Computers"
+      },
+      {
+        "name": "Built-In Media",
+        "value": "AC cable x 1,Power Adapter x 1, Al 9 HX 470 32GB+1TB Mini PC x 1,"
+      },
+      {
+        "name": "Processor Brand",
+        "value": "AMD"
+      },
+      {
+        "name": "Model Year",
+        "value": "2026"
+      },
+      {
+        "name": "CPU Model Number",
+        "value": "AMD Ryzen 9 AI HX 470"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      },
+      {
+        "name": "Warranty Description",
+        "value": "1 Year Manufacturer"
+      },
+      {
+        "name": "Video Processor",
+        "value": "AMD"
+      },
+      {
+        "name": "Manufacturer",
+        "value": "Shanghai Hub Union Industrial Co,. Ltd."
+      },
+      {
+        "name": "Graphics Description",
+        "value": "Integrated"
+      },
+      {
+        "name": "Graphics Coprocessor",
+        "value": "AMD Radeon 890m (3100MHz)"
+      },
+      {
+        "name": "Graphics Card Ram",
+        "value": "8 GB"
+      },
+      {
+        "name": "Graphics Ram Type",
+        "value": "DDR5 SDRAM"
+      },
+      {
+        "name": "Graphics Card Interface",
+        "value": "Integrated"
+      },
+      {
+        "name": "Screen Size",
+        "value": "75 Inches"
+      },
+      {
+        "name": "UPC",
+        "value": "726084336872"
+      }
+    ],
+    "price": {
+      "value": "2571.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960358590650?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BHES%2BvSWapufSZpZKjlsGe%2Fowq3%2F6qBFIIHHNylmeKaaCjulBEoNHnc6U%2ByJVE9uLBzctF8LLQYFAsuMhoTMB26GDZScmlE1Qnmn0w2z0N%2B3hR36dHf5dtWRuAnNOBsBf9faUTEzhGIi%2BiZMNfYi9BKmOFgbLy1cFPn3qub5hj2xJXhq94UJq4NRtzKYGzn6A%3D",
+    "itemCreationDate": "2026-12-28T03:56:35.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Middleton Grange",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4070",
+        "name": "RTX 4070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 51,
+        "approximate": false,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|900203159748|0": {
+    "itemId": "v1|900203159748|0",
+    "title": "RTX 5090 Founders Edition Gaming PC FormD T1 Ryzen 7 9800X3D 32GB DDR5 2TB SSD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 9800X3D"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Engineering Coding, Gaming, Graphic Design, Office, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2 TB"
+      },
+      {
+        "name": "Item Length",
+        "value": "33.5 cm"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5090"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.2 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "NVIDIA"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Small Form Factor (SFF)"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "ASUS ROG Strix B650E-I Gaming WiFi"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "32 GB"
+      },
+      {
+        "name": "Item Height",
+        "value": "22 cm"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB 2.0, USB 3.0, USB 3.1, USB-C, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, Virtual Reality Ready"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "Item Width",
+        "value": "13.5 cm"
+      }
+    ],
+    "price": {
+      "value": "14295.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900203159748",
+    "itemCreationDate": "2026-12-28T03:40:36.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Brisbane",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5090",
+        "name": "RTX 5090",
+        "brand": "NVIDIA",
+        "vram": 32,
+        "perf": 128,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 9800x3d",
+        "name": "Ryzen 7 9800X3D",
+        "refName": "Ryzen 7 9800X3D",
+        "brand": "AMD",
+        "perf": 100,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 9800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 1000,
+        "rating": "Platinum",
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "sf",
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650E",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": true,
+        "model": "ASUS ROG Strix B650E-I Gaming WiFi",
+        "name": "ASUS ROG Strix B650E-I Gaming WiFi",
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "description"
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|407460702613|0": {
+    "itemId": "v1|407460702613|0",
+    "title": "MSI GeForce RTX Gaming Desktop Tower PC In excellent Condition.",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "amd ryzen 5500gt"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, DisplayPort"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price": {
+      "value": "1258.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/407460702613?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9VBi4ra1hOeMyq2CcfdfRMYBd3VePSDr3dFGwfJqkfcOUVST3wDfvd3rLDmB2LKwxYog0SokbIgHG7u6u%2BmphombY7JX7xPAYPbUuK3oxqGGqG3oM4pP0chQSY7nph%2Flmd%2F5c0F%2B6ofXNWxZs45gCln%2BuKuY4iByGHP0i9t5PJo84iBvAhfNo29Wlgxmj6inQ%3D",
+    "itemCreationDate": "2026-12-28T01:19:41.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Penrith",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": null,
+        "source": "description"
+      },
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500GT",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500GT",
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 550,
+        "rating": null,
+        "brand": "Thermaltake",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "MSI B550M DS3HWIFI Micro ATX AM4 Motherboard",
+        "name": "MSI B550M DS3HWIFI Micro ATX AM4 Motherboard",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "case": {
+        "value": "Thermaltake fans",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|960358138373|0": {
+    "itemId": "v1|960358138373|0",
+    "title": "Lenovo Legion 7i 16IAX10 Oled Intel Ultra 9 275HX, 32GB, 1TB, RTX 5070 8GB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "intel core ultra 9 275hx"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "nvidia geforce rtx 8gb"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Model",
+        "value": "lenovo legion 16 7i"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Bluetooth, Built-in Webcam, Wi-Fi"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2870.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960358138373?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9%2BXGLcb%2BQZnpGXg23Wg6%2BSqVqzL9GMUt7TuQTCzpH0dBKMWHI5%2F6zCramVvKNsKo%2BVJz8ImUaPdYQqqb5%2Bmare8m66QLdATDTvK0nCV6JtU4OjwkRa3O4M3bRH684Tn0a6poHWgWh2IyLThnrIDE4FfBHzmXmtp2VmnVqhGLzV3u1fA727Tl0PQ3Ohnygh4Qg%3D",
+    "itemCreationDate": "2026-12-28T00:58:09.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "eastwood",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|900203304605|0": {
+    "itemId": "v1|900203304605|0",
+    "title": "Acer Predator Helios Neo 16S Core Ultra 9 275HX 64GB 1TB RTX 5070 Ti 16\" Laptop",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "NH.QX7SA.006"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 9 275HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "3299.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900203304605",
+    "itemCreationDate": "2026-12-28T05:07:22.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070 ti",
+        "name": "RTX 5070 Ti",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 73,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 2,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|900203222486|0": {
+    "itemId": "v1|900203222486|0",
+    "title": "Acer Nitro V 15 Core i7-13620H 16GB 1TB SSD RTX 5050 15.6\" Laptop ANV15-52",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "NH.QZ9SA.009"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-13620H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      }
+    ],
+    "price": {
+      "value": "1199.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900203222486",
+    "itemCreationDate": "2026-12-28T04:18:28.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5050",
+        "name": "RTX 5050",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 28,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-13620H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-13620H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": 1,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|900203222243|0": {
+    "itemId": "v1|900203222243|0",
+    "title": "Acer Nitro V 16S Core 5 210H 16GB 1TB SSD RTX 5060 16\" Laptop ANV16S-71",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "NH.QXCSA.001"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core 5 210H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      }
+    ],
+    "price": {
+      "value": "1349.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900203222243",
+    "itemCreationDate": "2026-12-28T04:18:08.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": 1,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|900203221839|0": {
+    "itemId": "v1|900203221839|0",
+    "title": "Acer Aspire 7 Core 7 240H 16GB 512GB SSD RTX 3050 15.6\" Laptop A715-59G",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "MPN",
+        "value": "NH.QX6SA.005"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core 7 240H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      }
+    ],
+    "price": {
+      "value": "769.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/900203221839",
+    "itemCreationDate": "2026-12-28T04:17:37.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Clayton South",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3050",
+        "name": "RTX 3050",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": 17,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|960358394867|0": {
+    "itemId": "v1|960358394867|0",
+    "title": "Lenovo Legion Pro 5i Gaming Laptop RTX 5070 Ti Ultra 9 275HX 32GB OLED",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Interl Core Ultra 9 275HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5070 Ti - 12GB"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1440"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "3499.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960358394867",
+    "itemCreationDate": "2026-12-28T02:34:34.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Cowra",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": null,
+        "name": "RTX 5070 Ti Laptop GPU",
+        "brand": "NVIDIA",
+        "vram": null,
+        "perf": null,
+        "mobile": true,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-28"
+  },
+  "v1|138035481351|0": {
+    "itemId": "v1|138035481351|0",
+    "title": "Acer Nitro V 15 15.6in i5 512GB SSD RTX Gaming Laptop Win 11 Black",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i5"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15.6 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "MPN",
+        "value": "does not aply"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.20 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Acer"
+      },
+      {
+        "name": "Series",
+        "value": "Nitro"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1200"
+      },
+      {
+        "name": "Model",
+        "value": "Acer Nitro V 15"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, Thunderbolt"
+      },
+      {
+        "name": "Features",
+        "value": "Wi-Fi 6, Bluetooth"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "999.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/138035481351",
+    "itemCreationDate": "2026-12-28T02:43:30.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Narrabeen",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": 5600,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
           "source": "description"
         }
       ],

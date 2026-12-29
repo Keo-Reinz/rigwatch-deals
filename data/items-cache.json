@@ -102227,7 +102227,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-25"
+    "lastSeen": "2026-12-29"
   },
   "v1|255685291928|0": {
     "itemId": "v1|255685291928|0",
@@ -226755,6 +226755,746 @@
         "source": "specifics",
         "activated": null,
         "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-29"
+  },
+  "v1|237283326410|0": {
+    "itemId": "v1|237283326410|0",
+    "title": "NEW PLE AMD Pro Standard Prebuilt Ready To Go Office PC PLEPB-2609-03",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "PLE"
+      },
+      {
+        "name": "MPN",
+        "value": "PLEPB-2609-03"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "1215.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/237283326410",
+    "itemCreationDate": "2026-12-29T01:29:48.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Heatherton",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "ryzen 5 5500",
+        "name": "Ryzen 5 5500",
+        "refName": "Ryzen 5 5500",
+        "brand": "AMD",
+        "perf": 48,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5500",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": 3200,
+        "sticks": null,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B550",
+        "socket": "AM4",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "MSI B550M PRO-VDH WiFi motherboard provides excellen",
+        "name": "MSI B550M PRO-VDH WiFi motherboard provides excellen",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-29"
+  },
+  "v1|237283326380|0": {
+    "itemId": "v1|237283326380|0",
+    "title": "NEW PLE Mini PC AMD Ryzen 5 7535H Home 16GB/500GB Prebuilt Ready To Go PLEPB-260",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "PLE"
+      },
+      {
+        "name": "MPN",
+        "value": "PLEPB-2608-12"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "1433.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/237283326380",
+    "itemCreationDate": "2026-12-29T01:29:45.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Heatherton",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 5 7535H",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 5 7535H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 480,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-29"
+  },
+  "v1|237283326372|0": {
+    "itemId": "v1|237283326372|0",
+    "title": "NEW PLE Intel Home Basic Prebuilt Ready To Go Office PC PLEPB-2608-26",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "PLE"
+      },
+      {
+        "name": "MPN",
+        "value": "PLEPB-2608-26"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "1081.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/237283326372",
+    "itemCreationDate": "2026-12-29T01:29:44.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Heatherton",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": "core i3 14100",
+        "name": "Core i3-14100",
+        "refName": "Core i3-14100",
+        "brand": "Intel",
+        "perf": 56,
+        "cores": 4,
+        "socket": "LGA1700",
+        "tdp": 60,
+        "approximate": false,
+        "label": "Core i3-14100",
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR4",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": null,
+        "brand": "FSP",
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "H610",
+        "socket": "LGA1700",
+        "tier": 0,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "model": "Gigabyte H610M D3H WiFi motherboard",
+        "name": "Gigabyte H610M D3H WiFi motherboard",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 480,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-29"
+  },
+  "v1|237283326343|0": {
+    "itemId": "v1|237283326343|0",
+    "title": "NEW PLE Mini PC AMD Ryzen 5 7535H Pro 32GB/2TB Prebuilt Ready To Go PLEPB-2608-0",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "PLE"
+      },
+      {
+        "name": "MPN",
+        "value": "PLEPB-2608-03"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      }
+    ],
+    "price": {
+      "value": "2245.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/237283326343",
+    "itemCreationDate": "2026-12-29T01:29:42.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Heatherton",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 5 7535H",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 5 7535H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-29"
+  },
+  "v1|801094032294|0": {
+    "itemId": "v1|801094032294|0",
+    "title": "Gaming pc I5 14600k, RTX 3070Ti Asus Tuf",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "custom"
+      },
+      {
+        "name": "Series",
+        "value": "intel gen 14"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Micro Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "intel i5 14600k"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1tb"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      }
+    ],
+    "price": {
+      "value": "1695.50",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/801094032294?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BkUIFtb7f3vmYxiP77OO1BHn3NSdv4nxHiAgl2YKSbx61mzGqdCtX26xzMx7EW3zQL5JAqdiNgVsm7PMmHgfwiKM6Glljg7eXCQXrX8p%2F5txTZrkJVLTNnZwWsaYAmG7Z9szZczyQY%2FyaIXOVzg3Nb9rRy48y8Ihrj%2FNNjuHaAk3QXMYAcztpC%2FP57wFSxx1U%3D",
+    "itemCreationDate": "2026-12-29T00:08:31.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "New Town",
+      "stateOrProvince": "TAS",
+      "postalCode": "7***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3070 ti",
+        "name": "RTX 3070 Ti",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 42,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i5 14600k",
+        "name": "Core i5-14600K",
+        "refName": "Core i5-14600K",
+        "brand": "Intel",
+        "perf": 79,
+        "cores": 14,
+        "socket": "LGA1700",
+        "tdp": 125,
+        "approximate": false,
+        "label": "Core i5-14600K",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Bronze",
+        "brand": "Thermaltake",
+        "budgetBrand": false,
+        "atx31": true,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B760",
+        "socket": "LGA1700",
+        "tier": 1,
+        "formFactor": "Micro-ATX",
+        "wifi": false,
+        "model": "Gigabyte B760M H",
+        "name": "Gigabyte B760M H",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "case": {
+        "value": "Okinos Cypress 3 with 4 cooling fans",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-29"
+  },
+  "v1|117585763325|0": {
+    "itemId": "v1|117585763325|0",
+    "title": "ASUS ROG Zephyrus G14 GA401QM 14\" Gaming Laptop Ryzen 9 5900HS RTX 3060 16GB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 9 5000 Series"
+      },
+      {
+        "name": "Screen Size",
+        "value": "14 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "GA401QM"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.30 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Grey"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Series",
+        "value": "ASUS ROG"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2021"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1440"
+      },
+      {
+        "name": "Model",
+        "value": "ROG Zephyrus G14 GA401QM"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C, USB 3.0"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Battery Health",
+        "value": "100%"
+      },
+      {
+        "name": "Features",
+        "value": "Bluetooth, Built-in Webcam, Wi-Fi, Fingerprint Reader"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "1199.19",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/117585763325",
+    "itemCreationDate": "2026-12-29T03:23:14.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "The Junction",
+      "stateOrProvince": "New South Wales",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 3060",
+        "name": "RTX 3060",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 25,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 5900HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 5900HS",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-29"
+  },
+  "v1|236913562627|0": {
+    "itemId": "v1|236913562627|0",
+    "title": "HP ZBook 8 G1i 16\" IPS 120Hz Intel Ultra 9 285H 32GB RAM 1TB SSD RTX 500 Laptop",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "HP"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 9 285H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "Model",
+        "value": "HP ZBook 8 G1i 16\""
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA RTX 500 Ada Generation Laptop GPU"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Built-in Webcam, Intel Wi-Fi 7 BE201, Bluetooth 5.4, Intel I219-LM GbE, USB Type-C 20Gbps, Thunderbolt 4"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Colour",
+        "value": "Meteor Silver"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "2560 x 1600"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "up to 5.4 GHz"
+      },
+      {
+        "name": "MPN",
+        "value": "BV5L8PT"
+      },
+      {
+        "name": "Series",
+        "value": "HP ZBook 8 G1i 16 inch Mobile Workstation PC"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Workstation"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 3.0, Gigabit Ethernet, USB Type-C"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "3 Years Limited Manufacturer Warranty"
+      },
+      {
+        "name": "UPC",
+        "value": "199251636035"
+      }
+    ],
+    "price": {
+      "value": "5099.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/236913562627",
+    "itemCreationDate": "2026-07-03T05:02:50.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Sydney",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 285H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 285H",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 36,
+        "source": "specifics"
       },
       "wifi": {
         "value": true,

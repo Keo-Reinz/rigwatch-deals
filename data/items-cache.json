@@ -190840,7 +190840,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-28"
+    "lastSeen": "2026-12-29"
   },
   "v1|840190016077|0": {
     "itemId": "v1|840190016077|0",
@@ -190932,7 +190932,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2026-12-28"
+    "lastSeen": "2026-12-29"
   },
   "v1|287795278517|0": {
     "itemId": "v1|287795278517|0",
@@ -229588,6 +229588,147 @@
         "source": "specifics",
         "activated": null,
         "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-29"
+  },
+  "v1|138014857533|0": {
+    "itemId": "v1|138014857533|0",
+    "title": "MSI Gaming PC - 16GB DDR5 RAM, Intel i5 14400f CPU, GTX 1650 GPU, SSD, MSI MAG",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i5 14400f"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "250 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1650"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "MSI"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Series",
+        "value": "MSI MAG Series"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "MSI Infinite"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C, USB-A"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      }
+    ],
+    "price": {
+      "value": "799.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/138014857533?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2F6JAACyRbBuoh533IKvkLhP1WGXjcOWBQVm93FFhZOdBRCz7Nrk1P%2F1nKg0rjIR9dC1eM--6uBVXlcKk0%2FrBqp37zLW0ThqZoEo6tp2yNVPNNFsDvwYp3azgx8O%2BrFPbP4kw4U8QJZN3g%2BggMpmhXFT1%2BYlu3iLb8lvKGA%2BNDN0XTJYfKqykUNtCVnAxitVqs%3D",
+    "itemCreationDate": "2026-12-17T23:12:11.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Pakenham",
+      "stateOrProvince": "VIC",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1650",
+        "name": "GTX 1650",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 10,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "core i5 14400",
+        "name": "Core i5-14400F",
+        "refName": "Core i5-14400",
+        "brand": "Intel",
+        "perf": 68,
+        "cores": 10,
+        "socket": "LGA1700",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Core i5-14400F",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
       }
     },
     "factsVersion": 2,

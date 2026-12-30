@@ -230359,6 +230359,148 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-30"
   },
+  "v1|267886484550|0": {
+    "itemId": "v1|267886484550|0",
+    "title": "Ryzen 7 7700 with RTX 4060 8GB MINI ITX Gaming PC",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Unbranded"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Connectivity",
+        "value": "USB 2.0, HDMI, USB 3.1, USB 3.0, USB-C, DisplayPort, RJ-45, USB 3.2"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Office"
+      },
+      {
+        "name": "Case Material",
+        "value": "Steel"
+      },
+      {
+        "name": "Storage Type",
+        "value": "NVMe (Non-Volatile Memory Express)"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 4060"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      }
+    ],
+    "price": {
+      "value": "2298.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/267886484550",
+    "itemCreationDate": "2026-12-30T20:06:05.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "AUCTION"
+    ],
+    "itemLocation": {
+      "city": "Broadview",
+      "stateOrProvince": "SA",
+      "postalCode": "5***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 4060",
+        "name": "RTX 4060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 31,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 7700",
+        "name": "Ryzen 7 7700",
+        "refName": "Ryzen 7 7700",
+        "brand": "AMD",
+        "perf": 75,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 7 7700",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 750,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "Mini-ITX",
+        "wifi": true,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      },
+      "case": {
+        "value": "Allied Gaming ITX",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-30"
+  },
   "__groups": {
     "336825283508": {
       "items": [

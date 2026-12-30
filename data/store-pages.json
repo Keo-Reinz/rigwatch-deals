@@ -411,33 +411,6 @@
           "seenAt": "2026-12-30T10:35:37.478Z",
           "firstSeenAt": "2026-12-12T13:27:35.390Z"
         },
-        "https://www.ple.com.au/products/687758/ple-phoenix-rtx-5080-prebuilt-ready-to-go-gaming-pc": {
-          "row": {
-            "url": "https://www.ple.com.au/products/687758/ple-phoenix-rtx-5080-prebuilt-ready-to-go-gaming-pc",
-            "title": "PLE Phoenix RTX 5080 Prebuilt Ready To Go Gaming PC",
-            "price": 5499,
-            "wasPrice": 6818,
-            "stock": "out-of-stock",
-            "image": "",
-            "parts": {
-              "CPU": "AMD Ryzen 7 9800X3D",
-              "Memory": "32GB (2 x 16GB)",
-              "Graphics Card": "RTX 5080 16GB",
-              "Storage": "1TB SSD",
-              "Motherboard": "B850",
-              "Case": "ADATA XPG Invader X Mid-Tower Case - Black"
-            },
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {},
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-29T10:47:05.382Z",
-          "firstSeenAt": "2026-12-12T13:27:35.390Z"
-        },
         "https://www.ple.com.au/products/688804/ple-pulse-rx-9060-xt-prebuilt-ready-to-go-gaming-pc": {
           "row": {
             "url": "https://www.ple.com.au/products/688804/ple-pulse-rx-9060-xt-prebuilt-ready-to-go-gaming-pc",
@@ -2527,35 +2500,6 @@
           "seenAt": "2026-12-30T10:36:20.412Z",
           "firstSeenAt": "2026-12-12T13:29:37.270Z"
         },
-        "https://www.umart.com.au/product/g5-ryzen-5-5600-geforce-rtx-3060-12g-gaming-pc-62248-96899": {
-          "row": {
-            "url": "https://www.umart.com.au/product/g5-ryzen-5-5600-geforce-rtx-3060-12g-gaming-pc-62248-96899",
-            "title": "G5 Ryzen 5 5600 GeForce RTX 3060 12G Gaming PC 62248",
-            "price": 1599,
-            "wasPrice": 1849,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {
-              "CPU": "Ryzen 5 5600",
-              "Motherboard": "B550M mATX",
-              "Graphics Card": "GeForce RTX 3060",
-              "CPU Cooler": "Air Cooler",
-              "Storage": "1TB NVMe SSD",
-              "Memory": "16GB (2x8GB) DDR4",
-              "Power Supply": "650W Bronze ATX",
-              "Case": "Okinos AQUA UNO TG Mini Tower mATX"
-            },
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-29T10:48:12.145Z",
-          "firstSeenAt": "2026-12-12T13:29:37.270Z"
-        },
         "https://www.umart.com.au/product/g7-ryzen-7-5800x3d-geforce-rtx-5070-gaming-pc-62030-96596": {
           "row": {
             "url": "https://www.umart.com.au/product/g7-ryzen-7-5800x3d-geforce-rtx-5070-gaming-pc-62030-96596",
@@ -2947,34 +2891,6 @@
             "stock": "in-stock"
           },
           "seenAt": "2026-12-30T10:36:27.905Z",
-          "firstSeenAt": "2026-12-12T13:29:44.835Z"
-        },
-        "https://www.umart.com.au/product/thermaltake-horizon-pro-v2-ti-ryzen-7-7800x3d-rtx-5070-ti-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-ca-4q2-00d1wa-ti-83143": {
-          "row": {
-            "url": "https://www.umart.com.au/product/thermaltake-horizon-pro-v2-ti-ryzen-7-7800x3d-rtx-5070-ti-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-ca-4q2-00d1wa-ti-83143",
-            "title": "Thermaltake Horizon PRO V2 TI Ryzen 7 7800X3D RTX 5070 Ti 2TB SSD 32GB RAM W11H Gaming Desktop PC (CA-4Q2-00D1WA-TI)",
-            "price": 4399,
-            "wasPrice": null,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {
-              "Motherboard": "AMD B650M WIFI",
-              "CPU": "AMD Ryzen 7 7800X3D",
-              "Graphics Card": "GeForce RTX 5070 TI",
-              "Memory": "Thermaltake ToughRam Z-ONE RGB 32GB (2 x 16GB) DDR5 5600MT/s",
-              "CPU Cooler": "Thermaltake TH360 V2 ARGB AIO Liquid Cooler",
-              "Storage": "M.2 NVMe 2TB PCIe",
-              "Power Supply": "Thermaltake 850W 80+ GOLD ATX 3.1 Full Modular"
-            },
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-29T10:47:39.999Z",
           "firstSeenAt": "2026-12-12T13:29:44.835Z"
         },
         "https://www.umart.com.au/product/thermaltake-nomad-pro-intel-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-bubble-pink-ca-4n1-00sawa-01-83048": {
@@ -4570,35 +4486,6 @@
           "seenAt": "2026-12-30T10:37:27.758Z",
           "firstSeenAt": "2026-12-12T13:31:37.671Z"
         },
-        "https://www.msy.com.au/product/g5-ryzen-5-5600-geforce-rtx-3060-12g-gaming-pc-62248-96899": {
-          "row": {
-            "url": "https://www.msy.com.au/product/g5-ryzen-5-5600-geforce-rtx-3060-12g-gaming-pc-62248-96899",
-            "title": "G5 Ryzen 5 5600 GeForce RTX 3060 12G Gaming PC 62248",
-            "price": 1599,
-            "wasPrice": 1849,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {
-              "CPU": "Ryzen 5 5600",
-              "Motherboard": "B550M mATX",
-              "Graphics Card": "GeForce RTX 3060",
-              "CPU Cooler": "Air Cooler",
-              "Storage": "1TB NVMe SSD",
-              "Memory": "16GB (2x8GB) DDR4",
-              "Power Supply": "650W Bronze ATX",
-              "Case": "Okinos AQUA UNO TG Mini Tower mATX"
-            },
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-29T10:49:33.481Z",
-          "firstSeenAt": "2026-12-12T13:31:37.671Z"
-        },
         "https://www.msy.com.au/product/g7-ryzen-7-5800x3d-geforce-rtx-5070-gaming-pc-62030-96596": {
           "row": {
             "url": "https://www.msy.com.au/product/g7-ryzen-7-5800x3d-geforce-rtx-5070-gaming-pc-62030-96596",
@@ -4990,34 +4877,6 @@
             "stock": "in-stock"
           },
           "seenAt": "2026-12-30T10:37:35.227Z",
-          "firstSeenAt": "2026-12-12T13:31:45.281Z"
-        },
-        "https://www.msy.com.au/product/thermaltake-horizon-pro-v2-ti-ryzen-7-7800x3d-rtx-5070-ti-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-ca-4q2-00d1wa-ti-83143": {
-          "row": {
-            "url": "https://www.msy.com.au/product/thermaltake-horizon-pro-v2-ti-ryzen-7-7800x3d-rtx-5070-ti-2tb-ssd-32gb-ram-w11h-gaming-desktop-pc-ca-4q2-00d1wa-ti-83143",
-            "title": "Thermaltake Horizon PRO V2 TI Ryzen 7 7800X3D RTX 5070 Ti 2TB SSD 32GB RAM W11H Gaming Desktop PC (CA-4Q2-00D1WA-TI)",
-            "price": 4399,
-            "wasPrice": null,
-            "stock": "in-stock",
-            "image": "",
-            "parts": {},
-            "kind": "pc",
-            "configurable": false
-          },
-          "detail": {
-            "parts": {
-              "Motherboard": "AMD B650M WIFI",
-              "CPU": "AMD Ryzen 7 7800X3D",
-              "Graphics Card": "GeForce RTX 5070 TI",
-              "Memory": "Thermaltake ToughRam Z-ONE RGB 32GB (2 x 16GB) DDR5 5600MT/s",
-              "CPU Cooler": "Thermaltake TH360 V2 ARGB AIO Liquid Cooler",
-              "Storage": "M.2 NVMe 2TB PCIe",
-              "Power Supply": "Thermaltake 850W 80+ GOLD ATX 3.1 Full Modular"
-            },
-            "image": "",
-            "stock": "in-stock"
-          },
-          "seenAt": "2026-12-29T10:49:01.465Z",
           "firstSeenAt": "2026-12-12T13:31:45.281Z"
         },
         "https://www.msy.com.au/product/thermaltake-nomad-pro-intel-14600kf-rtx-5070-1tb-ssd-32gb-ram-w11h-gaming-pc-bubble-pink-ca-4n1-00sawa-01-83048": {

@@ -228444,6 +228444,199 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-31"
   },
+  "v1|398452893232|0": {
+    "itemId": "v1|398452893232|0",
+    "title": "Gaming Mini PC Ryzen 7640HS (Upgraded 6800H) 16GB DDR5 512GB SSD Dual NIC LAN 2",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Mini Pc"
+      },
+      {
+        "name": "RAM Size",
+        "value": "512 GB"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "16 GB"
+      },
+      {
+        "name": "Total Usb Ports",
+        "value": "5"
+      },
+      {
+        "name": "RAM Memory Technology",
+        "value": "DDR5"
+      },
+      {
+        "name": "RAM Memory Installed",
+        "value": "16 GB"
+      },
+      {
+        "name": "Memory Clock Speed",
+        "value": "4800 MHz"
+      },
+      {
+        "name": "Personal computer design type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "CPU Model Speed Maximum",
+        "value": "4.5 GHz"
+      },
+      {
+        "name": "Memory storage capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Display Resolution Maximum",
+        "value": "4096 × 2160 Pixels"
+      },
+      {
+        "name": "RAM Type",
+        "value": "DDR5 RAM"
+      },
+      {
+        "name": "Operating System",
+        "value": "11 Pro"
+      },
+      {
+        "name": "Cache size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Total Number of HDMI Ports",
+        "value": "1"
+      },
+      {
+        "name": "Human-Interface Input",
+        "value": "Buttons"
+      },
+      {
+        "name": "Cache Memory Installed Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Brand",
+        "value": "Branded"
+      },
+      {
+        "name": "Type",
+        "value": "See Description"
+      },
+      {
+        "name": "Ram Memory Maximum Size",
+        "value": "128 GB"
+      },
+      {
+        "name": "CPU speed",
+        "value": "4.5 GHz"
+      },
+      {
+        "name": "Graphics Coprocessor",
+        "value": "AMD Radeon 760M"
+      },
+      {
+        "name": "Wireless Technology",
+        "value": "Bluetooth, Wi-Fi"
+      },
+      {
+        "name": "Processor Count",
+        "value": "6"
+      },
+      {
+        "name": "Graphics card description",
+        "value": "Integrated"
+      },
+      {
+        "name": "Native Resolution",
+        "value": "4096 x 2304"
+      },
+      {
+        "name": "Memory Speed",
+        "value": "4800 MHz"
+      },
+      {
+        "name": "Number of Component Outputs",
+        "value": "3"
+      },
+      {
+        "name": "Resolution",
+        "value": "4k"
+      },
+      {
+        "name": "Connectivity Technology",
+        "value": "Bluetooth, Ethernet, HDMI, USB"
+      }
+    ],
+    "price": {
+      "value": "859.95",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/398452893232?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BK5EYpoQx9UxM92bgbTbhB%2B4ZgxtIgL1oJPZa98qQrxxQfvn6qzxtZfhkC5ckinrNHCMB%2BYQ5XSx2WgKItNDK00dCLyyUXOr5VAh8igyAIUfBRq1ouSOYUbC4hW3uTszm4IG7ZEpQ8NEivHKMn1W4KA3WHBCIah5qiGtyocJ8YlCK01pKttpNZS5SwZ8HYo%2B4%3D",
+    "itemCreationDate": "2026-10-02T05:34:01.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "MULTIPLE WAREHOUSES",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 7640HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 7640HS",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 3,
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-31"
+  },
   "__groups": {
     "336825283508": {
       "items": [

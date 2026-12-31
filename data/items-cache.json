@@ -228637,6 +228637,565 @@
     "factsVersion": 2,
     "lastSeen": "2026-12-31"
   },
+  "v1|198904412950|0": {
+    "itemId": "v1|198904412950|0",
+    "title": "G7 Ryzen 7 7800X3D Radeon RX 9070 XT Gaming PC 62522",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not Specified"
+      },
+      {
+        "name": "Brand",
+        "value": "Umart"
+      },
+      {
+        "name": "MPN",
+        "value": "62522"
+      },
+      {
+        "name": "Type",
+        "value": "Computer Parts"
+      },
+      {
+        "name": "UPC",
+        "value": "Not Specified"
+      }
+    ],
+    "price": {
+      "value": "4483.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/198904412950",
+    "itemCreationDate": "2026-12-31T18:24:50.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": ",",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 9070 xt",
+        "name": "RX 9070 XT",
+        "brand": "AMD",
+        "vram": 16,
+        "perf": 71,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 7 7800x3d",
+        "name": "Ryzen 7 7800X3D",
+        "refName": "Ryzen 7 7800X3D",
+        "brand": "AMD",
+        "perf": 88,
+        "cores": 8,
+        "socket": "AM5",
+        "tdp": 120,
+        "approximate": false,
+        "label": "Ryzen 7 7800X3D",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": 6000,
+        "sticks": 2,
+        "source": "description"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": "Gold",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": "Micro-ATX",
+        "wifi": true,
+        "source": "description"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": 360,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-31"
+  },
+  "v1|206802711266|0": {
+    "itemId": "v1|206802711266|0",
+    "title": "As NEW Lenovo Legion Pro 7 16 240Hz OLED Ultra 9 275HX 64GB 1TB RTX 5090 ",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 9 275HX"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "Item Length",
+        "value": "555 mm"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5090"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Item Height",
+        "value": "354 mm"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Features",
+        "value": "Backlit Keyboard, Bluetooth, Built-in Webcam, Wi-Fi"
+      },
+      {
+        "name": "Item Width",
+        "value": "83 mm"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16.0 in"
+      },
+      {
+        "name": "Color",
+        "value": "Eclipse Black"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.70 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Series",
+        "value": "Legion Pro 7"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "WQXGA OLED"
+      },
+      {
+        "name": "Model",
+        "value": "lenovo legion pro 7i"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, USB-C"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "China"
+      }
+    ],
+    "price": {
+      "value": "5499.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/206802711266",
+    "itemCreationDate": "2026-12-31T15:53:06.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Griffith",
+      "stateOrProvince": "ACT",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5090",
+        "name": "RTX 5090",
+        "brand": "NVIDIA",
+        "vram": 32,
+        "perf": 128,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "psu": {
+        "watts": 400,
+        "rating": null,
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-31"
+  },
+  "v1|127993667308|0": {
+    "itemId": "v1|127993667308|0",
+    "title": "LENOVO T16G G3 U7-255H 16\" WUXGA 1TB 64GB RTX5080-16GB W11P 3YR PREM",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "MPN",
+        "value": "21V5002CAU"
+      },
+      {
+        "name": "Screen Size",
+        "value": "Not supplied"
+      },
+      {
+        "name": "Processor",
+        "value": "Intel Core Ultra 7 255H"
+      }
+    ],
+    "price": {
+      "value": "13889.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/127993667308",
+    "itemCreationDate": "2026-07-25T14:11:04.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Shellharbour",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 7 255H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 7 255H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "description",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-31"
+  },
+  "v1|800251006486|0": {
+    "itemId": "v1|800251006486|0",
+    "title": "M6 Ultra Gaming Mini PC Ryzen 7640HS (Beats 6850H/ 6800H) 16GB Dual DDR5 512GB N",
+    "condition": "Brand New",
+    "localizedAspects": [
+      {
+        "name": "Total Usb Ports",
+        "value": "5"
+      },
+      {
+        "name": "RAM Memory Technology",
+        "value": "DDR5"
+      },
+      {
+        "name": "RAM Memory Installed",
+        "value": "16 GB"
+      },
+      {
+        "name": "Memory Clock Speed",
+        "value": "4800 MHz"
+      },
+      {
+        "name": "Personal computer design type",
+        "value": "Mini PC"
+      },
+      {
+        "name": "CPU Model Speed Maximum",
+        "value": "4.5 GHz"
+      },
+      {
+        "name": "Memory storage capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Display Resolution Maximum",
+        "value": "4096 × 2160 Pixels"
+      },
+      {
+        "name": "RAM Type",
+        "value": "DDR5 RAM"
+      },
+      {
+        "name": "Operating System",
+        "value": "11 Pro"
+      },
+      {
+        "name": "Cache size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Total Number of HDMI Ports",
+        "value": "1"
+      },
+      {
+        "name": "Human-Interface Input",
+        "value": "Buttons"
+      },
+      {
+        "name": "Cache Memory Installed Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Brand",
+        "value": "Branded"
+      },
+      {
+        "name": "Type",
+        "value": "See Description"
+      },
+      {
+        "name": "Ram Memory Maximum Size",
+        "value": "128 GB"
+      },
+      {
+        "name": "CPU speed",
+        "value": "4.5 GHz"
+      },
+      {
+        "name": "Graphics Coprocessor",
+        "value": "AMD Radeon 760M"
+      },
+      {
+        "name": "Wireless Technology",
+        "value": "Bluetooth, Wi-Fi"
+      },
+      {
+        "name": "Processor Count",
+        "value": "6"
+      },
+      {
+        "name": "Graphics card description",
+        "value": "Integrated"
+      },
+      {
+        "name": "Native Resolution",
+        "value": "4096 x 2304"
+      },
+      {
+        "name": "Memory Speed",
+        "value": "4800 MHz"
+      },
+      {
+        "name": "Number of Component Outputs",
+        "value": "3"
+      },
+      {
+        "name": "Resolution",
+        "value": "4k"
+      },
+      {
+        "name": "Connectivity Technology",
+        "value": "Bluetooth, Ethernet, HDMI, USB"
+      }
+    ],
+    "price": {
+      "value": "1099.99",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/800251006486?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8IEgjSZYOHbFUCS1hOP8SG4F%2BpNMrzhnYhYkYpjhj3ZDA4SQ9Y9j1hsQL3BalM%2BcZGSz6adCoMBjA2SR41ER6vLNm%2BXQt7vZlS37Yn%2BjoOIxmhv7nxiZDfvsv%2FMnfbCYsXjVqs%2B17%2BJohfEL4z3XQhINM1p%2F2BRrjucApAPn4zFgJYJ2aZCZVo5QJy%2F1%2BNF9c%3D",
+    "itemCreationDate": "2026-06-27T10:29:12.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Ingleburn",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 7 7640HS",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 7 7640HS",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": "DDR5",
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 3,
+          "source": "description"
+        }
+      ],
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2026-12-31"
+  },
   "__groups": {
     "336825283508": {
       "items": [

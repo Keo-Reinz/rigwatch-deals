@@ -222915,6 +222915,1475 @@
     "factsVersion": 2,
     "lastSeen": "2027-01-02"
   },
+  "v1|327538270245|0": {
+    "itemId": "v1|327538270245|0",
+    "title": "Lenovo LOQ Tower 26ADR10 Ryzen 5 8500G 16GB 512GB SSD RTX 5060",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 8500G"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "MPN",
+        "value": "90D0"
+      },
+      {
+        "name": "Item Length",
+        "value": "39.0 cm"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "GeForce RTX 5060"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Item Height",
+        "value": "38.0 cm"
+      },
+      {
+        "name": "FCC ID",
+        "value": "I4L18058561"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Features",
+        "value": "LED Lighting"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Item Width",
+        "value": "18.0 cm"
+      },
+      {
+        "name": "Screen Size",
+        "value": "27 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16.0 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "3.00 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Series",
+        "value": "Lenovo LOQ"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "AMD B650"
+      },
+      {
+        "name": "Maximum RAM Capacity",
+        "value": "32.0 GB"
+      },
+      {
+        "name": "Model",
+        "value": "Lenovo LOQ Tower 26ADR10"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, DisplayPort"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2089.66",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/327538270245?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FfYCtBwG%2BQEo3OVbMLqf0rkfU9TPwYC3uRGRQL4YDWBOHNnRNoL7u6ayALbDtXW%2B0lxFqrf2cP20RsI1AQ4cBM3uNFDXNko0K9kKtkLYE898NwlQ4lRUm%2B6YlR1W8f6z7XRgWwAdec99l8m%2Bfj4%2Ftkk9UNOrdKdQFy7T0ZU1hAzAekl3EGFCqVoq3i5FwDdTM%3D",
+    "itemCreationDate": "2027-01-02T07:40:25.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Kurunjang Vic",
+      "postalCode": "3***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": "ryzen 5 8500g",
+        "name": "Ryzen 5 8500G",
+        "refName": "Ryzen 5 8500G",
+        "brand": "AMD",
+        "perf": 52,
+        "cores": 6,
+        "socket": "AM5",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 8500G",
+        "source": "title"
+      },
+      "motherboard": {
+        "chipset": "B650",
+        "socket": "AM5",
+        "tier": 2,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2027-01-02"
+  },
+  "v1|138046805928|0": {
+    "itemId": "v1|138046805928|0",
+    "title": " i7 Gaming PC RX 570 8GB 16GB RAM Wi-Fi BT Desktop Computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-4770"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Office, Workstation, Graphic Design"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon RX 570"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, RGB Lighting"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "windows 10 Pro"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "699.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/138046805928",
+    "itemCreationDate": "2027-01-02T07:33:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Liverpool",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 570",
+        "name": "RX 570",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 9,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-4770",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-4770",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 850,
+        "rating": null,
+        "brand": "Corsair",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "hx",
+        "source": "description"
+      },
+      "cooler": {
+        "type": "air",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      },
+      "case": {
+        "value": "DeepCool high-airflow chassis",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2027-01-02"
+  },
+  "v1|138046805931|0": {
+    "itemId": "v1|138046805931|0",
+    "title": "i7 Gaming PC GTX 1050 Ti 4GB 16GB RAM Desktop Computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-3770"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Office, Workstation, Graphic Design"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1050 Ti"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, RGB Lighting"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 10"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "635.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/138046805931",
+    "itemCreationDate": "2027-01-02T07:33:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Liverpool",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1050 ti",
+        "name": "GTX 1050 Ti",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 6.5,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-3770",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-3770",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "cooler": {
+        "type": "air",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 10",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      },
+      "case": {
+        "value": "DeepCool high-airflow chassis",
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2027-01-02"
+  },
+  "v1|138046805935|0": {
+    "itemId": "v1|138046805935|0",
+    "title": "i7 Gaming PC RX 6600 8GB 16GB RAM Wi-Fi BT Desktop Computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, RGB Lighting"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Office, Workstation, Graphic Design"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "480GB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon RX 6600"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      }
+    ],
+    "price": {
+      "value": "1270.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/138046805935",
+    "itemCreationDate": "2027-01-02T07:33:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Liverpool",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 6600",
+        "name": "RX 6600",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 24,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-8700K",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-8700K",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "cooler": {
+        "type": "aio",
+        "size": null,
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 480,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2027-01-02"
+  },
+  "v1|138046805933|0": {
+    "itemId": "v1|138046805933|0",
+    "title": " i7 Gaming PC RX 5600 XT 16GB RAM Win 11 Wi-Fi BT Desktop Computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, RGB Lighting"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Office, Workstation, Graphic Design"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "480GB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon RX 5600 XT"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      }
+    ],
+    "price": {
+      "value": "1040.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/138046805933",
+    "itemCreationDate": "2027-01-02T07:33:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Liverpool",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 5600 xt",
+        "name": "RX 5600 XT",
+        "brand": "AMD",
+        "vram": 6,
+        "perf": 19,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-7700",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-7700",
+        "unknown": true,
+        "source": "description"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "cooler": {
+        "type": "air",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 480,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2027-01-02"
+  },
+  "v1|138046805930|0": {
+    "itemId": "v1|138046805930|0",
+    "title": " i7 Gaming PC RX 580 8GB 16GB RAM Wi-Fi BT Desktop Computer",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-4770"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Office, Workstation, Graphic Design"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "240GB"
+      },
+      {
+        "name": "GPU",
+        "value": "AMD Radeon Pro 580"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Custom"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Features",
+        "value": "Built-in Bluetooth Adapter, Built-in Wi-Fi Adapter, RGB Lighting"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "name": "Storage Type",
+        "value": "HDD + SSD"
+      }
+    ],
+    "price": {
+      "value": "750.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/138046805930",
+    "itemCreationDate": "2027-01-02T07:33:32.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE"
+    ],
+    "itemLocation": {
+      "city": "Liverpool",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rx 580",
+        "name": "RX 580",
+        "brand": "AMD",
+        "vram": 8,
+        "perf": 10,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-4770",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-4770",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "cooler": {
+        "type": "air",
+        "source": "description"
+      },
+      "storage": [
+        {
+          "gb": 240,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        },
+        {
+          "gb": 1000,
+          "kind": "hdd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Pro",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "title"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2027-01-02"
+  },
+  "v1|327538154502|0": {
+    "itemId": "v1|327538154502|0",
+    "title": "Asus ROG G835LW Strix Scar 18 Ultra 9 275HX 64GB RAM 2TB SSD RTX5080 18\" QHD+",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Ultra 9 275HX"
+      },
+      {
+        "name": "Screen Size",
+        "value": "18\" QHD+ 2560 x 1600 Non Touch 240Hz 3ms"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "64GB"
+      },
+      {
+        "name": "MPN",
+        "value": "G835LW-SA089W"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming, Graphic Design, Workstation"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "2TB---1TB + 1TB PCIe® 4.0 NVMe™ M.2 Performance SSD (RAID 0)"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA®GeForce RTX 5080 Laptop GPU 16GB GDDR7"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "24 Core (8P + 16E) 2.7~5.4 GHz 24 Theads"
+      },
+      {
+        "name": "Colour",
+        "value": "Off Black"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Series",
+        "value": "Asus ROG Strix Scar 18"
+      },
+      {
+        "name": "Type",
+        "value": "Asus ROG Strix Scar 18"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "QHD+ 16:10 (2560 x 1600, WQXGA)"
+      },
+      {
+        "name": "Model",
+        "value": "G835LW-SA089W"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "10/100 LAN Card, Backlit Keyboard, Bluetooth, Built-in Microphone, Built-in Webcam, Double Screen"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "SSD Only"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "6000.00",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/327538154502",
+    "itemCreationDate": "2027-01-02T05:11:08.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Stanhope gardens",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5080",
+        "name": "RTX 5080",
+        "brand": "NVIDIA",
+        "vram": 16,
+        "perf": 84,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 64,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 835,
+        "rating": null,
+        "brand": "ASUS",
+        "budgetBrand": false,
+        "atx31": false,
+        "series": "glw",
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 2000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "specifics"
+        },
+        {
+          "gb": 2000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2027-01-02"
+  },
+  "v1|960377558023|0": {
+    "itemId": "v1|960377558023|0",
+    "title": "Lenovo Legion 7i 16IAX10 Oled Intel Ultra 9 275HX, 32GB, 1TB, RTX 5070 8GB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "intel core ultra 9 275hx"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16 in"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "nvidia geforce rtx 8gb"
+      },
+      {
+        "name": "Colour",
+        "value": "White"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Release Year",
+        "value": "2025"
+      },
+      {
+        "name": "Model",
+        "value": "lenovo legion 16 7i"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Features",
+        "value": "Bluetooth, Built-in Webcam, Wi-Fi"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "2818.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/960377558023?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9nv6JScOpcrUJupTFcNJZPvgh4j3x57vNyj6scerB34QgKW9F922oz6jARLPe9vODq%2BlB4VzHHMUleJMGw7RwLhTxdX5%2F1Ax9fqEXFtJKFwLeOLBFkgqRcjhNPoPXAwaQpNTFK9cmghCGXlVUGxPPyY%2BOPR3fhH4Be0y7HlomoMvatWHVcETRMk7VBH25DL84%3D",
+    "itemCreationDate": "2027-01-02T04:58:31.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "eastwood",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core Ultra 9 275HX",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core Ultra 9 275HX",
+        "unknown": true,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2027-01-02"
+  },
+  "v1|860286152298|0": {
+    "itemId": "v1|860286152298|0",
+    "title": "ASUS TUF A16 16\" Gaming Laptop Ryzen AI 9 270 RTX 5070 32GB RAM 1TB SSD",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen AI 9 270 processor"
+      },
+      {
+        "name": "Screen Size",
+        "value": "16-inch FHD+ IPS-level display"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "FA608UP-A16.R95070"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1TB SSD"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming, Graphic Design"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5070 Laptop GPU – 8GB GDDR7"
+      },
+      {
+        "name": "Colour",
+        "value": "Jaeger Gray"
+      },
+      {
+        "name": "Brand",
+        "value": "ASUS"
+      },
+      {
+        "name": "Series",
+        "value": "TUF Gaming A16"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Maximum Resolution",
+        "value": "1920 x 1200"
+      },
+      {
+        "name": "Model",
+        "value": "ASUS TUF Gaming A16"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      }
+    ],
+    "price": {
+      "value": "2999.94",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/860286152298",
+    "itemCreationDate": "2027-01-02T09:59:15.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Panania",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5070",
+        "name": "RTX 5070",
+        "brand": "NVIDIA",
+        "vram": 12,
+        "perf": 59,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Ryzen 9 5070",
+        "brand": "AMD",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Ryzen 9 5070",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 1000,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2027-01-02"
+  },
+  "v1|860286129536|0": {
+    "itemId": "v1|860286129536|0",
+    "title": "Lenovo Legion 5 15.1\" OLED Ryzen 7 260 RTX 5060 16GB RAM 512GB SSD Gaming Laptop",
+    "condition": "Opened – never used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 7 260"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Dedicated Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "MPN",
+        "value": "83M00001US"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Gaming"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce RTX 5060"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "5.50 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "name": "Series",
+        "value": "Legion"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Model",
+        "value": "Legion 5 15AHP10"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Charger Included",
+        "value": "Yes"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "512 GB"
+      },
+      {
+        "name": "Features",
+        "value": "Wi-Fi"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      },
+      {
+        "name": "UPC",
+        "value": "198156401526"
+      }
+    ],
+    "price": {
+      "value": "2499.94",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/860286129536",
+    "itemCreationDate": "2027-01-02T09:47:33.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Panania",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "rtx 5060",
+        "name": "RTX 5060",
+        "brand": "NVIDIA",
+        "vram": 8,
+        "perf": 37,
+        "approximate": false,
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 512,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 512,
+          "kind": "nvme",
+          "interface": "nvme",
+          "generation": 4,
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "wifi": {
+        "value": true,
+        "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2027-01-02"
+  },
   "__groups": {
     "336825283508": {
       "items": [

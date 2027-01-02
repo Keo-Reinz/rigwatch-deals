@@ -174986,7 +174986,7 @@
       }
     },
     "factsVersion": 2,
-    "lastSeen": "2027-01-01"
+    "lastSeen": "2027-01-02"
   },
   "v1|820465734879|0": {
     "itemId": "v1|820465734879|0",
@@ -224379,6 +224379,308 @@
       "wifi": {
         "value": true,
         "source": "specifics"
+      }
+    },
+    "factsVersion": 2,
+    "lastSeen": "2027-01-02"
+  },
+  "v1|336975343346|0": {
+    "itemId": "v1|336975343346|0",
+    "title": "Dell XPS 15 7590 OLED - i7/32 GB RAM/1 TB SSD GTX 1650 (please read description)",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "Intel Core i7-9750H"
+      },
+      {
+        "name": "Screen Size",
+        "value": "15 in"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Hybrid Graphics"
+      },
+      {
+        "name": "RAM Size",
+        "value": "32 GB"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "1 TB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1650"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "2.60 GHz"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Brand",
+        "value": "Dell"
+      },
+      {
+        "name": "Series",
+        "value": "XPS"
+      },
+      {
+        "name": "Type",
+        "value": "Notebook/Laptop"
+      },
+      {
+        "name": "Model",
+        "value": "Dell XPS 15 7590"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "954 GB"
+      }
+    ],
+    "price": {
+      "value": "318.70",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/336975343346",
+    "itemCreationDate": "2027-01-02T10:50:43.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Marrickville",
+      "stateOrProvince": "NSW",
+      "postalCode": "2***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1650",
+        "name": "GTX 1650",
+        "brand": "NVIDIA",
+        "vram": 4,
+        "perf": 10,
+        "approximate": false,
+        "source": "title"
+      },
+      "cpu": {
+        "key": null,
+        "name": "Core i7-9750H",
+        "brand": "Intel",
+        "perf": null,
+        "cores": null,
+        "socket": null,
+        "label": "Core i7-9750H",
+        "unknown": true,
+        "source": "specifics"
+      },
+      "ram": {
+        "gb": 32,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "storage": [
+        {
+          "gb": 1000,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        }
+      ]
+    },
+    "factsVersion": 2,
+    "lastSeen": "2027-01-02"
+  },
+  "v1|820554963393|0": {
+    "itemId": "v1|820554963393|0",
+    "title": "TechFast Ryzen 5 5600G Desktop PC 16GB RAM 500GB SSD Win 11 Home RGB",
+    "condition": "Used",
+    "localizedAspects": [
+      {
+        "name": "Processor",
+        "value": "AMD Ryzen 5 5600G"
+      },
+      {
+        "name": "Graphics Processing Type",
+        "value": "Integrated/On-Board Graphics"
+      },
+      {
+        "name": "MPN",
+        "value": "TechFast Home / Multimedia / Light Gaming PC"
+      },
+      {
+        "name": "Most Suitable For",
+        "value": "Casual Computing, Gaming"
+      },
+      {
+        "name": "SSD Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "GPU",
+        "value": "NVIDIA GeForce GTX 1660 SUPER"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      },
+      {
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "name": "Manufacturer Warranty",
+        "value": "1 Year"
+      },
+      {
+        "name": "Operating System",
+        "value": "Windows 11 Home"
+      },
+      {
+        "name": "Hard Drive Capacity",
+        "value": "500 GB"
+      },
+      {
+        "name": "Features",
+        "value": "RGB Lighting, Built-in Speakers"
+      },
+      {
+        "name": "RAM Size",
+        "value": "16 GB"
+      },
+      {
+        "name": "Processor Speed",
+        "value": "4.4 GHz"
+      },
+      {
+        "name": "Brand",
+        "value": "TechFast"
+      },
+      {
+        "name": "Series",
+        "value": "TechFast Home / Multimedia / Light Gaming PC"
+      },
+      {
+        "name": "Motherboard Model",
+        "value": "AMD A520"
+      },
+      {
+        "name": "Type",
+        "value": "Desktop"
+      },
+      {
+        "name": "Model",
+        "value": "Home / Multimedia / Light Gaming PC"
+      },
+      {
+        "name": "Connectivity",
+        "value": "HDMI, DVI-D, USB 3.0, USB 2.0, Ethernet"
+      },
+      {
+        "name": "Storage Type",
+        "value": "SSD (Solid State Drive)"
+      }
+    ],
+    "price": {
+      "value": "801.02",
+      "currency": "AUD"
+    },
+    "itemWebUrl": "https://www.ebay.com.au/itm/820554963393?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2Fqkhtllz8Uv3%2FIlhhnXrvVuO3KKhUFexEzqGo%2BgU7KA2RDDXhETTlioeG1OXj058n88FHAEo33%2BPoywqjKjKeLZZG4VszBVbt%2F%2BNuEhBtajrNJjKcOZPqwqmxq0o62ZYsi2KOZ5POx7nvwCELTfAHNwzFrd7CnkDht1EfahczUTC2XGh%2BUwxz1XkosKrB7Jl8%3D",
+    "itemCreationDate": "2027-01-02T11:05:57.000Z",
+    "buyingOptions": [
+      "FIXED_PRICE",
+      "BEST_OFFER"
+    ],
+    "itemLocation": {
+      "city": "Macleay Island",
+      "stateOrProvince": "QLD",
+      "postalCode": "4***",
+      "country": "AU"
+    },
+    "facts": {
+      "gpu": {
+        "key": "gtx 1660 super",
+        "name": "GTX 1660 Super",
+        "brand": "NVIDIA",
+        "vram": 6,
+        "perf": 15,
+        "approximate": false,
+        "source": "specifics"
+      },
+      "cpu": {
+        "key": "ryzen 5 5600g",
+        "name": "Ryzen 5 5600G",
+        "refName": "Ryzen 5 5600G",
+        "brand": "AMD",
+        "perf": 47,
+        "cores": 6,
+        "socket": "AM4",
+        "tdp": 65,
+        "approximate": false,
+        "label": "Ryzen 5 5600G",
+        "source": "title"
+      },
+      "ram": {
+        "gb": 16,
+        "type": null,
+        "speed": null,
+        "sticks": null,
+        "source": "title"
+      },
+      "psu": {
+        "watts": 650,
+        "rating": "Bronze",
+        "brand": null,
+        "budgetBrand": false,
+        "atx31": false,
+        "source": "description"
+      },
+      "motherboard": {
+        "chipset": "A520",
+        "socket": "AM4",
+        "tier": 0,
+        "formFactor": null,
+        "wifi": false,
+        "source": "specifics"
+      },
+      "storage": [
+        {
+          "gb": 500,
+          "kind": "ssd",
+          "interface": null,
+          "source": "title"
+        },
+        {
+          "gb": 500,
+          "kind": "nvme",
+          "interface": "nvme",
+          "source": "description"
+        }
+      ],
+      "windows": {
+        "value": "Windows 11 Home",
+        "source": "specifics",
+        "activated": null,
+        "licensed": null
+      },
+      "warrantyMonths": {
+        "value": 12,
+        "source": "specifics"
+      },
+      "wifi": {
+        "value": true,
+        "source": "description"
       }
     },
     "factsVersion": 2,
